@@ -2841,10 +2841,10 @@ float func_36() // Position - 0x42BB (17083)
 	return Global_24529.f_9245;
 }
 
-void func_37(float fParam0, float fParam1, char* sParam2, Hash hParam3, int iParam4) // Position - 0x42C9 (17097)
+void func_37(float fParam0, float fParam1, char* sParam2, ePedComponentType epctParam3, int iParam4) // Position - 0x42C9 (17097)
 {
 	HUD::BEGIN_TEXT_COMMAND_DISPLAY_TEXT(sParam2);
-	HUD::ADD_TEXT_COMPONENT_INTEGER(hParam3);
+	HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam3);
 	HUD::END_TEXT_COMMAND_DISPLAY_TEXT(func_34(fParam0), fParam1, iParam4);
 	return;
 }
@@ -5287,7 +5287,7 @@ void func_119(var uParam0) // Position - 0x6F1E (28446)
 	BOOL flag;
 	int num2;
 	BOOL flag2;
-	Hash hash;
+	ePedComponentType type;
 
 	func_126(uParam0);
 	i = PV_COMP_HEAD;
@@ -5302,52 +5302,52 @@ void func_119(var uParam0) // Position - 0x6F1E (28446)
 		switch (num)
 		{
 			case 2:
-				hash = Global_262145.f_32154 - uParam0->f_17;
+				type = Global_262145.f_32154 - uParam0->f_17;
 				func_67(i, "SDM_O_COKE" /*Sell Cocaine (~1~/~1~)*/, num2, flag2, 0, false, 0);
 			
 				if (flag)
 					func_125(2, false);
 			
-				func_122(hash, false);
+				func_122(type, false);
 				func_122(Global_262145.f_32154, false);
 				func_67(i, "R2P_MENU_SC" /*$~1~*/, 1, flag2, false, false, false);
 				func_122(uParam0->f_13, false);
 				break;
 		
 			case 3:
-				hash = Global_262145.f_32155 - uParam0->f_18;
+				type = Global_262145.f_32155 - uParam0->f_18;
 				func_67(i, "SDM_O_METH" /*Sell Meth (~1~/~1~)*/, num2, flag2, false, false, false);
 			
 				if (flag)
 					func_125(2, false);
 			
-				func_122(hash, false);
+				func_122(type, false);
 				func_122(Global_262145.f_32155, false);
 				func_67(i, "R2P_MENU_SC" /*$~1~*/, 1, flag2, false, false, false);
 				func_122(uParam0->f_14, false);
 				break;
 		
 			case 4:
-				hash = Global_262145.f_32156 - uParam0->f_19;
+				type = Global_262145.f_32156 - uParam0->f_19;
 				func_67(i, "SDM_O_WEED" /*Sell Weed (~1~/~1~)*/, num2, flag2, false, false, false);
 			
 				if (flag)
 					func_125(2, false);
 			
-				func_122(hash, false);
+				func_122(type, false);
 				func_122(Global_262145.f_32156, false);
 				func_67(i, "R2P_MENU_SC" /*$~1~*/, 1, flag2, false, false, false);
 				func_122(uParam0->f_15, false);
 				break;
 		
 			case 7:
-				hash = Global_262145.f_32157 - uParam0->f_20;
+				type = Global_262145.f_32157 - uParam0->f_20;
 				func_67(i, "SDM_O_ACID" /*Sell Acid (~1~/~1~)*/, num2, flag2, false, false, false);
 			
 				if (flag)
 					func_125(2, false);
 			
-				func_122(hash, false);
+				func_122(type, false);
 				func_122(Global_262145.f_32157, false);
 				func_67(i, "R2P_MENU_SC" /*$~1~*/, 1, flag2, false, false, false);
 				func_122(uParam0->f_16, false);
@@ -5426,7 +5426,7 @@ void func_121(eControlAction ecaParam0, char* sParam1, int iParam2, BOOL bParam3
 	return;
 }
 
-void func_122(Hash hParam0, BOOL bParam1) // Position - 0x7259 (29273)
+void func_122(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x7259 (29273)
 {
 	float num;
 	float num2;
@@ -5445,7 +5445,7 @@ void func_122(Hash hParam0, BOOL bParam1) // Position - 0x7259 (29273)
 	if (Global_24529.f_6346 >= Global_24529.f_6344)
 		return;
 
-	Global_24529.f_4469[Global_24529.f_5825] = hParam0;
+	Global_24529.f_4469[Global_24529.f_5825] = epctParam0;
 	Global_24529.f_5825 = Global_24529.f_5825 + 1;
 	Global_24529.f_2387[Global_24529.f_6345 /*5*/][Global_24529.f_6346] = 2;
 	Global_24529.f_6346 = Global_24529.f_6346 + 1;
@@ -5800,7 +5800,7 @@ void func_133(BOOL bParam0, BOOL bParam1) // Position - 0x7B7B (31611)
 
 	for (i = 0; i < 256; i = i + 1)
 	{
-		Global_24529.f_4469[i] = 0;
+		Global_24529.f_4469[i] = PV_COMP_HEAD;
 	}
 
 	for (i = 0; i < 128; i = i + 1)
@@ -10900,7 +10900,7 @@ BOOL func_324(ePedComponentType epctParam0, BOOL bParam1, BOOL bParam2) // Posit
 			return true;
 
 	if (bParam2)
-		if (Global_2658291[epctParam0 /*468*/].f_325.f_8 != -1)
+		if (Global_2658291[epctParam0 /*468*/].f_325.f_8 != PV_COMP_INVALID)
 			return true;
 
 	return false;
@@ -11052,25 +11052,25 @@ void func_336() // Position - 0xDC1E (56350)
 
 void func_337() // Position - 0xDC77 (56439)
 {
-	int any;
-	var unk;
 	int num;
+	var unk;
+	int num2;
 
-	any = Global_2733002.f_5634.f_22;
-	iLocal_256.f_2 = { func_343(any) };
-	iLocal_256.f_5 = func_342(any);
-	iLocal_256.f_6 = func_341(any);
+	num = Global_2733002.f_5634.f_22;
+	iLocal_256.f_2 = { func_343(num) };
+	iLocal_256.f_5 = func_342(num);
+	iLocal_256.f_6 = func_341(num);
 	PED::SET_RELATIONSHIP_BETWEEN_GROUPS(1, joaat("PLAYER"), joaat("PLAYER"));
 	unk = { func_340(iLocal_256.f_5) };
 	iLocal_256.f_41 = { iLocal_256.f_2 + (unk * { 0.25f, 0.25f, 0.25f }) };
 	iLocal_256.f_44 = { iLocal_256.f_41 + { 2f, 0f, 0f } + (unk * { 2f, 2f, 2f }) };
-	num = Global_2733002.f_5634.f_23;
-	iLocal_256.f_12.f_7 = Global_2733002.f_5634[num /*7*/].f_1;
-	iLocal_256.f_12.f_13 = Global_2733002.f_5634[num /*7*/].f_2;
-	iLocal_256.f_12.f_14 = Global_2733002.f_5634[num /*7*/].f_3;
-	iLocal_256.f_12.f_15 = Global_2733002.f_5634[num /*7*/].f_4;
-	iLocal_256.f_12.f_16 = Global_2733002.f_5634[num /*7*/].f_5;
-	func_339(num, &(iLocal_256.f_12.f_17), &(iLocal_256.f_12.f_18), &(iLocal_256.f_12.f_19), &(iLocal_256.f_12.f_20));
+	num2 = Global_2733002.f_5634.f_23;
+	iLocal_256.f_12.f_7 = Global_2733002.f_5634[num2 /*7*/].f_1;
+	iLocal_256.f_12.f_13 = Global_2733002.f_5634[num2 /*7*/].f_2;
+	iLocal_256.f_12.f_14 = Global_2733002.f_5634[num2 /*7*/].f_3;
+	iLocal_256.f_12.f_15 = Global_2733002.f_5634[num2 /*7*/].f_4;
+	iLocal_256.f_12.f_16 = Global_2733002.f_5634[num2 /*7*/].f_5;
+	func_339(num2, &(iLocal_256.f_12.f_17), &(iLocal_256.f_12.f_18), &(iLocal_256.f_12.f_19), &(iLocal_256.f_12.f_20));
 	iLocal_256.f_12.f_6 = "shopui_title_streetdealer";
 	func_338(&(iLocal_256.f_12));
 

@@ -2548,7 +2548,7 @@ void func_91() // Position - 0x2C52 (11346)
 	return;
 }
 
-void func_92(ePedComponentType epctParam0, int iParam1, char* sParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, int iParam5, float fParam6, int iParam7, BOOL bParam8, int iParam9, int iParam10, int iParam11, BOOL bParam12, int iParam13, BOOL bParam14, int iParam15, eHudColour ehcParam16, eHudColour ehcParam17, BOOL bParam18, ePedComponentType epctParam19, BOOL bParam20, int iParam21, eHudColour ehcParam22, ePedComponentType epctParam23, BOOL bParam24, ePedComponentType epctParam25, int iParam26, int iParam27, BOOL bParam28, ePedComponentType epctParam29, int iParam30, BOOL bParam31, eHudColour ehcParam32, ePedComponentType epctParam33, int iParam34, int iParam35, BOOL bParam36, int iParam37, ePedComponentType epctParam38, int iParam39) // Position - 0x2C6B (11371)
+void func_92(ePedComponentType epctParam0, int iParam1, char* sParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, int iParam5, float fParam6, int iParam7, BOOL bParam8, int iParam9, int iParam10, int iParam11, BOOL bParam12, int iParam13, BOOL bParam14, int iParam15, eHudColour ehcParam16, ePedComponentType epctParam17, BOOL bParam18, ePedComponentType epctParam19, BOOL bParam20, int iParam21, eHudColour ehcParam22, ePedComponentType epctParam23, BOOL bParam24, ePedComponentType epctParam25, int iParam26, int iParam27, BOOL bParam28, ePedComponentType epctParam29, int iParam30, BOOL bParam31, eHudColour ehcParam32, ePedComponentType epctParam33, int iParam34, int iParam35, BOOL bParam36, int iParam37, ePedComponentType epctParam38, int iParam39) // Position - 0x2C6B (11371)
 {
 	int num;
 	int i;
@@ -2584,7 +2584,7 @@ void func_92(ePedComponentType epctParam0, int iParam1, char* sParam2, ePedCompo
 		Global_1679103.f_1177.f_367[num] = bParam14;
 		Global_1679103.f_1177.f_378[num] = iParam15;
 		Global_1679103.f_1177.f_389[num] = ehcParam16;
-		Global_1679103.f_1177.f_400[num] = ehcParam17;
+		Global_1679103.f_1177.f_400[num] = epctParam17;
 		Global_1679103.f_1177.f_411[num] = bParam18;
 		Global_1679103.f_1177.f_422[num] = epctParam19;
 		Global_1679103.f_1177.f_433[num] = bParam20;

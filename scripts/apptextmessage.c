@@ -55,7 +55,7 @@
 	int iLocal_53 = 0;
 	int iLocal_54 = 0;
 	int iLocal_55 = 0;
-	int iLocal_56 = 0;
+	ePedComponentType epctLocal_56 = PV_COMP_HEAD;
 	int iLocal_57 = 0;
 	int iLocal_58 = 0;
 	BOOL bLocal_59 = 0;
@@ -2479,7 +2479,7 @@ void main() // Position - 0x0 (0)
 		func_73();
 
 	func_55();
-	Global_24049 = 0;
+	Global_24049 = false;
 	Global_114904.f_14058[Global_21610 /*20*/].f_18 = 0;
 	Global_21841 = 0;
 	func_54(Global_21591, "SET_DATA_SLOT_EMPTY", 6f, -1082130432, -1082130432, -1082130432, -1082130432);
@@ -2509,7 +2509,7 @@ void main() // Position - 0x0 (0)
 			switch (Global_21610.f_1)
 			{
 				case 7:
-					if (Global_24049 == 0)
+					if (Global_24049 == false)
 					{
 						if (Global_2740211 == 0)
 						{
@@ -2518,31 +2518,31 @@ void main() // Position - 0x0 (0)
 						}
 					}
 				
-					Global_24050 = -1;
+					Global_24050 = PV_COMP_INVALID;
 					break;
 			
 				case 8:
-					if (Global_24049 == 1)
+					if (Global_24049 == true)
 					{
 						func_5();
 						func_46();
-						Global_24050 = iLocal_56;
+						Global_24050 = epctLocal_56;
 					}
 					break;
 			
 				default:
-					Global_24050 = -1;
+					Global_24050 = PV_COMP_INVALID;
 					break;
 			}
 		
-			if (Global_24049 == 0)
+			if (Global_24049 == false)
 			{
 				if (func_4())
 					func_73();
 			}
 			else if (func_3(FRONTEND_CONTROL, Global_21578, 0) || IS_BIT_SET(Global_9464, 12))
 			{
-				if (MISC::ARE_STRINGS_EQUAL(&Global_114904.f_14148[iLocal_56 /*104*/], "CELL_FINV"))
+				if (MISC::ARE_STRINGS_EQUAL(&Global_114904.f_14148[epctLocal_56 /*104*/], "CELL_FINV"))
 				{
 				}
 				else
@@ -2551,7 +2551,7 @@ void main() // Position - 0x0 (0)
 					MISC::CLEAR_BIT(&Global_9464, 12);
 					func_2();
 					Global_21588 = true;
-					Global_24049 = 0;
+					Global_24049 = false;
 				
 					if (Global_21610.f_1 > 3)
 						Global_21610.f_1 = 7;
@@ -2563,17 +2563,17 @@ void main() // Position - 0x0 (0)
 					func_52();
 					func_51();
 				
-					if (Global_114904.f_14148[iLocal_56 /*104*/].f_29 > 0)
+					if (Global_114904.f_14148[epctLocal_56 /*104*/].f_29 > 0)
 					{
-						if (Global_114904.f_14148[iLocal_56 /*104*/].f_31 == 1)
+						if (Global_114904.f_14148[epctLocal_56 /*104*/].f_31 == 1)
 						{
-							Global_114904.f_14148[iLocal_56 /*104*/].f_29 = 4;
-							Global_114904.f_14148[iLocal_56 /*104*/].f_24 = 1;
+							Global_114904.f_14148[epctLocal_56 /*104*/].f_29 = 4;
+							Global_114904.f_14148[epctLocal_56 /*104*/].f_24 = 1;
 						}
 						else
 						{
-							Global_114904.f_14148[iLocal_56 /*104*/].f_29 = 4;
-							Global_114904.f_14148[iLocal_56 /*104*/].f_24 = 1;
+							Global_114904.f_14148[epctLocal_56 /*104*/].f_29 = 4;
+							Global_114904.f_14148[epctLocal_56 /*104*/].f_24 = 1;
 						}
 					}
 				}
@@ -2645,7 +2645,7 @@ void func_5() // Position - 0x343 (835)
 
 void func_6() // Position - 0x34F (847)
 {
-	if (Global_114904.f_14148[iLocal_56 /*104*/].f_24 == 1)
+	if (Global_114904.f_14148[epctLocal_56 /*104*/].f_24 == 1)
 	{
 		if (Global_21588 == false)
 		{
@@ -2655,27 +2655,27 @@ void func_6() // Position - 0x34F (847)
 				Global_21588 = true;
 				_UPDATE_CURRENT_PLAYER_CHARACTER();
 			
-				if (Global_114904.f_14148[iLocal_56 /*104*/].f_27 == 1)
+				if (Global_114904.f_14148[epctLocal_56 /*104*/].f_27 == 1)
 				{
-					Global_114904.f_14148[iLocal_56 /*104*/].f_99[0] = false;
-					Global_114904.f_14148[iLocal_56 /*104*/].f_99[1] = false;
-					Global_114904.f_14148[iLocal_56 /*104*/].f_99[2] = false;
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_99[0] = false;
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_99[1] = false;
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_99[2] = false;
 				}
 				else
 				{
-					Global_114904.f_14148[iLocal_56 /*104*/].f_99[Global_21610] = false;
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_99[Global_21610] = false;
 				}
 			
-				if (func_33(iLocal_56))
+				if (func_33(epctLocal_56))
 				{
 				}
 				else
 				{
-					Global_114904.f_14148[iLocal_56 /*104*/].f_24 = 0;
-					Global_114904.f_14148[iLocal_56 /*104*/].f_28 = 0;
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_24 = 0;
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_28 = 0;
 				}
 			
-				HUD::THEFEED_REMOVE_ITEM(Global_114904.f_14148[iLocal_56 /*104*/].f_16);
+				HUD::THEFEED_REMOVE_ITEM(Global_114904.f_14148[epctLocal_56 /*104*/].f_16);
 				func_54(Global_21591, "SET_DATA_SLOT_EMPTY", 6f, -1082130432, -1082130432, -1082130432, -1082130432);
 				func_52();
 			
@@ -2687,7 +2687,7 @@ void func_6() // Position - 0x34F (847)
 				if (Global_21610.f_1 > 3)
 				{
 					Global_21610.f_1 = 7;
-					Global_24049 = 0;
+					Global_24049 = false;
 				}
 			}
 		}
@@ -2711,7 +2711,7 @@ void func_6() // Position - 0x34F (847)
 		}
 	}
 
-	if (Global_114904.f_14148[iLocal_56 /*104*/].f_31 == 1)
+	if (Global_114904.f_14148[epctLocal_56 /*104*/].f_31 == 1)
 	{
 		if (Global_21588 == false)
 		{
@@ -2719,11 +2719,11 @@ void func_6() // Position - 0x34F (847)
 			{
 				func_30();
 				Global_21588 = true;
-				Global_114904.f_14148[iLocal_56 /*104*/].f_29 = 2;
-				Global_114904.f_14148[iLocal_56 /*104*/].f_24 = 1;
-				Global_114904.f_14148[iLocal_56 /*104*/].f_31 = 0;
+				Global_114904.f_14148[epctLocal_56 /*104*/].f_29 = 2;
+				Global_114904.f_14148[epctLocal_56 /*104*/].f_24 = 1;
+				Global_114904.f_14148[epctLocal_56 /*104*/].f_31 = 0;
 				MISC::CLEAR_BIT(&Global_9463, 17);
-				Global_24049 = 0;
+				Global_24049 = false;
 			
 				if (Global_21610.f_1 > 3)
 					Global_21610.f_1 = 7;
@@ -2741,12 +2741,12 @@ void func_6() // Position - 0x34F (847)
 		{
 			Global_21588 = true;
 		
-			if (Global_114904.f_14148[iLocal_56 /*104*/].f_29 > 0)
+			if (Global_114904.f_14148[epctLocal_56 /*104*/].f_29 > 0)
 			{
 				func_30();
-				Global_114904.f_14148[iLocal_56 /*104*/].f_29 = 3;
-				Global_114904.f_14148[iLocal_56 /*104*/].f_24 = 1;
-				Global_24049 = 0;
+				Global_114904.f_14148[epctLocal_56 /*104*/].f_29 = 3;
+				Global_114904.f_14148[epctLocal_56 /*104*/].f_24 = 1;
+				Global_24049 = false;
 			
 				if (Global_21610.f_1 > 3)
 					Global_21610.f_1 = 7;
@@ -2755,7 +2755,7 @@ void func_6() // Position - 0x34F (847)
 				func_52();
 				func_51();
 			}
-			else if (Global_114904.f_14148[iLocal_56 /*104*/].f_30 == 1)
+			else if (Global_114904.f_14148[epctLocal_56 /*104*/].f_30 == 1)
 			{
 				func_30();
 				Global_8778 = _CHAR_VIRTUAL_MP;
@@ -2771,7 +2771,7 @@ void func_6() // Position - 0x34F (847)
 				func_26("appContacts");
 				Global_21608 = BUILTIN::START_NEW_SCRIPT("appContacts", CONTACTS_APP);
 				SCRIPT::SET_SCRIPT_AS_NO_LONGER_NEEDED("appContacts");
-				Global_8778 = Global_114904.f_14148[iLocal_56 /*104*/].f_17;
+				Global_8778 = Global_114904.f_14148[epctLocal_56 /*104*/].f_17;
 			
 				if (func_25(Global_8778, Global_21610) == 0)
 					func_24(Global_21591, "SET_DATA_SLOT", BUILTIN::TO_FLOAT(4), BUILTIN::TO_FLOAT(0), BUILTIN::TO_FLOAT(3), -1f, -1f, &(Global_118[Global_8778 /*10*/].f_4), "CELL_300" /*CHAR_DEFAULT*/, "CELL_211" /*DIALING...*/, "CELL_195" /*Unknown*/, 0);
@@ -3942,9 +3942,9 @@ void func_41() // Position - 0x20DF (8415)
 		
 			Global_21588 = true;
 			iLocal_62 = 0;
-			iLocal_56 = uLocal_17[iLocal_54];
+			epctLocal_56 = uLocal_17[iLocal_54];
 		
-			if (Global_114904.f_14148[iLocal_56 /*104*/].f_24 != 0)
+			if (Global_114904.f_14148[epctLocal_56 /*104*/].f_24 != 0)
 			{
 				if (Global_21610.f_1 > 3)
 				{
@@ -3955,7 +3955,7 @@ void func_41() // Position - 0x20DF (8415)
 			
 				if (Global_114904.f_14058[Global_21610 /*20*/].f_17 == 1 || Global_24043 == true)
 				{
-					iLocal_56 = uLocal_17[0];
+					epctLocal_56 = uLocal_17[0];
 					iLocal_55 = 0;
 					Global_114904.f_14058[Global_21610 /*20*/].f_17 == 1;
 					Global_24043 = false;
@@ -3983,14 +3983,14 @@ void func_41() // Position - 0x20DF (8415)
 					if (iLocal_61 < 0)
 						iLocal_61 = 0;
 				
-					iLocal_56 = uLocal_17[iLocal_61];
+					epctLocal_56 = uLocal_17[iLocal_61];
 					iLocal_55 = iLocal_61;
 				}
 			
-				Global_114904.f_14148[iLocal_56 /*104*/].f_28 = 1;
+				Global_114904.f_14148[epctLocal_56 /*104*/].f_28 = 1;
 				iLocal_58 = 0;
 				TEXT_LABEL_ASSIGN_STRING(&Global_24024, "NO_HYPERLINK", 64);
-				gxt = { Global_114904.f_14148[iLocal_56 /*104*/] };
+				gxt = { Global_114904.f_14148[epctLocal_56 /*104*/] };
 				TEXT_LABEL_APPEND_STRING(&gxt, "_LINK", 64);
 			
 				if (HUD::DOES_TEXT_LABEL_EXIST(&gxt))
@@ -4004,137 +4004,137 @@ void func_41() // Position - 0x20DF (8415)
 						func_24(Global_21591, "SET_SOFT_KEYS", 1f, 1f, 16f, -1f, -1f, 0, 0, 0, 0, 0);
 				
 					MISC::SET_BIT(&Global_9463, 17);
-					Global_114904.f_14148[iLocal_56 /*104*/].f_26 = 1;
-					Global_114904.f_14148[iLocal_56 /*104*/].f_24 = 2;
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_26 = 1;
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_24 = 2;
 				}
 			
-				if (Global_114904.f_14148[iLocal_56 /*104*/].f_26 == 0)
-					Global_114904.f_14148[iLocal_56 /*104*/].f_24 = 1;
+				if (Global_114904.f_14148[epctLocal_56 /*104*/].f_26 == 0)
+					Global_114904.f_14148[epctLocal_56 /*104*/].f_24 = 1;
 			
 				func_45();
 				GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD(Global_21591, "SET_DATA_SLOT");
 				GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(7);
 				GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(0);
 			
-				if (Global_114904.f_14148[iLocal_56 /*104*/].f_17 == 145)
+				if (Global_114904.f_14148[epctLocal_56 /*104*/].f_17 == _CHAR_NULL)
 				{
 					GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING("CELL_2000" /*~a~*/);
-					HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_50));
+					HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_50));
 					GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 				}
 				else
 				{
-					func_10(&(Global_2339[Global_114904.f_14148[iLocal_56 /*104*/].f_17 /*29*/].f_3));
+					func_10(&(Global_2339[Global_114904.f_14148[epctLocal_56 /*104*/].f_17 /*29*/].f_3));
 				}
 			
-				switch (Global_114904.f_14148[iLocal_56 /*104*/].f_32)
+				switch (Global_114904.f_14148[epctLocal_56 /*104*/].f_32)
 				{
 					case 0:
-						func_10(&Global_114904.f_14148[iLocal_56 /*104*/]);
+						func_10(&Global_114904.f_14148[epctLocal_56 /*104*/]);
 						break;
 				
 					case 1:
-						GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(&Global_114904.f_14148[iLocal_56 /*104*/]);
-						HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_33));
+						GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(&Global_114904.f_14148[epctLocal_56 /*104*/]);
+						HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_33));
 					
-						if (Global_114904.f_14148[iLocal_56 /*104*/].f_66 == 1 && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67), "NULL"))
-							HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67));
+						if (Global_114904.f_14148[epctLocal_56 /*104*/].f_66 == 1 && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67), "NULL"))
+							HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67));
 					
-						if (Global_114904.f_14148[iLocal_56 /*104*/].f_66 == 2 && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67), "NULL") && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_83), "NULL"))
+						if (Global_114904.f_14148[epctLocal_56 /*104*/].f_66 == 2 && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67), "NULL") && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_83), "NULL"))
 						{
-							if (HUD::DOES_TEXT_LABEL_EXIST(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67)))
-								HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67));
+							if (HUD::DOES_TEXT_LABEL_EXIST(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67)))
+								HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67));
 							else
-								HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67));
+								HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67));
 						
-							if (HUD::DOES_TEXT_LABEL_EXIST(&(Global_114904.f_14148[iLocal_56 /*104*/].f_83)))
-								HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_83));
+							if (HUD::DOES_TEXT_LABEL_EXIST(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_83)))
+								HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_83));
 							else
-								HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_83));
+								HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_83));
 						}
 					
 						GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 						break;
 				
 					case 2:
-						GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(&Global_114904.f_14148[iLocal_56 /*104*/]);
-						HUD::ADD_TEXT_COMPONENT_INTEGER(Global_114904.f_14148[iLocal_56 /*104*/].f_49);
+						GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(&Global_114904.f_14148[epctLocal_56 /*104*/]);
+						HUD::ADD_TEXT_COMPONENT_INTEGER(Global_114904.f_14148[epctLocal_56 /*104*/].f_49);
 						GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 						break;
 				
 					case 3:
-						GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(&Global_114904.f_14148[iLocal_56 /*104*/]);
-						HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_33));
-						HUD::ADD_TEXT_COMPONENT_INTEGER(Global_114904.f_14148[iLocal_56 /*104*/].f_49);
+						GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(&Global_114904.f_14148[epctLocal_56 /*104*/]);
+						HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_33));
+						HUD::ADD_TEXT_COMPONENT_INTEGER(Global_114904.f_14148[epctLocal_56 /*104*/].f_49);
 					
-						if (Global_114904.f_14148[iLocal_56 /*104*/].f_66 == 1 && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67), "NULL"))
-							HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67));
+						if (Global_114904.f_14148[epctLocal_56 /*104*/].f_66 == 1 && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67), "NULL"))
+							HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67));
 					
-						if (Global_114904.f_14148[iLocal_56 /*104*/].f_66 == 2 && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67), "NULL") && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_83), "NULL"))
+						if (Global_114904.f_14148[epctLocal_56 /*104*/].f_66 == 2 && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67), "NULL") && !MISC::ARE_STRINGS_EQUAL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_83), "NULL"))
 						{
-							if (HUD::DOES_TEXT_LABEL_EXIST(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67)))
-								HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67));
+							if (HUD::DOES_TEXT_LABEL_EXIST(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67)))
+								HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67));
 							else
-								HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_67));
+								HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_67));
 						
-							if (HUD::DOES_TEXT_LABEL_EXIST(&(Global_114904.f_14148[iLocal_56 /*104*/].f_83)))
-								HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(&(Global_114904.f_14148[iLocal_56 /*104*/].f_83));
+							if (HUD::DOES_TEXT_LABEL_EXIST(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_83)))
+								HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_83));
 							else
-								HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[iLocal_56 /*104*/].f_83));
+								HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[epctLocal_56 /*104*/].f_83));
 						}
 					
 						GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 						break;
 				
 					case 4:
-						func_44(iLocal_56);
+						func_44(epctLocal_56);
 						break;
 				
 					case 5:
-						func_44(iLocal_56);
+						func_44(epctLocal_56);
 						break;
 				
 					case 6:
-						func_44(iLocal_56);
+						func_44(epctLocal_56);
 						break;
 				
 					case 7:
-						func_44(iLocal_56);
+						func_44(epctLocal_56);
 						break;
 				
 					case 8:
-						func_44(iLocal_56);
+						func_44(epctLocal_56);
 						break;
 				
 					case 9:
-						func_44(iLocal_56);
+						func_44(epctLocal_56);
 						break;
 				
 					case 10:
-						func_44(iLocal_56);
+						func_44(epctLocal_56);
 						break;
 				
 					case 11:
-						func_44(iLocal_56);
+						func_44(epctLocal_56);
 						break;
 				
 					case 12:
-						func_43(iLocal_56);
+						func_43(epctLocal_56);
 						break;
 				}
 			
-				if (Global_24053[iLocal_56] == 0)
+				if (Global_24053[epctLocal_56] == 0)
 				{
-					if (Global_114904.f_14148[iLocal_56 /*104*/].f_17 == 159)
+					if (Global_114904.f_14148[epctLocal_56 /*104*/].f_17 == CHAR_COMIC_STORE)
 						func_10("CELL_COMIC_P" /*CHAR_COMIC_STORE*/);
 					else
-						func_10(&(Global_2339[Global_114904.f_14148[iLocal_56 /*104*/].f_17 /*29*/].f_7));
+						func_10(&(Global_2339[Global_114904.f_14148[epctLocal_56 /*104*/].f_17 /*29*/].f_7));
 				}
 				else
 				{
-					if (PED::IS_PEDHEADSHOT_VALID(Global_24053[iLocal_56]))
-						if (PED::IS_PEDHEADSHOT_READY(Global_24053[iLocal_56]))
-							pedheadshotTxdString = PED::GET_PEDHEADSHOT_TXD_STRING(Global_24053[iLocal_56]);
+					if (PED::IS_PEDHEADSHOT_VALID(Global_24053[epctLocal_56]))
+						if (PED::IS_PEDHEADSHOT_READY(Global_24053[epctLocal_56]))
+							pedheadshotTxdString = PED::GET_PEDHEADSHOT_TXD_STRING(Global_24053[epctLocal_56]);
 						else
 							pedheadshotTxdString = "CHAR_DEFAULT";
 					else
@@ -4146,17 +4146,17 @@ void func_41() // Position - 0x20DF (8415)
 				}
 			
 				GRAPHICS::END_SCALEFORM_MOVIE_METHOD();
-				Global_24049 = 1;
+				Global_24049 = true;
 				func_54(Global_21591, "DISPLAY_VIEW", 7f, -1082130432, -1082130432, -1082130432, -1082130432);
 				func_42(Global_21591, "SET_HEADER", "CELL_1" /*Texts*/, 0, 0, 0, 0);
-				HUD::THEFEED_REMOVE_ITEM(Global_114904.f_14148[iLocal_56 /*104*/].f_16);
+				HUD::THEFEED_REMOVE_ITEM(Global_114904.f_14148[epctLocal_56 /*104*/].f_16);
 			
-				if (Global_114904.f_14148[iLocal_56 /*104*/].f_29 > 0)
+				if (Global_114904.f_14148[epctLocal_56 /*104*/].f_29 > 0)
 					if (Global_21598)
 						func_24(Global_21591, "SET_SOFT_KEYS", 2f, 1f, 13f, -1f, -1f, "CELL_212" /*YES*/, 0, 0, 0, 0);
 					else
 						func_24(Global_21591, "SET_SOFT_KEYS", 2f, 1f, 13f, -1f, -1f, 0, 0, 0, 0, 0);
-				else if (Global_114904.f_14148[iLocal_56 /*104*/].f_30 == 1)
+				else if (Global_114904.f_14148[epctLocal_56 /*104*/].f_30 == 1)
 					if (Global_21598)
 						func_24(Global_21591, "SET_SOFT_KEYS", 2f, 1f, 5f, -1f, -1f, "CELL_201" /*CALL*/, 0, 0, 0, 0);
 					else
@@ -4164,8 +4164,8 @@ void func_41() // Position - 0x20DF (8415)
 				else
 					func_24(Global_21591, "SET_SOFT_KEYS", 2f, 0f, 1f, -1f, -1f, 0, 0, 0, 0, 0);
 			
-				if (Global_114904.f_14148[iLocal_56 /*104*/].f_29 > 0)
-					if (MISC::ARE_STRINGS_EQUAL(&Global_114904.f_14148[iLocal_56 /*104*/], "CELL_FINV"))
+				if (Global_114904.f_14148[epctLocal_56 /*104*/].f_29 > 0)
+					if (MISC::ARE_STRINGS_EQUAL(&Global_114904.f_14148[epctLocal_56 /*104*/], "CELL_FINV"))
 						if (Global_21598)
 							func_24(Global_21591, "SET_SOFT_KEYS", 3f, 0f, 14f, -1f, -1f, "CELL_213" /*NO*/, 0, 0, 0, 0);
 						else
@@ -4179,9 +4179,9 @@ void func_41() // Position - 0x20DF (8415)
 				else
 					func_24(Global_21591, "SET_SOFT_KEYS", 3f, 1f, 4f, -1f, -1f, 0, 0, 0, 0, 0);
 			
-				if (Global_114904.f_14148[iLocal_56 /*104*/].f_24 == 2)
+				if (Global_114904.f_14148[epctLocal_56 /*104*/].f_24 == 2)
 				{
-					if (Global_114904.f_14148[iLocal_56 /*104*/].f_31 == 1)
+					if (Global_114904.f_14148[epctLocal_56 /*104*/].f_31 == 1)
 					{
 						iLocal_58 = 0;
 					
@@ -4437,11 +4437,11 @@ void func_45() // Position - 0x2D8D (11661)
 
 	bLocal_2457 = false;
 
-	if (Global_114904.f_14148[iLocal_56 /*104*/].f_24 != 0)
+	if (Global_114904.f_14148[epctLocal_56 /*104*/].f_24 != 0)
 	{
 		for (i = 0; i < 185; i = i + 1)
 		{
-			if (!MISC::IS_STRING_NULL_OR_EMPTY(&uLocal_82[i /*6*/]) && MISC::ARE_STRINGS_EQUAL(&Global_114904.f_14148[iLocal_56 /*104*/], &uLocal_82[i /*6*/]))
+			if (!MISC::IS_STRING_NULL_OR_EMPTY(&uLocal_82[i /*6*/]) && MISC::ARE_STRINGS_EQUAL(&Global_114904.f_14148[epctLocal_56 /*104*/], &uLocal_82[i /*6*/]))
 			{
 				if (i < 19)
 					TEXT_LABEL_COPY(&uLocal_66, { uLocal_2304[i /*8*/] }, 16);
@@ -4647,7 +4647,7 @@ void func_52() // Position - 0x30B9 (12473)
 				GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(Global_114904.f_14148[num2 /*104*/].f_18.f_1);
 				GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(iLocal_57);
 			
-				if (Global_114904.f_14148[num2 /*104*/].f_17 == 145)
+				if (Global_114904.f_14148[num2 /*104*/].f_17 == _CHAR_NULL)
 				{
 					GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING("CELL_CONDFNH" /*<C>~a~</C>*/);
 					HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(&(Global_114904.f_14148[num2 /*104*/].f_50));

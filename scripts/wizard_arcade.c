@@ -41337,7 +41337,7 @@ float func_225(int iParam0, int iParam1) // Position - 0x2668A (157322)
 
 BOOL func_226() // Position - 0x266AE (157358)
 {
-	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == 0))
+	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == PV_COMP_HEAD))
 		return true;
 
 	return false;
@@ -102254,7 +102254,7 @@ BOOL func_835() // Position - 0x87943 (555331)
 	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, action) || PAD::IS_DISABLED_CONTROL_PRESSED(FRONTEND_CONTROL, action))
 		func_836(1000 - MISC::ABSI(NETWORK::GET_NETWORK_TIME() - bLocal_882.f_29), 1000, "DEG_GAME_QUIT" /*QUIT*/, 1, -1, 2, -1082130432, -1082130432, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, -1, 0, -1, -1082130432, -1082130432, 0, 1, 0, 0, 1, -1, 0, -1, 1, 255, 0, -1082130432);
 	else
-		func_836(PV_COMP_HEAD, 1000, "DEG_GAME_QUIT" /*QUIT*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+		func_836(PV_COMP_HEAD, 1000, "DEG_GAME_QUIT" /*QUIT*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 
 	if (PAD::IS_DISABLED_CONTROL_PRESSED(FRONTEND_CONTROL, action))
 	{
@@ -102272,7 +102272,7 @@ BOOL func_835() // Position - 0x87943 (555331)
 	return false;
 }
 
-void func_836(ePedComponentType epctParam0, int iParam1, char* sParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, int iParam5, int iParam6, int iParam7, BOOL bParam8, int iParam9, int iParam10, int iParam11, BOOL bParam12, int iParam13, BOOL bParam14, int iParam15, eHudColour ehcParam16, eHudColour ehcParam17, BOOL bParam18, ePedComponentType epctParam19, BOOL bParam20, int iParam21, eHudColour ehcParam22, ePedComponentType epctParam23, BOOL bParam24, ePedComponentType epctParam25, int iParam26, int iParam27, BOOL bParam28, ePedComponentType epctParam29, int iParam30, BOOL bParam31, eHudColour ehcParam32, ePedComponentType epctParam33, int iParam34, int iParam35, BOOL bParam36, int iParam37, ePedComponentType epctParam38, int iParam39) // Position - 0x87A92 (555666)
+void func_836(ePedComponentType epctParam0, int iParam1, char* sParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, int iParam5, int iParam6, int iParam7, BOOL bParam8, int iParam9, int iParam10, int iParam11, BOOL bParam12, int iParam13, BOOL bParam14, int iParam15, eHudColour ehcParam16, ePedComponentType epctParam17, BOOL bParam18, ePedComponentType epctParam19, BOOL bParam20, int iParam21, eHudColour ehcParam22, ePedComponentType epctParam23, BOOL bParam24, ePedComponentType epctParam25, int iParam26, int iParam27, BOOL bParam28, ePedComponentType epctParam29, int iParam30, BOOL bParam31, eHudColour ehcParam32, ePedComponentType epctParam33, int iParam34, int iParam35, BOOL bParam36, int iParam37, ePedComponentType epctParam38, int iParam39) // Position - 0x87A92 (555666)
 {
 	int num;
 	int i;
@@ -102308,7 +102308,7 @@ void func_836(ePedComponentType epctParam0, int iParam1, char* sParam2, ePedComp
 		Global_1679103.f_1177.f_367[num] = bParam14;
 		Global_1679103.f_1177.f_378[num] = iParam15;
 		Global_1679103.f_1177.f_389[num] = ehcParam16;
-		Global_1679103.f_1177.f_400[num] = ehcParam17;
+		Global_1679103.f_1177.f_400[num] = epctParam17;
 		Global_1679103.f_1177.f_411[num] = bParam18;
 		Global_1679103.f_1177.f_422[num] = epctParam19;
 		Global_1679103.f_1177.f_433[num] = bParam20;

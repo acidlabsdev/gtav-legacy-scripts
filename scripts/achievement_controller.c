@@ -8686,12 +8686,12 @@ Hash func_39(eCharacter echParam0) // Position - 0xAE7A (44666)
 	return Global_2339[echParam0 /*29*/];
 }
 
-var func_40() // Position - 0xAE89 (44681)
+float func_40() // Position - 0xAE89 (44681)
 {
 	return Global_102481.f_2131;
 }
 
-void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, Hash hParam5, int iParam6, int iParam7, int iParam8, int iParam9, int iParam10, BOOL bParam11, BOOL bParam12, int iParam13) // Position - 0xAE98 (44696)
+void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, ePedComponentType epctParam5, int iParam6, int iParam7, int iParam8, int iParam9, int iParam10, BOOL bParam11, BOOL bParam12, int iParam13) // Position - 0xAE98 (44696)
 {
 	switch (MISC::GET_HASH_KEY(&uParam1))
 	{
@@ -8736,9 +8736,9 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 	switch (iParam6)
 	{
 		case 0:
-			if (hParam5 == joaat("MP_M_Freemode_01"))
+			if (epctParam5 == joaat("MP_M_Freemode_01"))
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "M", 64);
-			else if (hParam5 == joaat("MP_F_Freemode_01"))
+			else if (epctParam5 == joaat("MP_F_Freemode_01"))
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "F", 64);
 		
 			TEXT_LABEL_APPEND_STRING(sParam0, "_HA_", 64);
@@ -8750,9 +8750,9 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 			break;
 	
 		case 1:
-			if (hParam5 == joaat("MP_M_Freemode_01"))
+			if (epctParam5 == joaat("MP_M_Freemode_01"))
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "M", 64);
-			else if (hParam5 == joaat("MP_F_Freemode_01"))
+			else if (epctParam5 == joaat("MP_F_Freemode_01"))
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "F", 64);
 		
 			TEXT_LABEL_APPEND_STRING(sParam0, "_CL_", 64);
@@ -8781,9 +8781,9 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 			break;
 	
 		case 2:
-			if (hParam5 == joaat("MP_M_Freemode_01"))
+			if (epctParam5 == joaat("MP_M_Freemode_01"))
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "M", 64);
-			else if (hParam5 == joaat("MP_F_Freemode_01"))
+			else if (epctParam5 == joaat("MP_F_Freemode_01"))
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "F", 64);
 		
 			TEXT_LABEL_APPEND_STRING(sParam0, "_TA_", 64);
@@ -8810,31 +8810,31 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 			break;
 	
 		case 4:
-			if (hParam5 == Global_77302)
+			if (epctParam5 == Global_77302)
 			{
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_BIG_YACHT_t0_v0", 64);
 			}
-			else if (hParam5 == Global_77303)
+			else if (epctParam5 == Global_77303)
 			{
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_BIG_TRUCK_t0_v0", 64);
 			}
-			else if (hParam5 == Global_77304)
+			else if (epctParam5 == Global_77304)
 			{
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_BALLISTIC_EQUIPMENT_t0_v0", 64);
 			}
-			else if (hParam5 == Global_77305)
+			else if (epctParam5 == Global_77305)
 			{
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_BIG_PLANE_t0_v0", 64);
 			}
-			else if (hParam5 == Global_77306)
+			else if (epctParam5 == Global_77306)
 			{
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_HACKER_TRUCK_t0_v0", 64);
 			}
-			else if (hParam5 == func_46())
+			else if (epctParam5 == func_46())
 			{
 				TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_KOSATKA_t0_v0", 64);
 			}
-			else if (hParam5 == func_45())
+			else if (epctParam5 == func_45())
 			{
 				if (iParam7 == 40)
 					TEXT_LABEL_ASSIGN_STRING(sParam0, "VEU_BRICKADE2_t0_v0", 64);
@@ -8845,14 +8845,14 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 				else
 					TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_BRICKADE2_t0_v38", 64);
 			}
-			else if (hParam5 == func_44())
+			else if (epctParam5 == func_44())
 			{
 				if (iParam7 == 1)
 					TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_MANCHEZ3_t1_v4", 64);
 				else
 					TEXT_LABEL_ASSIGN_STRING(sParam0, "VE_MANCHEZ3_t0_v4", 64);
 			}
-			else if (hParam5 == joaat("avenger3"))
+			else if (epctParam5 == joaat("avenger3"))
 			{
 				if (iParam7 == 40)
 					if (iParam13 == 61)
@@ -8870,7 +8870,7 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 				TEXT_LABEL_APPEND_STRING(sParam0, "VEM_", 64);
 				TEXT_LABEL_APPEND_STRING(sParam0, &uParam1, 64);
 			}
-			else if (hParam5 == 0)
+			else if (epctParam5 == PV_COMP_HEAD)
 			{
 				TEXT_LABEL_APPEND_STRING(sParam0, "VEM_", 64);
 			
@@ -8924,7 +8924,7 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 			}
 			else if (iParam7 == 22)
 			{
-				TEXT_LABEL_ASSIGN_STRING(&uParam1, VEHICLE::GET_DISPLAY_NAME_FROM_VEHICLE_MODEL(hParam5), 16);
+				TEXT_LABEL_ASSIGN_STRING(&uParam1, VEHICLE::GET_DISPLAY_NAME_FROM_VEHICLE_MODEL(epctParam5), 16);
 			
 				if (MISC::IS_STRING_NULL_OR_EMPTY(&uParam1) || MISC::GET_HASH_KEY(&uParam1) == joaat("carnotfound"))
 					return;
@@ -8934,7 +8934,7 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 			
 				if (!bParam11)
 				{
-					switch (hParam5)
+					switch (epctParam5)
 					{
 						case joaat("dubsta2"):
 						case joaat("cavalcade2"):
@@ -8960,7 +8960,7 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 			}
 			else if (iParam7 == 40)
 			{
-				switch (hParam5)
+				switch (epctParam5)
 				{
 					case joaat("fcr2"):
 						TEXT_LABEL_ASSIGN_STRING(&uParam1, "FCR2", 16);
@@ -8975,7 +8975,7 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 						break;
 				
 					default:
-						TEXT_LABEL_ASSIGN_STRING(&uParam1, VEHICLE::GET_DISPLAY_NAME_FROM_VEHICLE_MODEL(hParam5), 16);
+						TEXT_LABEL_ASSIGN_STRING(&uParam1, VEHICLE::GET_DISPLAY_NAME_FROM_VEHICLE_MODEL(epctParam5), 16);
 					
 						if (MISC::IS_STRING_NULL_OR_EMPTY(&uParam1))
 							return;
@@ -9001,7 +9001,7 @@ void func_41(char* sParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 			
 				if (!bParam11)
 				{
-					switch (hParam5)
+					switch (epctParam5)
 					{
 						case joaat("dubsta2"):
 						case joaat("cavalcade2"):
@@ -9061,17 +9061,17 @@ BOOL func_43() // Position - 0xB552 (46418)
 	return Global_1583765[189 /*143*/].f_66 == joaat("thruster");
 }
 
-Hash func_44() // Position - 0xB56A (46442)
+ePedComponentType func_44() // Position - 0xB56A (46442)
 {
 	return 1384502824;
 }
 
-Hash func_45() // Position - 0xB577 (46455)
+ePedComponentType func_45() // Position - 0xB577 (46455)
 {
 	return -1576586413;
 }
 
-Hash func_46() // Position - 0xB584 (46468)
+ePedComponentType func_46() // Position - 0xB584 (46468)
 {
 	return joaat("kosatka");
 }
@@ -14323,12 +14323,12 @@ BOOL func_95() // Position - 0x113F2 (70642)
 	return false;
 }
 
-var func_96(int iParam0) // Position - 0x11410 (70672)
+BOOL func_96(int iParam0) // Position - 0x11410 (70672)
 {
 	return Global_1574538[iParam0];
 }
 
-var func_97() // Position - 0x11420 (70688)
+BOOL func_97() // Position - 0x11420 (70688)
 {
 	return func_96(func_7() + 1);
 }

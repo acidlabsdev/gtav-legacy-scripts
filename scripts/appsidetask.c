@@ -50,7 +50,7 @@ void main() // Position - 0x0 (0)
 	fLocal_27 = 0f;
 	fLocal_28 = 0f;
 	MISC::NETWORK_SET_SCRIPT_IS_SAFE_FOR_NETWORK_GAME();
-	Global_24049 = 0;
+	Global_24049 = false;
 	Global_21841 = 0;
 	func_18();
 	Global_21610.f_1 = 7;
@@ -66,7 +66,7 @@ void main() // Position - 0x0 (0)
 			switch (Global_21610.f_1)
 			{
 				case 7:
-					if (Global_24049 == 0)
+					if (Global_24049 == false)
 					{
 						func_15();
 						func_14();
@@ -75,7 +75,7 @@ void main() // Position - 0x0 (0)
 					break;
 			
 				case 8:
-					if (Global_24049 == 1)
+					if (Global_24049 == true)
 						func_5();
 					break;
 			
@@ -87,7 +87,7 @@ void main() // Position - 0x0 (0)
 					break;
 			}
 		
-			if (Global_24049 == 0)
+			if (Global_24049 == false)
 			{
 				if (func_4())
 					func_3();
@@ -95,7 +95,7 @@ void main() // Position - 0x0 (0)
 			else if (func_2(FRONTEND_CONTROL, Global_21578, 0))
 			{
 				Global_21588 = true;
-				Global_24049 = 0;
+				Global_24049 = false;
 				Global_21610.f_1 = 7;
 				func_18();
 				func_17(Global_21591, "DISPLAY_VIEW", 14f, -1082130432, -1082130432, -1082130432, -1082130432);
@@ -114,7 +114,7 @@ BOOL func_1() // Position - 0x163 (355)
 {
 	if (Global_21610.f_1 == 1 || Global_21610.f_1 == 3 || Global_21610.f_1 == 0 || Global_21554 == 1)
 	{
-		Global_21597 = 1;
+		Global_21597 = true;
 		return true;
 	}
 
@@ -148,7 +148,7 @@ BOOL func_4() // Position - 0x224 (548)
 {
 	if (Global_10086 == 1 || Global_21610.f_1 < 7)
 	{
-		Global_21597 = 1;
+		Global_21597 = true;
 		return true;
 	}
 
@@ -247,12 +247,12 @@ void func_11() // Position - 0x4FC (1276)
 	if (func_2(FRONTEND_CONTROL, Global_21579, 0))
 	{
 		iLocal_23 = uLocal_16[iLocal_22];
-		Global_24049 = 1;
+		Global_24049 = true;
 		func_12(Global_21591, "SET_DATA_SLOT", 15f, 0f, -1f, -1f, -1f, "CELL_287" /*Send Photo(s)*/, "CELL_280" /*Take Photo*/, "CELL_285" /*Move*/, "CELL_284" /*Zoom*/, 0);
 		func_17(Global_21591, "DISPLAY_VIEW", 15f, -1082130432, -1082130432, -1082130432, -1082130432);
 		func_16(Global_21591, "SET_HEADER", "CELL_4" /*Sidetasks*/, 0, 0, 0, 0);
 		Global_21610.f_1 = 8;
-		Global_24049 = 1;
+		Global_24049 = true;
 	}
 
 	return;

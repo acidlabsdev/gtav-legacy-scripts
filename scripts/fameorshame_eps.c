@@ -6390,7 +6390,7 @@ void func_8(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam4
 		}
 	
 		func_16(true, bParam3, bParam2, false);
-		Global_65016 = 1;
+		Global_65016 = true;
 		Global_77345 = true;
 		Global_80278 = true;
 	}
@@ -6398,7 +6398,7 @@ void func_8(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam4
 	{
 		func_18(0);
 		HUD::THEFEED_RESUME();
-		Global_65016 = 0;
+		Global_65016 = false;
 	
 		if (bParam1)
 			GRAPHICS::CASCADE_SHADOWS_INIT_SESSION();
@@ -6453,7 +6453,7 @@ int func_11(int iParam0, BOOL bParam1) // Position - 0x43B (1083)
 	if (num2 == -1)
 		num2 = func_12();
 
-	if (Global_1575070[num2] == 1)
+	if (Global_1575070[num2] == true)
 	{
 		bParam1;
 		num = 8;

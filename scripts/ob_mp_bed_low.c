@@ -1754,7 +1754,7 @@ float func_36(int iParam0, int iParam1) // Position - 0x2012 (8210)
 
 BOOL func_37() // Position - 0x2036 (8246)
 {
-	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == 0))
+	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == PV_COMP_HEAD))
 		return true;
 
 	return false;
@@ -69385,7 +69385,7 @@ BOOL func_325() // Position - 0x58EA9 (364201)
 
 BOOL func_326() // Position - 0x58EC6 (364230)
 {
-	if (Global_99326 != -1)
+	if (Global_99326 != PV_COMP_INVALID)
 		return IS_BIT_SET(Global_93192[Global_99326 /*34*/].f_15, 20);
 
 	return false;

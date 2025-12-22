@@ -1727,7 +1727,7 @@ BOOL func_35(Ped pedParam0) // Position - 0x15D4 (5588)
 
 BOOL func_36() // Position - 0x1631 (5681)
 {
-	if (Global_2673271.f_1023.f_5 == -1)
+	if (Global_2673271.f_1023.f_5 == PV_COMP_INVALID)
 		return false;
 
 	return true;

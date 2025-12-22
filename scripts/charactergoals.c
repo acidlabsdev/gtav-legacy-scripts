@@ -62,7 +62,7 @@ void main() // Position - 0x0 (0)
 					Global_24103[3 /*42*/].f_8 = 0;
 					Global_24103[3 /*42*/].f_9 = 1;
 					TEXT_LABEL_ASSIGN_STRING(&Global_24103[3 /*42*/].f_10[1 /*4*/], "PA_TREV1A" /*Current wealth $~1~.*/, 16);
-					Global_24103[3 /*42*/].f_37[1] = 0;
+					Global_24103[3 /*42*/].f_37[1] = false;
 				
 					if (PLAYER::IS_PLAYER_PLAYING(PLAYER::PLAYER_ID()))
 						Global_24103[3 /*42*/].f_27[1] = _GET_PLAYER_CASH(CHAR_TREVOR);
@@ -81,7 +81,7 @@ void main() // Position - 0x0 (0)
 					if (func_39(CHAR_TREVOR, 999999))
 					{
 						func_38("PA_COMPLETE" /*Goal achieved ~a~*/, "PA_TREV1" /*Earn one million dollars.*/, 2000, 1);
-						Global_24103[3 /*42*/].f_37[1] = 1;
+						Global_24103[3 /*42*/].f_37[1] = true;
 						Global_24103[3 /*42*/].f_8 = 1;
 						iLocal_22 = MISC::GET_GAME_TIMER();
 						iLocal_16 = 2;

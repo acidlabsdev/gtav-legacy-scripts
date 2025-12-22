@@ -648,10 +648,10 @@ void main() // Position - 0x0 (0)
 	int i;
 	BOOL flag3;
 	BOOL flag4;
-	int num;
+	eCharacter character;
 	int j;
-	int num2;
-	int num3;
+	ePedComponentType type;
+	int num;
 	int value2;
 	BOOL flag5;
 
@@ -828,7 +828,7 @@ void main() // Position - 0x0 (0)
 						Global_65030 = true;
 					}
 				
-					num = Global_77256;
+					character = Global_77256;
 				
 					if (Global_65013)
 					{
@@ -836,7 +836,7 @@ void main() // Position - 0x0 (0)
 						value = 2;
 						func_97(&uLocal_43, "HISHPA", &Global_65025, 0, -1);
 					
-						if (num == 69 || num == 70)
+						if (character == CHAR_OMEGA || character == CHAR_MP_BIKER_BOSS)
 							func_96(&uLocal_43, 5, "ACTATAKE_AG", "", Global_114904.f_1.f_126[Global_65014 /*23*/], 0, 0, 0);
 						else
 							func_96(&uLocal_43, 5, "POTATAKE", "", Global_114904.f_1.f_126[Global_65014 /*23*/], 0, 0, 0);
@@ -849,56 +849,56 @@ void main() // Position - 0x0 (0)
 								func_96(&uLocal_43, 5, func_95(Global_98634[Global_65014 /*38*/].f_25[j]), "", -1 * Global_98634[Global_65014 /*38*/].f_31[j], 0, 0, 0);
 						}
 					
-						if (Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[0] > 0 || num == 74 || num == 75 || num == 69 || num == 70)
+						if (Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[0] > 0 || character == CHAR_PA_FEMALE || character == CHAR_PA_MALE || character == CHAR_OMEGA || character == CHAR_MP_BIKER_BOSS)
 							func_96(&uLocal_43, 5, "ACTATAKE_M", "", Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[0], 0, 0, 0);
 					
-						if (Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[1] > 0 || num == 74 || num == 75)
+						if (Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[1] > 0 || character == CHAR_PA_FEMALE || character == CHAR_PA_MALE)
 							func_96(&uLocal_43, 5, "ACTATAKE_F", "", Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[1], 0, 0, 0);
 					
-						if (Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[2] > 0 || num == 74 || num == 75)
+						if (Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[2] > 0 || character == CHAR_PA_FEMALE || character == CHAR_PA_MALE)
 							func_96(&uLocal_43, 5, "ACTATAKE_T", "", Global_114904.f_1.f_126[Global_65014 /*23*/].f_2[2], 0, 0, 0);
 					
 						if (Global_98624.f_7 > 0)
 							func_96(&uLocal_43, 5, "ACTATAKE_L", "", Global_98624.f_7, 0, 0, 0);
 					
-						num2 = func_93(func_94(Global_65014));
-						num3 = 0;
+						type = func_93(func_94(Global_65014));
+						num = 0;
 						value2 = 0;
 					
-						for (j = 0; j < Global_98433[num2 /*19*/]; j = j + 1)
+						for (j = 0; j < Global_98433[type /*19*/]; j = j + 1)
 						{
-							if (!func_92(Global_114904.f_1.f_12[num2 /*6*/][j]))
-								num3 = num3 + Global_114904.f_1.f_126[Global_65014 /*23*/].f_17[j];
+							if (!func_92(Global_114904.f_1.f_12[type /*6*/][j]))
+								num = num + Global_114904.f_1.f_126[Global_65014 /*23*/].f_17[j];
 							else
 								value2 = value2 + Global_114904.f_1.f_126[Global_65014 /*23*/].f_17[j];
 						}
 					
-						if (num == 74 || num == 75)
-							func_96(&uLocal_43, 5, "LACKTAKE", "", num3, 0, 0, 0);
+						if (character == CHAR_PA_FEMALE || character == CHAR_PA_MALE)
+							func_96(&uLocal_43, 5, "LACKTAKE", "", num, 0, 0, 0);
 						else
-							func_96(&uLocal_43, 5, "CREWTAKE", "", num3, 0, 0, 0);
+							func_96(&uLocal_43, 5, "CREWTAKE", "", num, 0, 0, 0);
 					
 						if (value2 > 0)
 						{
 							if (!func_101(false))
 							{
-								switch (num)
+								switch (character)
 								{
-									case 90:
+									case _CHAR_JULIO_FABRIZIO:
 										STATS::STAT_SET_INT(joaat("HCS_PENALTY_JEWEL_FUNERAL"), value2, true);
 										break;
 								
-									case 93:
+									case CHAR_HITCHER_GIRL:
 										STATS::STAT_SET_INT(joaat("HCS_PENALTY_PALETO_FUNERAL"), value2, true);
 										break;
 								
-									case 69:
-									case 70:
+									case CHAR_OMEGA:
+									case CHAR_MP_BIKER_BOSS:
 										STATS::STAT_SET_INT(joaat("HCS_PENALTY_BUREAU_FUNERAL"), value2, true);
 										break;
 								
-									case 84:
-									case 85:
+									case CHAR_MP_BRUCIE:
+									case CHAR_MP_MERRYWEATHER:
 										STATS::STAT_SET_INT(joaat("HCS_PENALTY_BIGS_FUNERAL"), value2, true);
 										break;
 								}
@@ -937,9 +937,9 @@ void main() // Position - 0x0 (0)
 						{
 							switch (Global_77256)
 							{
-								case 50:
-								case 51:
-								case 52:
+								case CHAR_BEVERLY:
+								case CHAR_CRIS:
+								case CHAR_DOM:
 									AUDIO::SET_AUDIO_FLAG("HoldMissionCompleteWhenPrepared", true);
 									func_63(true);
 									flag5 = true;
@@ -3069,9 +3069,9 @@ Hash func_53(eCharacter echParam0) // Position - 0x357C (13692)
 	return Global_2339[echParam0 /*29*/];
 }
 
-BOOL func_54(eCharacter echParam0) // Position - 0x358B (13707)
+BOOL func_54(ePedComponentType epctParam0) // Position - 0x358B (13707)
 {
-	return echParam0 < CHAR_MULTIPLAYER;
+	return epctParam0 < CHAR_MULTIPLAYER;
 }
 
 void func_55(int iParam0) // Position - 0x3597 (13719)
@@ -3245,27 +3245,27 @@ eCharacter _GET_CURRENT_PLAYER_CHARACTER() // Position - 0x381A (14362)
 
 void func_65() // Position - 0x3833 (14387)
 {
-	eCharacter character;
+	ePedComponentType type;
 
 	if (ENTITY::DOES_ENTITY_EXIST(PLAYER::PLAYER_PED_ID()))
 	{
 		if (_GET_CHARACTER_MODEL(Global_114904.f_2370.f_539.f_4321) != ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()))
 		{
-			character = _GET_PLAYER_CHARACTER_FROM_PED(PLAYER::PLAYER_PED_ID());
+			type = _GET_PLAYER_CHARACTER_FROM_PED(PLAYER::PLAYER_PED_ID());
 		
-			if (func_54(character) && !func_66(14) || Global_113852)
+			if (func_54(type) && !func_66(14) || Global_113852)
 			{
-				if (Global_114904.f_2370.f_539.f_4321 != character && func_54(Global_114904.f_2370.f_539.f_4321))
+				if (Global_114904.f_2370.f_539.f_4321 != type && func_54(Global_114904.f_2370.f_539.f_4321))
 					Global_114904.f_2370.f_539.f_4322 = Global_114904.f_2370.f_539.f_4321;
 			
-				Global_114904.f_2370.f_539.f_4323 = character;
-				Global_114904.f_2370.f_539.f_4321 = character;
+				Global_114904.f_2370.f_539.f_4323 = type;
+				Global_114904.f_2370.f_539.f_4321 = type;
 				return;
 			}
 		}
 		else
 		{
-			if (Global_114904.f_2370.f_539.f_4321 != _CHAR_NULL)
+			if (Global_114904.f_2370.f_539.f_4321 != 145)
 				Global_114904.f_2370.f_539.f_4323 = Global_114904.f_2370.f_539.f_4321;
 		
 			return;
@@ -3474,9 +3474,9 @@ void func_71() // Position - 0x3D28 (15656)
 	BOOL flag3;
 	int num4;
 	int num5;
+	eCharacter character;
 	int num6;
 	int num7;
-	int num8;
 
 	if (Global_77105 == 0)
 		return;
@@ -3529,15 +3529,15 @@ void func_71() // Position - 0x3D28 (15656)
 	{
 		if (Global_77255 == false)
 		{
-			num6 = Global_77256;
+			character = Global_77256;
 		
-			if (num6 == 90)
+			if (character == _CHAR_JULIO_FABRIZIO)
 			{
-				if (Global_114904.f_9092.f_99.f_205[func_75(0)] == 2)
+				if (Global_114904.f_9092.f_99.f_205[func_75(0)] == PV_COMP_HAIR)
 				{
-					num7.f_2.f_1 = 4;
-					num7 = 716;
-					STATS::LEADERBOARDS2_WRITE_DATA(&num7);
+					num6.f_2.f_1 = 4;
+					num6 = 716;
+					STATS::LEADERBOARDS2_WRITE_DATA(&num6);
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(162, Global_77252, 0f);
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(126, 1, 0f);
@@ -3552,8 +3552,8 @@ void func_71() // Position - 0x3D28 (15656)
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(7, func_74(817), 0f);
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(133, func_74(818), 0f);
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(90, func_74(819), 0f);
-					num7 = 717;
-					STATS::LEADERBOARDS2_WRITE_DATA(&num7);
+					num6 = 717;
+					STATS::LEADERBOARDS2_WRITE_DATA(&num6);
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(162, Global_77252, 0f);
 					STATS::LEADERBOARDS_WRITE_ADD_COLUMN(126, 1, 0f);
@@ -3571,14 +3571,14 @@ void func_71() // Position - 0x3D28 (15656)
 				}
 				else
 				{
-					func_73(num6);
+					func_73(character);
 				}
 			}
-			else if (num6 == 47)
+			else if (character == CHAR_CHEF)
 			{
-				num8.f_2.f_1 = 4;
-				num8 = 673;
-				STATS::LEADERBOARDS2_WRITE_DATA(&num8);
+				num7.f_2.f_1 = 4;
+				num7 = 673;
+				STATS::LEADERBOARDS2_WRITE_DATA(&num7);
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(162, Global_77252, 0f);
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(126, 1, 0f);
@@ -3600,8 +3600,8 @@ void func_71() // Position - 0x3D28 (15656)
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(427), 0f);
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(428), 0f);
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(140, 0, 0f);
-				num8 = 672;
-				STATS::LEADERBOARDS2_WRITE_DATA(&num8);
+				num7 = 672;
+				STATS::LEADERBOARDS2_WRITE_DATA(&num7);
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(162, Global_77252, 0f);
 				STATS::LEADERBOARDS_WRITE_ADD_COLUMN(126, 1, 0f);
@@ -3626,10 +3626,10 @@ void func_71() // Position - 0x3D28 (15656)
 			}
 			else
 			{
-				func_73(num6);
+				func_73(character);
 			}
 		
-			Global_114904.f_9092.f_330[num6 /*6*/].f_4 = Global_77251;
+			Global_114904.f_9092.f_330[character /*6*/].f_4 = Global_77251;
 		}
 		else
 		{
@@ -3640,16 +3640,16 @@ void func_71() // Position - 0x3D28 (15656)
 	return;
 }
 
-void func_72(int iParam0) // Position - 0x4263 (16995)
+void func_72(eCharacter echParam0) // Position - 0x4263 (16995)
 {
-	int num;
+	eCharacter character;
 
-	num = iParam0;
-	num = num;
+	character = echParam0;
+	character = character;
 	return;
 }
 
-void func_73(int iParam0) // Position - 0x4273 (17011)
+void func_73(eCharacter echParam0) // Position - 0x4273 (17011)
 {
 	int num;
 	var gamerHandle;
@@ -3669,9 +3669,9 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 				num.f_1 = clanDesc;
 	}
 
-	switch (iParam0)
+	switch (echParam0)
 	{
-		case 0:
+		case CHAR_MICHAEL:
 			num = 577;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3704,7 +3704,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(133, func_74(8), 0f);
 			return;
 	
-		case 1:
+		case CHAR_FRANKLIN:
 			num = 576;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3743,7 +3743,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(1, func_74(20), 0f);
 			return;
 	
-		case 2:
+		case CHAR_TREVOR:
 			num = 579;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3776,7 +3776,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(135, func_74(29), 0f);
 			return;
 	
-		case 3:
+		case CHAR_MULTIPLAYER:
 			num = 797;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3807,7 +3807,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(37), 0f);
 			return;
 	
-		case 4:
+		case CHAR_ALL_PLAYERS_CONF:
 			num = 799;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3840,7 +3840,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(51), 0f);
 			return;
 	
-		case 5:
+		case CHAR_FRANK_TREV_CONF:
 			num = 801;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3873,7 +3873,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(65), 0f);
 			return;
 	
-		case 6:
+		case CHAR_LEST_FRANK_CONF:
 			num = 803;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3908,7 +3908,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(80), 0f);
 			return;
 	
-		case 7:
+		case CHAR_LEST_MIKE_CONF:
 			num = 805;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3945,7 +3945,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(96), 0f);
 			return;
 	
-		case 9:
+		case CHAR_MIKE_TREV_CONF:
 			num = 639;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -3978,7 +3978,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(110), 0f);
 			return;
 	
-		case 8:
+		case CHAR_MIKE_FRANK_CONF:
 			num = 641;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4011,7 +4011,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(119), 0f);
 			return;
 	
-		case 10:
+		case CHAR_STEVE_MIKE_CONF:
 			num = 646;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4044,7 +4044,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(128), 0f);
 			return;
 	
-		case 11:
+		case CHAR_STEVE_TREV_CONF:
 			num = 671;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4073,7 +4073,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(134, func_74(135), 0f);
 			return;
 	
-		case 12:
+		case CHAR_LESTER:
 			num = 603;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4112,7 +4112,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(147), 0f);
 			return;
 	
-		case 13:
+		case CHAR_LESTER_DEATHWISH:
 			num = 605;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4153,7 +4153,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(160), 0f);
 			return;
 	
-		case 14:
+		case CHAR_JIMMY:
 			num = 648;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4190,7 +4190,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(171), 0f);
 			return;
 	
-		case 15:
+		case CHAR_TRACEY:
 			num = 650;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4231,7 +4231,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(184), 0f);
 			return;
 	
-		case 16:
+		case CHAR_ABIGAIL:
 			num = 656;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4268,7 +4268,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(195), 0f);
 			return;
 	
-		case 17:
+		case CHAR_AMANDA:
 			num = 583;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4301,7 +4301,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(204), 0f);
 			return;
 	
-		case 18:
+		case CHAR_SIMEON:
 			num = 585;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4340,7 +4340,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(216), 0f);
 			return;
 	
-		case 19:
+		case CHAR_LAMAR:
 			num = 587;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4379,7 +4379,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(228), 0f);
 			return;
 	
-		case 20:
+		case CHAR_RON:
 			num = 609;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4414,7 +4414,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(238), 0f);
 			return;
 	
-		case 21:
+		case CHAR_CHENG:
 			num = 621;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4449,7 +4449,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(248), 0f);
 			return;
 	
-		case 22:
+		case CHAR_GANGAPP:
 			num = 675;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4480,7 +4480,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(256), 0f);
 			return;
 	
-		case 26:
+		case CHAR_SOLOMON:
 			num = 712;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4527,7 +4527,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(103, func_74(272), 0f);
 			return;
 	
-		case 29:
+		case CHAR_DEVIN:
 			num = 611;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4566,9 +4566,9 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 		
 	}
 
-	switch (iParam0)
+	switch (echParam0)
 	{
-		case 30:
+		case CHAR_DAVE:
 			num = 615;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4605,7 +4605,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(293), 0f);
 			return;
 	
-		case 31:
+		case CHAR_MARTIN:
 			num = 623;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4644,7 +4644,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(305), 0f);
 			return;
 	
-		case 38:
+		case CHAR_ORTEGA:
 			num = 627;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4681,7 +4681,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(316), 0f);
 			return;
 	
-		case 33:
+		case CHAR_GAYMILITARY:
 			num = 741;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4706,7 +4706,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(321), 0f);
 			return;
 	
-		case 34:
+		case CHAR_OSCAR:
 			num = 745;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4729,7 +4729,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(325), 0f);
 			return;
 	
-		case 39:
+		case CHAR_ONEIL:
 			num = 658;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4768,7 +4768,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(337), 0f);
 			return;
 	
-		case 40:
+		case CHAR_PATRICIA:
 			num = 581;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4799,7 +4799,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(345), 0f);
 			return;
 	
-		case 41:
+		case CHAR_PEGASUS_DELIVERY:
 			num = 619;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4842,7 +4842,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(359), 0f);
 			return;
 	
-		case 42:
+		case CHAR_LIFEINVADER:
 			num = 704;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4881,7 +4881,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(371), 0f);
 			return;
 	
-		case 43:
+		case CHAR_TANISHA:
 			num = 593;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4920,7 +4920,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(383), 0f);
 			return;
 	
-		case 44:
+		case CHAR_DENISE:
 			num = 589;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4953,7 +4953,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(392), 0f);
 			return;
 	
-		case 45:
+		case CHAR_MOLLY:
 			num = 635;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -4982,7 +4982,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(139, func_74(399), 0f);
 			return;
 	
-		case 46:
+		case CHAR_RICKIE:
 			num = 669;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5023,7 +5023,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(134, func_74(412), 0f);
 			return;
 	
-		case 47:
+		case CHAR_CHEF:
 			num = 673;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5070,7 +5070,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(428), 0f);
 			return;
 	
-		case 48:
+		case CHAR_BLIMP:
 			num = 694;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5109,7 +5109,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(134, func_74(440), 0f);
 			return;
 	
-		case 49:
+		case CHAR_BARRY:
 			num = 702;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5150,7 +5150,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(134, func_74(453), 0f);
 			return;
 	
-		case 53:
+		case CHAR_HAO:
 			num = 714;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5189,7 +5189,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(7, func_74(465), 0f);
 			return;
 	
-		case 60:
+		case CHAR_MARNIE:
 			num = 809;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5220,7 +5220,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(87, func_74(473), 0f);
 			return;
 	
-		case 61:
+		case CHAR_MARY_ANN:
 			num = 637;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5259,7 +5259,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(485), 0f);
 			return;
 	
-		case 62:
+		case CHAR_MAUDE:
 			num = 599;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5300,7 +5300,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(1, func_74(498), 0f);
 			return;
 	
-		case 63:
+		case CHAR_MRS_THORNHILL:
 			num = 601;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5347,7 +5347,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(9, func_74(514), 0f);
 			return;
 	
-		case 64:
+		case CHAR_NIGEL:
 			num = 607;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5386,7 +5386,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(526), 0f);
 			return;
 	
-		case 66:
+		case CHAR_ASHLEY:
 			num = 680;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5415,7 +5415,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(533), 0f);
 			return;
 	
-		case 67:
+		case CHAR_ANDREAS:
 			num = 679;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5442,7 +5442,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(539), 0f);
 			return;
 	
-		case 68:
+		case CHAR_DREYFUSS:
 			num = 725;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5475,9 +5475,9 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 		
 	}
 
-	switch (iParam0)
+	switch (echParam0)
 	{
-		case 69:
+		case CHAR_OMEGA:
 			num = 686;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5520,7 +5520,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(139, func_74(560), 0f);
 			return;
 	
-		case 70:
+		case CHAR_MP_BIKER_BOSS:
 			num = 721;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5565,7 +5565,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(2, func_74(575), 0f);
 			return;
 	
-		case 71:
+		case CHAR_MP_FAM_BOSS:
 			num = 617;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5602,7 +5602,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(586), 0f);
 			return;
 	
-		case 72:
+		case CHAR_MP_MEX_BOSS:
 			num = 727;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5633,7 +5633,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(594), 0f);
 			return;
 	
-		case 73:
+		case CHAR_MP_PROF_BOSS:
 			num = 729;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5668,7 +5668,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(604), 0f);
 			return;
 	
-		case 74:
+		case CHAR_PA_FEMALE:
 			num = 625;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5715,7 +5715,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(139, func_74(620), 0f);
 			return;
 	
-		case 75:
+		case CHAR_PA_MALE:
 			num = 719;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5762,7 +5762,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(5, func_74(636), 0f);
 			return;
 	
-		case 76:
+		case CHAR_AGENT14:
 			num = 667;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5801,7 +5801,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(648), 0f);
 			return;
 	
-		case 78:
+		case _CHAR_COREY_PARKER:
 			num = 735;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5824,7 +5824,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(652), 0f);
 			return;
 	
-		case 79:
+		case CHAR_BOATSITE2:
 			num = 737;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5853,7 +5853,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(659), 0f);
 			return;
 	
-		case 84:
+		case CHAR_MP_BRUCIE:
 			num = 706;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5896,7 +5896,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(1, func_74(673), 0f);
 			return;
 	
-		case 85:
+		case CHAR_MP_MERRYWEATHER:
 			num = 723;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5941,7 +5941,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(1, func_74(688), 0f);
 			return;
 	
-		case 86:
+		case CHAR_MP_GERALD:
 			num = 595;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5970,7 +5970,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(695), 0f);
 			return;
 	
-		case 87:
+		case CHAR_MP_STRIPCLUB_PR:
 			num = 731;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -5997,7 +5997,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(701), 0f);
 			return;
 	
-		case 88:
+		case CHAR_DETONATEBOMB:
 			num = 733;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6026,7 +6026,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(708), 0f);
 			return;
 	
-		case 91:
+		case CHAR_MP_MORS_MUTUAL:
 			num = 652;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6059,7 +6059,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(717), 0f);
 			return;
 	
-		case 92:
+		case CHAR_DOMESTIC_GIRL:
 			num = 739;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6096,7 +6096,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(728), 0f);
 			return;
 	
-		case 93:
+		case CHAR_HITCHER_GIRL:
 			num = 654;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6135,7 +6135,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(740), 0f);
 			return;
 	
-		case 90:
+		case _CHAR_JULIO_FABRIZIO:
 			num = 597;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6170,7 +6170,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(90, func_74(819), 0f);
 			return;
 	
-		case 36:
+		case CHAR_DR_FRIEDLANDER:
 			num = 831;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6193,7 +6193,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(823), 0f);
 			return;
 	
-		case 37:
+		case CHAR_STRETCH:
 			num = 833;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6216,7 +6216,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(827), 0f);
 			return;
 	
-		case 24:
+		case CHAR_WADE:
 			num = 848;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6243,7 +6243,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(851), 0f);
 			return;
 	
-		case 25:
+		case CHAR_TENNIS_COACH:
 			num = 846;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6276,7 +6276,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(860), 0f);
 			return;
 	
-		case 59:
+		case CHAR_MANUEL:
 			num = 807;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6309,7 +6309,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(137, func_74(869), 0f);
 			return;
 	
-		case 65:
+		case CHAR_SASQUATCH:
 			num = 838;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6338,9 +6338,9 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 		
 	}
 
-	switch (iParam0)
+	switch (echParam0)
 	{
-		case 80:
+		case _CHAR_UNK:
 			num = 917;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6371,7 +6371,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(882), 0f);
 			return;
 	
-		case 81:
+		case CHAR_CARSITE3:
 			num = 919;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6402,7 +6402,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(890), 0f);
 			return;
 	
-		case 82:
+		case _CHAR_GANGAPP_SECUROSERV:
 			num = 921;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6433,7 +6433,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(898), 0f);
 			return;
 	
-		case 83:
+		case CHAR_MP_FM_CONTACT:
 			num = 923;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6462,7 +6462,7 @@ void func_73(int iParam0) // Position - 0x4273 (17011)
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(132, func_74(905), 0f);
 			return;
 	
-		case 89:
+		case CHAR_LS_CUSTOMS:
 			num = 925;
 			STATS::LEADERBOARDS2_WRITE_DATA(&num);
 			STATS::LEADERBOARDS_WRITE_ADD_COLUMN(131, Global_77251, 0f);
@@ -6685,70 +6685,70 @@ void func_77(var uParam0) // Position - 0xBB44 (47940)
 void func_78(float fParam0, BOOL bParam1) // Position - 0xBCB7 (48311)
 {
 	float num;
-	int num2;
-	int num3;
+	eCharacter character;
+	eCharacter character2;
 
 	if (Global_77255)
 	{
-		num2 = Global_77256;
-		num = func_82(num2);
+		character = Global_77256;
+		num = func_82(character);
 	
 		if (num < 100f)
 			if (fParam0 >= 100f)
 				Global_114904.f_10023.f_22 = Global_114904.f_10023.f_22 + 1;
 	
 		if (fParam0 >= num)
-			func_81(num2, fParam0, bParam1);
+			func_81(character, fParam0, bParam1);
 	}
 	else if (Global_77256 == -1)
 	{
 	}
 	else
 	{
-		num3 = Global_77256;
-		num = func_80(num3);
+		character2 = Global_77256;
+		num = func_80(character2);
 	
 		if (num < 100f)
 			if (fParam0 >= 100f)
 				Global_114904.f_10023.f_22 = Global_114904.f_10023.f_22 + 1;
 	
 		if (fParam0 >= num)
-			func_79(num3, fParam0, bParam1);
+			func_79(character2, fParam0, bParam1);
 	}
 
 	return;
 }
 
-void func_79(int iParam0, float fParam1, BOOL bParam2) // Position - 0xBD68 (48488)
+void func_79(eCharacter echParam0, float fParam1, BOOL bParam2) // Position - 0xBD68 (48488)
 {
 	if (bParam2)
-		Global_114904.f_9092.f_330[iParam0 /*6*/].f_5 = 50f;
+		Global_114904.f_9092.f_330[echParam0 /*6*/].f_5 = 50f;
 	else
-		Global_114904.f_9092.f_330[iParam0 /*6*/].f_5 = fParam1;
+		Global_114904.f_9092.f_330[echParam0 /*6*/].f_5 = fParam1;
 
 	Global_33785 = true;
 	return;
 }
 
-float func_80(int iParam0) // Position - 0xBDA3 (48547)
+float func_80(eCharacter echParam0) // Position - 0xBDA3 (48547)
 {
-	return Global_114904.f_9092.f_330[iParam0 /*6*/].f_5;
+	return Global_114904.f_9092.f_330[echParam0 /*6*/].f_5;
 }
 
-void func_81(int iParam0, float fParam1, BOOL bParam2) // Position - 0xBDBB (48571)
+void func_81(eCharacter echParam0, float fParam1, BOOL bParam2) // Position - 0xBDBB (48571)
 {
 	if (bParam2)
-		Global_114904.f_18581[iParam0 /*6*/].f_5 = 50f;
+		Global_114904.f_18581[echParam0 /*6*/].f_5 = 50f;
 	else
-		Global_114904.f_18581[iParam0 /*6*/].f_5 = fParam1;
+		Global_114904.f_18581[echParam0 /*6*/].f_5 = fParam1;
 
 	Global_33785 = true;
 	return;
 }
 
-float func_82(int iParam0) // Position - 0xBDF0 (48624)
+float func_82(eCharacter echParam0) // Position - 0xBDF0 (48624)
 {
-	return Global_114904.f_18581[iParam0 /*6*/].f_5;
+	return Global_114904.f_18581[echParam0 /*6*/].f_5;
 }
 
 float func_83(var uParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0xBE05 (48645)
@@ -8223,10 +8223,10 @@ BOOL func_92(int iParam0) // Position - 0xD734 (55092)
 	return IS_BIT_SET(Global_114904.f_1.f_118, iParam0);
 }
 
-int func_93(int iParam0) // Position - 0xD747 (55111)
+ePedComponentType func_93(int iParam0) // Position - 0xD747 (55111)
 {
 	if (iParam0 == 13 || iParam0 == -1)
-		return 0;
+		return PV_COMP_HEAD;
 
 	return Global_114904.f_9092.f_99.f_205[iParam0];
 }
@@ -8324,14 +8324,14 @@ void func_97(var uParam0, char* sParam1, char* sParam2, int iParam3, int iParam4
 
 void func_98(int iParam0) // Position - 0xD8D0 (55504)
 {
+	ePedComponentType type;
 	int num;
-	int num2;
 	int i;
+	int num2;
 	int num3;
 	int num4;
-	int num5;
 	int value;
-	int num6;
+	int num5;
 	int j;
 
 	if (Global_98624.f_3)
@@ -8355,8 +8355,8 @@ void func_98(int iParam0) // Position - 0xD8D0 (55504)
 			break;
 	}
 
-	num = func_93(func_75(iParam0));
-	num2 = Global_114904.f_1.f_126[iParam0 /*23*/].f_1;
+	type = func_93(func_75(iParam0));
+	num = Global_114904.f_1.f_126[iParam0 /*23*/].f_1;
 
 	switch (iParam0)
 	{
@@ -8377,50 +8377,50 @@ void func_98(int iParam0) // Position - 0xD8D0 (55504)
 	}
 
 	i = 0;
-	num3 = 0;
+	num2 = 0;
 
 	for (i = 0; i < Global_98634[iParam0 /*38*/].f_37; i = i + 1)
 	{
 		if (Global_98634[iParam0 /*38*/].f_31[i] > 0)
 		{
-			num3 = num3 + Global_98634[iParam0 /*38*/].f_31[i];
+			num2 = num2 + Global_98634[iParam0 /*38*/].f_31[i];
 			Global_114904.f_1.f_126[iParam0 /*23*/].f_1 = Global_114904.f_1.f_126[iParam0 /*23*/].f_1 - Global_98634[iParam0 /*38*/].f_31[i];
 		}
 	}
 
-	num2 = num2 - num3;
+	num = num - num2;
 
 	if (iParam0 == 2)
 	{
-		num4 = BUILTIN::FLOOR(BUILTIN::TO_FLOAT(Global_114904.f_1.f_126[iParam0 /*23*/].f_1) * 0.78f);
-		func_100(iParam0, 3, num4);
-		Global_114904.f_1.f_126[iParam0 /*23*/].f_1 = Global_114904.f_1.f_126[iParam0 /*23*/].f_1 - num4;
-		num2 = num2 - num4;
+		num3 = BUILTIN::FLOOR(BUILTIN::TO_FLOAT(Global_114904.f_1.f_126[iParam0 /*23*/].f_1) * 0.78f);
+		func_100(iParam0, 3, num3);
+		Global_114904.f_1.f_126[iParam0 /*23*/].f_1 = Global_114904.f_1.f_126[iParam0 /*23*/].f_1 - num3;
+		num = num - num3;
 	}
 
 	for (i = 0; i < 5; i = i + 1)
 	{
-		num5 = Global_114904.f_1.f_12[num /*6*/][i];
+		num4 = Global_114904.f_1.f_12[type /*6*/][i];
 	
 		switch (Global_114904.f_1.f_126[iParam0 /*23*/].f_11[i])
 		{
 			case 1:
 			case 2:
 			case 0:
-				Global_114904.f_1.f_126[iParam0 /*23*/].f_17[i] = BUILTIN::CEIL(BUILTIN::TO_FLOAT(Global_98279[num5 /*5*/].f_1) * 0.01f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
+				Global_114904.f_1.f_126[iParam0 /*23*/].f_17[i] = BUILTIN::CEIL(BUILTIN::TO_FLOAT(Global_98279[num4 /*5*/].f_1) * 0.01f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
 				break;
 		
 			case 3:
-				Global_114904.f_1.f_126[iParam0 /*23*/].f_17[i] = BUILTIN::CEIL(BUILTIN::TO_FLOAT(Global_98279[num5 /*5*/].f_1) * 0.015f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
+				Global_114904.f_1.f_126[iParam0 /*23*/].f_17[i] = BUILTIN::CEIL(BUILTIN::TO_FLOAT(Global_98279[num4 /*5*/].f_1) * 0.015f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
 				break;
 		}
 	}
 
 	i = 0;
 
-	for (i = 0; i < Global_98433[num /*19*/]; i = i + 1)
+	for (i = 0; i < Global_98433[type /*19*/]; i = i + 1)
 	{
-		num2 = num2 - Global_114904.f_1.f_126[iParam0 /*23*/].f_17[i];
+		num = num - Global_114904.f_1.f_126[iParam0 /*23*/].f_17[i];
 	}
 
 	Global_114904.f_1.f_126[0 /*23*/].f_2[0] = 0;
@@ -8435,11 +8435,11 @@ void func_98(int iParam0) // Position - 0xD8D0 (55504)
 			Global_114904.f_1.f_126[0 /*23*/].f_6[1] = 0f;
 			Global_114904.f_1.f_126[0 /*23*/].f_6[2] = -1f;
 			Global_114904.f_1.f_126[0 /*23*/].f_2[1] = BUILTIN::CEIL(0.12f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
-			num2 = num2 - Global_114904.f_1.f_126[0 /*23*/].f_2[1];
+			num = num - Global_114904.f_1.f_126[0 /*23*/].f_2[1];
 			Global_98624.f_7 = BUILTIN::CEIL(0.14f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
-			num2 = num2 - Global_98624.f_7;
+			num = num - Global_98624.f_7;
 			Global_98624.f_6 = 14f;
-			Global_114904.f_1.f_126[0 /*23*/].f_2[0] = num2;
+			Global_114904.f_1.f_126[0 /*23*/].f_2[0] = num;
 			break;
 	
 		case 1:
@@ -8457,11 +8457,11 @@ void func_98(int iParam0) // Position - 0xD8D0 (55504)
 			Global_114904.f_1.f_126[2 /*23*/].f_6[1] = 0f;
 			Global_114904.f_1.f_126[2 /*23*/].f_6[2] = 0f;
 			Global_98624.f_7 = BUILTIN::CEIL(0.12f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
-			num2 = num2 - Global_98624.f_7;
+			num = num - Global_98624.f_7;
 			Global_98624.f_6 = 12f;
-			Global_114904.f_1.f_126[2 /*23*/].f_2[0] = num2 / 3;
-			Global_114904.f_1.f_126[2 /*23*/].f_2[1] = num2 / 3;
-			Global_114904.f_1.f_126[2 /*23*/].f_2[2] = num2 / 3;
+			Global_114904.f_1.f_126[2 /*23*/].f_2[0] = num / 3;
+			Global_114904.f_1.f_126[2 /*23*/].f_2[1] = num / 3;
+			Global_114904.f_1.f_126[2 /*23*/].f_2[2] = num / 3;
 			Global_98624.f_6 = 0f;
 			break;
 	
@@ -8470,9 +8470,9 @@ void func_98(int iParam0) // Position - 0xD8D0 (55504)
 			Global_114904.f_1.f_126[3 /*23*/].f_6[1] = 0f;
 			Global_114904.f_1.f_126[3 /*23*/].f_6[2] = 0f;
 			Global_98624.f_7 = BUILTIN::CEIL(0.12f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
-			num2 = num2 - Global_98624.f_7;
+			num = num - Global_98624.f_7;
 			Global_98624.f_6 = 12f;
-			Global_114904.f_1.f_126[3 /*23*/].f_2[1] = num2;
+			Global_114904.f_1.f_126[3 /*23*/].f_2[1] = num;
 			break;
 	
 		case 4:
@@ -8480,11 +8480,11 @@ void func_98(int iParam0) // Position - 0xD8D0 (55504)
 			Global_114904.f_1.f_126[4 /*23*/].f_6[1] = 0f;
 			Global_114904.f_1.f_126[4 /*23*/].f_6[2] = 0f;
 			Global_98624.f_7 = BUILTIN::CEIL(0.12f * (float)Global_114904.f_1.f_126[iParam0 /*23*/].f_1);
-			num2 = num2 - Global_98624.f_7;
+			num = num - Global_98624.f_7;
 			Global_98624.f_6 = 12f;
-			Global_114904.f_1.f_126[4 /*23*/].f_2[0] = num2 / 3;
-			Global_114904.f_1.f_126[4 /*23*/].f_2[1] = num2 / 3;
-			Global_114904.f_1.f_126[4 /*23*/].f_2[2] = num2 / 3;
+			Global_114904.f_1.f_126[4 /*23*/].f_2[0] = num / 3;
+			Global_114904.f_1.f_126[4 /*23*/].f_2[1] = num / 3;
+			Global_114904.f_1.f_126[4 /*23*/].f_2[2] = num / 3;
 			Global_98624.f_6 = 0f;
 			break;
 	}
@@ -8510,48 +8510,48 @@ void func_98(int iParam0) // Position - 0xD8D0 (55504)
 			break;
 	}
 
-	num6 = 0;
+	num5 = 0;
 	j = 0;
 
 	for (j = 0; j < 3; j = j + 1)
 	{
-		num6 = num6 + Global_114904.f_1.f_126[iParam0 /*23*/].f_2[j];
+		num5 = num5 + Global_114904.f_1.f_126[iParam0 /*23*/].f_2[j];
 	}
 
 	switch (iParam0)
 	{
 		case 0:
 			func_99(810, Global_114904.f_1.f_126[iParam0 /*23*/].f_1, true);
-			func_99(811, num6, true);
+			func_99(811, num5, true);
 			break;
 	
 		case 1:
 			switch (func_93(8))
 			{
-				case 3:
+				case PV_COMP_UPPR:
 					func_99(610, Global_114904.f_1.f_126[iParam0 /*23*/].f_1, true);
-					func_99(611, num6, true);
+					func_99(611, num5, true);
 					break;
 			
-				case 4:
+				case PV_COMP_LOWR:
 					func_99(622, Global_114904.f_1.f_126[iParam0 /*23*/].f_1, true);
-					func_99(623, num6, true);
+					func_99(623, num5, true);
 					break;
 			}
 			break;
 	
 		case 2:
 			func_99(734, Global_114904.f_1.f_126[iParam0 /*23*/].f_1, true);
-			func_99(735, num6, true);
+			func_99(735, num5, true);
 			break;
 	
 		case 3:
 			switch (func_93(10))
 			{
-				case 6:
+				case PV_COMP_FEET:
 					break;
 			
-				case 7:
+				case PV_COMP_TEEF:
 					break;
 			}
 			break;
@@ -8559,14 +8559,14 @@ void func_98(int iParam0) // Position - 0xD8D0 (55504)
 		case 4:
 			switch (func_93(11))
 			{
-				case 8:
+				case PV_COMP_ACCS:
 					func_99(664, Global_114904.f_1.f_126[iParam0 /*23*/].f_1, true);
-					func_99(671, num6, true);
+					func_99(671, num5, true);
 					break;
 			
-				case 9:
+				case PV_COMP_TASK:
 					func_99(674, Global_114904.f_1.f_126[iParam0 /*23*/].f_1, true);
-					func_99(682, num6, true);
+					func_99(682, num5, true);
 					break;
 			}
 			break;
@@ -8996,7 +8996,7 @@ void func_108() // Position - 0xEA3E (59966)
 	int j;
 	int num;
 	eEventType eventAtIndex;
-	Entity eventData;
+	Ped eventData;
 	Entity pedSourceOfDeath;
 	Hash pedCauseOfDeath;
 	Hash entityModel;
@@ -9285,7 +9285,7 @@ void func_113() // Position - 0xEF79 (61305)
 	int i;
 	int replayStatAtIndex;
 	int replayStatAtIndex2;
-	int replayStatAtIndex3;
+	eCharacter replayStatAtIndex3;
 	int replayStatAtIndex4;
 	BOOL flag;
 	BOOL flag2;

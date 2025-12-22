@@ -11619,8 +11619,8 @@
 	var uLocal_11617 = 0;
 	var uLocal_11618 = 0;
 	var uLocal_11619 = 0;
-	int iLocal_11620 = 0;
-	int iLocal_11621 = 0;
+	ePedComponentType epctLocal_11620 = PV_COMP_HEAD;
+	ePedComponentType epctLocal_11621 = PV_COMP_HEAD;
 	var uLocal_11622 = 4;
 	var uLocal_11623 = 0;
 	var uLocal_11624 = 0;
@@ -44380,7 +44380,7 @@
 	var uLocal_44378 = 0;
 	var uLocal_44379 = 0;
 	ePedComponentType epctLocal_44380 = PV_COMP_HEAD;
-	Hash hLocal_44381 = 0;
+	ePedComponentType epctLocal_44381 = PV_COMP_HEAD;
 	int iLocal_44382 = 0;
 	var uLocal_44383 = 0;
 	var uLocal_44384 = 0;
@@ -69525,8 +69525,8 @@ void main() // Position - 0x0 (0)
 	iLocal_11323 = -1;
 	epctLocal_11324 = -1;
 	iLocal_11550 = -1;
-	iLocal_11620 = -1;
-	iLocal_11621 = -1;
+	epctLocal_11620 = -1;
+	epctLocal_11621 = -1;
 	fLocal_12015 = 0f;
 	fLocal_12016 = 0f;
 	fLocal_12017 = 0f;
@@ -71672,9 +71672,9 @@ BOOL func_72(int iParam0, var uParam1, ePedComponentType epctParam2, BOOL bParam
 	return false;
 }
 
-BOOL _STOPWATCH_IS_INITIALIZED(int iParam0) // Position - 0x2EDD (11997)
+BOOL _STOPWATCH_IS_INITIALIZED(BOOL bParam0) // Position - 0x2EDD (11997)
 {
-	return iParam0->f_1;
+	return bParam0->f_1;
 }
 
 void func_74(var uParam0, ePedComponentType epctParam1) // Position - 0x2EE9 (12009)
@@ -74220,20 +74220,20 @@ void func_184() // Position - 0x62F9 (25337)
 	return;
 }
 
-void func_185(int* piParam0) // Position - 0x63A2 (25506)
+void func_185(BOOL bParam0) // Position - 0x63A2 (25506)
 {
 	if (func_376())
 		return;
 
-	func_359(piParam0, func_375(piParam0));
-	func_358(piParam0, false);
+	func_359(bParam0, func_375(bParam0));
+	func_358(bParam0, false);
 
-	switch (func_357(piParam0))
+	switch (func_357(bParam0))
 	{
 		case 0:
-			MISC::SET_BIT(&(piParam0->f_124), 1);
+			MISC::SET_BIT(&(bParam0->f_124), 1);
 		
-			if (!IS_BIT_SET(piParam0->f_124, 0))
+			if (!IS_BIT_SET(bParam0->f_124, 0))
 			{
 				if (func_356())
 				{
@@ -74241,44 +74241,44 @@ void func_185(int* piParam0) // Position - 0x63A2 (25506)
 					func_353();
 				}
 			
-				MISC::SET_BIT(&(piParam0->f_124), 0);
+				MISC::SET_BIT(&(bParam0->f_124), 0);
 			}
 			else if (!func_352())
 			{
-				if (func_208(piParam0, &(piParam0->f_55)))
+				if (func_208(bParam0, &(bParam0->f_55)))
 				{
-					if (IS_BIT_SET(piParam0->f_105, 0))
+					if (IS_BIT_SET(bParam0->f_105, 0))
 					{
-						piParam0->f_108 = 0;
-						piParam0->f_127 = PLAYER::PLAYER_ID();
-						func_207(piParam0, 1);
+						bParam0->f_108 = 0;
+						bParam0->f_127 = PLAYER::PLAYER_ID();
+						func_207(bParam0, 1);
 					}
 				}
 			}
 			break;
 	
 		case 1:
-			if (func_206(piParam0))
+			if (func_206(bParam0))
 			{
-				func_205(piParam0);
-				piParam0->f_108 = piParam0->f_108 + 1;
-				func_204(piParam0);
-				func_203(piParam0);
-				func_207(piParam0, 2);
+				func_205(bParam0);
+				bParam0->f_108 = bParam0->f_108 + 1;
+				func_204(bParam0);
+				func_203(bParam0);
+				func_207(bParam0, 2);
 			}
 			else
 			{
-				func_189(piParam0);
+				func_189(bParam0);
 			}
 			break;
 	
 		case 2:
-			if (func_188(piParam0))
+			if (func_188(bParam0))
 			{
-				if (func_186(piParam0))
+				if (func_186(bParam0))
 				{
-					func_358(piParam0, true);
-					func_207(piParam0, 1);
+					func_358(bParam0, true);
+					func_207(bParam0, 1);
 				}
 			}
 			break;
@@ -74287,21 +74287,21 @@ void func_185(int* piParam0) // Position - 0x63A2 (25506)
 	return;
 }
 
-BOOL func_186(int* piParam0) // Position - 0x64AD (25773)
+BOOL func_186(BOOL bParam0) // Position - 0x64AD (25773)
 {
 	int i;
 
-	func_187(piParam0, false, false);
-	piParam0->f_8 = -1;
-	piParam0->f_9 = -1;
-	piParam0->f_52 = 0;
-	piParam0->f_53 = 0;
+	func_187(bParam0, false, false);
+	bParam0->f_8 = -1;
+	bParam0->f_9 = -1;
+	bParam0->f_52 = 0;
+	bParam0->f_53 = 0;
 
 	for (i = 0; i < 21; i = i + 1)
 	{
-		if (piParam0->f_30[i] != 0)
+		if (bParam0->f_30[i] != 0)
 		{
-			piParam0->f_30[i] = 0;
+			bParam0->f_30[i] = 0;
 			return false;
 		}
 	}
@@ -74309,57 +74309,57 @@ BOOL func_186(int* piParam0) // Position - 0x64AD (25773)
 	return true;
 }
 
-void func_187(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0x64FE (25854)
+void func_187(BOOL bParam0, BOOL bParam1, BOOL bParam2) // Position - 0x64FE (25854)
 {
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 		if (!bParam2)
-			*iParam0 = NETWORK::GET_NETWORK_TIME();
+			*bParam0 = NETWORK::GET_NETWORK_TIME();
 		else
-			*iParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
+			*bParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
 	else
-		*iParam0 = MISC::GET_GAME_TIMER();
+		*bParam0 = MISC::GET_GAME_TIMER();
 
-	iParam0->f_1 = 1;
+	bParam0->f_1 = 1;
 	return;
 }
 
-BOOL func_188(int* piParam0) // Position - 0x653B (25915)
+BOOL func_188(BOOL bParam0) // Position - 0x653B (25915)
 {
-	return IS_BIT_SET(piParam0->f_105, 3);
+	return IS_BIT_SET(bParam0->f_105, 3);
 }
 
-void func_189(int* piParam0) // Position - 0x6549 (25929)
+void func_189(BOOL bParam0) // Position - 0x6549 (25929)
 {
 	int randomIntRanged;
 
-	if (func_196(piParam0))
+	if (func_196(bParam0))
 	{
-		if (!func_195(piParam0))
+		if (!func_195(bParam0))
 		{
-			if (piParam0->f_52 == 0)
+			if (bParam0->f_52 == 0)
 			{
-				if (func_194(piParam0))
+				if (func_194(bParam0))
 					randomIntRanged = NETWORK::NETWORK_GET_RANDOM_INT_RANGED(12, 17);
-				else if (func_193(piParam0))
+				else if (func_193(bParam0))
 					randomIntRanged = NETWORK::NETWORK_GET_RANDOM_INT_RANGED(6, 11);
-				else if (func_192(piParam0))
+				else if (func_192(bParam0))
 					randomIntRanged = 0;
 				else
 					randomIntRanged = NETWORK::NETWORK_GET_RANDOM_INT_RANGED(0, 5);
 			
-				piParam0->f_8 = randomIntRanged;
+				bParam0->f_8 = randomIntRanged;
 			}
 			else
 			{
-				piParam0->f_8 = func_191(piParam0, false);
+				bParam0->f_8 = func_191(bParam0, false);
 			
-				if (piParam0->f_8 == 0 && func_192(piParam0) && IS_BIT_SET(piParam0->f_105, 14))
-					piParam0->f_8 = NETWORK::NETWORK_GET_RANDOM_INT_RANGED(1, 5);
+				if (bParam0->f_8 == 0 && func_192(bParam0) && IS_BIT_SET(bParam0->f_105, 14))
+					bParam0->f_8 = NETWORK::NETWORK_GET_RANDOM_INT_RANGED(1, 5);
 			
-				piParam0->f_5 = piParam0->f_5 + 1;
+				bParam0->f_5 = bParam0->f_5 + 1;
 			
-				if (func_190(piParam0))
-					piParam0->f_9 = func_191(piParam0, true);
+				if (func_190(bParam0))
+					bParam0->f_9 = func_191(bParam0, true);
 			}
 		}
 	}
@@ -74367,15 +74367,15 @@ void func_189(int* piParam0) // Position - 0x6549 (25929)
 	return;
 }
 
-BOOL func_190(int* piParam0) // Position - 0x660C (26124)
+BOOL func_190(BOOL bParam0) // Position - 0x660C (26124)
 {
-	if (piParam0->f_8 == 20)
+	if (bParam0->f_8 == 20)
 		return true;
 
 	return false;
 }
 
-int func_191(int* piParam0, BOOL bParam1) // Position - 0x6622 (26146)
+int func_191(BOOL bParam0, BOOL bParam1) // Position - 0x6622 (26146)
 {
 	int i;
 	int num;
@@ -74383,7 +74383,7 @@ int func_191(int* piParam0, BOOL bParam1) // Position - 0x6622 (26146)
 
 	for (i = 0; i < 21; i = i + 1)
 	{
-		if (piParam0->f_30[i] >= piParam0->f_30[num])
+		if (bParam0->f_30[i] >= bParam0->f_30[num])
 			num = i;
 	}
 
@@ -74391,7 +74391,7 @@ int func_191(int* piParam0, BOOL bParam1) // Position - 0x6622 (26146)
 	{
 		for (i = 0; i < 21; i = i + 1)
 		{
-			if (piParam0->f_30[i] >= piParam0->f_30[num2] && i != num)
+			if (bParam0->f_30[i] >= bParam0->f_30[num2] && i != num)
 				num2 = i;
 		}
 	
@@ -74401,164 +74401,164 @@ int func_191(int* piParam0, BOOL bParam1) // Position - 0x6622 (26146)
 	return num;
 }
 
-BOOL func_192(int* piParam0) // Position - 0x6695 (26261)
+BOOL func_192(BOOL bParam0) // Position - 0x6695 (26261)
 {
-	return IS_BIT_SET(piParam0->f_105, 7);
+	return IS_BIT_SET(bParam0->f_105, 7);
 }
 
-BOOL func_193(int* piParam0) // Position - 0x66A3 (26275)
+BOOL func_193(BOOL bParam0) // Position - 0x66A3 (26275)
 {
-	return IS_BIT_SET(piParam0->f_105, 2);
+	return IS_BIT_SET(bParam0->f_105, 2);
 }
 
-BOOL func_194(int* piParam0) // Position - 0x66B1 (26289)
+BOOL func_194(BOOL bParam0) // Position - 0x66B1 (26289)
 {
-	return IS_BIT_SET(piParam0->f_105, 5);
+	return IS_BIT_SET(bParam0->f_105, 5);
 }
 
-BOOL func_195(int* piParam0) // Position - 0x66BF (26303)
+BOOL func_195(BOOL bParam0) // Position - 0x66BF (26303)
 {
-	if (func_206(piParam0))
+	if (func_206(bParam0))
 		return false;
 
-	if (piParam0->f_8 != -1)
+	if (bParam0->f_8 != -1)
 		return true;
 
 	return false;
 }
 
-BOOL func_196(int* piParam0) // Position - 0x66E1 (26337)
+BOOL func_196(BOOL bParam0) // Position - 0x66E1 (26337)
 {
-	if (func_202(piParam0))
+	if (func_202(bParam0))
 		return true;
 
-	if (func_197(piParam0))
+	if (func_197(bParam0))
 		return true;
 
 	return false;
 }
 
-BOOL func_197(int* piParam0) // Position - 0x6704 (26372)
+BOOL func_197(BOOL bParam0) // Position - 0x6704 (26372)
 {
-	if (func_198(piParam0))
+	if (func_198(bParam0))
 		return true;
 
 	return false;
 }
 
-BOOL func_198(int* piParam0) // Position - 0x671A (26394)
+BOOL func_198(BOOL bParam0) // Position - 0x671A (26394)
 {
 	float num;
 	BOOL flag;
 	int num2;
 	float num3;
 
-	num = BUILTIN::TO_FLOAT(piParam0->f_4);
-	flag = func_199(piParam0);
-	num2 = func_191(piParam0, false);
-	num3 = BUILTIN::TO_FLOAT(piParam0->f_53);
+	num = BUILTIN::TO_FLOAT(bParam0->f_4);
+	flag = func_199(bParam0);
+	num2 = func_191(bParam0, false);
+	num3 = BUILTIN::TO_FLOAT(bParam0->f_53);
 
-	if (piParam0->f_4 > 2 && flag && num2 != 20)
+	if (bParam0->f_4 > 2 && flag && num2 != 20)
 		if (num3 / num >= 0.5f)
 			return true;
-	else if (piParam0->f_4 == piParam0->f_52)
+	else if (bParam0->f_4 == bParam0->f_52)
 		return true;
 
 	return false;
 }
 
-BOOL func_199(int* piParam0) // Position - 0x6786 (26502)
+BOOL func_199(BOOL bParam0) // Position - 0x6786 (26502)
 {
-	if (_STOPWATCH_IS_INITIALIZED(piParam0))
-		if (func_200(piParam0, Global_262145.f_9575, false))
+	if (_STOPWATCH_IS_INITIALIZED(bParam0))
+		if (func_200(bParam0, Global_262145.f_9575, false))
 			return 1;
 
 	return 0;
 }
 
-BOOL func_200(int iParam0, ePedComponentType epctParam1, BOOL bParam2) // Position - 0x67AD (26541)
+BOOL func_200(BOOL bParam0, ePedComponentType epctParam1, BOOL bParam2) // Position - 0x67AD (26541)
 {
 	if (epctParam1 == -1)
 		return true;
 
-	func_201(iParam0, bParam2, false);
+	func_201(bParam0, bParam2, false);
 
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam2)
-		if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *iParam0)) >= epctParam1)
+		if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *bParam0)) >= epctParam1)
 			return true;
-	else if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *iParam0)) >= epctParam1)
+	else if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *bParam0)) >= epctParam1)
 		return true;
 
 	return false;
 }
 
-void func_201(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0x680B (26635)
+void func_201(BOOL bParam0, BOOL bParam1, BOOL bParam2) // Position - 0x680B (26635)
 {
-	if (iParam0->f_1 == 0)
+	if (bParam0->f_1 == 0)
 	{
 		if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 			if (!bParam2)
-				*iParam0 = NETWORK::GET_NETWORK_TIME();
+				*bParam0 = NETWORK::GET_NETWORK_TIME();
 			else
-				*iParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
+				*bParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
 		else
-			*iParam0 = MISC::GET_GAME_TIMER();
+			*bParam0 = MISC::GET_GAME_TIMER();
 	
-		iParam0->f_1 = 1;
+		bParam0->f_1 = 1;
 	}
 
 	return;
 }
 
-BOOL func_202(int* piParam0) // Position - 0x6850 (26704)
+BOOL func_202(BOOL bParam0) // Position - 0x6850 (26704)
 {
-	if (_STOPWATCH_IS_INITIALIZED(piParam0))
-		if (func_200(piParam0, Global_262145.f_9574, false))
+	if (_STOPWATCH_IS_INITIALIZED(bParam0))
+		if (func_200(bParam0, Global_262145.f_9574, false))
 			return true;
 
 	return false;
 }
 
-void func_203(int* piParam0) // Position - 0x6877 (26743)
+void func_203(BOOL bParam0) // Position - 0x6877 (26743)
 {
-	if (!_STOPWATCH_IS_INITIALIZED(&(piParam0->f_2)))
-		func_201(&(piParam0->f_2), false, false);
+	if (!_STOPWATCH_IS_INITIALIZED(&(bParam0->f_2)))
+		func_201(&(bParam0->f_2), false, false);
 
 	return;
 }
 
-void func_204(int* piParam0) // Position - 0x6895 (26773)
+void func_204(BOOL bParam0) // Position - 0x6895 (26773)
 {
-	func_187(&(piParam0->f_2), false, false);
+	func_187(&(bParam0->f_2), false, false);
 	return;
 }
 
-void func_205(int* piParam0) // Position - 0x68A7 (26791)
+void func_205(BOOL bParam0) // Position - 0x68A7 (26791)
 {
-	if (piParam0->f_108 == 0)
-		if (!IS_BIT_SET(piParam0->f_105, 2))
-			MISC::SET_BIT(&(piParam0->f_105), 2);
-	else if (!IS_BIT_SET(piParam0->f_105, 5))
-		MISC::SET_BIT(&(piParam0->f_105), 5);
+	if (bParam0->f_108 == 0)
+		if (!IS_BIT_SET(bParam0->f_105, 2))
+			MISC::SET_BIT(&(bParam0->f_105), 2);
+	else if (!IS_BIT_SET(bParam0->f_105, 5))
+		MISC::SET_BIT(&(bParam0->f_105), 5);
 
 	return;
 }
 
-BOOL func_206(int* piParam0) // Position - 0x68E0 (26848)
+BOOL func_206(BOOL bParam0) // Position - 0x68E0 (26848)
 {
-	if (piParam0->f_8 == 19)
+	if (bParam0->f_8 == 19)
 		return 1;
 
 	return 0;
 }
 
-void func_207(int* piParam0, int iParam1) // Position - 0x68F6 (26870)
+void func_207(BOOL bParam0, int iParam1) // Position - 0x68F6 (26870)
 {
-	piParam0->f_104 = iParam1;
+	bParam0->f_104 = iParam1;
 	return;
 }
 
-BOOL func_208(int* piParam0, var uParam1) // Position - 0x6904 (26884)
+BOOL func_208(BOOL bParam0, var uParam1) // Position - 0x6904 (26884)
 {
 	int num;
 	ePedComponentType offset;
@@ -74586,109 +74586,109 @@ BOOL func_208(int* piParam0, var uParam1) // Position - 0x6904 (26884)
 		NETWORK::NETWORK_SEED_RANDOM_NUMBER_GENERATOR(Global_1057197);
 	}
 
-	switch (piParam0->f_10)
+	switch (bParam0->f_10)
 	{
 		case 0:
-			func_351(piParam0);
-			func_350(piParam0);
+			func_351(bParam0);
+			func_350(bParam0);
 			uParam1->f_31 = 0;
 			flag2 = func_349(*Global_4718592.f_132500);
 		
 			if (func_348(*Global_4718592.f_192777) || func_347(*Global_4718592.f_192777))
-				MISC::SET_BIT(&(piParam0->f_105), 11);
+				MISC::SET_BIT(&(bParam0->f_105), 11);
 		
 			if (func_346() && func_344(false) && func_343(251) != -1)
 			{
-				MISC::SET_BIT(&(piParam0->f_105), 15);
-				MISC::SET_BIT(&(piParam0->f_105), 11);
+				MISC::SET_BIT(&(bParam0->f_105), 15);
+				MISC::SET_BIT(&(bParam0->f_105), 11);
 			}
 		
 			if (Global_262145.f_7115 && func_342(PV_COMP_INVALID) && func_341() >= 6)
 			{
-				MISC::SET_BIT(&(piParam0->f_105), 8);
+				MISC::SET_BIT(&(bParam0->f_105), 8);
 			}
-			else if (func_340(*Global_4718592.f_132500) && Global_1970872.f_1 != -1)
+			else if (func_340(*Global_4718592.f_132500) && Global_1970872.f_1 != PV_COMP_INVALID)
 			{
-				MISC::SET_BIT(&(piParam0->f_105), 14);
+				MISC::SET_BIT(&(bParam0->f_105), 14);
 			}
 			else if (func_343(func_339(*Global_4718592.f_132500)) != -1)
 			{
 				if (func_338(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 12);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 12);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_336(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 13);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 13);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_335(*Global_4718592.f_132500) || func_344(true) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 15);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 15);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_334(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 16);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 16);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_333(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 17);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 17);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_332(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 19);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 19);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_331(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 20);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 20);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_330(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 21);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 21);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_329(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 23);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 23);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_328(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 27);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 27);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_327(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 24);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 24);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_326(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 25);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 25);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_325(*Global_4718592.f_132500) && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 26);
-					MISC::SET_BIT(&(piParam0->f_105), 11);
+					MISC::SET_BIT(&(bParam0->f_105), 26);
+					MISC::SET_BIT(&(bParam0->f_105), 11);
 				}
 				else if (func_324(*Global_4718592.f_132500, true) || func_323(*Global_4718592.f_132500) || flag2 && func_337(func_339(*Global_4718592.f_132500)) >= 6)
 				{
-					MISC::SET_BIT(&(piParam0->f_105), 9);
+					MISC::SET_BIT(&(bParam0->f_105), 9);
 				
 					if (flag2)
-						MISC::SET_BIT(&(piParam0->f_105), 10);
+						MISC::SET_BIT(&(bParam0->f_105), 10);
 				}
 			}
 		
 			if (func_322(Global_4718592, Global_4718592.f_2))
-				MISC::SET_BIT(&(piParam0->f_105), 18);
+				MISC::SET_BIT(&(bParam0->f_105), 18);
 		
 			for (i = 0; i <= 12; i = i + 1)
 			{
@@ -74712,49 +74712,49 @@ BOOL func_208(int* piParam0, var uParam1) // Position - 0x6904 (26884)
 		
 			uParam1->f_46 = 0;
 			uParam1->f_23 = 1;
-			func_321(piParam0);
+			func_321(bParam0);
 			uParam1->f_47 = 1;
-			piParam0->f_109 = 0;
-			piParam0->f_10 = 1;
+			bParam0->f_109 = 0;
+			bParam0->f_10 = 1;
 			break;
 	
 		case 1:
-			flag3 = IS_BIT_SET(piParam0->f_105, 9);
-			flag4 = IS_BIT_SET(piParam0->f_105, 14);
+			flag3 = IS_BIT_SET(bParam0->f_105, 9);
+			flag4 = IS_BIT_SET(bParam0->f_105, 14);
 		
 			if (uParam1->f_47 == 0)
-				piParam0->f_10 = 0;
+				bParam0->f_10 = 0;
 		
-			if (!func_320(piParam0, uParam1, flag3, flag4))
+			if (!func_320(bParam0, uParam1, flag3, flag4))
 				return false;
 		
-			if (IS_BIT_SET(piParam0->f_105, 8) || IS_BIT_SET(piParam0->f_105, 9) || IS_BIT_SET(piParam0->f_105, 14))
+			if (IS_BIT_SET(bParam0->f_105, 8) || IS_BIT_SET(bParam0->f_105, 9) || IS_BIT_SET(bParam0->f_105, 14))
 			{
 				uParam1->f_46 = 6;
 			}
 			else if (func_319())
 			{
 				func_318(&num5);
-				piParam0->f_112[0 /*5*/].f_2 = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 1, 0, false, true, 0, num5, flag3, false);
+				bParam0->f_112[0 /*5*/].f_2 = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 1, 0, false, true, 0, num5, flag3, false);
 				uParam1->f_46 = 0;
-				piParam0->f_110 = piParam0->f_111;
+				bParam0->f_110 = bParam0->f_111;
 			}
 			else if (Global_262145.f_9578 == false)
 			{
-				uParam1->f_46 = piParam0->f_112[0 /*5*/].f_1;
+				uParam1->f_46 = bParam0->f_112[0 /*5*/].f_1;
 			
 				if (uParam1->f_46 > 6)
 					uParam1->f_46 = 6;
 			}
 		
-			if (piParam0->f_112[0 /*5*/] > 4)
-				piParam0->f_112[0 /*5*/] = 4;
+			if (bParam0->f_112[0 /*5*/] > 4)
+				bParam0->f_112[0 /*5*/] = 4;
 		
-			if (num5 != 0 || *Global_4718592.f_192777 != 0 && piParam0->f_112[0 /*5*/].f_2 != 0)
+			if (num5 != 0 || *Global_4718592.f_192777 != 0 && bParam0->f_112[0 /*5*/].f_2 != 0)
 			{
 				for (i = 0; i <= 5; i = i + 1)
 				{
-					if (i < piParam0->f_112[0 /*5*/].f_2)
+					if (i < bParam0->f_112[0 /*5*/].f_2)
 					{
 						uParam1->f_32[i] = i;
 					}
@@ -74762,7 +74762,7 @@ BOOL func_208(int* piParam0, var uParam1) // Position - 0x6904 (26884)
 					{
 						uParam1->f_32[i] = -1;
 					
-						if (piParam0->f_112[1 /*5*/].f_3 >= i && num7 < 3)
+						if (bParam0->f_112[1 /*5*/].f_3 >= i && num7 < 3)
 						{
 							uParam1->f_27[num7] = i;
 							num7 = num7 + 1;
@@ -74777,12 +74777,12 @@ BOOL func_208(int* piParam0, var uParam1) // Position - 0x6904 (26884)
 					uParam1->f_32[i] = -1;
 				}
 			
-				piParam0->f_112[0 /*5*/].f_2 = 0;
+				bParam0->f_112[0 /*5*/].f_2 = 0;
 			}
 		
 			for (i = 1; i <= 2; i = i + 1)
 			{
-				if (piParam0->f_112[0 /*5*/] >= i)
+				if (bParam0->f_112[0 /*5*/] >= i)
 				{
 					if (uParam1->f_27[i] == -1)
 					{
@@ -74796,231 +74796,231 @@ BOOL func_208(int* piParam0, var uParam1) // Position - 0x6904 (26884)
 				}
 			}
 		
-			piParam0->f_125 = 0;
+			bParam0->f_125 = 0;
 		
 			if (func_315())
 			{
-				piParam0->f_125 = -1;
+				bParam0->f_125 = -1;
 			}
-			else if (!IS_BIT_SET(piParam0->f_105, 8) && !IS_BIT_SET(piParam0->f_105, 9) && !IS_BIT_SET(piParam0->f_105, 14) && !IS_BIT_SET(piParam0->f_105, 15) && !IS_BIT_SET(piParam0->f_105, 16) && !IS_BIT_SET(piParam0->f_105, 17))
+			else if (!IS_BIT_SET(bParam0->f_105, 8) && !IS_BIT_SET(bParam0->f_105, 9) && !IS_BIT_SET(bParam0->f_105, 14) && !IS_BIT_SET(bParam0->f_105, 15) && !IS_BIT_SET(bParam0->f_105, 16) && !IS_BIT_SET(bParam0->f_105, 17))
 			{
-				if (piParam0->f_112[1 /*5*/].f_4 > 0)
+				if (bParam0->f_112[1 /*5*/].f_4 > 0)
 				{
 					for (i = 0; i <= 2; i = i + 1)
 					{
-						if (piParam0->f_112[1 /*5*/].f_4 > i)
+						if (bParam0->f_112[1 /*5*/].f_4 > i)
 						{
 							num2 = 6 * i;
 							offset2 = func_314(uParam1, num2);
 						
 							if (offset2 != -1)
-								MISC::SET_BIT(&(piParam0->f_125), offset2);
+								MISC::SET_BIT(&(bParam0->f_125), offset2);
 						}
 					}
 				}
 			}
 		
-			if (piParam0->f_110 > 18)
+			if (bParam0->f_110 > 18)
 			{
-				piParam0->f_110 = 18;
+				bParam0->f_110 = 18;
 			}
-			else if (piParam0->f_110 > 12)
+			else if (bParam0->f_110 > 12)
 			{
-				piParam0->f_110 = 12;
+				bParam0->f_110 = 12;
 			
-				if (num5 == 0 && *Global_4718592.f_192777 == 0 && !IS_BIT_SET(piParam0->f_105, 18))
+				if (num5 == 0 && *Global_4718592.f_192777 == 0 && !IS_BIT_SET(bParam0->f_105, 18))
 					uParam1->f_23 = 0;
 			}
 			else
 			{
-				if (piParam0->f_110 > 6)
-					piParam0->f_110 = 6;
+				if (bParam0->f_110 > 6)
+					bParam0->f_110 = 6;
 			
-				if (num5 == 0 && *Global_4718592.f_192777 == 0 && !IS_BIT_SET(piParam0->f_105, 18))
+				if (num5 == 0 && *Global_4718592.f_192777 == 0 && !IS_BIT_SET(bParam0->f_105, 18))
 					uParam1->f_23 = 0;
 			}
 		
 			num6 = Global_262145.f_9571;
 		
-			if (IS_BIT_SET(piParam0->f_105, 8) || IS_BIT_SET(piParam0->f_105, 9) || IS_BIT_SET(piParam0->f_105, 12) || IS_BIT_SET(piParam0->f_105, 13) || IS_BIT_SET(piParam0->f_105, 14) || IS_BIT_SET(piParam0->f_105, 15) || IS_BIT_SET(piParam0->f_105, 16) || IS_BIT_SET(piParam0->f_105, 17) || IS_BIT_SET(piParam0->f_105, 19) || IS_BIT_SET(piParam0->f_105, 20) || IS_BIT_SET(piParam0->f_105, 21) || IS_BIT_SET(piParam0->f_105, 23) || IS_BIT_SET(piParam0->f_105, 27) || IS_BIT_SET(piParam0->f_105, 24) || IS_BIT_SET(piParam0->f_105, 25) || IS_BIT_SET(piParam0->f_105, 26) || func_313(*Global_4718592.f_192777))
+			if (IS_BIT_SET(bParam0->f_105, 8) || IS_BIT_SET(bParam0->f_105, 9) || IS_BIT_SET(bParam0->f_105, 12) || IS_BIT_SET(bParam0->f_105, 13) || IS_BIT_SET(bParam0->f_105, 14) || IS_BIT_SET(bParam0->f_105, 15) || IS_BIT_SET(bParam0->f_105, 16) || IS_BIT_SET(bParam0->f_105, 17) || IS_BIT_SET(bParam0->f_105, 19) || IS_BIT_SET(bParam0->f_105, 20) || IS_BIT_SET(bParam0->f_105, 21) || IS_BIT_SET(bParam0->f_105, 23) || IS_BIT_SET(bParam0->f_105, 27) || IS_BIT_SET(bParam0->f_105, 24) || IS_BIT_SET(bParam0->f_105, 25) || IS_BIT_SET(bParam0->f_105, 26) || func_313(*Global_4718592.f_192777))
 				num6 = 1;
 		
-			if (func_312(piParam0, uParam1) && piParam0->f_112[0 /*5*/].f_2 != 0)
+			if (func_312(bParam0, uParam1) && bParam0->f_112[0 /*5*/].f_2 != 0)
 				num6 = 1;
 		
-			if (piParam0->f_110 > num6 * 6)
-				piParam0->f_110 = num6 * 6;
+			if (bParam0->f_110 > num6 * 6)
+				bParam0->f_110 = num6 * 6;
 		
-			piParam0->f_10 = 2;
+			bParam0->f_10 = 2;
 			break;
 	
 		case 2:
-			if (piParam0->f_54 >= func_311(piParam0))
+			if (bParam0->f_54 >= func_311(bParam0))
 			{
-				MISC::SET_BIT(&(piParam0->f_105), 1);
-				piParam0->f_10 = 3;
+				MISC::SET_BIT(&(bParam0->f_105), 1);
+				bParam0->f_10 = 3;
 			}
-			else if (piParam0->f_11[piParam0->f_54] == -1)
+			else if (bParam0->f_11[bParam0->f_54] == -1)
 			{
-				if (IS_BIT_SET(piParam0->f_105, 4) && !func_315())
-					if (IS_BIT_SET(piParam0->f_125, piParam0->f_54))
-						MISC::CLEAR_BIT(&(piParam0->f_125), piParam0->f_54);
+				if (IS_BIT_SET(bParam0->f_105, 4) && !func_315())
+					if (IS_BIT_SET(bParam0->f_125, bParam0->f_54))
+						MISC::CLEAR_BIT(&(bParam0->f_125), bParam0->f_54);
 			
-				flag = !IS_BIT_SET(piParam0->f_125, piParam0->f_54);
+				flag = !IS_BIT_SET(bParam0->f_125, bParam0->f_54);
 			
 				if (uParam1->f_23)
 				{
-					if (IS_BIT_SET(piParam0->f_105, 14))
+					if (IS_BIT_SET(bParam0->f_105, 14))
 					{
-						if (piParam0->f_54 == 0)
+						if (bParam0->f_54 == 0)
 						{
-							MISC::SET_BIT(&(piParam0->f_105), 7);
+							MISC::SET_BIT(&(bParam0->f_105), 7);
 						
-							if (IS_BIT_SET(piParam0->f_125, piParam0->f_54))
-								MISC::CLEAR_BIT(&(piParam0->f_125), piParam0->f_54);
+							if (IS_BIT_SET(bParam0->f_125, bParam0->f_54))
+								MISC::CLEAR_BIT(&(bParam0->f_125), bParam0->f_54);
 						
-							piParam0->f_54 = piParam0->f_54 + 1;
+							bParam0->f_54 = bParam0->f_54 + 1;
 							return false;
 						}
 					
-						num = func_288(piParam0, 0, false, false, 0, false, true, false, false, false, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, false, false, 0, false, true, false, false, false, false, false, false, false, false, false, false, false);
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 8))
+					else if (IS_BIT_SET(bParam0->f_105, 8))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 9))
+					else if (IS_BIT_SET(bParam0->f_105, 9))
 					{
-						num = func_288(piParam0, 0, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 12))
+					else if (IS_BIT_SET(bParam0->f_105, 12))
 					{
-						num = func_288(piParam0, 0, true, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 13))
+					else if (IS_BIT_SET(bParam0->f_105, 13))
 					{
-						num = func_288(piParam0, 0, true, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 15))
+					else if (IS_BIT_SET(bParam0->f_105, 15))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 16))
+					else if (IS_BIT_SET(bParam0->f_105, 16))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 17))
+					else if (IS_BIT_SET(bParam0->f_105, 17))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 19))
+					else if (IS_BIT_SET(bParam0->f_105, 19))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 20))
+					else if (IS_BIT_SET(bParam0->f_105, 20))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 21))
+					else if (IS_BIT_SET(bParam0->f_105, 21))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 23))
+					else if (IS_BIT_SET(bParam0->f_105, 23))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 27))
+					else if (IS_BIT_SET(bParam0->f_105, 27))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true);
 						flag5 = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 24))
+					else if (IS_BIT_SET(bParam0->f_105, 24))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false);
-						flag5 = true;
-						flag = true;
-					}
-					else if (IS_BIT_SET(piParam0->f_105, 25))
-					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false);
 						flag5 = true;
 						flag = true;
 					}
-					else if (IS_BIT_SET(piParam0->f_105, 26))
+					else if (IS_BIT_SET(bParam0->f_105, 25))
 					{
-						num = func_288(piParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false);
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false);
 						flag5 = true;
 						flag = true;
 					}
-					else if (func_312(piParam0, uParam1) && piParam0->f_112[0 /*5*/].f_2 != 0)
+					else if (IS_BIT_SET(bParam0->f_105, 26))
+					{
+						num = func_288(bParam0, 0, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false);
+						flag5 = true;
+						flag = true;
+					}
+					else if (func_312(bParam0, uParam1) && bParam0->f_112[0 /*5*/].f_2 != 0)
 					{
 						func_318(&num5);
 						flag = true;
-						num = func_288(piParam0, num5, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false);
+						num = func_288(bParam0, num5, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false);
 					}
-					else if (!Global_262145.f_9579 && piParam0->f_54 == 0)
+					else if (!Global_262145.f_9579 && bParam0->f_54 == 0)
 					{
-						MISC::SET_BIT(&(piParam0->f_105), 7);
+						MISC::SET_BIT(&(bParam0->f_105), 7);
 					
-						if (IS_BIT_SET(piParam0->f_125, piParam0->f_54))
-							MISC::CLEAR_BIT(&(piParam0->f_125), piParam0->f_54);
+						if (IS_BIT_SET(bParam0->f_125, bParam0->f_54))
+							MISC::CLEAR_BIT(&(bParam0->f_125), bParam0->f_54);
 					
-						piParam0->f_54 = piParam0->f_54 + 1;
+						bParam0->f_54 = bParam0->f_54 + 1;
 						return false;
 					}
-					else if (func_287(piParam0, uParam1))
+					else if (func_287(bParam0, uParam1))
 					{
-						func_284(piParam0, uParam1, 0, &num, piParam0->f_4, piParam0->f_7, true, true, false, 0);
+						func_284(bParam0, uParam1, 0, &num, bParam0->f_4, bParam0->f_7, true, true, false, 0);
 					}
-					else if (func_283(piParam0, uParam1))
+					else if (func_283(bParam0, uParam1))
 					{
-						if (IS_BIT_SET(piParam0->f_125, piParam0->f_54))
-							MISC::CLEAR_BIT(&(piParam0->f_125), piParam0->f_54);
+						if (IS_BIT_SET(bParam0->f_125, bParam0->f_54))
+							MISC::CLEAR_BIT(&(bParam0->f_125), bParam0->f_54);
 					
 						flag = true;
-						func_284(piParam0, uParam1, Global_4718592, &num, piParam0->f_4, piParam0->f_7, false, true, true, 0);
+						func_284(bParam0, uParam1, Global_4718592, &num, bParam0->f_4, bParam0->f_7, false, true, true, 0);
 					}
 					else
 					{
-						offset = func_281(piParam0, flag);
-						func_284(piParam0, uParam1, offset, &num, piParam0->f_4, piParam0->f_7, false, flag, false, 0);
+						offset = func_281(bParam0, flag);
+						func_284(bParam0, uParam1, offset, &num, bParam0->f_4, bParam0->f_7, false, flag, false, 0);
 					}
 				}
 				else
 				{
-					num = func_218(piParam0, uParam1, piParam0->f_4, piParam0->f_7, 0, false, uParam1->f_24, flag, IS_BIT_SET(piParam0->f_105, 9), IS_BIT_SET(piParam0->f_105, 14));
+					num = func_218(bParam0, uParam1, bParam0->f_4, bParam0->f_7, 0, false, uParam1->f_24, flag, IS_BIT_SET(bParam0->f_105, 9), IS_BIT_SET(bParam0->f_105, 14));
 				}
 			
-				piParam0->f_107 = piParam0->f_107 + 1;
+				bParam0->f_107 = bParam0->f_107 + 1;
 			
-				if (piParam0->f_107 >= 400)
+				if (bParam0->f_107 >= 400)
 				{
 					if (!uParam1->f_24)
 						uParam1->f_24 = 1;
 				}
-				else if (piParam0->f_107 >= 200)
+				else if (bParam0->f_107 >= 200)
 				{
 					if (uParam1->f_23)
 						uParam1->f_23 = 0;
 				}
-				else if (piParam0->f_107 >= 100)
+				else if (bParam0->f_107 >= 100)
 				{
-					if (!IS_BIT_SET(piParam0->f_105, 4))
+					if (!IS_BIT_SET(bParam0->f_105, 4))
 					{
-						func_217(piParam0);
-						func_321(piParam0);
-						MISC::SET_BIT(&(piParam0->f_105), 4);
+						func_217(bParam0);
+						func_321(bParam0);
+						MISC::SET_BIT(&(bParam0->f_105), 4);
 					}
 				}
 			
@@ -75030,9 +75030,9 @@ BOOL func_208(int* piParam0, var uParam1) // Position - 0x6904 (26884)
 				
 					if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk))
 					{
-						if (func_215(piParam0, num, !flag, flag5))
+						if (func_215(bParam0, num, !flag, flag5))
 						{
-							if (func_312(piParam0, uParam1))
+							if (func_312(bParam0, uParam1))
 							{
 								num3 = func_214(num, !flag);
 								num4 = func_213(num, !flag);
@@ -75045,67 +75045,67 @@ BOOL func_208(int* piParam0, var uParam1) // Position - 0x6904 (26884)
 							{
 								num3 = func_214(num, !flag);
 							
-								if (piParam0->f_54 == uParam1->f_27[uParam1->f_26] || IS_BIT_SET(num3, 7) || IS_BIT_SET(num3, 3) || IS_BIT_SET(num3, 10))
+								if (bParam0->f_54 == uParam1->f_27[uParam1->f_26] || IS_BIT_SET(num3, 7) || IS_BIT_SET(num3, 3) || IS_BIT_SET(num3, 10))
 									uParam1->f_26 = uParam1->f_26 + 1;
 							}
 						
-							piParam0->f_131[piParam0->f_54 /*6*/] = { func_216(num, !flag) };
+							bParam0->f_131[bParam0->f_54 /*6*/] = { func_216(num, !flag) };
 						
-							if (Global_262145.f_10192 && !IS_BIT_SET(piParam0->f_125, piParam0->f_54))
+							if (Global_262145.f_10192 && !IS_BIT_SET(bParam0->f_125, bParam0->f_54))
 							{
-								if (IS_BIT_SET(piParam0->f_105, 14))
+								if (IS_BIT_SET(bParam0->f_105, 14))
 								{
 									type2 = Global_794954.f_144215[num /*13*/].f_1;
 								
 									if (*Global_4718592.f_132500 != type2)
 									{
-										piParam0->f_8 = piParam0->f_54;
-										MISC::SET_BIT(&(piParam0->f_105), 1);
-										piParam0->f_10 = 3;
+										bParam0->f_8 = bParam0->f_54;
+										MISC::SET_BIT(&(bParam0->f_105), 1);
+										bParam0->f_10 = 3;
 									}
 								}
-								else if (IS_BIT_SET(piParam0->f_105, 8))
+								else if (IS_BIT_SET(bParam0->f_105, 8))
 								{
 									type2 = Global_794954.f_144215[num /*13*/].f_1;
 								
 									if (*Global_4718592.f_132500 != type2 && func_211(type2))
 									{
-										piParam0->f_8 = piParam0->f_54;
-										MISC::SET_BIT(&(piParam0->f_105), 1);
-										piParam0->f_10 = 3;
+										bParam0->f_8 = bParam0->f_54;
+										MISC::SET_BIT(&(bParam0->f_105), 1);
+										bParam0->f_10 = 3;
 									}
 								}
-								else if (IS_BIT_SET(piParam0->f_105, 9))
+								else if (IS_BIT_SET(bParam0->f_105, 9))
 								{
 									type2 = Global_794954.f_144215[num /*13*/].f_1;
 								
 									if (*Global_4718592.f_132500 != type2 && func_210(type2, false))
 									{
-										piParam0->f_8 = piParam0->f_54;
-										MISC::SET_BIT(&(piParam0->f_105), 1);
-										piParam0->f_10 = 3;
+										bParam0->f_8 = bParam0->f_54;
+										MISC::SET_BIT(&(bParam0->f_105), 1);
+										bParam0->f_10 = 3;
 									}
 								}
-								else if (IS_BIT_SET(piParam0->f_105, 12) || IS_BIT_SET(piParam0->f_105, 13) || IS_BIT_SET(piParam0->f_105, 15) || IS_BIT_SET(piParam0->f_105, 16) || IS_BIT_SET(piParam0->f_105, 17) || IS_BIT_SET(piParam0->f_105, 19) || IS_BIT_SET(piParam0->f_105, 20) || IS_BIT_SET(piParam0->f_105, 21) || IS_BIT_SET(piParam0->f_105, 23) || IS_BIT_SET(piParam0->f_105, 27) || IS_BIT_SET(piParam0->f_105, 24) || IS_BIT_SET(piParam0->f_105, 25) || IS_BIT_SET(piParam0->f_105, 26))
+								else if (IS_BIT_SET(bParam0->f_105, 12) || IS_BIT_SET(bParam0->f_105, 13) || IS_BIT_SET(bParam0->f_105, 15) || IS_BIT_SET(bParam0->f_105, 16) || IS_BIT_SET(bParam0->f_105, 17) || IS_BIT_SET(bParam0->f_105, 19) || IS_BIT_SET(bParam0->f_105, 20) || IS_BIT_SET(bParam0->f_105, 21) || IS_BIT_SET(bParam0->f_105, 23) || IS_BIT_SET(bParam0->f_105, 27) || IS_BIT_SET(bParam0->f_105, 24) || IS_BIT_SET(bParam0->f_105, 25) || IS_BIT_SET(bParam0->f_105, 26))
 								{
 									type2 = Global_794954.f_144215[num /*13*/].f_1;
 								
 									if (*Global_4718592.f_132500 != type2 && func_210(type2, true))
 									{
-										piParam0->f_8 = piParam0->f_54;
-										MISC::SET_BIT(&(piParam0->f_105), 1);
-										piParam0->f_10 = 3;
+										bParam0->f_8 = bParam0->f_54;
+										MISC::SET_BIT(&(bParam0->f_105), 1);
+										bParam0->f_10 = 3;
 									}
 								}
 							}
 						
-							piParam0->f_11[piParam0->f_54] = num;
+							bParam0->f_11[bParam0->f_54] = num;
 						
-							if (flag && IS_BIT_SET(piParam0->f_125, piParam0->f_54))
-								MISC::CLEAR_BIT(&(piParam0->f_125), piParam0->f_54);
+							if (flag && IS_BIT_SET(bParam0->f_125, bParam0->f_54))
+								MISC::CLEAR_BIT(&(bParam0->f_125), bParam0->f_54);
 						
-							piParam0->f_54 = piParam0->f_54 + 1;
-							MISC::SET_BIT(&(piParam0->f_106), offset);
+							bParam0->f_54 = bParam0->f_54 + 1;
+							MISC::SET_BIT(&(bParam0->f_106), offset);
 						
 							if (func_209(num, !flag) > PV_COMP_BERD)
 								Global_1057198.f_103 = Global_1057198.f_103 + 1;
@@ -75193,7 +75193,7 @@ int func_214(int iParam0, BOOL bParam1) // Position - 0x7DE6 (32230)
 	return Global_794954.f_4[iParam0 /*95*/].f_82;
 }
 
-BOOL func_215(int* piParam0, int iParam1, BOOL bParam2, BOOL bParam3) // Position - 0x7E1D (32285)
+BOOL func_215(BOOL bParam0, int iParam1, BOOL bParam2, BOOL bParam3) // Position - 0x7E1D (32285)
 {
 	var string1;
 	int i;
@@ -75208,7 +75208,7 @@ BOOL func_215(int* piParam0, int iParam1, BOOL bParam2, BOOL bParam3) // Positio
 
 	for (i = 0; i < 18; i = i + 1)
 	{
-		if (iParam1 == piParam0->f_11[i])
+		if (iParam1 == bParam0->f_11[i])
 			return false;
 	}
 
@@ -75223,20 +75223,20 @@ struct<6> func_216(int iParam0, BOOL bParam1) // Position - 0x7E74 (32372)
 	return Global_794954.f_4[iParam0 /*95*/];
 }
 
-void func_217(int* piParam0) // Position - 0x7EAB (32427)
+void func_217(BOOL bParam0) // Position - 0x7EAB (32427)
 {
 	int i;
 
 	for (i = 0; i < 18; i = i + 1)
 	{
-		if (IS_BIT_SET(piParam0->f_106, i))
-			MISC::CLEAR_BIT(&(piParam0->f_106), i);
+		if (IS_BIT_SET(bParam0->f_106, i))
+			MISC::CLEAR_BIT(&(bParam0->f_106), i);
 	}
 
 	return;
 }
 
-int func_218(int* piParam0, var uParam1, ePedComponentType epctParam2, ePedComponentType epctParam3, int iParam4, BOOL bParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, BOOL bParam9) // Position - 0x7EDA (32474)
+int func_218(BOOL bParam0, var uParam1, ePedComponentType epctParam2, ePedComponentType epctParam3, int iParam4, BOOL bParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, BOOL bParam9) // Position - 0x7EDA (32474)
 {
 	int i;
 	int num;
@@ -75248,7 +75248,7 @@ int func_218(int* piParam0, var uParam1, ePedComponentType epctParam2, ePedCompo
 	else
 		num = 300;
 
-	randomIntRanged = NETWORK::NETWORK_GET_RANDOM_INT_RANGED(0, piParam0->f_112[0 /*5*/].f_4);
+	randomIntRanged = NETWORK::NETWORK_GET_RANDOM_INT_RANGED(0, bParam0->f_112[0 /*5*/].f_4);
 
 	for (i = 0; i <= num - 1; i = i + 1)
 	{
@@ -75256,10 +75256,10 @@ int func_218(int* piParam0, var uParam1, ePedComponentType epctParam2, ePedCompo
 		{
 			if (i != uParam1->f_25)
 			{
-				if (func_219(piParam0, epctParam2, bParam7, func_280(i, !bParam7), i, iParam4, epctParam3, bParam5, false, 0, bParam8, bParam9, bParam8))
+				if (func_219(bParam0, epctParam2, bParam7, func_280(i, !bParam7), i, iParam4, epctParam3, bParam5, false, 0, bParam8, bParam9, bParam8))
 				{
 					if (num2 == randomIntRanged || bParam6)
-						if (func_215(piParam0, i, false, false))
+						if (func_215(bParam0, i, false, false))
 							return i;
 				
 					num2 = num2 + 1;
@@ -75271,7 +75271,7 @@ int func_218(int* piParam0, var uParam1, ePedComponentType epctParam2, ePedCompo
 	return -1;
 }
 
-BOOL func_219(int* piParam0, ePedComponentType epctParam1, BOOL bParam2, ePedComponentType epctParam3, int iParam4, int iParam5, ePedComponentType epctParam6, BOOL bParam7, BOOL bParam8, int iParam9, BOOL bParam10, BOOL bParam11, BOOL bParam12) // Position - 0x7F80 (32640)
+BOOL func_219(BOOL bParam0, ePedComponentType epctParam1, BOOL bParam2, ePedComponentType epctParam3, int iParam4, int iParam5, ePedComponentType epctParam6, BOOL bParam7, BOOL bParam8, int iParam9, BOOL bParam10, BOOL bParam11, BOOL bParam12) // Position - 0x7F80 (32640)
 {
 	var string1;
 	ePedComponentType type;
@@ -75289,20 +75289,20 @@ BOOL func_219(int* piParam0, ePedComponentType epctParam1, BOOL bParam2, ePedCom
 			flag = false;
 
 	if (type == PV_COMP_BERD)
-		if (func_322(type, type2) != IS_BIT_SET(piParam0->f_105, 18))
+		if (func_322(type, type2) != IS_BIT_SET(bParam0->f_105, 18))
 			flag = false;
 
-	if (IS_BIT_SET(piParam0->f_105, 15))
+	if (IS_BIT_SET(bParam0->f_105, 15))
 		flag3 = true;
 	else
 		flag3 = func_277(iParam4, !bParam2) >= epctParam1;
 
-	if (bParam10 || IS_BIT_SET(piParam0->f_105, 11) || bParam11)
+	if (bParam10 || IS_BIT_SET(bParam0->f_105, 11) || bParam11)
 		flag2 = true;
 	else
 		flag2 = func_274(func_276(iParam4, !bParam2), epctParam1, bParam10);
 
-	if (flag2 && type != PV_COMP_FEET && flag && flag3 && func_273(iParam4, !bParam2) <= epctParam6 && bParam11 || !func_245(bParam2, epctParam3, iParam4, false, true) && func_244(bParam2, epctParam3, iParam4, iParam5) && func_243(piParam0, bParam7, iParam4, !bParam2) && func_236(bParam8, iParam4, epctParam3, bParam11) && func_220(piParam0, iParam9, iParam4, !bParam2, flag2, bParam12))
+	if (flag2 && type != PV_COMP_FEET && flag && flag3 && func_273(iParam4, !bParam2) <= epctParam6 && bParam11 || !func_245(bParam2, epctParam3, iParam4, false, true) && func_244(bParam2, epctParam3, iParam4, iParam5) && func_243(bParam0, bParam7, iParam4, !bParam2) && func_236(bParam8, iParam4, epctParam3, bParam11) && func_220(bParam0, iParam9, iParam4, !bParam2, flag2, bParam12))
 	{
 		TEXT_LABEL_COPY(&string1, { func_216(iParam4, !bParam2) }, 16);
 	
@@ -75319,7 +75319,7 @@ BOOL func_219(int* piParam0, ePedComponentType epctParam1, BOOL bParam2, ePedCom
 	return false;
 }
 
-BOOL func_220(int* piParam0, int iParam1, int iParam2, BOOL bParam3, BOOL bParam4, BOOL bParam5) // Position - 0x8101 (33025)
+BOOL func_220(BOOL bParam0, int iParam1, int iParam2, BOOL bParam3, BOOL bParam4, BOOL bParam5) // Position - 0x8101 (33025)
 {
 	int num;
 	int num2;
@@ -75334,10 +75334,10 @@ BOOL func_220(int* piParam0, int iParam1, int iParam2, BOOL bParam3, BOOL bParam
 	if (bParam5)
 		return true;
 
-	if (IS_BIT_SET(piParam0->f_105, 10) && func_349(func_235(iParam2, bParam3)))
+	if (IS_BIT_SET(bParam0->f_105, 10) && func_349(func_235(iParam2, bParam3)))
 		return true;
 
-	if (IS_BIT_SET(piParam0->f_105, 15) && func_335(func_235(iParam2, bParam3)))
+	if (IS_BIT_SET(bParam0->f_105, 15) && func_335(func_235(iParam2, bParam3)))
 		return true;
 
 	num = func_214(iParam2, bParam3);
@@ -75588,11 +75588,11 @@ BOOL func_242(Player plParam0) // Position - 0x879D (34717)
 	return Global_2658291[plParam0 /*468*/].f_124 == 1;
 }
 
-BOOL func_243(int* piParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0x87B2 (34738)
+BOOL func_243(BOOL bParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0x87B2 (34738)
 {
 	int num;
 
-	if (iParam1 == 0 || IS_BIT_SET(piParam0->f_105, 15))
+	if (iParam1 == 0 || IS_BIT_SET(bParam0->f_105, 15))
 		return true;
 
 	num = func_214(iParam2, bParam3);
@@ -76067,7 +76067,7 @@ ePedComponentType func_280(int iParam0, BOOL bParam1) // Position - 0x91FA (3737
 	return Global_794954.f_4[iParam0 /*95*/].f_71;
 }
 
-ePedComponentType func_281(int* piParam0, BOOL bParam1) // Position - 0x9231 (37425)
+ePedComponentType func_281(BOOL bParam0, BOOL bParam1) // Position - 0x9231 (37425)
 {
 	int randomIntRanged;
 	int num;
@@ -76081,7 +76081,7 @@ ePedComponentType func_281(int* piParam0, BOOL bParam1) // Position - 0x9231 (37
 		else
 			return 1;
 	}
-	else if (func_282(piParam0))
+	else if (func_282(bParam0))
 	{
 		if (randomIntRanged < 333)
 			return 0;
@@ -76095,18 +76095,18 @@ ePedComponentType func_281(int* piParam0, BOOL bParam1) // Position - 0x9231 (37
 		while (num < 25)
 		{
 			if (randomIntRanged < 250)
-				if (IS_BIT_SET(piParam0->f_123, 0))
+				if (IS_BIT_SET(bParam0->f_123, 0))
 					return 0;
 			else if (randomIntRanged < 500)
-				if (IS_BIT_SET(piParam0->f_123, 2))
+				if (IS_BIT_SET(bParam0->f_123, 2))
 					return 2;
 			else if (randomIntRanged < 750)
-				if (IS_BIT_SET(piParam0->f_123, 1))
+				if (IS_BIT_SET(bParam0->f_123, 1))
 					return 1;
 			else if (randomIntRanged < 850)
-				if (IS_BIT_SET(piParam0->f_123, 3))
+				if (IS_BIT_SET(bParam0->f_123, 3))
 					return 3;
-			else if (IS_BIT_SET(piParam0->f_123, 8))
+			else if (IS_BIT_SET(bParam0->f_123, 8))
 				return 8;
 		
 			randomIntRanged = NETWORK::NETWORK_GET_RANDOM_INT_RANGED(0, 1000);
@@ -76124,31 +76124,31 @@ ePedComponentType func_281(int* piParam0, BOOL bParam1) // Position - 0x9231 (37
 	return 2;
 }
 
-BOOL func_282(int* piParam0) // Position - 0x9338 (37688)
+BOOL func_282(BOOL bParam0) // Position - 0x9338 (37688)
 {
-	return IS_BIT_SET(piParam0->f_105, 4);
+	return IS_BIT_SET(bParam0->f_105, 4);
 }
 
-BOOL func_283(int* piParam0, var uParam1) // Position - 0x9346 (37702)
+BOOL func_283(BOOL bParam0, var uParam1) // Position - 0x9346 (37702)
 {
 	if (Global_262145.f_9578 || uParam1->f_46 == 0)
 		return false;
-	else if (piParam0->f_54 < uParam1->f_46)
+	else if (bParam0->f_54 < uParam1->f_46)
 		return true;
 
 	return false;
 }
 
-void func_284(int* piParam0, var uParam1, ePedComponentType epctParam2, var uParam3, ePedComponentType epctParam4, ePedComponentType epctParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, int iParam9) // Position - 0x937B (37755)
+void func_284(BOOL bParam0, var uParam1, ePedComponentType epctParam2, var uParam3, ePedComponentType epctParam4, ePedComponentType epctParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, int iParam9) // Position - 0x937B (37755)
 {
 	int randomIntRanged;
 	int rangeEnd;
 	BOOL flag;
 	int num;
 
-	num = func_286(piParam0);
+	num = func_286(bParam0);
 
-	if (IS_BIT_SET(piParam0->f_105, 18))
+	if (IS_BIT_SET(bParam0->f_105, 18))
 		num = 0;
 
 	if (epctParam2 >= 13)
@@ -76163,15 +76163,15 @@ void func_284(int* piParam0, var uParam1, ePedComponentType epctParam2, var uPar
 	}
 	else if (bParam6)
 	{
-		rangeEnd = piParam0->f_112[0 /*5*/].f_3;
+		rangeEnd = bParam0->f_112[0 /*5*/].f_3;
 	}
 	else if (bParam8)
 	{
-		rangeEnd = piParam0->f_112[0 /*5*/].f_1;
+		rangeEnd = bParam0->f_112[0 /*5*/].f_1;
 	}
 	else if (iParam9 != 0)
 	{
-		rangeEnd = piParam0->f_112[0 /*5*/].f_2;
+		rangeEnd = bParam0->f_112[0 /*5*/].f_2;
 	}
 	else
 	{
@@ -76188,11 +76188,11 @@ void func_284(int* piParam0, var uParam1, ePedComponentType epctParam2, var uPar
 	}
 
 	flag && iParam9 == 0;
-	*uParam3 = func_285(piParam0, epctParam2, randomIntRanged, epctParam4, num, epctParam5, bParam6, bParam7, bParam8, iParam9, IS_BIT_SET(piParam0->f_105, 9), IS_BIT_SET(piParam0->f_105, 14));
+	*uParam3 = func_285(bParam0, epctParam2, randomIntRanged, epctParam4, num, epctParam5, bParam6, bParam7, bParam8, iParam9, IS_BIT_SET(bParam0->f_105, 9), IS_BIT_SET(bParam0->f_105, 14));
 	return;
 }
 
-int func_285(int* piParam0, ePedComponentType epctParam1, int iParam2, ePedComponentType epctParam3, int iParam4, ePedComponentType epctParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, int iParam9, BOOL bParam10, BOOL bParam11) // Position - 0x945F (37983)
+int func_285(BOOL bParam0, ePedComponentType epctParam1, int iParam2, ePedComponentType epctParam3, int iParam4, ePedComponentType epctParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, int iParam9, BOOL bParam10, BOOL bParam11) // Position - 0x945F (37983)
 {
 	int i;
 	int num;
@@ -76207,7 +76207,7 @@ int func_285(int* piParam0, ePedComponentType epctParam1, int iParam2, ePedCompo
 	{
 		if (IS_BIT_SET(func_214(i, !bParam7), 13) && func_280(i, !bParam7) == epctParam1)
 		{
-			if (func_219(piParam0, epctParam3, bParam7, epctParam1, i, iParam4, epctParam5, bParam6, bParam8, iParam9, bParam10, bParam11, bParam10))
+			if (func_219(bParam0, epctParam3, bParam7, epctParam1, i, iParam4, epctParam5, bParam6, bParam8, iParam9, bParam10, bParam11, bParam10))
 			{
 				num = num + 1;
 			
@@ -76220,36 +76220,36 @@ int func_285(int* piParam0, ePedComponentType epctParam1, int iParam2, ePedCompo
 	return -1;
 }
 
-int func_286(int* piParam0) // Position - 0x94E2 (38114)
+int func_286(BOOL bParam0) // Position - 0x94E2 (38114)
 {
-	if (Global_1057198.f_103 < piParam0->f_112[0 /*5*/])
+	if (Global_1057198.f_103 < bParam0->f_112[0 /*5*/])
 		return 1;
 
 	return 0;
 }
 
-BOOL func_287(int* piParam0, var uParam1) // Position - 0x94FF (38143)
+BOOL func_287(BOOL bParam0, var uParam1) // Position - 0x94FF (38143)
 {
 	if (uParam1->f_26 < 3)
-		if (piParam0->f_54 == uParam1->f_27[uParam1->f_26])
+		if (bParam0->f_54 == uParam1->f_27[uParam1->f_26])
 			return true;
 
 	return false;
 }
 
-int func_288(int* piParam0, int iParam1, BOOL bParam2, BOOL bParam3, BOOL bParam4, BOOL bParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, BOOL bParam9, BOOL bParam10, BOOL bParam11, BOOL bParam12, BOOL bParam13, BOOL bParam14, BOOL bParam15, BOOL bParam16, BOOL bParam17) // Position - 0x9525 (38181)
+int func_288(BOOL bParam0, int iParam1, BOOL bParam2, BOOL bParam3, BOOL bParam4, BOOL bParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, BOOL bParam9, BOOL bParam10, BOOL bParam11, BOOL bParam12, BOOL bParam13, BOOL bParam14, BOOL bParam15, BOOL bParam16, BOOL bParam17) // Position - 0x9525 (38181)
 {
 	int i;
 	int j;
 	ePedComponentType type;
 	ePedComponentType type2;
-	Hash hash;
-	Hash hash2;
+	ePedComponentType type3;
+	ePedComponentType type4;
 
 	if (bParam6)
 	{
-		if (Global_1970872.f_1 != -1)
-			hash = Global_1970872.f_1;
+		if (Global_1970872.f_1 != PV_COMP_INVALID)
+			type3 = Global_1970872.f_1;
 		else
 			bParam6 = false;
 	}
@@ -76289,13 +76289,13 @@ int func_288(int* piParam0, int iParam1, BOOL bParam2, BOOL bParam3, BOOL bParam
 			else
 				type2 = func_339(*Global_4718592.f_132500);
 		
-			hash = func_309(func_343(type2));
-			hash2 = func_337(type2);
+			type3 = func_309(func_343(type2));
+			type4 = func_337(type2);
 		}
 		else
 		{
-			hash = func_308();
-			hash2 = func_341();
+			type3 = func_308();
+			type4 = func_341();
 		}
 	}
 
@@ -76303,23 +76303,23 @@ int func_288(int* piParam0, int iParam1, BOOL bParam2, BOOL bParam3, BOOL bParam
 	{
 		if (bParam6)
 		{
-			type = func_307(hash);
-			hash = hash + 1;
+			type = func_307(type3);
+			type3 = type3 + 1;
 		
-			if (hash >= 6)
-				hash = 0;
+			if (type3 >= PV_COMP_FEET)
+				type3 = PV_COMP_HEAD;
 		}
-		else if (bParam2 && hash != -1)
+		else if (bParam2 && type3 != PV_COMP_INVALID)
 		{
 			if (bParam3 || bParam4 || bParam5 || bParam7 || bParam8 || bParam9 || bParam10 || bParam11 || bParam12 || bParam13 || bParam14 || bParam15 || bParam16 || bParam17)
-				type = Global_262145.f_4732[func_343(type2) /*51*/][hash];
+				type = Global_262145.f_4732[func_343(type2) /*51*/][type3];
 			else
-				type = Global_262145.f_4455[hash];
+				type = Global_262145.f_4455[type3];
 		
-			hash = hash + 1;
+			type3 = type3 + 1;
 		
-			if (hash >= hash2)
-				hash = 0;
+			if (type3 >= type4)
+				type3 = PV_COMP_HEAD;
 		}
 		else
 		{
@@ -76334,7 +76334,7 @@ int func_288(int* piParam0, int iParam1, BOOL bParam2, BOOL bParam3, BOOL bParam
 				{
 					if (type == Global_958977.f_30305[j /*13*/].f_1)
 						if (IS_BIT_SET(Global_958977.f_1804[j /*95*/].f_82, 13))
-							if (func_215(piParam0, j, true, bParam2))
+							if (func_215(bParam0, j, true, bParam2))
 								return j;
 				}
 			}
@@ -76344,7 +76344,7 @@ int func_288(int* piParam0, int iParam1, BOOL bParam2, BOOL bParam3, BOOL bParam
 				{
 					if (type == Global_794954.f_144215[j /*13*/].f_1)
 						if (IS_BIT_SET(Global_794954.f_4[j /*95*/].f_82, 13))
-							if (func_215(piParam0, j, false, bParam2))
+							if (func_215(bParam0, j, false, bParam2))
 								return j;
 				}
 			}
@@ -78120,9 +78120,9 @@ ePedComponentType func_306(int iParam0, int iParam1) // Position - 0xB9AD (47533
 	return PV_COMP_HEAD;
 }
 
-ePedComponentType func_307(Hash hParam0) // Position - 0xBEEF (48879)
+ePedComponentType func_307(ePedComponentType epctParam0) // Position - 0xBEEF (48879)
 {
-	switch (hParam0)
+	switch (epctParam0)
 	{
 		case 0:
 			return 1657186075;
@@ -78149,12 +78149,12 @@ ePedComponentType func_307(Hash hParam0) // Position - 0xBEEF (48879)
 	return 1657186075;
 }
 
-Hash func_308() // Position - 0xBF57 (48983)
+ePedComponentType func_308() // Position - 0xBF57 (48983)
 {
 	return (NETWORK::GET_CLOUD_TIME_AS_INT() / Global_262145.f_4659) % func_341();
 }
 
-Hash func_309(int iParam0) // Position - 0xBF70 (49008)
+ePedComponentType func_309(int iParam0) // Position - 0xBF70 (49008)
 {
 	return (NETWORK::GET_CLOUD_TIME_AS_INT() / Global_262145.f_7001[iParam0]) % func_310(iParam0);
 }
@@ -78172,15 +78172,15 @@ int func_310(int iParam0) // Position - 0xBF8F (49039)
 	return i;
 }
 
-int func_311(int* piParam0) // Position - 0xBFCD (49101)
+int func_311(BOOL bParam0) // Position - 0xBFCD (49101)
 {
-	return piParam0->f_110;
+	return bParam0->f_110;
 }
 
-BOOL func_312(int* piParam0, var uParam1) // Position - 0xBFD9 (49113)
+BOOL func_312(BOOL bParam0, var uParam1) // Position - 0xBFD9 (49113)
 {
 	if (uParam1->f_31 < 6)
-		if (piParam0->f_54 == uParam1->f_32[uParam1->f_31])
+		if (bParam0->f_54 == uParam1->f_32[uParam1->f_31])
 			return true;
 
 	return false;
@@ -78245,7 +78245,7 @@ int func_316(int iParam0) // Position - 0xC094 (49300)
 	return randomIntRanged;
 }
 
-int func_317(int* piParam0, var uParam1, int iParam2, var uParam3, var uParam4, int iParam5, int iParam6, BOOL bParam7, BOOL bParam8, int iParam9, int iParam10, BOOL bParam11, BOOL bParam12) // Position - 0xC0C8 (49352)
+int func_317(BOOL bParam0, var uParam1, int iParam2, var uParam3, var uParam4, int iParam5, int iParam6, BOOL bParam7, BOOL bParam8, int iParam9, int iParam10, BOOL bParam11, BOOL bParam12) // Position - 0xC0C8 (49352)
 {
 	int num;
 	int i;
@@ -78270,7 +78270,7 @@ int func_317(int* piParam0, var uParam1, int iParam2, var uParam3, var uParam4, 
 			
 				if (!MISC::ARE_STRINGS_EQUAL(&string1, &(Global_4718592.f_132793)))
 				{
-					if (func_219(piParam0, uParam3, bParam8, type, i, iParam5, uParam4, iParam6, iParam9, iParam10, bParam11, bParam12, bParam11))
+					if (func_219(bParam0, uParam3, bParam8, type, i, iParam5, uParam4, iParam6, iParam9, iParam10, bParam11, bParam12, bParam11))
 					{
 						if (bParam7)
 							if (bParam8)
@@ -78377,52 +78377,52 @@ BOOL func_319() // Position - 0xC50B (50443)
 	return false;
 }
 
-BOOL func_320(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Position - 0xC5A3 (50595)
+BOOL func_320(BOOL bParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Position - 0xC5A3 (50595)
 {
 	int num;
 
-	switch (piParam0->f_109)
+	switch (bParam0->f_109)
 	{
 		case 0:
-			piParam0->f_112[0 /*5*/].f_4 = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 0, 0, true, true, 0, 0, bParam2, bParam3);
-			piParam0->f_109 = 1;
+			bParam0->f_112[0 /*5*/].f_4 = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 0, 0, true, true, 0, 0, bParam2, bParam3);
+			bParam0->f_109 = 1;
 			break;
 	
 		case 1:
 			func_318(&num);
-			piParam0->f_111 = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 0, 0, true, true, 0, num, bParam2, bParam3);
-			piParam0->f_109 = 2;
+			bParam0->f_111 = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 0, 0, true, true, 0, num, bParam2, bParam3);
+			bParam0->f_109 = 2;
 			break;
 	
 		case 2:
-			piParam0->f_112[1 /*5*/].f_4 = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 0, 0, true, false, 0, 0, bParam2, bParam3);
-			piParam0->f_110 = piParam0->f_112[0 /*5*/].f_4 + piParam0->f_112[1 /*5*/].f_4;
-			piParam0->f_109 = 3;
+			bParam0->f_112[1 /*5*/].f_4 = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 0, 0, true, false, 0, 0, bParam2, bParam3);
+			bParam0->f_110 = bParam0->f_112[0 /*5*/].f_4 + bParam0->f_112[1 /*5*/].f_4;
+			bParam0->f_109 = 3;
 			break;
 	
 		case 3:
-			piParam0->f_112[0 /*5*/].f_3 = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 0, 1, false, true, 0, 0, bParam2, bParam3);
-			piParam0->f_109 = 4;
+			bParam0->f_112[0 /*5*/].f_3 = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 0, 1, false, true, 0, 0, bParam2, bParam3);
+			bParam0->f_109 = 4;
 			break;
 	
 		case 4:
-			piParam0->f_112[1 /*5*/].f_3 = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 0, 1, false, false, 0, 0, bParam2, bParam3);
-			piParam0->f_109 = 5;
+			bParam0->f_112[1 /*5*/].f_3 = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 0, 1, false, false, 0, 0, bParam2, bParam3);
+			bParam0->f_109 = 5;
 			break;
 	
 		case 5:
-			piParam0->f_112[0 /*5*/].f_1 = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 0, 0, false, true, 1, 0, bParam2, bParam3);
-			piParam0->f_109 = 6;
+			bParam0->f_112[0 /*5*/].f_1 = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 0, 0, false, true, 1, 0, bParam2, bParam3);
+			bParam0->f_109 = 6;
 			break;
 	
 		case 6:
-			piParam0->f_112[0 /*5*/] = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 1, 0, false, true, 0, 0, bParam2, bParam3);
-			piParam0->f_109 = 7;
+			bParam0->f_112[0 /*5*/] = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 1, 0, false, true, 0, 0, bParam2, bParam3);
+			bParam0->f_109 = 7;
 			break;
 	
 		case 7:
-			piParam0->f_112[1 /*5*/] = func_317(piParam0, uParam1, piParam0->f_123, piParam0->f_4, piParam0->f_7, 1, 0, false, false, 0, 0, bParam2, bParam3);
-			piParam0->f_109 = 8;
+			bParam0->f_112[1 /*5*/] = func_317(bParam0, uParam1, bParam0->f_123, bParam0->f_4, bParam0->f_7, 1, 0, false, false, 0, 0, bParam2, bParam3);
+			bParam0->f_109 = 8;
 			return true;
 	
 		case 8:
@@ -78432,9 +78432,9 @@ BOOL func_320(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Positio
 	return false;
 }
 
-void func_321(int* piParam0) // Position - 0xC77E (51070)
+void func_321(BOOL bParam0) // Position - 0xC77E (51070)
 {
-	piParam0->f_107 = 0;
+	bParam0->f_107 = 0;
 	return;
 }
 
@@ -78913,15 +78913,15 @@ BOOL func_349(ePedComponentType epctParam0) // Position - 0xCF5A (53082)
 	return false;
 }
 
-void func_350(int* piParam0) // Position - 0xCFC0 (53184)
+void func_350(BOOL bParam0) // Position - 0xCFC0 (53184)
 {
 	Player player;
 	ePedComponentType playerIndex;
 	int i;
 
-	MISC::SET_BIT(&(piParam0->f_123), 0);
-	MISC::SET_BIT(&(piParam0->f_123), 1);
-	MISC::SET_BIT(&(piParam0->f_123), 2);
+	MISC::SET_BIT(&(bParam0->f_123), 0);
+	MISC::SET_BIT(&(bParam0->f_123), 1);
+	MISC::SET_BIT(&(bParam0->f_123), 2);
 
 	for (i = 0; i < NETWORK::NETWORK_GET_MAX_NUM_PARTICIPANTS(); i = i + 1)
 	{
@@ -78934,10 +78934,10 @@ void func_350(int* piParam0) // Position - 0xCFC0 (53184)
 			if (!func_89(playerIndex, 0))
 			{
 				if (IS_BIT_SET(Global_1845250[playerIndex /*880*/].f_36.f_18, 28))
-					MISC::SET_BIT(&(piParam0->f_123), 8);
+					MISC::SET_BIT(&(bParam0->f_123), 8);
 			
 				if (IS_BIT_SET(Global_1845250[playerIndex /*880*/].f_36.f_18, 27))
-					MISC::SET_BIT(&(piParam0->f_123), 3);
+					MISC::SET_BIT(&(bParam0->f_123), 3);
 			}
 		}
 	}
@@ -78945,16 +78945,16 @@ void func_350(int* piParam0) // Position - 0xCFC0 (53184)
 	return;
 }
 
-void func_351(int* piParam0) // Position - 0xD055 (53333)
+void func_351(BOOL bParam0) // Position - 0xD055 (53333)
 {
 	int i;
 
 	for (i = 0; i < 18; i = i + 1)
 	{
-		piParam0->f_11[i] = -1;
+		bParam0->f_11[i] = -1;
 	}
 
-	piParam0->f_128 = { Global_1926480 };
+	bParam0->f_128 = { Global_1926480 };
 	return;
 }
 
@@ -79038,26 +79038,26 @@ BOOL func_356() // Position - 0xD14E (53582)
 	return false;
 }
 
-int func_357(int* piParam0) // Position - 0xD1D3 (53715)
+int func_357(BOOL bParam0) // Position - 0xD1D3 (53715)
 {
-	return piParam0->f_104;
+	return bParam0->f_104;
 }
 
-void func_358(int* piParam0, BOOL bParam1) // Position - 0xD1DF (53727)
+void func_358(BOOL bParam0, BOOL bParam1) // Position - 0xD1DF (53727)
 {
-	if (IS_BIT_SET(piParam0->f_105, 6) || bParam1)
+	if (IS_BIT_SET(bParam0->f_105, 6) || bParam1)
 	{
-		if (!_STOPWATCH_IS_INITIALIZED(piParam0))
+		if (!_STOPWATCH_IS_INITIALIZED(bParam0))
 		{
-			piParam0->f_5 = piParam0->f_5 + 1;
-			func_201(piParam0, false, false);
+			bParam0->f_5 = bParam0->f_5 + 1;
+			func_201(bParam0, false, false);
 		}
 	}
 
 	return;
 }
 
-void func_359(int* piParam0, BOOL bParam1) // Position - 0xD214 (53780)
+void func_359(BOOL bParam0, BOOL bParam1) // Position - 0xD214 (53780)
 {
 	Player player;
 	int i;
@@ -79103,15 +79103,15 @@ void func_359(int* piParam0, BOOL bParam1) // Position - 0xD214 (53780)
 					if (type2 < PV_COMP_HAND)
 						type2 = PV_COMP_HAND;
 				
-					if (!IS_BIT_SET(piParam0->f_105, 0))
+					if (!IS_BIT_SET(bParam0->f_105, 0))
 						if (!IS_BIT_SET(Global_1845250[type3 /*880*/].f_7, 0))
 							flag2 = false;
 				
-					if (!IS_BIT_SET(piParam0->f_105, 3))
+					if (!IS_BIT_SET(bParam0->f_105, 3))
 						if (Global_1845250[type3 /*880*/].f_8 != 3 || Global_1845250[type3 /*880*/].f_8 == 4)
 							flag = false;
 				
-					if (!IS_BIT_SET(piParam0->f_105, 6))
+					if (!IS_BIT_SET(bParam0->f_105, 6))
 						if (Global_1845250[type3 /*880*/].f_8 != 2 && Global_1845250[type3 /*880*/].f_8 != 4)
 							flag3 = false;
 				
@@ -79231,7 +79231,7 @@ void func_359(int* piParam0, BOOL bParam1) // Position - 0xD214 (53780)
 							num3 = num3 + 1;
 						}
 					
-						if (func_194(piParam0))
+						if (func_194(bParam0))
 						{
 							if (unk[19] != 0)
 								unk[19] = 0;
@@ -79256,198 +79256,198 @@ void func_359(int* piParam0, BOOL bParam1) // Position - 0xD214 (53780)
 
 	type4 = func_365(type2);
 
-	if (piParam0->f_7 != type4)
-		piParam0->f_7 = type4;
+	if (bParam0->f_7 != type4)
+		bParam0->f_7 = type4;
 
-	if (piParam0->f_6 < type)
-		piParam0->f_6 = type;
+	if (bParam0->f_6 < type)
+		bParam0->f_6 = type;
 
-	if (piParam0->f_4 != num)
-		piParam0->f_4 = num;
+	if (bParam0->f_4 != num)
+		bParam0->f_4 = num;
 
-	if (!IS_BIT_SET(piParam0->f_105, 0))
+	if (!IS_BIT_SET(bParam0->f_105, 0))
 	{
 		if (num > 0)
 		{
 			if (flag2)
 			{
-				piParam0->f_5 = piParam0->f_5 + 1;
-				MISC::SET_BIT(&(piParam0->f_105), 0);
+				bParam0->f_5 = bParam0->f_5 + 1;
+				MISC::SET_BIT(&(bParam0->f_105), 0);
 			}
 		}
 	}
 
-	if (!IS_BIT_SET(piParam0->f_105, 3))
+	if (!IS_BIT_SET(bParam0->f_105, 3))
 	{
 		if (num > 0)
 		{
 			if (flag)
 			{
-				piParam0->f_5 = piParam0->f_5 + 1;
-				MISC::SET_BIT(&(piParam0->f_105), 3);
+				bParam0->f_5 = bParam0->f_5 + 1;
+				MISC::SET_BIT(&(bParam0->f_105), 3);
 			}
 		}
 	}
 	else if (!flag)
 	{
-		MISC::CLEAR_BIT(&(piParam0->f_105), 3);
+		MISC::CLEAR_BIT(&(bParam0->f_105), 3);
 	}
 
-	if (!IS_BIT_SET(piParam0->f_105, 6))
+	if (!IS_BIT_SET(bParam0->f_105, 6))
 		if (num > 0)
 			if (flag3)
-				MISC::SET_BIT(&(piParam0->f_105), 6);
+				MISC::SET_BIT(&(bParam0->f_105), 6);
 	else if (!flag3)
-		MISC::CLEAR_BIT(&(piParam0->f_105), 6);
+		MISC::CLEAR_BIT(&(bParam0->f_105), 6);
 
 	if (bParam1)
 	{
-		if (piParam0->f_30[0] != unk[0])
+		if (bParam0->f_30[0] != unk[0])
 		{
-			piParam0->f_30[0] = unk[0];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[0] = unk[0];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[1] != unk[1])
+		if (bParam0->f_30[1] != unk[1])
 		{
-			piParam0->f_30[1] = unk[1];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[1] = unk[1];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[2] != unk[2])
+		if (bParam0->f_30[2] != unk[2])
 		{
-			piParam0->f_30[2] = unk[2];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[2] = unk[2];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[3] != unk[3])
+		if (bParam0->f_30[3] != unk[3])
 		{
-			piParam0->f_30[3] = unk[3];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[3] = unk[3];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[4] != unk[4])
+		if (bParam0->f_30[4] != unk[4])
 		{
-			piParam0->f_30[4] = unk[4];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[4] = unk[4];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[5] != unk[5])
+		if (bParam0->f_30[5] != unk[5])
 		{
-			piParam0->f_30[5] = unk[5];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[5] = unk[5];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[6] != unk[6])
+		if (bParam0->f_30[6] != unk[6])
 		{
-			piParam0->f_30[6] = unk[6];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[6] = unk[6];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[7] != unk[7])
+		if (bParam0->f_30[7] != unk[7])
 		{
-			piParam0->f_30[7] = unk[7];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[7] = unk[7];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[8] != unk[8])
+		if (bParam0->f_30[8] != unk[8])
 		{
-			piParam0->f_30[8] = unk[8];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[8] = unk[8];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[9] != unk[9])
+		if (bParam0->f_30[9] != unk[9])
 		{
-			piParam0->f_30[9] = unk[9];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[9] = unk[9];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[10] != unk[10])
+		if (bParam0->f_30[10] != unk[10])
 		{
-			piParam0->f_30[10] = unk[10];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[10] = unk[10];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[11] != unk[11])
+		if (bParam0->f_30[11] != unk[11])
 		{
-			piParam0->f_30[11] = unk[11];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[11] = unk[11];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[12] != unk[12])
+		if (bParam0->f_30[12] != unk[12])
 		{
-			piParam0->f_30[12] = unk[12];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[12] = unk[12];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[13] != unk[13])
+		if (bParam0->f_30[13] != unk[13])
 		{
-			piParam0->f_30[13] = unk[13];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[13] = unk[13];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[14] != unk[14])
+		if (bParam0->f_30[14] != unk[14])
 		{
-			piParam0->f_30[14] = unk[14];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[14] = unk[14];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[15] != unk[15])
+		if (bParam0->f_30[15] != unk[15])
 		{
-			piParam0->f_30[15] = unk[15];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[15] = unk[15];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[16] != unk[16])
+		if (bParam0->f_30[16] != unk[16])
 		{
-			piParam0->f_30[16] = unk[16];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[16] = unk[16];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[17] != unk[17])
+		if (bParam0->f_30[17] != unk[17])
 		{
-			piParam0->f_30[17] = unk[17];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[17] = unk[17];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_30[18] != unk[18])
+		if (bParam0->f_30[18] != unk[18])
 		{
-			piParam0->f_30[18] = unk[18];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[18] = unk[18];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
+		if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
 		{
-			if (piParam0->f_30[19] != 0)
-				piParam0->f_30[19] = 0;
+			if (bParam0->f_30[19] != 0)
+				bParam0->f_30[19] = 0;
 		}
-		else if (piParam0->f_30[19] != unk[19])
+		else if (bParam0->f_30[19] != unk[19])
 		{
-			piParam0->f_30[19] = unk[19];
-			piParam0->f_5 = piParam0->f_5 + 1;
-		}
-	
-		if (piParam0->f_30[20] != unk[20])
-		{
-			piParam0->f_30[20] = unk[20];
-			piParam0->f_5 = piParam0->f_5 + 1;
+			bParam0->f_30[19] = unk[19];
+			bParam0->f_5 = bParam0->f_5 + 1;
 		}
 	
-		if (piParam0->f_52 != num3)
-			piParam0->f_52 = num3;
+		if (bParam0->f_30[20] != unk[20])
+		{
+			bParam0->f_30[20] = unk[20];
+			bParam0->f_5 = bParam0->f_5 + 1;
+		}
+	
+		if (bParam0->f_52 != num3)
+			bParam0->f_52 = num3;
 	
 		num5 = num3 - num4;
 	
-		if (piParam0->f_53 != num5)
-			piParam0->f_53 = num5;
+		if (bParam0->f_53 != num5)
+			bParam0->f_53 = num5;
 	}
 
 	return;
 }
 
-BOOL func_360(int* piParam0) // Position - 0xDAA2 (55970)
+BOOL func_360(BOOL bParam0) // Position - 0xDAA2 (55970)
 {
-	if (func_193(piParam0) && !func_361())
+	if (func_193(bParam0) && !func_361())
 		return true;
 
 	return false;
@@ -79458,27 +79458,27 @@ BOOL func_361() // Position - 0xDAC2 (56002)
 	return IS_BIT_SET(Global_1057862.f_94, 1);
 }
 
-BOOL func_362(int* piParam0) // Position - 0xDAD2 (56018)
+BOOL func_362(BOOL bParam0) // Position - 0xDAD2 (56018)
 {
-	return func_364(piParam0) - func_363(piParam0) <= 0;
+	return func_364(bParam0) - func_363(bParam0) <= 0;
 }
 
-int func_363(int* piParam0) // Position - 0xDAE9 (56041)
+int func_363(BOOL bParam0) // Position - 0xDAE9 (56041)
 {
-	if (func_193(piParam0))
+	if (func_193(bParam0))
 		return 1;
-	else if (func_194(piParam0))
+	else if (func_194(bParam0))
 		return 2;
 
 	return 0;
 }
 
-int func_364(int* piParam0) // Position - 0xDB0F (56079)
+int func_364(BOOL bParam0) // Position - 0xDB0F (56079)
 {
-	if (!func_360(piParam0))
-		if (piParam0->f_110 == 18)
+	if (!func_360(bParam0))
+		if (bParam0->f_110 == 18)
 			return 2;
-		else if (piParam0->f_110 >= 12)
+		else if (bParam0->f_110 >= 12)
 			return 1;
 
 	return 0;
@@ -79944,9 +79944,9 @@ int func_374(int iParam0) // Position - 0xE236 (57910)
 	return num;
 }
 
-BOOL func_375(int* piParam0) // Position - 0xE26A (57962)
+BOOL func_375(BOOL bParam0) // Position - 0xE26A (57962)
 {
-	if (func_357(piParam0) == 1)
+	if (func_357(bParam0) == 1)
 		return true;
 
 	return false;
@@ -81794,9 +81794,9 @@ void func_476(int iParam0, ePedComponentType epctParam1) // Position - 0x10692 (
 	return;
 }
 
-void _STOPWATCH_DESTROY(int iParam0) // Position - 0x10776 (67446)
+void _STOPWATCH_DESTROY(BOOL bParam0) // Position - 0x10776 (67446)
 {
-	iParam0->f_1 = 0;
+	bParam0->f_1 = 0;
 	return;
 }
 
@@ -82533,15 +82533,15 @@ void func_500() // Position - 0x1137A (70522)
 	return;
 }
 
-ePedComponentType func_501(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0x11413 (70675)
+ePedComponentType func_501(BOOL bParam0, BOOL bParam1, BOOL bParam2) // Position - 0x11413 (70675)
 {
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 		if (!bParam2)
-			return NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *iParam0);
+			return NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *bParam0);
 		else
-			return NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME_ACCURATE(), *iParam0);
+			return NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME_ACCURATE(), *bParam0);
 
-	return NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *iParam0);
+	return NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *bParam0);
 }
 
 BOOL func_502(ePedComponentType epctParam0) // Position - 0x1145A (70746)
@@ -86519,7 +86519,7 @@ BOOL func_635(ePedComponentType epctParam0) // Position - 0x17CEF (97519)
 	if (func_606(Global_4980736.f_68415[epctParam0 /*626*/].f_62, Global_4980736.f_68415[epctParam0 /*626*/].f_61, Global_4980736.f_68415[epctParam0 /*626*/].f_63, true, Global_4980736.f_68415[epctParam0 /*626*/].f_64, Global_4980736.f_68415[epctParam0 /*626*/].f_65, Global_4980736.f_68415[epctParam0 /*626*/].f_67))
 		return true;
 
-	if (Global_4980736.f_68415[epctParam0 /*626*/].f_287 > -1 && Global_4980736.f_68415[epctParam0 /*626*/].f_288 > -1)
+	if (Global_4980736.f_68415[epctParam0 /*626*/].f_287 > -1 && Global_4980736.f_68415[epctParam0 /*626*/].f_288 > PV_COMP_INVALID)
 		return true;
 
 	return false;
@@ -86589,7 +86589,7 @@ BOOL func_637(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x17EF3 
 		}
 	}
 
-	if (Global_4980736.f_68415[epctParam0 /*626*/].f_287 > -1 && Global_4980736.f_68415[epctParam0 /*626*/].f_288 > -1 && Global_4718592.f_2 != PV_COMP_FEET)
+	if (Global_4980736.f_68415[epctParam0 /*626*/].f_287 > -1 && Global_4980736.f_68415[epctParam0 /*626*/].f_288 > PV_COMP_INVALID && Global_4718592.f_2 != PV_COMP_FEET)
 		return false;
 
 	if (func_611(Global_4980736.f_68415[epctParam0 /*626*/].f_483))
@@ -86729,7 +86729,7 @@ BOOL func_644(ePedComponentType epctParam0) // Position - 0x18542 (99650)
 	if (func_606(Global_4980736.f_90320[epctParam0 /*1269*/].f_110, Global_4980736.f_90320[epctParam0 /*1269*/].f_109, Global_4980736.f_90320[epctParam0 /*1269*/].f_111, true, Global_4980736.f_90320[epctParam0 /*1269*/].f_161, Global_4980736.f_90320[epctParam0 /*1269*/].f_162, Global_4980736.f_90320[epctParam0 /*1269*/].f_164))
 		return true;
 
-	if (Global_4980736.f_90320[epctParam0 /*1269*/].f_730 > -1 && Global_4980736.f_90320[epctParam0 /*1269*/].f_731 > -1)
+	if (Global_4980736.f_90320[epctParam0 /*1269*/].f_730 > -1 && Global_4980736.f_90320[epctParam0 /*1269*/].f_731 > PV_COMP_INVALID)
 		return true;
 
 	if (Global_4980736.f_90320[epctParam0 /*1269*/].f_721 != PV_COMP_HEAD)
@@ -86805,7 +86805,7 @@ BOOL func_647(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x1879B 
 	if (func_611(Global_4980736.f_90320[epctParam0 /*1269*/].f_888))
 		return false;
 
-	if (Global_4980736.f_90320[epctParam0 /*1269*/].f_730 > -1 && Global_4980736.f_90320[epctParam0 /*1269*/].f_731 > -1)
+	if (Global_4980736.f_90320[epctParam0 /*1269*/].f_730 > -1 && Global_4980736.f_90320[epctParam0 /*1269*/].f_731 > PV_COMP_INVALID)
 		return false;
 
 	if (!func_568(11) && Global_4980736.f_90320[epctParam0 /*1269*/].f_1079 > PV_COMP_INVALID && !func_632(&(Global_4980736.f_90320[epctParam0 /*1269*/].f_1079)))
@@ -91659,16 +91659,16 @@ int func_833(ePedComponentType epctParam0) // Position - 0x1EE18 (126488)
 	return uLocal_57206[epctParam0 /*265*/].f_2;
 }
 
-BOOL func_834(int* piParam0) // Position - 0x1EE2A (126506)
+BOOL func_834(BOOL bParam0) // Position - 0x1EE2A (126506)
 {
 	int i;
 	ePedComponentType type;
 	int num;
 	ePedComponentType type2;
 
-	if (!_STOPWATCH_IS_INITIALIZED(piParam0))
-		func_201(piParam0, false, false);
-	else if (func_200(piParam0, 30000, false))
+	if (!_STOPWATCH_IS_INITIALIZED(bParam0))
+		func_201(bParam0, false, false);
+	else if (func_200(bParam0, 30000, false))
 		return true;
 
 	if (Global_1881612 == false)
@@ -99923,11 +99923,11 @@ void func_925() // Position - 0x2966B (169579)
 	return;
 }
 
-float func_926(int iParam0) // Position - 0x296FE (169726)
+float func_926(ePedComponentType epctParam0) // Position - 0x296FE (169726)
 {
 	float num;
 
-	switch (iParam0)
+	switch (epctParam0)
 	{
 		case 0:
 			num = 0f;
@@ -99960,11 +99960,11 @@ float func_926(int iParam0) // Position - 0x296FE (169726)
 	return 1f * num;
 }
 
-float func_927(int iParam0) // Position - 0x2976C (169836)
+float func_927(ePedComponentType epctParam0) // Position - 0x2976C (169836)
 {
 	float num;
 
-	switch (iParam0)
+	switch (epctParam0)
 	{
 		case 0:
 			num = 0f;
@@ -109488,7 +109488,7 @@ BOOL func_1161(Vector3 vParam0, var uParam1, var uParam2, Vector3 vParam3, var u
 	return false;
 }
 
-void func_1162(var uParam0, var uParam1, var uParam2, int iParam3, ePedComponentType epctParam4, var uParam5, var uParam6, Any anParam7, int iParam8) // Position - 0x39E03 (237059)
+void func_1162(var uParam0, var uParam1, var uParam2, int iParam3, ePedComponentType epctParam4, Any anParam5, var uParam6, Any anParam7, int iParam8) // Position - 0x39E03 (237059)
 {
 	Vector3 vector;
 	var unk3;
@@ -109504,7 +109504,7 @@ void func_1162(var uParam0, var uParam1, var uParam2, int iParam3, ePedComponent
 	unk8.f_2 = unk8.f_2 - ((0.5f * MISC::ABSF(num.f_2 - unk3.f_2)) + iParam8);
 	unk11 = { uParam0 - (vector * { (unk3.f_1 * -1f) + iParam8, (unk3.f_1 * -1f) + iParam8, (unk3.f_1 * -1f) + iParam8 }) };
 	unk11.f_2 = unk11.f_2 + (0.5f * MISC::ABSF(num.f_2 - unk3.f_2)) + iParam8;
-	*uParam5 = { unk8 };
+	*anParam5 = { unk8 };
 	*uParam6 = { unk11 };
 	*anParam7 = MISC::ABSF(num - unk3);
 	return;
@@ -112603,7 +112603,7 @@ int func_1265(float fParam0, int iParam1, var uParam2) // Position - 0x3E52B (25
 	float num2;
 	float num3;
 	int num4;
-	Hash i;
+	ePedComponentType i;
 	int num5;
 	BOOL flag4;
 	BOOL flag5;
@@ -112689,7 +112689,7 @@ int func_1265(float fParam0, int iParam1, var uParam2) // Position - 0x3E52B (25
 	Global_2643675.f_164 = -99;
 	Global_2643675.f_165 = { 0f, 0f, 0f };
 
-	for (i = 0; i < 40; i = i + 1)
+	for (i = PV_COMP_HEAD; i < 40; i = i + 1)
 	{
 		Global_2643675[i /*3*/] = { 0f, 0f, 0f };
 		Global_2643675.f_121[i] = 0f;
@@ -112825,7 +112825,7 @@ int func_1265(float fParam0, int iParam1, var uParam2) // Position - 0x3E52B (25
 																								{
 																									if (num7 < uParam2->f_53)
 																									{
-																										for (i = 0; i < Global_2643675.f_162; i = i + 1)
+																										for (i = PV_COMP_HEAD; i < Global_2643675.f_162; i = i + 1)
 																										{
 																											Global_2643675[i /*3*/] = { 0f, 0f, 0f };
 																											Global_2643675.f_121[i] = 0f;
@@ -112838,14 +112838,14 @@ int func_1265(float fParam0, int iParam1, var uParam2) // Position - 0x3E52B (25
 																							
 																								if (uParam2->f_30)
 																								{
-																									if (Global_2643675.f_162 == 0)
+																									if (Global_2643675.f_162 == PV_COMP_HEAD)
 																									{
 																										Global_2643675[0 /*3*/] = { outPosition };
 																										Global_2643675.f_121[0] = outPosition2;
 																									}
 																									else
 																									{
-																										for (i = 0; i < Global_2643675.f_162 + 1; i = i + 1)
+																										for (i = PV_COMP_HEAD; i < Global_2643675.f_162 + 1; i = i + 1)
 																										{
 																											if (i < 40)
 																											{
@@ -112860,7 +112860,7 @@ int func_1265(float fParam0, int iParam1, var uParam2) // Position - 0x3E52B (25
 																								
 																									Global_2643675.f_162 = Global_2643675.f_162 + 1;
 																								
-																									if (Global_2643675.f_162 >= 5)
+																									if (Global_2643675.f_162 >= PV_COMP_HAND)
 																										if (uParam2->f_52 && uParam2->f_53 == 0 || uParam2->f_52 == 0)
 																											num = 100;
 																										else if (Global_2643675.f_162 == 40)
@@ -112875,7 +112875,7 @@ int func_1265(float fParam0, int iParam1, var uParam2) // Position - 0x3E52B (25
 																									if (func_1279(outPosition, uParam2))
 																										Global_2643675.f_163 = Global_2643675.f_163 + 1;
 																								
-																									if (Global_2643675.f_162 >= 10)
+																									if (Global_2643675.f_162 >= PV_COMP_DECL)
 																										if (uParam2->f_52 && uParam2->f_53 == 0 || uParam2->f_52 == 0)
 																											num = 100;
 																										else if (Global_2643675.f_162 == 40)
@@ -112967,7 +112967,7 @@ int func_1265(float fParam0, int iParam1, var uParam2) // Position - 0x3E52B (25
 		
 			if (num >= 40 + num4 || num >= 100)
 			{
-				if (Global_2643675.f_162 > 0 && uParam2->f_29 || uParam2->f_30 || uParam2->f_33 >= 2)
+				if (Global_2643675.f_162 > PV_COMP_HEAD && uParam2->f_29 || uParam2->f_30 || uParam2->f_33 >= 2)
 				{
 					if (uParam2->f_30)
 					{
@@ -112977,7 +112977,7 @@ int func_1265(float fParam0, int iParam1, var uParam2) // Position - 0x3E52B (25
 					}
 					else
 					{
-						if (Global_2643675.f_163 > 0 && !(Global_2643675.f_163 == Global_2643675.f_162))
+						if (Global_2643675.f_163 > PV_COMP_HEAD && !(Global_2643675.f_163 == Global_2643675.f_162))
 							func_1268(0, uParam2);
 					
 						randomIntInRange = MISC::GET_RANDOM_INT_IN_RANGE(0, Global_2643675.f_162);
@@ -113162,19 +113162,19 @@ void func_1269(int iParam0) // Position - 0x3F0D5 (258261)
 	return;
 }
 
-void func_1270(var uParam0, var uParam1, var uParam2, float fParam3, Hash hParam4) // Position - 0x3F120 (258336)
+void func_1270(var uParam0, var uParam1, var uParam2, float fParam3, ePedComponentType epctParam4) // Position - 0x3F120 (258336)
 {
 	Vector3 vector;
 	float num;
 
-	vector = { Global_2643675[hParam4 /*3*/] };
-	num = Global_2643675.f_121[hParam4];
-	Global_2643675[hParam4 /*3*/] = { uParam0 };
-	Global_2643675.f_121[hParam4] = fParam3;
+	vector = { Global_2643675[epctParam4 /*3*/] };
+	num = Global_2643675.f_121[epctParam4];
+	Global_2643675[epctParam4 /*3*/] = { uParam0 };
+	Global_2643675.f_121[epctParam4] = fParam3;
 
-	if (hParam4 <= Global_2643675.f_162 && hParam4 < 39)
+	if (epctParam4 <= Global_2643675.f_162 && epctParam4 < 39)
 		if (BUILTIN::VMAG(vector) > 0f)
-			func_1270(vector, num, hParam4 + 1);
+			func_1270(vector, num, epctParam4 + 1);
 
 	return;
 }
@@ -113731,7 +113731,7 @@ int func_1286(float fParam0, int iParam1, var uParam2) // Position - 0x3FE69 (26
 	int num;
 	float x1;
 	float num2;
-	Hash j;
+	ePedComponentType j;
 	BOOL flag;
 	BOOL flag2;
 	BOOL flag3;
@@ -113777,7 +113777,7 @@ int func_1286(float fParam0, int iParam1, var uParam2) // Position - 0x3FE69 (26
 		Global_2643675.f_162 = 0;
 		Global_2643675.f_163 = 0;
 	
-		for (j = 0; j < 40; j = j + 1)
+		for (j = PV_COMP_HEAD; j < 40; j = j + 1)
 		{
 			Global_2643675[j /*3*/] = { 0f, 0f, 0f };
 			Global_2643675.f_121[j] = 0f;
@@ -113866,7 +113866,7 @@ int func_1286(float fParam0, int iParam1, var uParam2) // Position - 0x3FE69 (26
 													{
 														if (num4 < uParam2->f_53)
 														{
-															for (j = 0; j < Global_2643675.f_162; j = j + 1)
+															for (j = PV_COMP_HEAD; j < Global_2643675.f_162; j = j + 1)
 															{
 																Global_2643675[j /*3*/] = { 0f, 0f, 0f };
 																Global_2643675.f_121[j] = 0f;
@@ -113879,14 +113879,14 @@ int func_1286(float fParam0, int iParam1, var uParam2) // Position - 0x3FE69 (26
 												
 													if (uParam2->f_30)
 													{
-														if (Global_2643675.f_162 == 0)
+														if (Global_2643675.f_162 == PV_COMP_HEAD)
 														{
 															Global_2643675[0 /*3*/] = { x1 };
 															Global_2643675.f_121[0] = num2;
 														}
 														else
 														{
-															for (j = 0; j < Global_2643675.f_162 + 1; j = j + 1)
+															for (j = PV_COMP_HEAD; j < Global_2643675.f_162 + 1; j = j + 1)
 															{
 																if (j < 40)
 																{
@@ -113901,7 +113901,7 @@ int func_1286(float fParam0, int iParam1, var uParam2) // Position - 0x3FE69 (26
 													
 														Global_2643675.f_162 = Global_2643675.f_162 + 1;
 													
-														if (Global_2643675.f_162 >= 5)
+														if (Global_2643675.f_162 >= PV_COMP_HAND)
 															if (uParam2->f_52 && uParam2->f_53 == 0 || uParam2->f_52 == 0)
 																i = Global_2635562.f_2055;
 															else if (Global_2643675.f_162 == 40)
@@ -113913,7 +113913,7 @@ int func_1286(float fParam0, int iParam1, var uParam2) // Position - 0x3FE69 (26
 														Global_2643675.f_121[Global_2643675.f_162] = num2;
 														Global_2643675.f_162 = Global_2643675.f_162 + 1;
 													
-														if (Global_2643675.f_162 >= 10)
+														if (Global_2643675.f_162 >= PV_COMP_DECL)
 															if (uParam2->f_52 && uParam2->f_53 == 0 || uParam2->f_52 == 0)
 																i = Global_2635562.f_2055;
 															else if (Global_2643675.f_162 == 40)
@@ -113943,7 +113943,7 @@ int func_1286(float fParam0, int iParam1, var uParam2) // Position - 0x3FE69 (26
 			}
 		}
 	
-		if (Global_2643675.f_162 > 0)
+		if (Global_2643675.f_162 > PV_COMP_HEAD)
 		{
 			if (uParam2->f_30)
 			{
@@ -113953,7 +113953,7 @@ int func_1286(float fParam0, int iParam1, var uParam2) // Position - 0x3FE69 (26
 			}
 			else
 			{
-				if (Global_2643675.f_163 > 0 && !(Global_2643675.f_163 == Global_2643675.f_162))
+				if (Global_2643675.f_163 > PV_COMP_HEAD && !(Global_2643675.f_163 == Global_2643675.f_162))
 					func_1268(0, uParam2);
 			
 				randomIntInRange = MISC::GET_RANDOM_INT_IN_RANGE(0, Global_2643675.f_162);
@@ -126410,41 +126410,41 @@ void func_1414(var uParam0, ePedComponentType epctParam1) // Position - 0x55F6D 
 	return;
 }
 
-void func_1415(eCharacter echParam0, eCharacter echParam1, BOOL bParam2) // Position - 0x55FE0 (352224)
+void func_1415(ePedComponentType epctParam0, ePedComponentType epctParam1, BOOL bParam2) // Position - 0x55FE0 (352224)
 {
-	eCharacter character;
+	ePedComponentType type;
 
-	Global_10166 = echParam0;
+	Global_10166 = epctParam0;
 
-	if (Global_118[echParam0 /*10*/].f_8 != 198)
+	if (Global_118[epctParam0 /*10*/].f_8 != 198)
 	{
 		_UPDATE_CURRENT_PLAYER_CHARACTER();
 	
-		if (echParam1 == 4)
+		if (epctParam1 == 4)
 		{
-			func_1421(echParam0, CHAR_MICHAEL, 1);
-			func_1421(echParam0, CHAR_FRANKLIN, 1);
-			func_1421(echParam0, CHAR_TREVOR, 1);
-			func_1420(echParam0, CHAR_MICHAEL, 1);
-			func_1420(echParam0, CHAR_FRANKLIN, 1);
-			func_1420(echParam0, CHAR_TREVOR, 1);
+			func_1421(epctParam0, PV_COMP_HEAD, 1);
+			func_1421(epctParam0, PV_COMP_BERD, 1);
+			func_1421(epctParam0, PV_COMP_HAIR, 1);
+			func_1420(epctParam0, PV_COMP_HEAD, 1);
+			func_1420(epctParam0, PV_COMP_BERD, 1);
+			func_1420(epctParam0, PV_COMP_HAIR, 1);
 		}
 		else
 		{
-			if (func_1419(echParam0, echParam1) == 1 && func_1418(echParam0, echParam1) == 1)
+			if (func_1419(epctParam0, epctParam1) == 1 && func_1418(epctParam0, epctParam1) == 1)
 				bParam2 = false;
 		
-			character = echParam1;
-			func_1421(echParam0, character, 1);
-			func_1420(echParam0, character, 1);
+			type = epctParam1;
+			func_1421(epctParam0, type, 1);
+			func_1420(epctParam0, type, 1);
 		
-			if (echParam0 == CHAR_SESSANTA && !IS_BIT_SET(Global_2733002.f_5840, 4))
+			if (epctParam0 == 172 && !IS_BIT_SET(Global_2733002.f_5840, 4))
 				bParam2 = false;
 		
-			if (echParam0 == CHAR_ISLDJ4 && !IS_BIT_SET(Global_2733002.f_5840, 3))
+			if (epctParam0 == 171 && !IS_BIT_SET(Global_2733002.f_5840, 3))
 				bParam2 = false;
 		
-			if (echParam0 == CHAR_KDJ && !IS_BIT_SET(Global_2733002.f_5840, 3))
+			if (epctParam0 == 173 && !IS_BIT_SET(Global_2733002.f_5840, 3))
 				bParam2 = false;
 		}
 	
@@ -126452,35 +126452,35 @@ void func_1415(eCharacter echParam0, eCharacter echParam1, BOOL bParam2) // Posi
 		{
 			if (!Global_80280)
 			{
-				if (echParam1 != CHAR_ALL_PLAYERS_CONF)
+				if (epctParam1 != PV_COMP_LOWR)
 				{
-					if (Global_21610 != echParam1)
+					if (Global_21610 != epctParam1)
 					{
-						Global_10139[echParam1 /*4*/] = { _GET_CHARACTER_NAME(echParam0) };
-						Global_10156[echParam1] = true;
-						Global_10161[echParam1] = echParam0;
+						Global_10139[epctParam1 /*4*/] = { _GET_CHARACTER_NAME(epctParam0) };
+						Global_10156[epctParam1] = true;
+						Global_10161[epctParam1] = epctParam0;
 					}
-					else if (echParam0 == Global_21610)
+					else if (epctParam0 == Global_21610)
 					{
 					}
 					else
 					{
-						Global_10090[1 /*6*/] = { _GET_CHARACTER_NAME(echParam0) };
-						Global_10090[1 /*6*/].f_5 = echParam1;
+						Global_10090[1 /*6*/] = { _GET_CHARACTER_NAME(epctParam0) };
+						Global_10090[1 /*6*/].f_5 = epctParam1;
 						func_1416();
 					}
 				}
 				else
 				{
-					Global_10090[1 /*6*/] = { _GET_CHARACTER_NAME(echParam0) };
-					Global_10090[1 /*6*/].f_5 = echParam1;
+					Global_10090[1 /*6*/] = { _GET_CHARACTER_NAME(epctParam0) };
+					Global_10090[1 /*6*/].f_5 = epctParam1;
 					func_1416();
 				}
 			}
 			else
 			{
-				Global_10090[1 /*6*/] = { _GET_CHARACTER_NAME(echParam0) };
-				Global_10090[1 /*6*/].f_5 = echParam1;
+				Global_10090[1 /*6*/] = { _GET_CHARACTER_NAME(epctParam0) };
+				Global_10090[1 /*6*/].f_5 = epctParam1;
 				func_1416();
 			}
 		}
@@ -126520,44 +126520,44 @@ struct<4> _GET_CHARACTER_NAME(eCharacter character) // Position - 0x561D9 (35272
 	return Global_2339[character /*29*/].f_3;
 }
 
-int func_1418(eCharacter echParam0, int iParam1) // Position - 0x561EC (352748)
+int func_1418(ePedComponentType epctParam0, int iParam1) // Position - 0x561EC (352748)
 {
 	if (iParam1 < 0 || iParam1 > 4)
 		return 0;
 
-	return Global_2339[echParam0 /*29*/].f_24[iParam1];
+	return Global_2339[epctParam0 /*29*/].f_24[iParam1];
 }
 
-int func_1419(eCharacter echParam0, int iParam1) // Position - 0x56216 (352790)
+int func_1419(ePedComponentType epctParam0, int iParam1) // Position - 0x56216 (352790)
 {
 	if (iParam1 < 0 || iParam1 > 4)
 		return 0;
 
-	return Global_2339[echParam0 /*29*/].f_12[iParam1];
+	return Global_2339[epctParam0 /*29*/].f_12[iParam1];
 }
 
-void func_1420(eCharacter echParam0, eCharacter echParam1, int iParam2) // Position - 0x56240 (352832)
+void func_1420(ePedComponentType epctParam0, ePedComponentType epctParam1, int iParam2) // Position - 0x56240 (352832)
 {
-	if (echParam1 < CHAR_MICHAEL || echParam1 > CHAR_ALL_PLAYERS_CONF)
+	if (epctParam1 < PV_COMP_HEAD || epctParam1 > PV_COMP_LOWR)
 		return;
 
-	Global_2339[echParam0 /*29*/].f_24[echParam1] = iParam2;
+	Global_2339[epctParam0 /*29*/].f_24[epctParam1] = iParam2;
 
-	if (echParam0 < 162)
-		Global_114904.f_28058[echParam0 /*29*/].f_24[echParam1] = iParam2;
+	if (epctParam0 < 162)
+		Global_114904.f_28058[epctParam0 /*29*/].f_24[epctParam1] = iParam2;
 
 	return;
 }
 
-void func_1421(eCharacter echParam0, eCharacter echParam1, int iParam2) // Position - 0x56285 (352901)
+void func_1421(ePedComponentType epctParam0, ePedComponentType epctParam1, int iParam2) // Position - 0x56285 (352901)
 {
-	if (echParam1 < CHAR_MICHAEL || echParam1 > CHAR_ALL_PLAYERS_CONF)
+	if (epctParam1 < PV_COMP_HEAD || epctParam1 > PV_COMP_LOWR)
 		return;
 
-	Global_2339[echParam0 /*29*/].f_12[echParam1] = iParam2;
+	Global_2339[epctParam0 /*29*/].f_12[epctParam1] = iParam2;
 
-	if (echParam0 < _CHAR_UNUSED)
-		Global_114904.f_28058[echParam0 /*29*/].f_12[echParam1] = iParam2;
+	if (epctParam0 < 162)
+		Global_114904.f_28058[epctParam0 /*29*/].f_12[epctParam1] = iParam2;
 
 	return;
 }
@@ -126568,26 +126568,26 @@ void _UPDATE_CURRENT_PLAYER_CHARACTER() // Position - 0x562CA (352970)
 	{
 		if (!ENTITY::IS_ENTITY_DEAD(PLAYER::PLAYER_PED_ID(), false))
 			if (ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()) == Global_114904.f_28058[0 /*29*/])
-				Global_21610 = CHAR_MICHAEL;
+				Global_21610 = PV_COMP_HEAD;
 			else if (ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()) == Global_114904.f_28058[1 /*29*/])
-				Global_21610 = CHAR_FRANKLIN;
+				Global_21610 = PV_COMP_BERD;
 			else if (ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()) == Global_114904.f_28058[2 /*29*/])
-				Global_21610 = CHAR_TREVOR;
+				Global_21610 = PV_COMP_HAIR;
 			else
-				Global_21610 = CHAR_MICHAEL;
+				Global_21610 = PV_COMP_HEAD;
 	}
 	else
 	{
 		Global_21610 = _GET_CURRENT_PLAYER_CHARACTER();
 	
-		if (Global_21610 == _CHAR_NULL)
-			Global_21610 = CHAR_MULTIPLAYER;
+		if (Global_21610 == 145)
+			Global_21610 = PV_COMP_UPPR;
 	
 		if (Global_80280)
-			Global_21610 = CHAR_MULTIPLAYER;
+			Global_21610 = PV_COMP_UPPR;
 	
-		if (Global_21610 > CHAR_MULTIPLAYER)
-			Global_21610 = CHAR_MULTIPLAYER;
+		if (Global_21610 > PV_COMP_UPPR)
+			Global_21610 = PV_COMP_UPPR;
 	}
 
 	return;
@@ -126601,27 +126601,27 @@ eCharacter _GET_CURRENT_PLAYER_CHARACTER() // Position - 0x5636C (353132)
 
 void func_1424() // Position - 0x56385 (353157)
 {
-	eCharacter character;
+	ePedComponentType type;
 
 	if (ENTITY::DOES_ENTITY_EXIST(PLAYER::PLAYER_PED_ID()))
 	{
 		if (_GET_CHARACTER_MODEL(Global_114904.f_2370.f_539.f_4321) != ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()))
 		{
-			character = _GET_PLAYER_CHARACTER_FROM_PED(PLAYER::PLAYER_PED_ID());
+			type = _GET_PLAYER_CHARACTER_FROM_PED(PLAYER::PLAYER_PED_ID());
 		
-			if (func_1425(character) && !func_1429(14) || Global_113852)
+			if (func_1425(type) && !func_1429(14) || Global_113852)
 			{
-				if (Global_114904.f_2370.f_539.f_4321 != character && func_1425(Global_114904.f_2370.f_539.f_4321))
+				if (Global_114904.f_2370.f_539.f_4321 != type && func_1425(Global_114904.f_2370.f_539.f_4321))
 					Global_114904.f_2370.f_539.f_4322 = Global_114904.f_2370.f_539.f_4321;
 			
-				Global_114904.f_2370.f_539.f_4323 = character;
-				Global_114904.f_2370.f_539.f_4321 = character;
+				Global_114904.f_2370.f_539.f_4323 = type;
+				Global_114904.f_2370.f_539.f_4321 = type;
 				return;
 			}
 		}
 		else
 		{
-			if (Global_114904.f_2370.f_539.f_4321 != _CHAR_NULL)
+			if (Global_114904.f_2370.f_539.f_4321 != 145)
 				Global_114904.f_2370.f_539.f_4323 = Global_114904.f_2370.f_539.f_4321;
 		
 			return;
@@ -126632,9 +126632,9 @@ void func_1424() // Position - 0x56385 (353157)
 	return;
 }
 
-BOOL func_1425(eCharacter echParam0) // Position - 0x56482 (353410)
+BOOL func_1425(ePedComponentType epctParam0) // Position - 0x56482 (353410)
 {
-	return echParam0 < CHAR_MULTIPLAYER;
+	return epctParam0 < CHAR_MULTIPLAYER;
 }
 
 eCharacter _GET_PLAYER_CHARACTER_FROM_PED(Ped pedParam0) // Position - 0x5648E (353422)
@@ -133510,7 +133510,7 @@ BOOL func_1494(int iParam0) // Position - 0x60580 (394624)
 	return func_1495(&(Global_2673271.f_194), iParam0);
 }
 
-BOOL func_1495(var uParam0, int iParam1) // Position - 0x60594 (394644)
+BOOL func_1495(Any* panParam0, int iParam1) // Position - 0x60594 (394644)
 {
 	int num;
 	int num2;
@@ -133519,7 +133519,7 @@ BOOL func_1495(var uParam0, int iParam1) // Position - 0x60594 (394644)
 	num = iParam1;
 	num2 = num / 32;
 	num3 = num % 32;
-	return IS_BIT_SET(uParam0->[num2], num3);
+	return IS_BIT_SET(panParam0->[num2], num3);
 }
 
 int func_1496(var uParam0, var uParam1, var uParam2) // Position - 0x605B7 (394679)
@@ -140932,7 +140932,7 @@ BOOL func_1578(ePedComponentType epctParam0) // Position - 0x686FD (427773)
 	return true;
 }
 
-ePedComponentType func_1579(BOOL bParam0) // Position - 0x6871C (427804)
+int func_1579(BOOL bParam0) // Position - 0x6871C (427804)
 {
 	if (bParam0)
 		return 1;
@@ -158518,13 +158518,13 @@ void func_1842() // Position - 0x86BAD (551853)
 void func_1843() // Position - 0x86BFF (551935)
 {
 	BOOL flag;
-	Player player;
-	int num;
 	ePedComponentType type;
-	int num2;
+	int num;
 	ePedComponentType type2;
+	int num2;
 	ePedComponentType type3;
 	ePedComponentType type4;
+	ePedComponentType type5;
 	int num3;
 	int num4;
 	ePedComponentType i;
@@ -158537,7 +158537,7 @@ void func_1843() // Position - 0x86BFF (551935)
 	float value;
 	int num7;
 
-	player = -1;
+	type = PV_COMP_INVALID;
 	num = -1;
 
 	if (!IS_BIT_SET(iLocal_45316, 0))
@@ -158601,28 +158601,28 @@ void func_1843() // Position - 0x86BFF (551935)
 			func_2235();
 		}
 	
-		type = func_2234();
+		type2 = func_2234();
 	
-		if (type == PV_COMP_HEAD)
-			type = *Global_4718592.f_132500;
+		if (type2 == PV_COMP_HEAD)
+			type2 = *Global_4718592.f_132500;
 	
 		if (flag || Global_1574972)
 		{
 			num2 = func_2233(uLocal_57206[epctLocal_17767 /*265*/].f_1);
-			type2 = Global_1926563[num2 /*42*/].f_1;
+			type3 = Global_1926563[num2 /*42*/].f_1;
 		
 			if (iLocal_46351.f_1418 > 1 && !Global_1574971)
 			{
-				player = PLAYER::NETWORK_PLAYER_ID_TO_INT();
+				type = PLAYER::NETWORK_PLAYER_ID_TO_INT();
 			
-				if (player != -1)
-					Global_1845250[player /*880*/].f_11.f_5 = type2;
+				if (type != PV_COMP_INVALID)
+					Global_1845250[type /*880*/].f_11.f_5 = type3;
 			}
 		
 			if (func_539(uLocal_57206[epctLocal_17766 /*265*/].f_1, iLocal_46351.f_2349, false, -1))
-				epctLocal_34572.f_3 = func_2232(func_1793(iLocal_46351.f_2349), player);
+				epctLocal_34572.f_3 = func_2232(func_1793(iLocal_46351.f_2349), type);
 			else
-				epctLocal_34572.f_3 = func_2232(func_1793(uLocal_57206[epctLocal_17767 /*265*/].f_1), player);
+				epctLocal_34572.f_3 = func_2232(func_1793(uLocal_57206[epctLocal_17767 /*265*/].f_1), type);
 		
 			if (!func_412() || func_411())
 				func_2231(epctLocal_34572.f_3);
@@ -158650,11 +158650,11 @@ void func_1843() // Position - 0x86BFF (551935)
 			}
 		}
 	
-		type3 = func_2230(epctLocal_17763);
-		type4 = func_2229(epctLocal_17763, uLocal_57206[epctLocal_17767 /*265*/].f_1);
+		type4 = func_2230(epctLocal_17763);
+		type5 = func_2229(epctLocal_17763, uLocal_57206[epctLocal_17767 /*265*/].f_1);
 		num3 = func_1793(uLocal_57206[epctLocal_17766 /*265*/].f_1);
-		epctLocal_12628 = type3;
-		epctLocal_12629 = type4;
+		epctLocal_12628 = type4;
+		epctLocal_12629 = type5;
 		num4 = num3;
 	
 		for (i = PV_COMP_HEAD; i <= PV_COMP_UPPR; i = i + 1)
@@ -158706,10 +158706,10 @@ void func_1843() // Position - 0x86BFF (551935)
 		epctLocal_34572.f_4 = epctLocal_34572.f_4 + iLocal_2593;
 		epctLocal_34572.f_4 = func_1781(epctLocal_34572.f_4);
 	
-		if (type3 > PV_COMP_INVALID)
+		if (type4 > PV_COMP_INVALID)
 		{
-			epctLocal_34572.f_2 = Global_1926563[type3 /*42*/].f_5;
-			epctLocal_34572.f_6 = Global_1926563[type3 /*42*/].f_14;
+			epctLocal_34572.f_2 = Global_1926563[type4 /*42*/].f_5;
+			epctLocal_34572.f_6 = Global_1926563[type4 /*42*/].f_14;
 		}
 	
 		epctLocal_34572.f_5 = uLocal_57206[epctLocal_17767 /*265*/].f_83;
@@ -158738,16 +158738,16 @@ void func_1843() // Position - 0x86BFF (551935)
 			{
 				iLocal_5250 = 0;
 			
-				if (type3 > PV_COMP_INVALID)
+				if (type4 > PV_COMP_INVALID)
 				{
 					if (func_412())
 					{
-						epctLocal_2608 = type3;
+						epctLocal_2608 = type4;
 						iLocal_2609 = num6;
 					}
 					else
 					{
-						func_1851(0, Global_1926563.f_1348, 0, iLocal_5250, Global_1926563[type3 /*42*/].f_14, Global_1926563[type3 /*42*/].f_8, uLocal_57206[epctLocal_17767 /*265*/].f_64, num6, iLocal_5263, Global_1926563[type3 /*42*/].f_2, Global_1926563[type3 /*42*/].f_11, Global_1689157, 0, false, iLocal_46351.f_2355, func_724(false, false, false), 0, 0);
+						func_1851(0, Global_1926563.f_1348, 0, iLocal_5250, Global_1926563[type4 /*42*/].f_14, Global_1926563[type4 /*42*/].f_8, uLocal_57206[epctLocal_17767 /*265*/].f_64, num6, iLocal_5263, Global_1926563[type4 /*42*/].f_2, Global_1926563[type4 /*42*/].f_11, Global_1689157, 0, false, iLocal_46351.f_2355, func_724(false, false, false), 0, 0);
 					}
 				}
 			
@@ -158764,16 +158764,16 @@ void func_1843() // Position - 0x86BFF (551935)
 			iLocal_5250 = 2;
 			func_1845(1120, -1);
 		
-			if (type3 > PV_COMP_INVALID)
+			if (type4 > PV_COMP_INVALID)
 			{
 				if (func_412())
 				{
-					epctLocal_2608 = type3;
+					epctLocal_2608 = type4;
 					iLocal_2609 = num6;
 				}
 				else
 				{
-					func_1851(0, Global_1926563.f_1348, 0, iLocal_5250, Global_1926563[type3 /*42*/].f_14, Global_1926563[type3 /*42*/].f_8, uLocal_57206[epctLocal_17767 /*265*/].f_64, num6, iLocal_5263, Global_1926563[type3 /*42*/].f_2, Global_1926563[type3 /*42*/].f_11, Global_1689157, 0, false, iLocal_46351.f_2355, func_724(false, false, false), 0, 0);
+					func_1851(0, Global_1926563.f_1348, 0, iLocal_5250, Global_1926563[type4 /*42*/].f_14, Global_1926563[type4 /*42*/].f_8, uLocal_57206[epctLocal_17767 /*265*/].f_64, num6, iLocal_5263, Global_1926563[type4 /*42*/].f_2, Global_1926563[type4 /*42*/].f_11, Global_1689157, 0, false, iLocal_46351.f_2355, func_724(false, false, false), 0, 0);
 				}
 			}
 		}
@@ -158879,13 +158879,13 @@ void func_1850(int iParam0, ePedComponentType epctParam1, int iParam2) // Positi
 	return;
 }
 
-void func_1851(int iParam0, int* piParam1, int iParam2, int iParam3, int iParam4, ePedComponentType epctParam5, int iParam6, int iParam7, int iParam8, ePedComponentType epctParam9, int iParam10, ePedComponentType epctParam11, int iParam12, BOOL bParam13, var uParam14, int iParam15, int iParam16, int iParam17) // Position - 0x87482 (554114)
+void func_1851(int iParam0, int* piParam1, int iParam2, int iParam3, int iParam4, ePedComponentType epctParam5, int iParam6, int iParam7, int iParam8, ePedComponentType epctParam9, ePedComponentType epctParam10, ePedComponentType epctParam11, int iParam12, BOOL bParam13, var uParam14, int iParam15, int iParam16, int iParam17) // Position - 0x87482 (554114)
 {
 	if (func_2064())
 		return;
 
 	func_2046(true);
-	func_1852(iParam0, piParam1, 0, false, iParam2, epctParam5, iParam6, iParam7, iParam8, epctParam9, iParam3, iParam4, iParam10, epctParam11, iParam12, bParam13, uParam14, iParam15, iParam16, iParam17);
+	func_1852(iParam0, piParam1, 0, false, iParam2, epctParam5, iParam6, iParam7, iParam8, epctParam9, iParam3, iParam4, epctParam10, epctParam11, iParam12, bParam13, uParam14, iParam15, iParam16, iParam17);
 	return;
 }
 
@@ -159169,7 +159169,7 @@ void func_1852(int iParam0, int* piParam1, int* piParam2, BOOL bParam3, int iPar
 		if (Global_1837445 >= PV_COMP_HEAD)
 			num7.f_39 = Global_1837445;
 	
-		if (Global_1837446 >= 0)
+		if (Global_1837446 >= PV_COMP_HEAD)
 			num7.f_38 = Global_1837446;
 	
 		if (func_404() && !func_411() && !bParam15 && Global_2685150.f_669.f_10 != PV_COMP_HEAD && !func_344(false))
@@ -159221,7 +159221,7 @@ void func_1852(int iParam0, int* piParam1, int* piParam2, BOOL bParam3, int iPar
 			else
 				type3.f_23 = 999;
 		
-			if (Global_1837446 >= 0)
+			if (Global_1837446 >= PV_COMP_HEAD)
 				type3.f_24 = Global_1837446;
 			else if (Global_1837446 == -2)
 				type3.f_24 = 998;
@@ -159386,7 +159386,7 @@ void func_1852(int iParam0, int* piParam1, int* piParam2, BOOL bParam3, int iPar
 				else
 					type4.f_31 = 999;
 			
-				if (Global_1837446 >= 0)
+				if (Global_1837446 >= PV_COMP_HEAD)
 					type4.f_32 = Global_1837446;
 				else if (Global_1837446 == -2)
 					type4.f_32 = 998;
@@ -170493,7 +170493,7 @@ void func_2082() // Position - 0x95F23 (614179)
 	return;
 }
 
-void func_2083(ePedComponentType epctParam0, ePedComponentType epctParam1, int iParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, ePedComponentType epctParam5, ePedComponentType epctParam6, int iParam7, ePedComponentType epctParam8, int iParam9, int iParam10, int iParam11) // Position - 0x9604A (614474)
+void func_2083(ePedComponentType epctParam0, ePedComponentType epctParam1, int iParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, ePedComponentType epctParam5, ePedComponentType epctParam6, ePedComponentType epctParam7, ePedComponentType epctParam8, int iParam9, int iParam10, int iParam11) // Position - 0x9604A (614474)
 {
 	int i;
 	ePedComponentType type;
@@ -170524,7 +170524,7 @@ void func_2083(ePedComponentType epctParam0, ePedComponentType epctParam1, int i
 			Global_2686090.f_5283.f_516[type] = iParam2;
 			Global_2686090.f_5283.f_615[type] = epctParam5;
 			Global_2686090.f_5283.f_648[type] = epctParam6;
-			Global_2686090.f_5283.f_681[type] = iParam7;
+			Global_2686090.f_5283.f_681[type] = epctParam7;
 			Global_2686090.f_5283.f_714[type] = epctParam8;
 			Global_2686090.f_5283.f_747[type] = iParam9;
 			Global_2686090.f_5283.f_780[type] = iParam10;
@@ -180920,7 +180920,7 @@ void func_2231(var uParam0) // Position - 0xA0AD8 (658136)
 	return;
 }
 
-int func_2232(int iParam0, Player plParam1) // Position - 0xA0B06 (658182)
+int func_2232(int iParam0, ePedComponentType epctParam1) // Position - 0xA0B06 (658182)
 {
 	BOOL flag;
 	int num;
@@ -181115,8 +181115,8 @@ int func_2232(int iParam0, Player plParam1) // Position - 0xA0B06 (658182)
 			break;
 	}
 
-	if (plParam1 != -1)
-		if (plParam1 == Global_1845250[plParam1 /*880*/].f_11.f_5)
+	if (epctParam1 != PV_COMP_INVALID)
+		if (epctParam1 == Global_1845250[epctParam1 /*880*/].f_11.f_5)
 			num = num + 1;
 
 	return num;
@@ -185119,7 +185119,7 @@ void func_2310(Ped pedParam0, int iParam1, int iParam2) // Position - 0xA5AAB (6
 	return;
 }
 
-BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaParam2) // Position - 0xA6D82 (683394)
+BOOL func_2311(int iParam0, int iParam1, eControlAction ecaParam2) // Position - 0xA6D82 (683394)
 {
 	ePedComponentType type;
 	ePedComponentType type2;
@@ -185145,56 +185145,56 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case 1310977332:
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case -963296156:
 				case 103826309:
 					if (_STAT_GET_PACKED_BOOL(41897, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -963296156);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -963296156);
 			
 				case -1488869771:
 				case 654910986:
 					if (_STAT_GET_PACKED_BOOL(41899, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -1488869771);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -1488869771);
 			
 				case 72832154:
 				case -2075077493:
 					if (_STAT_GET_PACKED_BOOL(41898, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == 72832154);
+					return !func_2318(ecaParam2, iParam1, iParam1 == 72832154);
 			
 				case -953411607:
 				case 91788361:
 					if (_STAT_GET_PACKED_BOOL(41900, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -953411607);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -953411607);
 			
 				case -1404922007:
 				case 1231573426:
 					if (_STAT_GET_PACKED_BOOL(41901, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -1404922007);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -1404922007);
 			
 				case 1560564400:
 				case -1647356863:
 					if (_STAT_GET_PACKED_BOOL(41902, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == 1560564400);
+					return !func_2318(ecaParam2, iParam1, iParam1 == 1560564400);
 			
 				case -335678317:
 				case -679031819:
 					if (_STAT_GET_PACKED_BOOL(41894, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -335678317);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -335678317);
 			}
 			break;
 	}
@@ -185202,105 +185202,105 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case 1841427399:
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case -507124931:
 				case -2045170715:
 					if (_STAT_GET_PACKED_BOOL(36717, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -507124931);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -507124931);
 			
 				case -187038898:
 				case 524638244:
 					if (_STAT_GET_PACKED_BOOL(36767, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -187038898);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -187038898);
 			
 				case 1797082704:
 				case -757817895:
 					if (_STAT_GET_PACKED_BOOL(36766, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == 1797082704);
+					return !func_2318(ecaParam2, iParam1, iParam1 == 1797082704);
 			
 				case 1959890413:
 				case 1506629605:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == 1959890413);
+					return !func_2318(ecaParam2, iParam1, iParam1 == 1959890413);
 			
 				case 1167984459:
 				case 568901597:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == 1167984459);
+					return !func_2318(ecaParam2, iParam1, iParam1 == 1167984459);
 			
 				case 1006005360:
 				case 1403427788:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == 1006005360);
+					return !func_2318(ecaParam2, iParam1, iParam1 == 1006005360);
 			
 				case -1295693571:
 				case -1940685798:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -1295693571);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -1295693571);
 			
 				case -1825141795:
 				case 1441861967:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -1825141795);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -1825141795);
 			
 				case 61080464:
 				case -1941007133:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == 61080464);
+					return !func_2318(ecaParam2, iParam1, iParam1 == 61080464);
 			
 				case -1622071979:
 				case -1216457341:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -1622071979);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -1622071979);
 			
 				case -899024637:
 				case 141030546:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -899024637);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -899024637);
 			
 				case -569499773:
 				case 2065160600:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -569499773);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -569499773);
 			
 				case -665339429:
 				case 222569387:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == -665339429);
+					return !func_2318(ecaParam2, iParam1, iParam1 == -665339429);
 			
 				case 858185772:
 				case -1269669251:
 					if (*Global_262145.f_33561)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == 858185772);
+					return !func_2318(ecaParam2, iParam1, iParam1 == 858185772);
 			}
 			break;
 	}
@@ -185308,21 +185308,21 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpSum2_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Sum2_Tee_000_M"):
 				case joaat("MP_Sum2_Tee_000_F"):
 					if (_STAT_GET_PACKED_BOOL(34505, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Sum2_Tee_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Sum2_Tee_000_M"));
 			
 				case joaat("MP_Sum2_Tee_001_M"):
 				case joaat("MP_Sum2_Tee_001_F"):
 					if (_STAT_GET_PACKED_BOOL(34375, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Sum2_Tee_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Sum2_Tee_001_M"));
 			}
 			break;
 	}
@@ -185330,98 +185330,98 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpTuner_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Tuner_Tee_000_M"):
 				case joaat("MP_Tuner_Tee_000_F"):
 					if (func_1940(116, -1) >= func_2141(116, 5, 9) || _STAT_GET_PACKED_BOOL(31760, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_000_M"));
 			
 				case joaat("MP_Tuner_Tee_002_M"):
 				case joaat("MP_Tuner_Tee_002_F"):
 					if (func_1961(123, -1) || _STAT_GET_PACKED_BOOL(31761, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_002_M"));
 			
 				case joaat("MP_Tuner_Tee_003_M"):
 				case joaat("MP_Tuner_Tee_003_F"):
 					if (func_1961(124, -1) || _STAT_GET_PACKED_BOOL(31762, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_003_M"));
 			
 				case joaat("MP_Tuner_Tee_005_M"):
 				case joaat("MP_Tuner_Tee_005_F"):
 					if (func_1961(125, -1) || _STAT_GET_PACKED_BOOL(31763, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_005_M"));
 			
 				case joaat("MP_Tuner_Tee_006_M"):
 				case joaat("MP_Tuner_Tee_006_F"):
 					if (func_1961(126, -1) || _STAT_GET_PACKED_BOOL(31764, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_006_M"));
 			
 				case joaat("MP_Tuner_Tee_008_M"):
 				case joaat("MP_Tuner_Tee_008_F"):
 					if (_STAT_GET_PACKED_BOOL(31768, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_008_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_008_M"));
 			
 				case joaat("MP_Tuner_Tee_010_M"):
 				case joaat("MP_Tuner_Tee_010_F"):
 					if (_STAT_GET_PACKED_BOOL(31769, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_010_M"));
 			
 				case joaat("MP_Tuner_Tee_011_M"):
 				case joaat("MP_Tuner_Tee_011_F"):
 					if (_STAT_GET_PACKED_BOOL(31770, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_011_M"));
 			
 				case joaat("MP_Tuner_Tee_012_M"):
 				case joaat("MP_Tuner_Tee_012_F"):
 					if (_STAT_GET_PACKED_BOOL(31771, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_012_M"));
 			
 				case joaat("MP_Tuner_Tee_013_M"):
 				case joaat("MP_Tuner_Tee_013_F"):
 					if (_STAT_GET_PACKED_BOOL(31772, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_013_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_013_M"));
 			
 				case joaat("MP_Tuner_Tee_014_M"):
 				case joaat("MP_Tuner_Tee_014_F"):
 					if (_STAT_GET_PACKED_BOOL(31773, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_014_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_014_M"));
 			
 				case joaat("MP_Tuner_Tee_015_M"):
 				case joaat("MP_Tuner_Tee_015_F"):
 					if (_STAT_GET_PACKED_BOOL(31774, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_015_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_015_M"));
 			
 				case joaat("MP_Tuner_Tee_016_M"):
 				case joaat("MP_Tuner_Tee_016_F"):
 					if (_STAT_GET_PACKED_BOOL(31775, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Tuner_Tee_016_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Tuner_Tee_016_M"));
 			}
 			break;
 	}
@@ -185429,343 +185429,343 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist4_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Heist4_Tee_030_M"):
 				case joaat("MP_Heist4_Tee_030_F"):
 					if (_STAT_GET_PACKED_BOOL(30533, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_030_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_030_M"));
 			
 				case joaat("MP_Heist4_Tee_032_M"):
 				case joaat("MP_Heist4_Tee_032_F"):
 					if (_STAT_GET_PACKED_BOOL(30534, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_032_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_032_M"));
 			
 				case joaat("MP_Heist4_Tee_028_M"):
 				case joaat("MP_Heist4_Tee_028_F"):
 					if (_STAT_GET_PACKED_BOOL(30535, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_028_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_028_M"));
 			
 				case joaat("MP_Heist4_Tee_029_M"):
 				case joaat("MP_Heist4_Tee_029_F"):
 					if (_STAT_GET_PACKED_BOOL(30536, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_029_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_029_M"));
 			
 				case joaat("MP_Heist4_Tee_031_M"):
 				case joaat("MP_Heist4_Tee_031_F"):
 					if (_STAT_GET_PACKED_BOOL(30537, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_031_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_031_M"));
 			
 				case joaat("MP_Heist4_Tee_022_M"):
 				case joaat("MP_Heist4_Tee_022_F"):
 					if (_STAT_GET_PACKED_BOOL(30538, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_022_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_022_M"));
 			
 				case joaat("MP_Heist4_Tee_023_M"):
 				case joaat("MP_Heist4_Tee_023_F"):
 					if (_STAT_GET_PACKED_BOOL(30539, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_023_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_023_M"));
 			
 				case joaat("MP_Heist4_Tee_020_M"):
 				case joaat("MP_Heist4_Tee_020_F"):
 					if (_STAT_GET_PACKED_BOOL(30540, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_020_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_020_M"));
 			
 				case joaat("MP_Heist4_Tee_021_M"):
 				case joaat("MP_Heist4_Tee_021_F"):
 					if (_STAT_GET_PACKED_BOOL(30541, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_021_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_021_M"));
 			
 				case joaat("MP_Heist4_Tee_003_M"):
 				case joaat("MP_Heist4_Tee_003_F"):
 					if (_STAT_GET_PACKED_BOOL(30542, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_003_M"));
 			
 				case joaat("MP_Heist4_Tee_004_M"):
 				case joaat("MP_Heist4_Tee_004_F"):
 					if (_STAT_GET_PACKED_BOOL(30543, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_004_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_004_M"));
 			
 				case joaat("MP_Heist4_Tee_005_M"):
 				case joaat("MP_Heist4_Tee_005_F"):
 					if (_STAT_GET_PACKED_BOOL(30544, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_005_M"));
 			
 				case joaat("MP_Heist4_Tee_006_M"):
 				case joaat("MP_Heist4_Tee_006_F"):
 					if (_STAT_GET_PACKED_BOOL(30545, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_006_M"));
 			
 				case joaat("MP_Heist4_Tee_027_M"):
 				case joaat("MP_Heist4_Tee_027_F"):
 					if (_STAT_GET_PACKED_BOOL(30546, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_027_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_027_M"));
 			
 				case joaat("MP_Heist4_Tee_026_M"):
 				case joaat("MP_Heist4_Tee_026_F"):
 					if (_STAT_GET_PACKED_BOOL(30547, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_026_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_026_M"));
 			
 				case joaat("MP_Heist4_Tee_025_M"):
 				case joaat("MP_Heist4_Tee_025_F"):
 					if (_STAT_GET_PACKED_BOOL(30548, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_025_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_025_M"));
 			
 				case joaat("MP_Heist4_Tee_024_M"):
 				case joaat("MP_Heist4_Tee_024_F"):
 					if (_STAT_GET_PACKED_BOOL(30549, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_024_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_024_M"));
 			
 				case joaat("MP_Heist4_Tee_002_M"):
 				case joaat("MP_Heist4_Tee_002_F"):
 					if (_STAT_GET_PACKED_BOOL(30550, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_002_M"));
 			
 				case joaat("MP_Heist4_Tee_001_M"):
 				case joaat("MP_Heist4_Tee_001_F"):
 					if (_STAT_GET_PACKED_BOOL(30551, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_001_M"));
 			
 				case joaat("MP_Heist4_Tee_000_M"):
 				case joaat("MP_Heist4_Tee_000_F"):
 					if (_STAT_GET_PACKED_BOOL(30552, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_000_M"));
 			
 				case joaat("MP_Heist4_Tee_007_M"):
 				case joaat("MP_Heist4_Tee_007_F"):
 					if (_STAT_GET_PACKED_BOOL(30553, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_007_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_007_M"));
 			
 				case joaat("ANIML_TPDL_17") /* collision: MP_Heist4_Tee_008_M */:
 				case joaat("MP_Heist4_Tee_008_F"):
 					if (_STAT_GET_PACKED_BOOL(30554, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("ANIML_TPDL_17") /* collision: MP_Heist4_Tee_008_M */);
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("ANIML_TPDL_17") /* collision: MP_Heist4_Tee_008_M */);
 			
 				case joaat("MP_Heist4_Tee_009_M"):
 				case joaat("MP_Heist4_Tee_009_F"):
 					if (_STAT_GET_PACKED_BOOL(30555, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_009_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_009_M"));
 			
 				case joaat("MP_Heist4_Tee_010_M"):
 				case joaat("MP_Heist4_Tee_010_F"):
 					if (_STAT_GET_PACKED_BOOL(30556, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_010_M"));
 			
 				case joaat("MP_Heist4_Tee_011_M"):
 				case joaat("MP_Heist4_Tee_011_F"):
 					if (_STAT_GET_PACKED_BOOL(30557, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_011_M"));
 			
 				case joaat("MP_Heist4_Tee_012_M"):
 				case joaat("MP_Heist4_Tee_012_F"):
 					if (_STAT_GET_PACKED_BOOL(30524, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_012_M"));
 			
 				case joaat("MP_Heist4_Tee_013_M"):
 				case joaat("MP_Heist4_Tee_013_F"):
 					if (_STAT_GET_PACKED_BOOL(30525, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_013_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_013_M"));
 			
 				case joaat("MP_Heist4_Tee_014_M"):
 				case joaat("MP_Heist4_Tee_014_F"):
 					if (_STAT_GET_PACKED_BOOL(30526, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_014_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_014_M"));
 			
 				case joaat("MP_Heist4_Tee_015_M"):
 				case joaat("MP_Heist4_Tee_015_F"):
 					if (_STAT_GET_PACKED_BOOL(30527, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_015_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_015_M"));
 			
 				case joaat("MP_Heist4_Tee_016_M"):
 				case joaat("MP_Heist4_Tee_016_F"):
 					if (_STAT_GET_PACKED_BOOL(30528, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_016_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_016_M"));
 			
 				case joaat("MP_Heist4_Tee_017_M"):
 				case joaat("MP_Heist4_Tee_017_F"):
 					if (_STAT_GET_PACKED_BOOL(30529, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_017_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_017_M"));
 			
 				case joaat("MP_Heist4_Tee_018_M"):
 				case joaat("MP_Heist4_Tee_018_F"):
 					if (_STAT_GET_PACKED_BOOL(30530, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_018_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_018_M"));
 			
 				case joaat("MP_Heist4_Tee_019_M"):
 				case joaat("MP_Heist4_Tee_019_F"):
 					if (_STAT_GET_PACKED_BOOL(30531, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_019_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_019_M"));
 			
 				case joaat("MP_Heist4_Tee_033_M"):
 				case joaat("MP_Heist4_Tee_033_F"):
 					if (_STAT_GET_PACKED_BOOL(30532, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_033_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_033_M"));
 			
 				case joaat("MP_Heist4_Tee_045_M"):
 				case joaat("MP_Heist4_Tee_045_F"):
 					if (_STAT_GET_PACKED_BOOL(30570, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_045_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_045_M"));
 			
 				case joaat("MP_Heist4_Tee_046_M"):
 				case joaat("MP_Heist4_Tee_046_F"):
 					if (_STAT_GET_PACKED_BOOL(30571, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_046_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_046_M"));
 			
 				case joaat("MP_Heist4_Tee_048_M"):
 				case joaat("MP_Heist4_Tee_048_F"):
 					if (_STAT_GET_PACKED_BOOL(30568, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_048_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_048_M"));
 			
 				case joaat("MP_Heist4_Tee_047_M"):
 				case joaat("MP_Heist4_Tee_047_F"):
 					if (_STAT_GET_PACKED_BOOL(30569, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_047_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_047_M"));
 			
 				case joaat("MP_Heist4_Tee_049_M"):
 				case joaat("MP_Heist4_Tee_049_F"):
 					if (_STAT_GET_PACKED_BOOL(30634, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_049_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_049_M"));
 			
 				case joaat("MP_Heist4_Tee_051_M"):
 				case joaat("MP_Heist4_Tee_051_F"):
 					if (_STAT_GET_PACKED_BOOL(30635, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_051_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_051_M"));
 			
 				case joaat("MP_Heist4_Tee_053_M"):
 				case joaat("MP_Heist4_Tee_053_F"):
 					if (_STAT_GET_PACKED_BOOL(30636, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_053_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_053_M"));
 			
 				case joaat("MP_Heist4_Tee_054_M"):
 				case joaat("MP_Heist4_Tee_054_F"):
 					if (_STAT_GET_PACKED_BOOL(30637, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_054_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_054_M"));
 			
 				case joaat("MP_Heist4_Tee_055_M"):
 				case joaat("MP_Heist4_Tee_055_F"):
 					if (_STAT_GET_PACKED_BOOL(30703, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_055_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_055_M"));
 			
 				case joaat("MP_Heist4_Tee_057_M"):
 				case joaat("MP_Heist4_Tee_057_F"):
 					if (_STAT_GET_PACKED_BOOL(30704, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_057_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_057_M"));
 			
 				case joaat("MP_Heist4_Tee_059_M"):
 				case joaat("MP_Heist4_Tee_059_F"):
 					if (_STAT_GET_PACKED_BOOL(30700, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_059_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_059_M"));
 			
 				case joaat("MP_Heist4_Tee_061_M"):
 				case joaat("MP_Heist4_Tee_061_F"):
 					if (_STAT_GET_PACKED_BOOL(30701, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_061_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_061_M"));
 			
 				case joaat("MP_Heist4_Tee_063_M"):
 				case joaat("MP_Heist4_Tee_063_F"):
 					if (_STAT_GET_PACKED_BOOL(30702, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_063_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_063_M"));
 			
 				case joaat("MP_Heist4_Tee_065_M"):
 				case joaat("MP_Heist4_Tee_065_F"):
 					if (_STAT_GET_PACKED_BOOL(30699, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Heist4_Tee_065_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Heist4_Tee_065_M"));
 			}
 			break;
 	}
@@ -185773,217 +185773,217 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpSum_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpSum_Tee_000_M"):
 				case joaat("mpSum_Tee_000_F"):
 					if (_STAT_GET_PACKED_BOOL(30260, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_000_M"));
 			
 				case joaat("mpSum_Tee_001_M"):
 				case joaat("mpSum_Tee_001_F"):
 					if (_STAT_GET_PACKED_BOOL(30261, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_001_M"));
 			
 				case joaat("mpSum_Tee_002_M"):
 				case joaat("mpSum_Tee_002_F"):
 					if (_STAT_GET_PACKED_BOOL(30262, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_002_M"));
 			
 				case joaat("mpSum_Tee_003_M"):
 				case joaat("mpSum_Tee_003_F"):
 					if (_STAT_GET_PACKED_BOOL(30263, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_003_M"));
 			
 				case joaat("mpSum_Tee_004_M"):
 				case joaat("mpSum_Tee_004_F"):
 					if (_STAT_GET_PACKED_BOOL(30264, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_004_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_004_M"));
 			
 				case joaat("mpSum_Tee_005_M"):
 				case joaat("mpSum_Tee_005_F"):
 					if (_STAT_GET_PACKED_BOOL(30265, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_005_M"));
 			
 				case joaat("mpSum_Tee_006_M"):
 				case joaat("mpSum_Tee_006_F"):
 					if (_STAT_GET_PACKED_BOOL(30266, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_006_M"));
 			
 				case joaat("mpSum_Tee_007_M"):
 				case joaat("mpSum_Tee_007_F"):
 					if (_STAT_GET_PACKED_BOOL(30267, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_007_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_007_M"));
 			
 				case joaat("mpSum_Tee_008_M"):
 				case joaat("mpSum_Tee_008_F"):
 					if (_STAT_GET_PACKED_BOOL(30268, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_008_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_008_M"));
 			
 				case joaat("mpSum_Tee_009_M"):
 				case joaat("mpSum_Tee_009_F"):
 					if (_STAT_GET_PACKED_BOOL(30269, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_009_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_009_M"));
 			
 				case joaat("mpSum_Tee_010_M"):
 				case joaat("mpSum_Tee_010_F"):
 					if (_STAT_GET_PACKED_BOOL(30270, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_010_M"));
 			
 				case joaat("mpSum_Tee_011_M"):
 				case joaat("mpSum_Tee_011_F"):
 					if (_STAT_GET_PACKED_BOOL(30271, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_011_M"));
 			
 				case joaat("mpSum_Tee_012_M"):
 				case joaat("mpSum_Tee_012_F"):
 					if (_STAT_GET_PACKED_BOOL(30272, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_012_M"));
 			
 				case joaat("mpSum_Tee_013_M"):
 				case joaat("mpSum_Tee_013_F"):
 					if (_STAT_GET_PACKED_BOOL(30273, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_013_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_013_M"));
 			
 				case joaat("mpSum_Tee_014_M"):
 				case joaat("mpSum_Tee_014_F"):
 					if (_STAT_GET_PACKED_BOOL(30274, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_014_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_014_M"));
 			
 				case joaat("mpSum_Tee_015_M"):
 				case joaat("mpSum_Tee_015_F"):
 					if (_STAT_GET_PACKED_BOOL(30275, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_015_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_015_M"));
 			
 				case joaat("mpSum_Tee_016_M"):
 				case joaat("mpSum_Tee_016_F"):
 					if (_STAT_GET_PACKED_BOOL(30276, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_016_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_016_M"));
 			
 				case joaat("mpSum_Tee_017_M"):
 				case joaat("mpSum_Tee_017_F"):
 					if (_STAT_GET_PACKED_BOOL(30277, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_017_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_017_M"));
 			
 				case joaat("mpSum_Tee_018_M"):
 				case joaat("mpSum_Tee_018_F"):
 					if (_STAT_GET_PACKED_BOOL(30278, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_018_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_018_M"));
 			
 				case joaat("mpSum_Tee_019_M"):
 				case joaat("mpSum_Tee_019_F"):
 					if (_STAT_GET_PACKED_BOOL(30279, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_019_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_019_M"));
 			
 				case joaat("mpSum_Tee_020_M"):
 				case joaat("mpSum_Tee_020_F"):
 					if (_STAT_GET_PACKED_BOOL(30280, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_020_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_020_M"));
 			
 				case joaat("mpSum_Tee_021_M"):
 				case joaat("mpSum_Tee_021_F"):
 					if (_STAT_GET_PACKED_BOOL(30281, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_021_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_021_M"));
 			
 				case joaat("mpSum_Tee_022_M"):
 				case joaat("mpSum_Tee_022_F"):
 					if (_STAT_GET_PACKED_BOOL(30282, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_022_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_022_M"));
 			
 				case joaat("mpSum_Tee_023_M"):
 				case joaat("mpSum_Tee_023_F"):
 					if (_STAT_GET_PACKED_BOOL(30283, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_023_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_023_M"));
 			
 				case joaat("mpSum_Tee_024_M"):
 				case joaat("mpSum_Tee_024_F"):
 					if (_STAT_GET_PACKED_BOOL(30284, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_024_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_024_M"));
 			
 				case joaat("mpSum_Tee_025_M"):
 				case joaat("mpSum_Tee_025_F"):
 					if (_STAT_GET_PACKED_BOOL(30285, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_025_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_025_M"));
 			
 				case joaat("mpSum_Tee_026_M"):
 				case joaat("mpSum_Tee_026_F"):
 					if (_STAT_GET_PACKED_BOOL(30286, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_026_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_026_M"));
 			
 				case joaat("mpSum_Tee_027_M"):
 				case joaat("mpSum_Tee_027_F"):
 					if (_STAT_GET_PACKED_BOOL(30287, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_027_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_027_M"));
 			
 				case joaat("mpSum_Tee_028_M"):
 				case joaat("mpSum_Tee_028_F"):
 					if (_STAT_GET_PACKED_BOOL(30288, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_028_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_028_M"));
 			
 				case joaat("mpSum_Tee_029_M"):
 				case joaat("mpSum_Tee_029_F"):
 					if (_STAT_GET_PACKED_BOOL(30289, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_029_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_029_M"));
 			}
 			break;
 	}
@@ -185991,14 +185991,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpSum_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpSum_Tee_030_M"):
 				case joaat("mpSum_Tee_030_F"):
 					if (_STAT_GET_PACKED_BOOL(28255, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_030_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_030_M"));
 			}
 			break;
 	}
@@ -186006,35 +186006,35 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpSum_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpSum_Tee_031_M"):
 				case joaat("mpSum_Tee_031_F"):
 					if (func_1961(89, -1) || _STAT_GET_PACKED_BOOL(30254, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_031_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_031_M"));
 			
 				case joaat("mpSum_Tee_032_M"):
 				case joaat("mpSum_Tee_032_F"):
 					if (func_1961(90, -1) || _STAT_GET_PACKED_BOOL(30255, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_032_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_032_M"));
 			
 				case joaat("mpSum_Tee_033_M"):
 				case joaat("mpSum_Tee_033_F"):
 					if (func_1961(92, -1) || _STAT_GET_PACKED_BOOL(30256, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_033_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_033_M"));
 			
 				case joaat("mpSum_Tee_034_M"):
 				case joaat("mpSum_Tee_034_F"):
 					if (func_1961(89, -1) && func_1961(90, -1) && func_1961(92, -1) && func_1961(91, -1) || _STAT_GET_PACKED_BOOL(30257, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpSum_Tee_034_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpSum_Tee_034_M"));
 			}
 			break;
 	}
@@ -186042,21 +186042,21 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_001_F"):
 				case joaat("mpHeist3_Tee_001_M"):
 					if (func_1961(78, -1) || _STAT_GET_PACKED_BOOL(28199, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_001_M"));
 			
 				case joaat("mpHeist3_Tee_000_F"):
 				case joaat("mpHeist3_Tee_000_M"):
 					if (func_1961(77, -1) && func_1961(78, -1) && func_1940(92, -1) >= func_2141(92, 5, 9) || _STAT_GET_PACKED_BOOL(28200, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_000_M"));
 			}
 			break;
 	}
@@ -186064,7 +186064,7 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_007_F"):
 				case joaat("mpHeist3_Tee_008_F"):
@@ -186075,7 +186075,7 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 					if (func_1940(93, -1) >= func_2141(93, 5, 9) && func_1961(79, -1) && func_1961(80, -1) || _STAT_GET_PACKED_BOOL(28204, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_007_M") || epctParam1 == joaat("mpHeist3_Tee_008_M") || epctParam1 == joaat("mpHeist3_Tee_009_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_007_M") || iParam1 == joaat("mpHeist3_Tee_008_M") || iParam1 == joaat("mpHeist3_Tee_009_M"));
 			}
 			break;
 	}
@@ -186083,21 +186083,21 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_004_F"):
 				case joaat("mpHeist3_Tee_004_M"):
 					if (func_1961(81, -1) || _STAT_GET_PACKED_BOOL(28206, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_004_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_004_M"));
 			
 				case joaat("mpHeist3_Tee_005_F"):
 				case joaat("mpHeist3_Tee_005_M"):
 					if (func_1940(94, -1) >= func_2141(94, 5, 9) || _STAT_GET_PACKED_BOOL(28207, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_005_M"));
 			}
 			break;
 	}
@@ -186105,14 +186105,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_006_F"):
 				case joaat("mpHeist3_Tee_006_M"):
 					if (func_1961(84, -1) && func_1961(85, -1) && func_1940(97, -1) >= func_2141(97, 5, 9) || _STAT_GET_PACKED_BOOL(28212, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_006_M"));
 			}
 			break;
 	}
@@ -186120,14 +186120,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_002_F"):
 				case joaat("mpHeist3_Tee_002_M"):
 					if (_STAT_GET_PACKED_BOOL(28249, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_002_M"));
 			}
 			break;
 	}
@@ -186135,77 +186135,77 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_013_F"):
 				case joaat("mpHeist3_Tee_013_M"):
 					if (_STAT_GET_PACKED_BOOL(28183, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_013_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_013_M"));
 			
 				case joaat("mpHeist3_Tee_014_F"):
 				case joaat("mpHeist3_Tee_014_M"):
 					if (_STAT_GET_PACKED_BOOL(28182, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_014_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_014_M"));
 			
 				case joaat("mpHeist3_Tee_015_F"):
 				case joaat("mpHeist3_Tee_015_M"):
 					if (_STAT_GET_PACKED_BOOL(28184, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_015_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_015_M"));
 			
 				case joaat("mpHeist3_Tee_016_F"):
 				case joaat("mpHeist3_Tee_016_M"):
 					if (_STAT_GET_PACKED_BOOL(28181, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_016_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_016_M"));
 			
 				case joaat("mpHeist3_Tee_017_F"):
 				case joaat("mpHeist3_Tee_017_M"):
 					if (_STAT_GET_PACKED_BOOL(28178, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_017_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_017_M"));
 			
 				case joaat("mpHeist3_Tee_018_F"):
 				case joaat("mpHeist3_Tee_018_M"):
 					if (_STAT_GET_PACKED_BOOL(28177, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_018_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_018_M"));
 			
 				case joaat("mpHeist3_Tee_019_F"):
 				case joaat("mpHeist3_Tee_019_M"):
 					if (_STAT_GET_PACKED_BOOL(28176, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_019_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_019_M"));
 			
 				case joaat("mpHeist3_Tee_020_F"):
 				case joaat("mpHeist3_Tee_020_M"):
 					if (_STAT_GET_PACKED_BOOL(28180, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_020_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_020_M"));
 			
 				case joaat("mpHeist3_Tee_021_F"):
 				case joaat("mpHeist3_Tee_021_M"):
 					if (_STAT_GET_PACKED_BOOL(28179, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_021_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_021_M"));
 			
 				case joaat("mpHeist3_Tee_022_F"):
 				case joaat("mpHeist3_Tee_022_M"):
 					if (_STAT_GET_PACKED_BOOL(28176, -1) && _STAT_GET_PACKED_BOOL(28177, -1) && _STAT_GET_PACKED_BOOL(28178, -1) && _STAT_GET_PACKED_BOOL(28179, -1) && _STAT_GET_PACKED_BOOL(28180, -1) && _STAT_GET_PACKED_BOOL(28181, -1) && _STAT_GET_PACKED_BOOL(28182, -1) && _STAT_GET_PACKED_BOOL(28183, -1) && _STAT_GET_PACKED_BOOL(28184, -1) || _STAT_GET_PACKED_BOOL(28221, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_022_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_022_M"));
 			}
 			break;
 	}
@@ -186213,14 +186213,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_023_F"):
 				case joaat("mpHeist3_Tee_023_M"):
 					if (_STAT_GET_PACKED_BOOL(28191, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_023_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_023_M"));
 			}
 			break;
 	}
@@ -186228,21 +186228,21 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_011_F"):
 				case joaat("mpHeist3_Tee_011_M"):
 					if (_STAT_GET_PACKED_BOOL(28190, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_011_M"));
 			
 				case joaat("mpHeist3_Tee_012_F"):
 				case joaat("mpHeist3_Tee_012_M"):
 					if (_STAT_GET_PACKED_BOOL(28189, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_012_M"));
 			}
 			break;
 	}
@@ -186250,14 +186250,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_003_F"):
 				case joaat("mpHeist3_Tee_003_M"):
 					if (func_2315(false, true))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_003_M"));
 			}
 			break;
 	}
@@ -186265,14 +186265,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpHeist3_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("mpHeist3_Tee_010_F"):
 				case joaat("mpHeist3_Tee_010_M"):
 					if (func_1961(77, -1) && func_1961(78, -1) && func_1940(92, -1) >= func_2141(92, 5, 9) && func_1940(93, -1) >= func_2141(93, 5, 9) && func_1961(79, -1) && func_1961(80, -1) && func_1961(81, -1) && func_1940(94, -1) >= func_2141(94, 5, 9) && func_1940(95, -1) >= func_2141(95, 5, 9) && func_1961(82, -1) && func_1961(83, -1) && func_1940(96, -1) >= func_2141(96, 5, 9) && func_1961(84, -1) && func_1961(85, -1) && func_1940(97, -1) >= func_2141(97, 5, 9) && func_1961(86, -1) && func_1961(87, -1) && func_1961(88, -1) || _STAT_GET_PACKED_BOOL(28222, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("mpHeist3_Tee_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("mpHeist3_Tee_010_M"));
 			}
 			break;
 	}
@@ -186280,230 +186280,230 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 	switch (iParam0)
 	{
 		case joaat("mpVinewood_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Vinewood_Tat_023_M"):
 				case joaat("MP_Vinewood_Tat_023_F"):
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Vinewood_Tat_023_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Vinewood_Tat_023_M"));
 			
 				case joaat("MP_Vinewood_Tat_030_M"):
 				case joaat("MP_Vinewood_Tat_030_F"):
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Vinewood_Tat_030_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Vinewood_Tat_030_M"));
 			
 				case joaat("CasinoTop_M_21"):
 				case joaat("CasinoTop_F_21"):
 					if (_STAT_GET_PACKED_BOOL(27109, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("CasinoTop_M_21"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("CasinoTop_M_21"));
 			
 				case joaat("CasinoTop_M_23"):
 				case joaat("CasinoTop_F_23"):
 					if (_STAT_GET_PACKED_BOOL(27110, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("CasinoTop_M_23"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("CasinoTop_M_23"));
 			
 				case joaat("CasinoTop_M_2"):
 				case joaat("CasinoTop_F_2"):
 					if (_STAT_GET_PACKED_BOOL(27111, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("CasinoTop_M_2"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("CasinoTop_M_2"));
 			
 				case joaat("CasinoTop_M_4"):
 				case joaat("CasinoTop_F_4"):
 					if (_STAT_GET_PACKED_BOOL(27112, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("CasinoTop_M_4"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("CasinoTop_M_4"));
 			
 				case joaat("CasinoTop_M_6"):
 				case joaat("CasinoTop_F_6"):
 					if (_STAT_GET_PACKED_BOOL(27113, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("CasinoTop_M_6"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("CasinoTop_M_6"));
 			
 				case joaat("CasinoTop_M_10"):
 				case joaat("CasinoTop_F_10"):
 					if (_STAT_GET_PACKED_BOOL(27114, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("CasinoTop_M_10"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("CasinoTop_M_10"));
 			
 				case joaat("CasinoTop_M_22"):
 				case joaat("CasinoTop_F_22"):
 					if (_STAT_GET_PACKED_BOOL(27115, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("CasinoTop_M_22"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("CasinoTop_M_22"));
 			}
 			break;
 	
 		case joaat("mpChristmas2018_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Christmas2018_Tee_000_M"):
 				case joaat("MP_Christmas2018_Tee_000_F"):
 					if (_STAT_GET_PACKED_BOOL(25032, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_000_M"));
 			
 				case joaat("MP_Christmas2018_Tee_001_M"):
 				case joaat("MP_Christmas2018_Tee_001_F"):
 					if (_STAT_GET_PACKED_BOOL(25033, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_001_M"));
 			
 				case joaat("MP_Christmas2018_Tee_002_M"):
 				case joaat("MP_Christmas2018_Tee_002_F"):
 					if (_STAT_GET_PACKED_BOOL(25034, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_002_M"));
 			
 				case joaat("MP_Christmas2018_Tee_003_M"):
 				case joaat("MP_Christmas2018_Tee_003_F"):
 					if (_STAT_GET_PACKED_BOOL(25035, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_003_M"));
 			
 				case joaat("MP_Christmas2018_Tee_004_M"):
 				case joaat("MP_Christmas2018_Tee_004_F"):
 					if (_STAT_GET_PACKED_BOOL(25036, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_004_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_004_M"));
 			
 				case joaat("MP_Christmas2018_Tee_005_M"):
 				case joaat("MP_Christmas2018_Tee_005_F"):
 					if (_STAT_GET_PACKED_BOOL(25037, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_005_M"));
 			
 				case joaat("MP_Christmas2018_Tee_006_M"):
 				case joaat("MP_Christmas2018_Tee_006_F"):
 					if (_STAT_GET_PACKED_BOOL(25038, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_006_M"));
 			
 				case joaat("MP_Christmas2018_Tee_007_M"):
 				case joaat("MP_Christmas2018_Tee_007_F"):
 					if (_STAT_GET_PACKED_BOOL(25039, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_007_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_007_M"));
 			
 				case joaat("MP_Christmas2018_Tee_008_M"):
 				case joaat("MP_Christmas2018_Tee_008_F"):
 					if (_STAT_GET_PACKED_BOOL(25040, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_008_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_008_M"));
 			
 				case joaat("MP_Christmas2018_Tee_009_M"):
 				case joaat("MP_Christmas2018_Tee_009_F"):
 					if (_STAT_GET_PACKED_BOOL(25041, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_009_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_009_M"));
 			
 				case joaat("MP_Christmas2018_Tee_010_M"):
 				case joaat("MP_Christmas2018_Tee_010_F"):
 					if (_STAT_GET_PACKED_BOOL(25042, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_010_M"));
 			
 				case joaat("MP_Christmas2018_Tee_011_M"):
 				case joaat("MP_Christmas2018_Tee_011_F"):
 					if (_STAT_GET_PACKED_BOOL(25043, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_011_M"));
 			
 				case joaat("MP_Christmas2018_Tee_012_M"):
 				case joaat("MP_Christmas2018_Tee_012_F"):
 					if (_STAT_GET_PACKED_BOOL(25044, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_012_M"));
 			
 				case joaat("MP_Christmas2018_Tee_013_M"):
 				case joaat("MP_Christmas2018_Tee_013_F"):
 					if (_STAT_GET_PACKED_BOOL(25045, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_013_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_013_M"));
 			
 				case joaat("MP_Christmas2018_Tee_014_M"):
 				case joaat("MP_Christmas2018_Tee_014_F"):
 					if (_STAT_GET_PACKED_BOOL(25046, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_014_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_014_M"));
 			
 				case joaat("MP_Christmas2018_Tee_015_M"):
 				case joaat("MP_Christmas2018_Tee_015_F"):
 					if (_STAT_GET_PACKED_BOOL(25047, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_015_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_015_M"));
 			
 				case joaat("MP_Christmas2018_Tee_016_M"):
 				case joaat("MP_Christmas2018_Tee_016_F"):
 					if (_STAT_GET_PACKED_BOOL(25048, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_016_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_016_M"));
 			
 				case joaat("MP_Christmas2018_Tee_017_M"):
 				case joaat("MP_Christmas2018_Tee_017_F"):
 					if (_STAT_GET_PACKED_BOOL(25049, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_017_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_017_M"));
 			
 				case joaat("MP_Christmas2018_Tee_018_M"):
 				case joaat("MP_Christmas2018_Tee_018_F"):
 					if (_STAT_GET_PACKED_BOOL(25050, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_018_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_018_M"));
 			
 				case joaat("MP_Christmas2018_Tee_019_M"):
 				case joaat("MP_Christmas2018_Tee_019_F"):
 					if (_STAT_GET_PACKED_BOOL(25051, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_019_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_019_M"));
 			
 				case joaat("MP_Christmas2018_Tee_020_M"):
 				case joaat("MP_Christmas2018_Tee_020_F"):
 					if (_STAT_GET_PACKED_BOOL(25052, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_020_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_020_M"));
 			
 				case joaat("MP_Christmas2018_Tee_021_M"):
 				case joaat("MP_Christmas2018_Tee_021_F"):
 					if (_STAT_GET_PACKED_BOOL(25053, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_021_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_021_M"));
 			
 				case joaat("MP_Christmas2018_Tee_022_M"):
 				case joaat("MP_Christmas2018_Tee_022_F"):
 					if (_STAT_GET_PACKED_BOOL(25054, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_022_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_022_M"));
 			
 				case joaat("MP_Christmas2018_Tee_023_M"):
 				case joaat("MP_Christmas2018_Tee_023_F"):
@@ -186513,1004 +186513,1004 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 					if (_STAT_GET_PACKED_BOOL(27077, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_023_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_023_M"));
 			
 				case joaat("MP_Christmas2018_Tee_024_M"):
 				case joaat("MP_Christmas2018_Tee_024_F"):
 					if (_STAT_GET_PACKED_BOOL(25056, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_024_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_024_M"));
 			
 				case joaat("MP_Christmas2018_Tee_025_M"):
 				case joaat("MP_Christmas2018_Tee_025_F"):
 					if (_STAT_GET_PACKED_BOOL(25057, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_025_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_025_M"));
 			
 				case joaat("MP_Christmas2018_Tee_026_M"):
 				case joaat("MP_Christmas2018_Tee_026_F"):
 					if (_STAT_GET_PACKED_BOOL(25058, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_026_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_026_M"));
 			
 				case joaat("MP_Christmas2018_Tee_027_M"):
 				case joaat("MP_Christmas2018_Tee_027_F"):
 					if (_STAT_GET_PACKED_BOOL(25059, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_027_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_027_M"));
 			
 				case joaat("MP_Christmas2018_Tee_028_M"):
 				case joaat("MP_Christmas2018_Tee_028_F"):
 					if (_STAT_GET_PACKED_BOOL(25060, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_028_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_028_M"));
 			
 				case joaat("MP_Christmas2018_Tee_029_M"):
 				case joaat("MP_Christmas2018_Tee_029_F"):
 					if (_STAT_GET_PACKED_BOOL(25061, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_029_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_029_M"));
 			
 				case joaat("MP_Christmas2018_Tee_030_M"):
 				case joaat("MP_Christmas2018_Tee_030_F"):
 					if (_STAT_GET_PACKED_BOOL(25062, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_030_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_030_M"));
 			
 				case joaat("MP_Christmas2018_Tee_031_M"):
 				case joaat("MP_Christmas2018_Tee_031_F"):
 					if (_STAT_GET_PACKED_BOOL(25063, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_031_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_031_M"));
 			
 				case joaat("MP_Christmas2018_Tee_032_M"):
 				case joaat("MP_Christmas2018_Tee_032_F"):
 					if (_STAT_GET_PACKED_BOOL(25064, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_032_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_032_M"));
 			
 				case joaat("MP_Christmas2018_Tee_033_M"):
 				case joaat("MP_Christmas2018_Tee_033_F"):
 					if (_STAT_GET_PACKED_BOOL(25065, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_033_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_033_M"));
 			
 				case joaat("MP_Christmas2018_Tee_034_M"):
 				case joaat("MP_Christmas2018_Tee_034_F"):
 					if (_STAT_GET_PACKED_BOOL(25066, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_034_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_034_M"));
 			
 				case joaat("MP_Christmas2018_Tee_035_M"):
 				case joaat("MP_Christmas2018_Tee_035_F"):
 					if (_STAT_GET_PACKED_BOOL(25067, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_035_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_035_M"));
 			
 				case joaat("MP_Christmas2018_Tee_036_M"):
 				case joaat("MP_Christmas2018_Tee_036_F"):
 					if (_STAT_GET_PACKED_BOOL(25068, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_036_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_036_M"));
 			
 				case joaat("MP_Christmas2018_Tee_037_M"):
 				case joaat("MP_Christmas2018_Tee_037_F"):
 					if (_STAT_GET_PACKED_BOOL(25069, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_037_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_037_M"));
 			
 				case joaat("MP_Christmas2018_Tee_038_M"):
 				case joaat("MP_Christmas2018_Tee_038_F"):
 					if (_STAT_GET_PACKED_BOOL(25070, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_038_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_038_M"));
 			
 				case joaat("MP_Christmas2018_Tee_039_M"):
 				case joaat("MP_Christmas2018_Tee_039_F"):
 					if (_STAT_GET_PACKED_BOOL(25071, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_039_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_039_M"));
 			
 				case joaat("MP_Christmas2018_Tee_040_M"):
 				case joaat("MP_Christmas2018_Tee_040_F"):
 					if (_STAT_GET_PACKED_BOOL(25072, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_040_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_040_M"));
 			
 				case joaat("MP_Christmas2018_Tee_041_M"):
 				case joaat("MP_Christmas2018_Tee_041_F"):
 					if (_STAT_GET_PACKED_BOOL(25073, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_041_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_041_M"));
 			
 				case joaat("MP_Christmas2018_Tee_042_M"):
 				case joaat("MP_Christmas2018_Tee_042_F"):
 					if (_STAT_GET_PACKED_BOOL(25074, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_042_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_042_M"));
 			
 				case joaat("MP_Christmas2018_Tee_043_M"):
 				case joaat("MP_Christmas2018_Tee_043_F"):
 					if (_STAT_GET_PACKED_BOOL(25075, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_043_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_043_M"));
 			
 				case joaat("MP_Christmas2018_Tee_044_M"):
 				case joaat("MP_Christmas2018_Tee_044_F"):
 					if (_STAT_GET_PACKED_BOOL(25076, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_044_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_044_M"));
 			
 				case joaat("MP_Christmas2018_Tee_045_M"):
 				case joaat("MP_Christmas2018_Tee_045_F"):
 					if (_STAT_GET_PACKED_BOOL(25077, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_045_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_045_M"));
 			
 				case joaat("MP_Christmas2018_Tee_046_M"):
 				case joaat("MP_Christmas2018_Tee_046_F"):
 					if (_STAT_GET_PACKED_BOOL(25078, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_046_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_046_M"));
 			
 				case joaat("MP_Christmas2018_Tee_047_M"):
 				case joaat("MP_Christmas2018_Tee_047_F"):
 					if (_STAT_GET_PACKED_BOOL(25079, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_047_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_047_M"));
 			
 				case joaat("MP_Christmas2018_Tee_048_M"):
 				case joaat("MP_Christmas2018_Tee_048_F"):
 					if (_STAT_GET_PACKED_BOOL(25080, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_048_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_048_M"));
 			
 				case joaat("MP_Christmas2018_Tee_049_M"):
 				case joaat("MP_Christmas2018_Tee_049_F"):
 					if (_STAT_GET_PACKED_BOOL(25081, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_049_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_049_M"));
 			
 				case joaat("MP_Christmas2018_Tee_050_M"):
 				case joaat("MP_Christmas2018_Tee_050_F"):
 					if (_STAT_GET_PACKED_BOOL(25082, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_050_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_050_M"));
 			
 				case joaat("MP_Christmas2018_Tee_051_M"):
 				case joaat("MP_Christmas2018_Tee_051_F"):
 					if (_STAT_GET_PACKED_BOOL(25083, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_051_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_051_M"));
 			
 				case joaat("MP_Christmas2018_Tee_052_M"):
 				case joaat("MP_Christmas2018_Tee_052_F"):
 					if (_STAT_GET_PACKED_BOOL(25084, -1) || _STAT_GET_PACKED_BOOL(41781, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_052_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_052_M"));
 			
 				case joaat("MP_Christmas2018_Tee_053_M"):
 				case joaat("MP_Christmas2018_Tee_053_F"):
 					if (_STAT_GET_PACKED_BOOL(25085, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_053_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_053_M"));
 			
 				case joaat("MP_Christmas2018_Tee_054_M"):
 				case joaat("MP_Christmas2018_Tee_054_F"):
 					if (_STAT_GET_PACKED_BOOL(25086, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_054_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_054_M"));
 			
 				case joaat("MP_Christmas2018_Tee_055_M"):
 				case joaat("MP_Christmas2018_Tee_055_F"):
 					if (_STAT_GET_PACKED_BOOL(25087, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_055_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_055_M"));
 			
 				case joaat("MP_Christmas2018_Tee_056_M"):
 				case joaat("MP_Christmas2018_Tee_056_F"):
 					if (_STAT_GET_PACKED_BOOL(25088, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_056_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_056_M"));
 			
 				case joaat("MP_Christmas2018_Tee_057_M"):
 				case joaat("MP_Christmas2018_Tee_057_F"):
 					if (_STAT_GET_PACKED_BOOL(25089, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_057_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_057_M"));
 			
 				case joaat("MP_Christmas2018_Tee_058_M"):
 				case joaat("MP_Christmas2018_Tee_058_F"):
 					if (_STAT_GET_PACKED_BOOL(25090, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_058_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_058_M"));
 			
 				case joaat("MP_Christmas2018_Tee_059_M"):
 				case joaat("MP_Christmas2018_Tee_059_F"):
 					if (_STAT_GET_PACKED_BOOL(25091, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_059_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_059_M"));
 			
 				case joaat("MP_Christmas2018_Tee_060_M"):
 				case joaat("MP_Christmas2018_Tee_060_F"):
 					if (_STAT_GET_PACKED_BOOL(25092, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_060_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_060_M"));
 			
 				case joaat("MP_Christmas2018_Tee_061_M"):
 				case joaat("MP_Christmas2018_Tee_061_F"):
 					if (_STAT_GET_PACKED_BOOL(25093, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_061_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_061_M"));
 			
 				case joaat("MP_Christmas2018_Tee_062_M"):
 				case joaat("MP_Christmas2018_Tee_062_F"):
 					if (_STAT_GET_PACKED_BOOL(25094, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_062_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_062_M"));
 			
 				case joaat("MP_Christmas2018_Tee_063_M"):
 				case joaat("MP_Christmas2018_Tee_063_F"):
 					if (_STAT_GET_PACKED_BOOL(25095, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_063_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_063_M"));
 			
 				case joaat("MP_Christmas2018_Tee_064_M"):
 				case joaat("MP_Christmas2018_Tee_064_F"):
 					if (_STAT_GET_PACKED_BOOL(25096, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_064_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_064_M"));
 			
 				case joaat("MP_Christmas2018_Tee_065_M"):
 				case joaat("MP_Christmas2018_Tee_065_F"):
 					if (_STAT_GET_PACKED_BOOL(25097, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_065_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_065_M"));
 			
 				case joaat("MP_Christmas2018_Tee_066_M"):
 				case joaat("MP_Christmas2018_Tee_066_F"):
 					if (_STAT_GET_PACKED_BOOL(25098, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_066_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_066_M"));
 			
 				case joaat("MP_Christmas2018_Tee_067_M"):
 				case joaat("MP_Christmas2018_Tee_067_F"):
 					if (_STAT_GET_PACKED_BOOL(25099, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tee_067_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tee_067_M"));
 			
 				case joaat("MP_Christmas2018_Tat_000_M"):
 				case joaat("MP_Christmas2018_Tat_000_F"):
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Christmas2018_Tat_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Christmas2018_Tat_000_M"));
 			}
 			break;
 	
 		case joaat("mpBattle_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Battle_Clothing_000_M"):
 				case joaat("MP_Battle_Clothing_000_F"):
 					if (_STAT_GET_PACKED_BOOL(22108, -1) || _STAT_GET_PACKED_BOOL(25006, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_000_M"));
 			
 				case joaat("MP_Battle_Clothing_002_M"):
 				case joaat("MP_Battle_Clothing_002_F"):
 					if (_STAT_GET_PACKED_BOOL(9481, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_002_M"));
 			
 				case joaat("MP_Battle_Clothing_003_M"):
 				case joaat("MP_Battle_Clothing_003_F"):
 					if (_STAT_GET_PACKED_BOOL(9470, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_003_M"));
 			
 				case joaat("MP_Battle_Clothing_004_M"):
 				case joaat("MP_Battle_Clothing_004_F"):
 					if (_STAT_GET_PACKED_BOOL(9475, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_004_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_004_M"));
 			
 				case joaat("MP_Battle_Clothing_005_M"):
 				case joaat("MP_Battle_Clothing_005_F"):
 					if (_STAT_GET_PACKED_BOOL(9472, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_005_M"));
 			
 				case joaat("MP_Battle_Clothing_006_M"):
 				case joaat("MP_Battle_Clothing_006_F"):
 					if (_STAT_GET_PACKED_BOOL(9465, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_006_M"));
 			
 				case joaat("MP_Battle_Clothing_007_M"):
 				case joaat("MP_Battle_Clothing_007_F"):
 					if (_STAT_GET_PACKED_BOOL(9463, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_007_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_007_M"));
 			
 				case joaat("MP_Battle_Clothing_008_M"):
 				case joaat("MP_Battle_Clothing_008_F"):
 					if (_STAT_GET_PACKED_BOOL(9464, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_008_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_008_M"));
 			
 				case joaat("MP_Battle_Clothing_009_M"):
 				case joaat("MP_Battle_Clothing_009_F"):
 					if (_STAT_GET_PACKED_BOOL(9468, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_009_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_009_M"));
 			
 				case joaat("MP_Battle_Clothing_010_M"):
 				case joaat("MP_Battle_Clothing_010_F"):
 					if (_STAT_GET_PACKED_BOOL(9469, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_010_M"));
 			
 				case joaat("MP_Battle_Clothing_011_M"):
 				case joaat("MP_Battle_Clothing_011_F"):
 					if (_STAT_GET_PACKED_BOOL(9479, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_011_M"));
 			
 				case joaat("MP_Battle_Clothing_012_M"):
 				case joaat("MP_Battle_Clothing_012_F"):
 					if (_STAT_GET_PACKED_BOOL(9473, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_012_M"));
 			
 				case joaat("MP_Battle_Clothing_013_M"):
 				case joaat("MP_Battle_Clothing_013_F"):
 					if (_STAT_GET_PACKED_BOOL(9480, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_013_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_013_M"));
 			
 				case joaat("MP_Battle_Clothing_014_M"):
 				case joaat("MP_Battle_Clothing_014_F"):
 					if (_STAT_GET_PACKED_BOOL(9476, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_014_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_014_M"));
 			
 				case joaat("MP_Battle_Clothing_015_M"):
 				case joaat("MP_Battle_Clothing_015_F"):
 					if (_STAT_GET_PACKED_BOOL(9477, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_015_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_015_M"));
 			
 				case joaat("MP_Battle_Clothing_016_M"):
 				case joaat("MP_Battle_Clothing_016_F"):
 					if (_STAT_GET_PACKED_BOOL(9471, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_016_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_016_M"));
 			
 				case joaat("MP_Battle_Clothing_017_M"):
 				case joaat("MP_Battle_Clothing_017_F"):
 					if (_STAT_GET_PACKED_BOOL(9474, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_017_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_017_M"));
 			
 				case joaat("MP_Battle_Clothing_018_M"):
 				case joaat("MP_Battle_Clothing_018_F"):
 					if (_STAT_GET_PACKED_BOOL(9467, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_018_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_018_M"));
 			
 				case joaat("MP_Battle_Clothing_019_M"):
 				case joaat("MP_Battle_Clothing_019_F"):
 					if (_STAT_GET_PACKED_BOOL(9478, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_019_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_019_M"));
 			
 				case joaat("MP_Battle_Clothing_020_M"):
 				case joaat("MP_Battle_Clothing_020_F"):
 					if (_STAT_GET_PACKED_BOOL(9462, -1))
 						return false;
 				
-					if (epctParam1 == joaat("MP_Battle_Clothing_020_M"))
+					if (iParam1 == joaat("MP_Battle_Clothing_020_M"))
 						if (_STAT_GET_PACKED_BOOL(27085, -1))
 							return false;
 					else if (_STAT_GET_PACKED_BOOL(27084, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_020_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_020_M"));
 			
 				case joaat("MP_Battle_Clothing_021_M"):
 				case joaat("MP_Battle_Clothing_021_F"):
 					if (_STAT_GET_PACKED_BOOL(9466, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_021_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_021_M"));
 			
 				case joaat("MP_Battle_Clothing_022_M"):
 				case joaat("MP_Battle_Clothing_022_F"):
 					if (_STAT_GET_PACKED_BOOL(22126, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_022_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_022_M"));
 			
 				case joaat("MP_Battle_Clothing_023_M"):
 				case joaat("MP_Battle_Clothing_023_F"):
 					if (_STAT_GET_PACKED_BOOL(22127, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_023_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_023_M"));
 			
 				case joaat("MP_Battle_Clothing_024_M"):
 				case joaat("MP_Battle_Clothing_024_F"):
 					if (_STAT_GET_PACKED_BOOL(22128, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_024_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_024_M"));
 			
 				case joaat("MP_Battle_Clothing_025_M"):
 				case joaat("MP_Battle_Clothing_025_F"):
 					if (_STAT_GET_PACKED_BOOL(22124, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_025_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_025_M"));
 			
 				case joaat("MP_Battle_Clothing_026_M"):
 				case joaat("MP_Battle_Clothing_026_F"):
 					if (_STAT_GET_PACKED_BOOL(22130, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_026_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_026_M"));
 			
 				case joaat("MP_Battle_Clothing_027_M"):
 				case joaat("MP_Battle_Clothing_027_F"):
 					if (_STAT_GET_PACKED_BOOL(22125, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_027_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_027_M"));
 			
 				case joaat("MP_Battle_Clothing_028_M"):
 				case joaat("MP_Battle_Clothing_028_F"):
 					if (_STAT_GET_PACKED_BOOL(22129, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_028_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_028_M"));
 			
 				case joaat("MP_Battle_Clothing_029_M"):
 				case joaat("MP_Battle_Clothing_029_F"):
 					if (_STAT_GET_PACKED_BOOL(22131, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_029_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_029_M"));
 			
 				case joaat("MP_Battle_Clothing_030_M"):
 				case joaat("MP_Battle_Clothing_030_F"):
 					if (_STAT_GET_PACKED_BOOL(22132, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_030_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_030_M"));
 			}
 		
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Battle_Clothing_031_M"):
 				case joaat("MP_Battle_Clothing_031_F"):
 					if (_STAT_GET_PACKED_BOOL(22147, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_031_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_031_M"));
 			
 				case joaat("MP_Battle_Clothing_032_M"):
 				case joaat("MP_Battle_Clothing_032_F"):
 					if (_STAT_GET_PACKED_BOOL(22148, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_032_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_032_M"));
 			
 				case joaat("MP_Battle_Clothing_033_M"):
 				case joaat("MP_Battle_Clothing_033_F"):
 					if (_STAT_GET_PACKED_BOOL(22149, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_033_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_033_M"));
 			
 				case joaat("MP_Battle_Clothing_034_M"):
 				case joaat("MP_Battle_Clothing_034_F"):
 					if (_STAT_GET_PACKED_BOOL(22150, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_034_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_034_M"));
 			
 				case joaat("MP_Battle_Clothing_035_M"):
 				case joaat("MP_Battle_Clothing_035_F"):
 					if (_STAT_GET_PACKED_BOOL(22151, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_035_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_035_M"));
 			
 				case joaat("MP_Battle_Clothing_036_M"):
 				case joaat("MP_Battle_Clothing_036_F"):
 					if (_STAT_GET_PACKED_BOOL(22152, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_036_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_036_M"));
 			
 				case joaat("MP_Battle_Clothing_037_M"):
 				case joaat("MP_Battle_Clothing_037_F"):
 					if (_STAT_GET_PACKED_BOOL(22153, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_037_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_037_M"));
 			
 				case joaat("MP_Battle_Clothing_038_M"):
 				case joaat("MP_Battle_Clothing_038_F"):
 					if (_STAT_GET_PACKED_BOOL(22154, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_038_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_038_M"));
 			
 				case joaat("MP_Battle_Clothing_039_M"):
 				case joaat("MP_Battle_Clothing_039_F"):
 					if (_STAT_GET_PACKED_BOOL(22155, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_039_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_039_M"));
 			
 				case joaat("MP_Battle_Clothing_040_M"):
 				case joaat("MP_Battle_Clothing_040_F"):
 					if (_STAT_GET_PACKED_BOOL(22156, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_040_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_040_M"));
 			
 				case joaat("MP_Battle_Clothing_041_M"):
 				case joaat("MP_Battle_Clothing_041_F"):
 					if (_STAT_GET_PACKED_BOOL(22157, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_041_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_041_M"));
 			
 				case joaat("MP_Battle_Clothing_042_M"):
 				case joaat("MP_Battle_Clothing_042_F"):
 					if (_STAT_GET_PACKED_BOOL(22158, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_042_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_042_M"));
 			
 				case joaat("MP_Battle_Clothing_043_M"):
 				case joaat("MP_Battle_Clothing_043_F"):
 					if (_STAT_GET_PACKED_BOOL(22159, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_043_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_043_M"));
 			
 				case joaat("MP_Battle_Clothing_044_M"):
 				case joaat("MP_Battle_Clothing_044_F"):
 					if (_STAT_GET_PACKED_BOOL(22160, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_044_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_044_M"));
 			
 				case joaat("MP_Battle_Clothing_045_M"):
 				case joaat("MP_Battle_Clothing_045_F"):
 					if (_STAT_GET_PACKED_BOOL(22161, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_045_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_045_M"));
 			
 				case joaat("MP_Battle_Clothing_046_M"):
 				case joaat("MP_Battle_Clothing_046_F"):
 					if (_STAT_GET_PACKED_BOOL(22162, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_046_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_046_M"));
 			
 				case joaat("MP_Battle_Clothing_047_M"):
 				case joaat("MP_Battle_Clothing_047_F"):
 					if (_STAT_GET_PACKED_BOOL(22163, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_047_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_047_M"));
 			
 				case joaat("MP_Battle_Clothing_048_M"):
 				case joaat("MP_Battle_Clothing_048_F"):
 					if (_STAT_GET_PACKED_BOOL(22164, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_048_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_048_M"));
 			
 				case joaat("MP_Battle_Clothing_049_M"):
 				case joaat("MP_Battle_Clothing_049_F"):
 					if (_STAT_GET_PACKED_BOOL(22165, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_049_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_049_M"));
 			
 				case joaat("MP_Battle_Clothing_050_M"):
 				case joaat("MP_Battle_Clothing_050_F"):
 					if (_STAT_GET_PACKED_BOOL(22166, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_050_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_050_M"));
 			
 				case joaat("MP_Battle_Clothing_051_M"):
 				case joaat("MP_Battle_Clothing_051_F"):
 					if (_STAT_GET_PACKED_BOOL(22167, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_051_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_051_M"));
 			
 				case joaat("MP_Battle_Clothing_052_M"):
 				case joaat("MP_Battle_Clothing_052_F"):
 					if (_STAT_GET_PACKED_BOOL(22168, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_052_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_052_M"));
 			
 				case joaat("MP_Battle_Clothing_053_M"):
 				case joaat("MP_Battle_Clothing_053_F"):
 					if (_STAT_GET_PACKED_BOOL(22169, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_053_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_053_M"));
 			
 				case joaat("MP_Battle_Clothing_054_M"):
 				case joaat("MP_Battle_Clothing_054_F"):
 					if (_STAT_GET_PACKED_BOOL(22170, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_054_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_054_M"));
 			
 				case joaat("MP_Battle_Clothing_055_M"):
 				case joaat("MP_Battle_Clothing_055_F"):
 					if (_STAT_GET_PACKED_BOOL(22171, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_055_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_055_M"));
 			
 				case joaat("MP_Battle_Clothing_056_M"):
 				case joaat("MP_Battle_Clothing_056_F"):
 					if (_STAT_GET_PACKED_BOOL(22172, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_056_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_056_M"));
 			
 				case joaat("MP_Battle_Clothing_057_M"):
 				case joaat("MP_Battle_Clothing_057_F"):
 					if (_STAT_GET_PACKED_BOOL(22173, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_057_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_057_M"));
 			
 				case joaat("MP_Battle_Clothing_058_M"):
 				case joaat("MP_Battle_Clothing_058_F"):
 					if (_STAT_GET_PACKED_BOOL(22174, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_058_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_058_M"));
 			
 				case joaat("MP_Battle_Clothing_059_M"):
 				case joaat("MP_Battle_Clothing_059_F"):
 					if (_STAT_GET_PACKED_BOOL(22175, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_059_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_059_M"));
 			
 				case joaat("MP_Battle_Clothing_060_M"):
 				case joaat("MP_Battle_Clothing_060_F"):
 					if (_STAT_GET_PACKED_BOOL(22176, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_060_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_060_M"));
 			
 				case joaat("MP_Battle_Clothing_061_M"):
 				case joaat("MP_Battle_Clothing_061_F"):
 					if (_STAT_GET_PACKED_BOOL(22177, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_061_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_061_M"));
 			
 				case joaat("MP_Battle_Clothing_062_M"):
 				case joaat("MP_Battle_Clothing_062_F"):
 					if (_STAT_GET_PACKED_BOOL(22178, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Battle_Clothing_062_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Battle_Clothing_062_M"));
 			}
 			break;
 	
 		case joaat("mpGunrunning_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Gunrunning_Award_019_M"):
 				case joaat("MP_Gunrunning_Award_025_F"):
 					if (_STAT_GET_PACKED_BOOL(15426, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_019_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_019_M"));
 			
 				case joaat("MP_Gunrunning_Award_020_M"):
 				case joaat("MP_Gunrunning_Award_020_F"):
 					if (_STAT_GET_PACKED_BOOL(15422, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_020_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_020_M"));
 			
 				case joaat("MP_Gunrunning_Award_020_M_ALT"):
 				case joaat("MP_Gunrunning_Award_020_F_ALT"):
 					if (_STAT_GET_PACKED_BOOL(15423, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_020_M_ALT"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_020_M_ALT"));
 			
 				case joaat("MP_Gunrunning_Award_021_M"):
 				case joaat("MP_Gunrunning_Award_021_F"):
 					if (_STAT_GET_PACKED_BOOL(15421, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_021_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_021_M"));
 			
 				case joaat("MP_Gunrunning_Award_022_M"):
 				case joaat("MP_Gunrunning_Award_026_F"):
 					if (_STAT_GET_PACKED_BOOL(15427, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_022_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_022_M"));
 			
 				case joaat("MP_Gunrunning_Award_023_M"):
 				case joaat("MP_Gunrunning_Award_023_F"):
 					if (_STAT_GET_PACKED_BOOL(15419, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_023_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_023_M"));
 			
 				case joaat("MP_Gunrunning_Award_024_M"):
 				case joaat("MP_Gunrunning_Award_024_F"):
 					if (_STAT_GET_PACKED_BOOL(15420, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_024_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_024_M"));
 			}
 		
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Gunrunning_Award_000_M"):
 				case joaat("MP_Gunrunning_Award_000_F"):
 					if (_STAT_GET_PACKED_BOOL(15394, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_000_M"));
 			
 				case joaat("MP_Gunrunning_Award_001_M"):
 				case joaat("MP_Gunrunning_Award_001_F"):
 					if (func_1881(209, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_001_M"));
 			
 				case joaat("MP_Gunrunning_Award_002_M"):
 				case joaat("MP_Gunrunning_Award_002_F"):
 					if (_STAT_GET_PACKED_BOOL(15406, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_002_M"));
 			
 				case joaat("MP_Gunrunning_Award_003_M"):
 				case joaat("MP_Gunrunning_Award_003_F"):
 					if (_STAT_GET_PACKED_BOOL(15395, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_003_M"));
 			
 				case joaat("MP_Gunrunning_Award_004_M"):
 				case joaat("MP_Gunrunning_Award_004_F"):
 					if (func_1881(209, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_004_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_004_M"));
 			
 				case joaat("MP_Gunrunning_Award_005_M"):
 				case joaat("MP_Gunrunning_Award_005_F"):
 					if (_STAT_GET_PACKED_BOOL(15410, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_005_M"));
 			
 				case joaat("MP_Gunrunning_Award_006_M"):
 				case joaat("MP_Gunrunning_Award_006_F"):
 					if (_STAT_GET_PACKED_BOOL(15407, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_006_M"));
 			
 				case joaat("MP_Gunrunning_Award_007_M"):
 				case joaat("MP_Gunrunning_Award_007_F"):
 					if (func_1881(209, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_007_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_007_M"));
 			
 				case joaat("MP_Gunrunning_Award_008_M"):
 				case joaat("MP_Gunrunning_Award_008_F"):
 					if (func_1881(209, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_008_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_008_M"));
 			
 				case joaat("MP_Gunrunning_Award_009_M"):
 				case joaat("MP_Gunrunning_Award_009_F"):
 					if (_STAT_GET_PACKED_BOOL(15414, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_009_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_009_M"));
 			
 				case joaat("MP_Gunrunning_Award_010_M"):
 				case joaat("MP_Gunrunning_Award_010_F"):
 					if (_STAT_GET_PACKED_BOOL(15415, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_010_M"));
 			
 				case joaat("MP_Gunrunning_Award_011_M"):
 				case joaat("MP_Gunrunning_Award_011_F"):
 					if (_STAT_GET_PACKED_BOOL(15399, -1) || _STAT_GET_PACKED_BOOL(41804, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_011_M"));
 			
 				case joaat("MP_Gunrunning_Award_012_M"):
 				case joaat("MP_Gunrunning_Award_012_F"):
 					if (_STAT_GET_PACKED_BOOL(15404, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_012_M"));
 			
 				case joaat("MP_Gunrunning_Award_013_M"):
 				case joaat("MP_Gunrunning_Award_013_F"):
 					if (func_1881(209, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_013_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_013_M"));
 			
 				case joaat("MP_Gunrunning_Award_014_M"):
 				case joaat("MP_Gunrunning_Award_014_F"):
 					if (_STAT_GET_PACKED_BOOL(15392, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_014_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_014_M"));
 			
 				case joaat("MP_Gunrunning_Award_015_M"):
 				case joaat("MP_Gunrunning_Award_015_F"):
 					if (_STAT_GET_PACKED_BOOL(15390, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_015_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_015_M"));
 			
 				case joaat("MP_Gunrunning_Award_016_M"):
 				case joaat("MP_Gunrunning_Award_016_F"):
 					if (_STAT_GET_PACKED_BOOL(15402, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_016_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_016_M"));
 			
 				case joaat("MP_Gunrunning_Award_017_M"):
 				case joaat("MP_Gunrunning_Award_017_F"):
 					if (_STAT_GET_PACKED_BOOL(15416, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_017_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_017_M"));
 			
 				case joaat("MP_Gunrunning_Award_018_M"):
 				case joaat("MP_Gunrunning_Award_018_F"):
 					if (func_1881(209, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Gunrunning_Award_018_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Gunrunning_Award_018_M"));
 			}
 			break;
 	
 		case joaat("mpBiker_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Biker_Tee_022_M"):
 				case joaat("MP_Biker_Tee_022_F"):
 					if (_STAT_GET_PACKED_BOOL(9366, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_022_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_022_M"));
 			
 				case joaat("MP_Biker_Tee_023_M"):
 				case joaat("MP_Biker_Tee_023_F"):
 					if (_STAT_GET_PACKED_BOOL(9367, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_023_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_023_M"));
 			
 				case joaat("MP_Biker_Tee_024_M"):
 				case joaat("MP_Biker_Tee_024_F"):
 					if (_STAT_GET_PACKED_BOOL(9369, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_024_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_024_M"));
 			
 				case joaat("MP_Biker_Tee_025_M"):
 				case joaat("MP_Biker_Tee_025_F"):
 					if (_STAT_GET_PACKED_BOOL(9368, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_025_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_025_M"));
 			
 				case joaat("MP_Biker_Tee_047_M"):
 				case joaat("MP_Biker_Tee_047_F"):
 					if (_STAT_GET_PACKED_BOOL(9365, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_047_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_047_M"));
 			
 				case joaat("MP_Biker_Tee_048_M"):
 				case joaat("MP_Biker_Tee_048_F"):
 					if (_STAT_GET_PACKED_BOOL(9364, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_048_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_048_M"));
 			
 				case joaat("MP_Biker_Tee_049_M"):
 				case joaat("MP_Biker_Tee_049_F"):
@@ -187520,261 +187520,261 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 					if (_STAT_GET_PACKED_BOOL(9363, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_049_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_049_M"));
 			
 				case joaat("MP_Biker_Tee_050_M"):
 				case joaat("MP_Biker_Tee_050_F"):
 					if (_STAT_GET_PACKED_BOOL(9362, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_050_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_050_M"));
 			
 				case joaat("MP_Biker_Tee_051_M"):
 				case joaat("MP_Biker_Tee_051_F"):
 					if (_STAT_GET_PACKED_BOOL(9370, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_051_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_051_M"));
 			
 				case joaat("MP_Biker_Tee_052_M"):
 				case joaat("MP_Biker_Tee_052_F"):
 					if (_STAT_GET_PACKED_BOOL(9371, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_052_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_052_M"));
 			
 				case joaat("MP_Biker_Tee_053_M"):
 				case joaat("MP_Biker_Tee_053_F"):
 					if (_STAT_GET_PACKED_BOOL(9372, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_053_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_053_M"));
 			
 				case joaat("MP_Biker_Tee_054_M"):
 				case joaat("MP_Biker_Tee_054_F"):
 					if (_STAT_GET_PACKED_BOOL(9373, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_054_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_054_M"));
 			
 				case joaat("MP_Biker_Tee_055_M"):
 				case joaat("MP_Biker_Tee_055_F"):
 					if (_STAT_GET_PACKED_BOOL(9374, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Tee_055_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Tee_055_M"));
 			
 				case joaat("MP_Biker_Award_000_M"):
 				case joaat("MP_Biker_Award_000_F"):
 					if (_STAT_GET_PACKED_BOOL(9384, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Award_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Award_000_M"));
 			
 				case joaat("MP_Biker_Award_001_M"):
 				case joaat("MP_Biker_Award_001_F"):
 					if (_STAT_GET_PACKED_BOOL(9385, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_Biker_Award_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_Biker_Award_001_M"));
 			}
 			break;
 	
 		case joaat("mpExecutive_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_exec_prizes_015_M"):
 				case joaat("MP_exec_prizes_015_F"):
 					if (_STAT_GET_PACKED_BOOL(7551, -1) || func_372(3792, -1) >= Global_262145.f_16795)
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_015_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_015_M"));
 			
 				case joaat("MP_exec_prizes_000_M"):
 				case joaat("MP_exec_prizes_000_F"):
 					if (_STAT_GET_PACKED_BOOL(7467, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_000_M"));
 			
 				case joaat("MP_exec_prizes_001_M"):
 				case joaat("MP_exec_prizes_001_F"):
 					if (_STAT_GET_PACKED_BOOL(7468, -1))
 						return false;
 				
-					if (epctParam1 == joaat("MP_exec_prizes_001_M"))
+					if (iParam1 == joaat("MP_exec_prizes_001_M"))
 						if (_STAT_GET_PACKED_BOOL(27083, -1))
 							return false;
 					else if (_STAT_GET_PACKED_BOOL(27086, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_001_M"));
 			
 				case joaat("MP_exec_prizes_002_M"):
 				case joaat("MP_exec_prizes_002_F"):
 					if (_STAT_GET_PACKED_BOOL(7469, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_002_M"));
 			
 				case joaat("MP_exec_prizes_003_M"):
 				case joaat("MP_exec_prizes_003_F"):
 					if (_STAT_GET_PACKED_BOOL(7470, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_003_M"));
 			
 				case joaat("MP_exec_prizes_004_M"):
 				case joaat("MP_exec_prizes_004_F"):
 					if (_STAT_GET_PACKED_BOOL(7471, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_004_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_004_M"));
 			
 				case joaat("MP_exec_prizes_005_M"):
 				case joaat("MP_exec_prizes_005_F"):
 					if (_STAT_GET_PACKED_BOOL(7472, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_005_M"));
 			
 				case joaat("MP_exec_prizes_006_M"):
 				case joaat("MP_exec_prizes_006_F"):
 					if (_STAT_GET_PACKED_BOOL(7473, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_006_M"));
 			
 				case joaat("MP_exec_prizes_007_M"):
 				case joaat("MP_exec_prizes_007_F"):
 					if (_STAT_GET_PACKED_BOOL(7474, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_007_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_007_M"));
 			
 				case joaat("MP_exec_prizes_008_M"):
 				case joaat("MP_exec_prizes_008_F"):
 					if (_STAT_GET_PACKED_BOOL(7475, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_008_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_008_M"));
 			
 				case joaat("MP_exec_prizes_009_M"):
 				case joaat("MP_exec_prizes_009_F"):
 					if (_STAT_GET_PACKED_BOOL(7476, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_009_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_009_M"));
 			
 				case joaat("MP_exec_prizes_010_M"):
 				case joaat("MP_exec_prizes_010_F"):
 					if (_STAT_GET_PACKED_BOOL(7477, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_010_M"));
 			
 				case joaat("MP_exec_prizes_011_M"):
 				case joaat("MP_exec_prizes_011_F"):
 					if (_STAT_GET_PACKED_BOOL(7478, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_011_M"));
 			
 				case joaat("MP_exec_prizes_012_M"):
 				case joaat("MP_exec_prizes_012_F"):
 					if (_STAT_GET_PACKED_BOOL(7479, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_012_M"));
 			
 				case joaat("MP_exec_prizes_013_M"):
 				case joaat("MP_exec_prizes_013_F"):
 					if (_STAT_GET_PACKED_BOOL(7480, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_013_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_013_M"));
 			
 				case joaat("MP_exec_prizes_014_M"):
 				case joaat("MP_exec_prizes_014_F"):
 					if (_STAT_GET_PACKED_BOOL(7481, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_exec_prizes_014_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_exec_prizes_014_M"));
 			}
 			break;
 	
 		case joaat("mpHalloween_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("HW_Tee_000_F"):
 				case joaat("HW_Tee_000_M"):
 					if (_STAT_GET_PACKED_BOOL(4260, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_000_M"));
 			
 				case joaat("HW_Tee_001_F"):
 				case joaat("HW_Tee_001_M"):
 					if (_STAT_GET_PACKED_BOOL(4257, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_001_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_001_M"));
 			
 				case joaat("HW_Tee_002_F"):
 				case joaat("HW_Tee_002_M"):
 					if (_STAT_GET_PACKED_BOOL(4269, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_002_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_002_M"));
 			
 				case joaat("HW_Tee_003_F"):
 				case joaat("HW_Tee_003_M"):
 					if (_STAT_GET_PACKED_BOOL(4261, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_003_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_003_M"));
 			
 				case joaat("HW_Tee_004_F"):
 				case joaat("HW_Tee_004_M"):
 					if (_STAT_GET_PACKED_BOOL(4259, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_004_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_004_M"));
 			
 				case joaat("HW_Tee_005_F"):
 				case joaat("HW_Tee_005_M"):
 					if (_STAT_GET_PACKED_BOOL(4268, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_005_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_005_M"));
 			
 				case joaat("HW_Tee_006_F"):
 				case joaat("HW_Tee_006_M"):
 					if (_STAT_GET_PACKED_BOOL(4265, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_006_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_006_M"));
 			
 				case joaat("HW_Tee_007_F"):
 				case joaat("HW_Tee_007_M"):
 					if (_STAT_GET_PACKED_BOOL(4258, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_007_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_007_M"));
 			
 				case joaat("HW_Tee_008_F"):
 				case joaat("HW_Tee_008_M"):
 					if (_STAT_GET_PACKED_BOOL(4264, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_008_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_008_M"));
 			
 				case joaat("HW_Tee_009_F"):
 				case joaat("HW_Tee_009_M"):
 					if (_STAT_GET_PACKED_BOOL(4267, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_009_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_009_M"));
 			
 				case joaat("HW_Tee_010_F"):
 				case joaat("HW_Tee_010_M"):
@@ -187784,65 +187784,65 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 					if (_STAT_GET_PACKED_BOOL(27079, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_010_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_010_M"));
 			
 				case joaat("HW_Tee_011_F"):
 				case joaat("HW_Tee_011_M"):
 					if (_STAT_GET_PACKED_BOOL(4263, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_011_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_011_M"));
 			
 				case joaat("HW_Tee_012_F"):
 				case joaat("HW_Tee_012_M"):
 					if (_STAT_GET_PACKED_BOOL(4266, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("HW_Tee_012_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("HW_Tee_012_M"));
 			}
 			break;
 	
 		case joaat("mpLowrider_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Bennys_000_M"):
 				case joaat("MP_Bennys_001_M"):
 					if (func_372(2934, -1) > PV_COMP_HEAD)
 						return false;
 				
-					if (epctParam1 == joaat("MP_Bennys_001_M"))
+					if (iParam1 == joaat("MP_Bennys_001_M"))
 						if (_STAT_GET_PACKED_BOOL(27068, -1))
 							return false;
 				
-					return !func_2318(ecaParam2, epctParam1, true);
+					return !func_2318(ecaParam2, iParam1, true);
 			
 				case joaat("MP_Bennys_000_F"):
 				case joaat("MP_Bennys_001_F"):
 					if (func_372(2934, -1) > PV_COMP_HEAD)
 						return false;
 				
-					if (epctParam1 == joaat("MP_Bennys_001_F"))
+					if (iParam1 == joaat("MP_Bennys_001_F"))
 						if (_STAT_GET_PACKED_BOOL(27068, -1))
 							return false;
 				
-					return !func_2318(ecaParam2, epctParam1, false);
+					return !func_2318(ecaParam2, iParam1, false);
 			}
 			break;
 	
 		case joaat("mpxmas_604490_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_IHeartLC_000_M"):
 				case joaat("MP_IHeartLC_001_F"):
 					if (_STAT_GET_PACKED_BOOL(113, -1))
 						return false;
 				
-					return !func_2318(ecaParam2, epctParam1, epctParam1 == joaat("MP_IHeartLC_000_M"));
+					return !func_2318(ecaParam2, iParam1, iParam1 == joaat("MP_IHeartLC_000_M"));
 			}
 			break;
 	
 		case joaat("mpHeist_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Award_M_Tshirt_004"):
 				case joaat("MP_Award_M_Tshirt_005"):
@@ -187854,7 +187854,7 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 				case joaat("MP_Award_M_Tshirt_011"):
 				case joaat("MP_Award_M_Tshirt_012"):
 				case joaat("MP_Award_M_Tshirt_013"):
-					if (epctParam1 == joaat("MP_Award_M_Tshirt_004"))
+					if (iParam1 == joaat("MP_Award_M_Tshirt_004"))
 					{
 						if (_STAT_GET_PACKED_BOOL(27082, -1))
 							return false;
@@ -187862,53 +187862,53 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 						if (_STAT_GET_PACKED_BOOL(3770, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_005"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_005"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3771, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_006"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_006"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3772, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_007"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_007"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3773, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_008"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_008"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3774, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_009"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_009"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3775, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_010"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_010"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3776, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_011"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_011"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3777, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_012"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_012"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3778, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_M_Tshirt_013"))
+					else if (iParam1 == joaat("MP_Award_M_Tshirt_013"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3779, -1) || _STAT_GET_PACKED_BOOL(27084, -1))
 							return false;
 					}
 				
-					return !func_2318(ecaParam2, epctParam1, true);
+					return !func_2318(ecaParam2, iParam1, true);
 			
 				case joaat("MP_Award_F_Tshirt_004"):
 				case joaat("MP_Award_F_Tshirt_005"):
@@ -187920,7 +187920,7 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 				case joaat("MP_Award_F_Tshirt_011"):
 				case joaat("MP_Award_F_Tshirt_012"):
 				case joaat("MP_Award_F_Tshirt_013"):
-					if (epctParam1 == joaat("MP_Award_F_Tshirt_004"))
+					if (iParam1 == joaat("MP_Award_F_Tshirt_004"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3770, -1))
 							return false;
@@ -187928,53 +187928,53 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 						if (_STAT_GET_PACKED_BOOL(27082, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_005"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_005"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3771, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_006"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_006"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3772, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_007"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_007"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3773, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_008"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_008"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3774, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_009"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_009"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3775, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_010"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_010"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3776, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_011"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_011"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3777, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_012"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_012"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3778, -1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_Award_F_Tshirt_013"))
+					else if (iParam1 == joaat("MP_Award_F_Tshirt_013"))
 					{
 						if (_STAT_GET_PACKED_BOOL(3779, -1) || _STAT_GET_PACKED_BOOL(27083, -1))
 							return false;
 					}
 				
-					return !func_2318(ecaParam2, epctParam1, false);
+					return !func_2318(ecaParam2, iParam1, false);
 			
 				case joaat("MP_Elite_M_Tshirt"):
 				case joaat("MP_Elite_M_Tshirt_1"):
@@ -187988,19 +187988,19 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			break;
 	
 		case joaat("mpIndependence_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("FM_Ind_M_Award_000"):
 				case joaat("FM_Ind_F_Award_000"):
 					return !_STAT_GET_PACKED_BOOL(3593, -1);
 			}
 		
-			if (!Global_262145.f_8506 && !func_2318(ecaParam2, epctParam1, false))
+			if (!Global_262145.f_8506 && !func_2318(ecaParam2, iParam1, false))
 				return true;
 			break;
 	
 		case joaat("mpHipster_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case 1443536758:
 				case 1333229624:
@@ -188106,7 +188106,7 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			break;
 	
 		case joaat("mpPilot_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Fli_M_Tshirt_000"):
 				case joaat("MP_Fli_F_Tshirt_000"):
@@ -188115,7 +188115,7 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			break;
 	
 		case joaat("mpLTS_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("FM_LTS_M_Tshirt_000"):
 				case joaat("FM_LTS_F_Tshirt_000"):
@@ -188124,10 +188124,10 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			break;
 	
 		case joaat("mpLuxe_overlays"):
-			if (epctParam1 == joaat("MP_LUXE_VDG_006_F"))
+			if (iParam1 == joaat("MP_LUXE_VDG_006_F"))
 				return true;
 		
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_FAKE_DIS_000_M"):
 				case joaat("MP_FAKE_DIS_000_F"):
@@ -188174,14 +188174,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_000_F"):
 				case joaat("MP_FILM_000_M"):
-					if (epctParam1 == joaat("MP_FILM_000_F"))
+					if (iParam1 == joaat("MP_FILM_000_F"))
 					{
 						type = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type, 0))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_000_M"))
+					else if (iParam1 == joaat("MP_FILM_000_M"))
 					{
 						type2 = func_372(2424, -1);
 					
@@ -188193,14 +188193,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_001_F"):
 				case joaat("MP_FILM_001_M"):
-					if (epctParam1 == joaat("MP_FILM_001_F"))
+					if (iParam1 == joaat("MP_FILM_001_F"))
 					{
 						type3 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type3, 1))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_001_M"))
+					else if (iParam1 == joaat("MP_FILM_001_M"))
 					{
 						type4 = func_372(2424, -1);
 					
@@ -188212,14 +188212,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_002_F"):
 				case joaat("MP_FILM_002_M"):
-					if (epctParam1 == joaat("MP_FILM_002_F"))
+					if (iParam1 == joaat("MP_FILM_002_F"))
 					{
 						type5 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type5, 2))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_002_M"))
+					else if (iParam1 == joaat("MP_FILM_002_M"))
 					{
 						type6 = func_372(2424, -1);
 					
@@ -188231,14 +188231,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_003_F"):
 				case joaat("MP_FILM_003_M"):
-					if (epctParam1 == joaat("MP_FILM_003_F"))
+					if (iParam1 == joaat("MP_FILM_003_F"))
 					{
 						type7 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type7, 3))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_003_M"))
+					else if (iParam1 == joaat("MP_FILM_003_M"))
 					{
 						type8 = func_372(2424, -1);
 					
@@ -188250,14 +188250,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_004_F"):
 				case joaat("MP_FILM_004_M"):
-					if (epctParam1 == joaat("MP_FILM_004_F"))
+					if (iParam1 == joaat("MP_FILM_004_F"))
 					{
 						type9 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type9, 4))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_004_M"))
+					else if (iParam1 == joaat("MP_FILM_004_M"))
 					{
 						type10 = func_372(2424, -1);
 					
@@ -188269,14 +188269,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_005_F"):
 				case joaat("MP_FILM_005_M"):
-					if (epctParam1 == joaat("MP_FILM_005_F"))
+					if (iParam1 == joaat("MP_FILM_005_F"))
 					{
 						type11 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type11, 5))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_005_M"))
+					else if (iParam1 == joaat("MP_FILM_005_M"))
 					{
 						type12 = func_372(2424, -1);
 					
@@ -188288,14 +188288,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_006_F"):
 				case joaat("MP_FILM_006_M"):
-					if (epctParam1 == joaat("MP_FILM_006_F"))
+					if (iParam1 == joaat("MP_FILM_006_F"))
 					{
 						type13 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type13, 6))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_006_M"))
+					else if (iParam1 == joaat("MP_FILM_006_M"))
 					{
 						type14 = func_372(2424, -1);
 					
@@ -188307,14 +188307,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_007_F"):
 				case joaat("MP_FILM_007_M"):
-					if (epctParam1 == joaat("MP_FILM_007_F"))
+					if (iParam1 == joaat("MP_FILM_007_F"))
 					{
 						type15 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type15, 7))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_007_M"))
+					else if (iParam1 == joaat("MP_FILM_007_M"))
 					{
 						type16 = func_372(2424, -1);
 					
@@ -188326,14 +188326,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_008_F"):
 				case joaat("MP_FILM_008_M"):
-					if (epctParam1 == joaat("MP_FILM_008_F"))
+					if (iParam1 == joaat("MP_FILM_008_F"))
 					{
 						type17 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type17, 8))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_008_M"))
+					else if (iParam1 == joaat("MP_FILM_008_M"))
 					{
 						type18 = func_372(2424, -1);
 					
@@ -188345,14 +188345,14 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			
 				case joaat("MP_FILM_009_F"):
 				case joaat("MP_FILM_009_M"):
-					if (epctParam1 == joaat("MP_FILM_009_F"))
+					if (iParam1 == joaat("MP_FILM_009_F"))
 					{
 						type19 = func_372(2444, -1);
 					
 						if (IS_BIT_SET(type19, 9))
 							return false;
 					}
-					else if (epctParam1 == joaat("MP_FILM_009_M"))
+					else if (iParam1 == joaat("MP_FILM_009_M"))
 					{
 						type20 = func_372(2424, -1);
 					
@@ -188365,7 +188365,7 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			break;
 	
 		case joaat("mpLuxe2_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_Luxe_Tat_030_M"):
 				case joaat("MP_Luxe_Tat_031_M"):
@@ -188378,7 +188378,7 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 			break;
 	
 		case joaat("multiplayer_overlays"):
-			switch (epctParam1)
+			switch (iParam1)
 			{
 				case joaat("MP_FM_OGA_000_m"):
 				case joaat("MP_FM_OGA_001_m"):
@@ -188398,23 +188398,23 @@ BOOL func_2311(int iParam0, ePedComponentType epctParam1, eControlAction ecaPara
 
 BOOL func_2312(eControlAction ecaParam0, int iParam1) // Position - 0xAC6D4 (706260)
 {
-	ePedComponentType type;
 	int num;
+	int num2;
 
 	if (func_2314(ecaParam0) == 16715)
 		return false;
 
-	type = func_2313(ecaParam0, iParam1);
-	num = ecaParam0;
-	return IS_BIT_SET(type, func_1468(num));
+	num = func_2313(ecaParam0, iParam1);
+	num2 = ecaParam0;
+	return IS_BIT_SET(num, func_1468(num2));
 }
 
 ePedComponentType func_2313(eControlAction ecaParam0, int iParam1) // Position - 0xAC703 (706307)
 {
-	ePedComponentType type;
+	int num;
 
-	type = func_372(func_2314(ecaParam0), iParam1);
-	return type;
+	num = func_372(func_2314(ecaParam0), iParam1);
+	return num;
 }
 
 int func_2314(eControlAction ecaParam0) // Position - 0xAC71B (706331)
@@ -188653,13 +188653,13 @@ BOOL func_2317(int iParam0) // Position - 0xACB37 (707383)
 	return false;
 }
 
-BOOL func_2318(eControlAction ecaParam0, ePedComponentType epctParam1, BOOL bParam2) // Position - 0xACB60 (707424)
+BOOL func_2318(eControlAction ecaParam0, int iParam1, BOOL bParam2) // Position - 0xACB60 (707424)
 {
 	if (ecaParam0 == -1)
 		if (bParam2)
-			ecaParam0 = func_2321(epctParam1, 3);
+			ecaParam0 = func_2321(iParam1, 3);
 		else
-			ecaParam0 = func_2321(epctParam1, 4);
+			ecaParam0 = func_2321(iParam1, 4);
 
 	return func_2312(ecaParam0, -1) || func_2319(ecaParam0, -1);
 }
@@ -191729,36 +191729,36 @@ void func_2329(char* sParam0, int iParam1, Ped pedParam2, char* sParam3, char* s
 
 BOOL func_2330(eControlAction ecaParam0, int iParam1) // Position - 0xB1F88 (728968)
 {
-	ePedComponentType type;
 	int num;
+	int num2;
 
 	if (ecaParam0 == -1)
 		return false;
 
-	type = func_2331(ecaParam0, iParam1);
-	num = func_1468(ecaParam0);
+	num = func_2331(ecaParam0, iParam1);
+	num2 = func_1468(ecaParam0);
 
-	if (num < 0 || num >= 32)
+	if (num2 < 0 || num2 >= 32)
 		return false;
 
-	return IS_BIT_SET(type, num);
+	return IS_BIT_SET(num, num2);
 }
 
-ePedComponentType func_2331(eControlAction ecaParam0, int iParam1) // Position - 0xB1FC7 (729031)
+int func_2331(eControlAction ecaParam0, int iParam1) // Position - 0xB1FC7 (729031)
 {
 	int num;
-	ePedComponentType type;
+	int num2;
 
 	num = func_2332(ecaParam0);
 
 	if (num == 16715)
 		if (func_1183() == 2 && func_2012() == 2)
-			return PV_COMP_HEAD;
+			return 0;
 		else
-			return PV_COMP_HEAD;
+			return 0;
 
-	type = func_372(num, iParam1);
-	return type;
+	num2 = func_372(num, iParam1);
+	return num2;
 }
 
 int func_2332(int iParam0) // Position - 0xB200D (729101)
@@ -191978,10 +191978,10 @@ BOOL func_2334(Ped pedParam0, ePedComponentType epctParam1) // Position - 0xB241
 {
 	int pedDrawableVariation;
 	int pedTextureVariation;
+	int num;
 	ePedComponentType type;
-	ePedComponentType type2;
 	Hash componentHash;
-	ePedComponentType type3;
+	ePedComponentType type2;
 	Hash componentHash2;
 
 	if (!PED::IS_PED_INJURED(pedParam0))
@@ -191989,22 +191989,22 @@ BOOL func_2334(Ped pedParam0, ePedComponentType epctParam1) // Position - 0xB241
 		if (ENTITY::GET_ENTITY_MODEL(pedParam0) == joaat("MP_M_Freemode_01"))
 		{
 			pedDrawableVariation = PED::GET_PED_DRAWABLE_VARIATION(pedParam0, PV_COMP_JBIB);
-			type = func_372(1759, -1);
+			num = func_372(1759, -1);
 		
 			if (epctParam1 != -1)
-				type = epctParam1;
+				num = epctParam1;
 		
 			if (pedDrawableVariation > 15)
 			{
-				type2 = func_2339(pedParam0, 11, PV_COMP_INVALID);
+				type = func_2339(pedParam0, 11, PV_COMP_INVALID);
 			
-				if (type2 >= 237)
+				if (type >= 237)
 				{
-					componentHash = func_2335(joaat("MP_M_Freemode_01"), type2, 11, 3);
+					componentHash = func_2335(joaat("MP_M_Freemode_01"), type, 11, 3);
 				
 					if (EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash, joaat("TAT_DECL"), 0) || EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash, joaat("MULTI_DECAL"), 0) || EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash, joaat("TAT_DECL_NO_SAVE"), 0))
 					{
-						switch (type)
+						switch (num)
 						{
 							case joaat("MP_Elite_M_Tshirt_1"):
 							case joaat("MP_Battle_Clothing_000_M"):
@@ -192045,10 +192045,10 @@ BOOL func_2334(Ped pedParam0, ePedComponentType epctParam1) // Position - 0xB241
 		{
 			pedDrawableVariation = PED::GET_PED_DRAWABLE_VARIATION(pedParam0, PV_COMP_JBIB);
 			pedTextureVariation = PED::GET_PED_TEXTURE_VARIATION(pedParam0, PV_COMP_JBIB);
-			type = func_372(1759, -1);
+			num = func_372(1759, -1);
 		
-			if (epctParam1 != PV_COMP_INVALID)
-				type = epctParam1;
+			if (epctParam1 != -1)
+				num = epctParam1;
 		
 			if (pedDrawableVariation == 3)
 			{
@@ -192057,15 +192057,15 @@ BOOL func_2334(Ped pedParam0, ePedComponentType epctParam1) // Position - 0xB241
 			}
 			else if (pedDrawableVariation > 15)
 			{
-				type3 = func_2339(pedParam0, 11, PV_COMP_INVALID);
+				type2 = func_2339(pedParam0, 11, PV_COMP_INVALID);
 			
-				if (type3 >= 256)
+				if (type2 >= 256)
 				{
-					componentHash2 = func_2335(joaat("MP_F_Freemode_01"), type3, 11, 4);
+					componentHash2 = func_2335(joaat("MP_F_Freemode_01"), type2, 11, 4);
 				
 					if (EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash2, joaat("TAT_DECL"), 0) || EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash2, joaat("MULTI_DECAL"), 0) || EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash2, joaat("TAT_DECL_NO_SAVE"), 0))
 					{
-						switch (type)
+						switch (num)
 						{
 							case joaat("MP_Elite_F_Tshirt_1"):
 							case joaat("MP_Battle_Clothing_000_F"):
@@ -195279,8 +195279,8 @@ void func_2366(ePedComponentType epctParam0) // Position - 0xB7590 (750992)
 
 void func_2367(int iParam0, int iParam1, ePedComponentType epctParam2, char* sParam3, int iParam4, int iParam5, int iParam6, BOOL bParam7, int iParam8, int iParam9, BOOL bParam10) // Position - 0xB774B (751435)
 {
-	ePedComponentType type;
 	int num;
+	int num2;
 
 	iParam0->f_6 = 0;
 	*iParam0 = iParam9;
@@ -195379,21 +195379,21 @@ void func_2367(int iParam0, int iParam1, ePedComponentType epctParam2, char* sPa
 			if (func_1429(14))
 				return;
 		
-			type = func_372(func_2370(iParam1, iParam0->f_2), Global_80060);
+			num = func_372(func_2370(iParam1, iParam0->f_2), Global_80060);
 		
-			if (IS_BIT_SET(type, iParam0->f_1))
+			if (IS_BIT_SET(num, iParam0->f_1))
 				MISC::SET_BIT(&(iParam0->f_6), 1);
 		
-			type = func_372(func_2369(iParam1, iParam0->f_2), Global_80060);
+			num = func_372(func_2369(iParam1, iParam0->f_2), Global_80060);
 		
-			if (IS_BIT_SET(type, iParam0->f_1))
+			if (IS_BIT_SET(num, iParam0->f_1))
 				MISC::SET_BIT(&(iParam0->f_6), 2);
 		
-			if (func_2368(iParam1, iParam0->f_2, &num))
+			if (func_2368(iParam1, iParam0->f_2, &num2))
 			{
-				type = func_372(num, Global_80060);
+				num = func_372(num2, Global_80060);
 			
-				if (!IS_BIT_SET(type, iParam0->f_1))
+				if (!IS_BIT_SET(num, iParam0->f_1))
 					MISC::SET_BIT(&(iParam0->f_6), 4);
 			}
 		}
@@ -196602,7 +196602,7 @@ BOOL func_2372(ePedComponentType epctParam0, int iParam1, BOOL bParam2, BOOL bPa
 	int num;
 	int num2;
 	int num3;
-	ePedComponentType type;
+	int num4;
 
 	num = Global_80060;
 
@@ -196611,8 +196611,8 @@ BOOL func_2372(ePedComponentType epctParam0, int iParam1, BOOL bParam2, BOOL bPa
 
 	if (func_2373(epctParam0, iParam1, &num3, &num2, bParam2, bParam3))
 	{
-		type = func_372(num3, num);
-		return IS_BIT_SET(type, num2);
+		num4 = func_372(num3, num);
+		return IS_BIT_SET(num4, num2);
 	}
 
 	return false;
@@ -224021,7 +224021,7 @@ BOOL func_2411(Ped pedParam0, BOOL bParam1) // Position - 0xD2C7D (863357)
 						case 1:
 						case 7:
 						case 12:
-							action = func_2412(joaat("MP_M_Freemode_01"), 11, func_2339(pedParam0, 11, PV_COMP_INVALID), PV_COMP_HEAD);
+							action = func_2412(joaat("MP_M_Freemode_01"), 11, func_2339(pedParam0, 11, PV_COMP_INVALID), 0);
 						
 							if (pedTextureVariation == 1 && action == INPUT_VEH_FLY_THROTTLE_DOWN || pedTextureVariation == 7 && action == INPUT_VEH_FLY_YAW_LEFT || pedTextureVariation == 12 && action == INPUT_VEH_FLY_THROTTLE_UP)
 								return 1;
@@ -224184,7 +224184,7 @@ BOOL func_2411(Ped pedParam0, BOOL bParam1) // Position - 0xD2C7D (863357)
 						case 7:
 						case 4:
 						case 9:
-							action2 = func_2412(joaat("MP_F_Freemode_01"), 11, func_2339(pedParam0, 11, PV_COMP_INVALID), PV_COMP_HEAD);
+							action2 = func_2412(joaat("MP_F_Freemode_01"), 11, func_2339(pedParam0, 11, PV_COMP_INVALID), 0);
 						
 							if (pedTextureVariation == 7 && action2 == INPUT_VEH_FLY_THROTTLE_DOWN || pedTextureVariation == 4 && action2 == INPUT_VEH_FLY_YAW_LEFT || pedTextureVariation == 9 && action2 == INPUT_VEH_FLY_THROTTLE_UP)
 								return 1;
@@ -224253,7 +224253,7 @@ BOOL func_2411(Ped pedParam0, BOOL bParam1) // Position - 0xD2C7D (863357)
 						case 7:
 						case 4:
 						case 9:
-							action3 = func_2412(joaat("MP_F_Freemode_01"), 11, func_2339(pedParam0, 11, PV_COMP_INVALID), PV_COMP_HEAD);
+							action3 = func_2412(joaat("MP_F_Freemode_01"), 11, func_2339(pedParam0, 11, PV_COMP_INVALID), 0);
 						
 							if (pedTextureVariation == 7 && action3 == INPUT_VEH_FLY_THROTTLE_DOWN || pedTextureVariation == 4 && action3 == INPUT_VEH_FLY_YAW_LEFT || pedTextureVariation == 9 && action3 == INPUT_VEH_FLY_THROTTLE_UP)
 								return 1;
@@ -224271,7 +224271,7 @@ BOOL func_2411(Ped pedParam0, BOOL bParam1) // Position - 0xD2C7D (863357)
 						case 7:
 						case 4:
 						case 9:
-							action4 = func_2412(joaat("MP_F_Freemode_01"), 11, func_2339(pedParam0, 11, PV_COMP_INVALID), PV_COMP_HEAD);
+							action4 = func_2412(joaat("MP_F_Freemode_01"), 11, func_2339(pedParam0, 11, PV_COMP_INVALID), 0);
 						
 							if (pedTextureVariation == 7 && action4 == INPUT_VEH_FLY_THROTTLE_DOWN || pedTextureVariation == 4 && action4 == INPUT_VEH_FLY_YAW_LEFT || pedTextureVariation == 9 && action4 == INPUT_VEH_FLY_THROTTLE_UP)
 								return 1;
@@ -224340,7 +224340,7 @@ BOOL func_2411(Ped pedParam0, BOOL bParam1) // Position - 0xD2C7D (863357)
 	return 0;
 }
 
-eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponentType epctParam2, ePedComponentType epctParam3) // Position - 0xD34B7 (865463)
+eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponentType epctParam2, int iParam3) // Position - 0xD34B7 (865463)
 {
 	Hash componentHash;
 	int shopPedApparelForcedComponentCount;
@@ -224351,19 +224351,19 @@ eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponen
 	Hash componentHash2;
 	int shopPedApparelForcedComponentCount2;
 	int j;
-	ePedComponentType nameHash2;
+	int nameHash2;
 	int enumValue2;
 	int componentType2;
 	Hash componentHash3;
 	int shopPedApparelForcedComponentCount3;
 	int k;
-	ePedComponentType nameHash3;
+	int nameHash3;
 	int enumValue3;
 	int componentType3;
 	Hash componentHash4;
 	int shopPedApparelForcedComponentCount4;
 	int l;
-	ePedComponentType nameHash4;
+	int nameHash4;
 	int enumValue4;
 	int componentType4;
 
@@ -224464,10 +224464,10 @@ eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponen
 					}
 					else if (EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash, joaat("MULTI_DECAL"), 0))
 					{
-						if (epctParam3 == PV_COMP_HEAD)
-							epctParam3 = func_372(1759, -1);
+						if (iParam3 == 0)
+							iParam3 = func_372(1759, -1);
 					
-						return func_2321(epctParam3, 3);
+						return func_2321(iParam3, 3);
 					}
 				}
 			}
@@ -224621,7 +224621,7 @@ eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponen
 							EXTRAMETADATA::GET_FORCED_COMPONENT(componentHash2, j, &nameHash2, &enumValue2, &componentType2);
 						
 							if (componentType2 == 10)
-								if (nameHash2 != PV_COMP_HEAD && nameHash2 != joaat("0"))
+								if (nameHash2 != 0 && nameHash2 != joaat("0"))
 									return func_2321(nameHash2, 3);
 								else
 									return enumValue2;
@@ -224629,10 +224629,10 @@ eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponen
 					}
 					else if (EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash2, joaat("MULTI_DECAL"), 0))
 					{
-						if (epctParam3 == PV_COMP_HEAD)
-							epctParam3 = func_372(1759, -1);
+						if (iParam3 == 0)
+							iParam3 = func_372(1759, -1);
 					
-						return func_2321(epctParam3, 3);
+						return func_2321(iParam3, 3);
 					}
 				}
 			}
@@ -224719,7 +224719,7 @@ eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponen
 							EXTRAMETADATA::GET_FORCED_COMPONENT(componentHash3, k, &nameHash3, &enumValue3, &componentType3);
 						
 							if (componentType3 == 10)
-								if (nameHash3 != PV_COMP_HEAD && nameHash3 != joaat("0"))
+								if (nameHash3 != 0 && nameHash3 != joaat("0"))
 									return func_2321(nameHash3, 4);
 								else
 									return enumValue3;
@@ -224727,10 +224727,10 @@ eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponen
 					}
 					else if (EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash3, joaat("MULTI_DECAL"), 0))
 					{
-						if (epctParam3 == PV_COMP_HEAD)
-							epctParam3 = func_372(1759, -1);
+						if (iParam3 == 0)
+							iParam3 = func_372(1759, -1);
 					
-						return func_2321(epctParam3, 4);
+						return func_2321(iParam3, 4);
 					}
 				}
 			}
@@ -224808,7 +224808,7 @@ eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponen
 							EXTRAMETADATA::GET_FORCED_COMPONENT(componentHash4, l, &nameHash4, &enumValue4, &componentType4);
 						
 							if (componentType4 == 10)
-								if (nameHash4 != PV_COMP_HEAD && nameHash4 != joaat("0"))
+								if (nameHash4 != 0 && nameHash4 != joaat("0"))
 									return func_2321(nameHash4, 4);
 								else
 									return enumValue4;
@@ -224816,10 +224816,10 @@ eControlAction func_2412(ePedComponentType epctParam0, int iParam1, ePedComponen
 					}
 					else if (EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(componentHash4, joaat("MULTI_DECAL"), 0))
 					{
-						if (epctParam3 == PV_COMP_HEAD)
-							epctParam3 = func_372(1759, -1);
+						if (iParam3 == 0)
+							iParam3 = func_372(1759, -1);
 					
-						return func_2321(epctParam3, 4);
+						return func_2321(iParam3, 4);
 					}
 				}
 			}
@@ -225545,7 +225545,7 @@ int func_2427(int iParam0) // Position - 0xD4D03 (871683)
 
 BOOL func_2428() // Position - 0xD4DEF (871919)
 {
-	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == 0))
+	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == PV_COMP_HEAD))
 		return true;
 
 	return false;
@@ -225675,13 +225675,13 @@ void func_2431(Ped pedParam0, var uParam1, BOOL bParam2, BOOL bParam3, BOOL bPar
 			if (!bParam2)
 			{
 				type4 = func_2341(pedParam0, uParam1->f_13[1], uParam1->[1], 1);
-				func_2433(pedParam0, 1, type4, 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, Global_80060, flag, false, false);
+				func_2433(pedParam0, 1, type4, 0, -1, 0, 0, 0, -1, -1, Global_80060, flag, false, false);
 			}
 		
 			if (!bParam3)
 			{
 				type5 = func_2343(pedParam0, uParam1->f_39[0], uParam1->f_49[0], PV_COMP_HEAD);
-				func_2433(pedParam0, 14, type5, 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, Global_80060, flag, false, false);
+				func_2433(pedParam0, 14, type5, 0, -1, 0, 0, 0, -1, -1, Global_80060, flag, false, false);
 			}
 		}
 	
@@ -225965,7 +225965,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 			if (action != -1)
 				func_2484(action, false, iParam10);
 		
-			func_2482(pedParam0, 11, unk[11], iParam6, PV_COMP_HEAD);
+			func_2482(pedParam0, 11, unk[11], iParam6, 0);
 		}
 	}
 	else if (iParam1 == 13)
@@ -226326,7 +226326,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 							}
 							else if (entityModel == joaat("MP_F_Freemode_01"))
 							{
-								func_2433(pedParam0, 8, 48, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+								func_2433(pedParam0, 8, 48, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 							}
 						
 							Global_80063[1 /*14*/] = { func_2364(entityModel, iParam1, epctParam2, -1) };
@@ -226340,7 +226340,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 					PED::SET_PED_COMPONENT_VARIATION(pedParam0, PV_COMP_DECL, 0, 0, PED::GET_PED_PALETTE_VARIATION(pedParam0, PV_COMP_DECL));
 			}
 		
-			func_2482(pedParam0, iParam1, epctParam2, iParam6, PV_COMP_HEAD);
+			func_2482(pedParam0, iParam1, epctParam2, iParam6, 0);
 		
 			if (iParam5 == 0)
 				type3 = func_2472(entityModel, func_2339(pedParam0, 8, PV_COMP_INVALID), epctParam2, func_2339(pedParam0, 4, PV_COMP_INVALID));
@@ -226349,10 +226349,10 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 		{
 			if (iParam5 == 0)
 			{
-				if (epctParam8 == PV_COMP_INVALID)
+				if (epctParam8 == -1)
 					epctParam8 = func_372(2153, iParam10);
 			
-				if (epctParam9 == PV_COMP_INVALID)
+				if (epctParam9 == -1)
 					epctParam9 = func_372(2160, iParam10);
 			
 				PED::SET_PED_HAIR_TINT(pedParam0, epctParam8, epctParam9);
@@ -226418,7 +226418,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 				}
 			}
 		
-			func_2482(pedParam0, iParam1, epctParam2, iParam6, PV_COMP_HEAD);
+			func_2482(pedParam0, iParam1, epctParam2, iParam6, 0);
 			type26 = func_2340(pedParam0, 11);
 		
 			if (func_2468(entityModel, type26, -1))
@@ -226475,7 +226475,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 				{
 					if (!func_2463(entityModel, epctParam2, func_2465(entityModel, type30, PV_COMP_HEAD)))
 					{
-						func_2433(pedParam0, 8, 240, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 8, 240, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 						Global_80063[1 /*14*/] = { func_2364(entityModel, iParam1, epctParam2, -1) };
 					}
 				}
@@ -226486,7 +226486,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 				{
 					if (!func_2463(entityModel, epctParam2, func_2465(entityModel, type30, PV_COMP_HEAD)))
 					{
-						func_2433(pedParam0, 8, 78, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 8, 78, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 						Global_80063[1 /*14*/] = { func_2364(entityModel, iParam1, epctParam2, -1) };
 					}
 				}
@@ -226549,7 +226549,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 				
 					if (type != -99)
 					{
-						func_2433(pedParam0, k, type, 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, iParam1 == 10);
+						func_2433(pedParam0, k, type, 0, -1, 0, 0, 0, -1, -1, -1, false, false, iParam1 == 10);
 					
 						if (k == 3)
 						{
@@ -226576,7 +226576,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 				type = func_2480(pedParam0, entityModel, iParam1, epctParam2, 14, 1);
 			
 				if (type != -99)
-					func_2433(pedParam0, 14, type, 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+					func_2433(pedParam0, 14, type, 0, -1, 0, 0, 0, -1, -1, -1, false, false, false);
 			}
 		
 			if (iParam1 == 11 || iParam1 == 8 || iParam1 == 4)
@@ -226590,15 +226590,15 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 						type32 = type32 + PED::GET_PED_TEXTURE_VARIATION(pedParam0, PV_COMP_TASK);
 					
 						if (!func_2348(pedParam0, 9, type32))
-							func_2433(pedParam0, 9, type32, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+							func_2433(pedParam0, 9, type32, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 					}
 					else
 					{
-						func_2433(pedParam0, 9, PV_COMP_HEAD, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 9, PV_COMP_HEAD, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 					}
 				
 					if (EXTRAMETADATA::DOES_CURRENT_PED_COMPONENT_HAVE_RESTRICTION_TAG(pedParam0, 8, joaat("OVER_JACKET")))
-						func_2433(pedParam0, 9, PV_COMP_HEAD, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 9, PV_COMP_HEAD, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 				}
 			}
 		
@@ -226620,7 +226620,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 			if (iParam1 == 7)
 				if (entityModel == joaat("MP_M_Freemode_01") && epctParam2 >= 92 || entityModel == joaat("MP_F_Freemode_01") && epctParam2 >= 55)
 					if (EXTRAMETADATA::DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(Global_2883588, joaat("BIG_CHAIN"), 0))
-						func_2433(pedParam0, 9, PV_COMP_HEAD, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 9, PV_COMP_HEAD, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 		
 			if (entityModel == joaat("MP_F_Freemode_01") && iParam1 == 11 || iParam1 == 4)
 			{
@@ -226638,12 +226638,12 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 				if (func_2351(entityModel, 11, type35, -1))
 					if (!func_2439(entityModel, 4, type34, -1))
 						if (func_2350(entityModel, 4, type34, &type36))
-							func_2433(pedParam0, 4, type36, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+							func_2433(pedParam0, 4, type36, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 				else if (func_2439(entityModel, 4, type34, -1))
 					if (func_2349(entityModel, 4, type34, &type36))
-						func_2433(pedParam0, 4, type36, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 4, type36, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 					else
-						func_2433(pedParam0, 4, 233, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 4, 233, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 			}
 		
 			if (iParam1 == 4 || iParam1 == 6)
@@ -226675,13 +226675,13 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 									{
 										type38 = func_2345(entityModel, nameHash, 6, 3);
 										hashNameForComponent9 = nameHash;
-										func_2433(pedParam0, 6, type38, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+										func_2433(pedParam0, 6, type38, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 									}
 									else if (entityModel == joaat("MP_F_Freemode_01"))
 									{
 										type38 = func_2345(entityModel, nameHash, 6, 4);
 										hashNameForComponent9 = nameHash;
-										func_2433(pedParam0, 6, type38, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+										func_2433(pedParam0, 6, type38, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 									}
 								
 									p = shopPedApparelVariantComponentCount + 1;
@@ -226705,13 +226705,13 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 									{
 										type37 = func_2345(entityModel, nameHash, 4, 3);
 										hashNameForComponent10 = nameHash;
-										func_2433(pedParam0, 4, type37, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+										func_2433(pedParam0, 4, type37, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 									}
 									else if (entityModel == joaat("MP_F_Freemode_01"))
 									{
 										type37 = func_2345(entityModel, nameHash, 4, 4);
 										hashNameForComponent10 = nameHash;
-										func_2433(pedParam0, 4, type37, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+										func_2433(pedParam0, 4, type37, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 									}
 								
 									p = shopPedApparelVariantComponentCount + 1;
@@ -226739,13 +226739,13 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 									{
 										type37 = func_2345(entityModel, nameHash, 4, 3);
 										hashNameForComponent10 = nameHash;
-										func_2433(pedParam0, 4, type37, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+										func_2433(pedParam0, 4, type37, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 									}
 									else if (entityModel == joaat("MP_F_Freemode_01"))
 									{
 										type37 = func_2345(entityModel, nameHash, 4, 4);
 										hashNameForComponent10 = nameHash;
-										func_2433(pedParam0, 4, type37, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+										func_2433(pedParam0, 4, type37, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 									}
 								
 									p = shopPedApparelVariantComponentCount + 1;
@@ -226769,13 +226769,13 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 									{
 										type38 = func_2345(entityModel, nameHash, 6, 3);
 										hashNameForComponent9 = nameHash;
-										func_2433(pedParam0, 6, type38, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+										func_2433(pedParam0, 6, type38, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 									}
 									else if (entityModel == joaat("MP_F_Freemode_01"))
 									{
 										type38 = func_2345(entityModel, nameHash, 6, 4);
 										hashNameForComponent9 = nameHash;
-										func_2433(pedParam0, 6, type38, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+										func_2433(pedParam0, 6, type38, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 									}
 								
 									p = shopPedApparelVariantComponentCount + 1;
@@ -226798,12 +226798,12 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 					type = func_2480(pedParam0, entityModel, iParam1, epctParam2, 14, 0);
 				
 					if (type != -99)
-						func_2433(pedParam0, 14, type, 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 14, type, 0, -1, 0, 0, 0, -1, -1, -1, false, false, false);
 				
 					type = func_2480(pedParam0, entityModel, iParam1, epctParam2, 14, 1);
 				
 					if (type != -99)
-						func_2433(pedParam0, 14, type, 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+						func_2433(pedParam0, 14, type, 0, -1, 0, 0, 0, -1, -1, -1, false, false, false);
 				}
 			}
 		}
@@ -226811,16 +226811,16 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 
 	if (iParam1 != 2)
 		if (func_2434(pedParam0, &type2))
-			func_2433(pedParam0, 2, type2, 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+			func_2433(pedParam0, 2, type2, 0, -1, 0, 0, 0, -1, -1, -1, false, false, false);
 
 	if (type3 != -99 && !bParam13)
-		func_2433(pedParam0, 3, type3, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+		func_2433(pedParam0, 3, type3, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 
 	if (type5 != -99)
-		func_2433(pedParam0, 8, type5, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+		func_2433(pedParam0, 8, type5, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 
 	if (type4 != -99)
-		func_2433(pedParam0, 1, type4, 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+		func_2433(pedParam0, 1, type4, 0, -1, 0, 0, 0, -1, -1, -1, false, false, false);
 
 	if (num != -1)
 	{
@@ -226836,7 +226836,7 @@ BOOL func_2433(Ped pedParam0, int iParam1, ePedComponentType epctParam2, BOOL bP
 			if (type6 != -99)
 			{
 				type6 = type6 + pedTextureVariation;
-				func_2433(pedParam0, 3, type6, 0, iParam4, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+				func_2433(pedParam0, 3, type6, 0, iParam4, 0, 0, 0, -1, -1, -1, false, false, false);
 			}
 		}
 	}
@@ -230733,13 +230733,13 @@ eControlAction func_2458(ePedComponentType epctParam0, ePedComponentType epctPar
 	Hash componentHash;
 	int shopPedApparelForcedComponentCount;
 	int i;
-	ePedComponentType nameHash;
+	int nameHash;
 	int enumValue;
 	int componentType;
 	Hash componentHash2;
 	int shopPedApparelForcedComponentCount2;
 	int j;
-	ePedComponentType nameHash2;
+	int nameHash2;
 	int enumValue2;
 	int componentType2;
 
@@ -231177,7 +231177,7 @@ eControlAction func_2458(ePedComponentType epctParam0, ePedComponentType epctPar
 					EXTRAMETADATA::GET_FORCED_COMPONENT(componentHash, i, &nameHash, &enumValue, &componentType);
 				
 					if (componentType == 10)
-						if (nameHash != PV_COMP_HEAD && nameHash != joaat("0"))
+						if (nameHash != 0 && nameHash != joaat("0"))
 							return func_2321(nameHash, 3);
 						else
 							return enumValue;
@@ -231623,7 +231623,7 @@ eControlAction func_2458(ePedComponentType epctParam0, ePedComponentType epctPar
 					EXTRAMETADATA::GET_FORCED_COMPONENT(componentHash2, j, &nameHash2, &enumValue2, &componentType2);
 				
 					if (componentType2 == 10)
-						if (nameHash2 != PV_COMP_HEAD && nameHash2 != joaat("0"))
+						if (nameHash2 != 0 && nameHash2 != joaat("0"))
 							return func_2321(nameHash2, 4);
 						else
 							return enumValue2;
@@ -231886,7 +231886,7 @@ BOOL func_2461(ePedComponentType epctParam0, ePedComponentType epctParam1, eCont
 				if (ecaParam2 == 15)
 					return true;
 				else if (ecaParam2 == 13 || ecaParam2 == 14)
-					if (func_2412(epctParam0, 11, epctParam1, PV_COMP_HEAD) == -1)
+					if (func_2412(epctParam0, 11, epctParam1, 0) == -1)
 						return true;
 			else if (epctParam1 >= 80 && epctParam1 <= 95 || num == 5)
 				if (ecaParam2 == 16 || ecaParam2 == 71 || ecaParam2 == 72)
@@ -231918,13 +231918,13 @@ BOOL func_2461(ePedComponentType epctParam0, ePedComponentType epctParam1, eCont
 			if (epctParam1 >= PV_COMP_HEAD && epctParam1 <= 15 || num2 == 0)
 			{
 				if (ecaParam2 == 13 || ecaParam2 == 15)
-					if (func_2412(epctParam0, 11, epctParam1, PV_COMP_HEAD) == -1)
+					if (func_2412(epctParam0, 11, epctParam1, 0) == -1)
 						return true;
 			}
 			else if (epctParam1 >= 32 && epctParam1 <= 47 || num2 == 2)
 			{
 				if (ecaParam2 == 13 || ecaParam2 == 16)
-					if (func_2412(epctParam0, 11, epctParam1, PV_COMP_HEAD) == -1)
+					if (func_2412(epctParam0, 11, epctParam1, 0) == -1)
 						return true;
 			}
 			else if (epctParam1 >= 64 && epctParam1 <= 79 || num2 == 4)
@@ -238716,7 +238716,7 @@ int func_2481(Ped pedParam0, ePedComponentType epctParam1, ePedComponentType epc
 	return 0;
 }
 
-void func_2482(Ped pedParam0, int iParam1, ePedComponentType epctParam2, int iParam3, ePedComponentType epctParam4) // Position - 0xED4A9 (971945)
+void func_2482(Ped pedParam0, int iParam1, ePedComponentType epctParam2, int iParam3, int iParam4) // Position - 0xED4A9 (971945)
 {
 	ePedComponentType entityModel;
 	ePedComponentType type;
@@ -238753,7 +238753,7 @@ void func_2482(Ped pedParam0, int iParam1, ePedComponentType epctParam2, int iPa
 				if (!func_2461(entityModel, epctParam2, 13) && !func_2461(entityModel, epctParam2, 14) && !func_2461(entityModel, epctParam2, 15) && !func_2461(entityModel, epctParam2, 16) && !func_2461(entityModel, epctParam2, 71) && !func_2461(entityModel, epctParam2, 72))
 					func_2459(MISC::GET_HASH_KEY("crewLogo"), pedParam0);
 		
-			action = func_2412(entityModel, iParam1, epctParam2, epctParam4);
+			action = func_2412(entityModel, iParam1, epctParam2, iParam4);
 		
 			if (action != -1)
 				if (iParam3 == 1)
@@ -238816,7 +238816,7 @@ void func_2484(eControlAction ecaParam0, BOOL bParam1, int iParam2) // Position 
 
 void func_2485(eControlAction ecaParam0, BOOL bParam1, int iParam2) // Position - 0xED6A7 (972455)
 {
-	ePedComponentType address;
+	int address;
 	int num;
 	int num2;
 
@@ -238916,7 +238916,7 @@ void func_2488(ePedComponentType epctParam0, int iParam1, ePedComponentType epct
 	ePedComponentType componentType;
 	int num;
 	int num2;
-	ePedComponentType address;
+	int address;
 	ePedComponentType type;
 	ePedComponentType type2;
 
@@ -239610,7 +239610,7 @@ void func_2490(ePedComponentType epctParam0, int iParam1, BOOL bParam2, BOOL bPa
 	int num;
 	int offset;
 	int num2;
-	ePedComponentType address;
+	int address;
 
 	num = Global_80060;
 
@@ -262140,9 +262140,9 @@ void func_2588(Ped pedParam0, int iParam1, ePedComponentType epctParam2, int iPa
 		if (flag)
 			if (!func_61(false))
 				if (func_1881(161, -1))
-					func_2433(pedParam0, 2, func_372(2053, Global_80060), 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+					func_2433(pedParam0, 2, func_372(2053, Global_80060), 0, -1, 0, 0, 0, -1, -1, -1, false, false, false);
 				else
-					func_2433(pedParam0, 2, func_372(753, Global_80060), 0, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+					func_2433(pedParam0, 2, func_372(753, Global_80060), 0, -1, 0, 0, 0, -1, -1, -1, false, false, false);
 	
 		if (iParam1 == 4)
 		{
@@ -268533,13 +268533,13 @@ void func_2601(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4,
 	return;
 }
 
-void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4, BOOL bParam5, BOOL bParam6, int iParam7, Hash hParam8, int iParam9, BOOL bParam10, int iParam11) // Position - 0x10F55C (1111388)
+void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4, BOOL bParam5, BOOL bParam6, int iParam7, ePedComponentType epctParam8, int iParam9, BOOL bParam10, int iParam11) // Position - 0x10F55C (1111388)
 {
 	var unk;
 	var animDict;
 	var animName;
-	Hash hash;
-	Hash hash2;
+	ePedComponentType type;
+	ePedComponentType type2;
 	int num;
 	var animDict2;
 	var animName2;
@@ -268563,14 +268563,14 @@ void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4,
 		TEXT_LABEL_ASSIGN_STRING(&animDict2, "", 64);
 		TEXT_LABEL_ASSIGN_STRING(&animName2, "", 64);
 	
-		if (hParam8 > -1)
+		if (epctParam8 > -1)
 		{
-			hash = hParam8;
+			type = epctParam8;
 		}
 		else
 		{
-			hash = Global_2658291[iParam2 /*468*/].f_265;
-			hash2 = Global_2658291[iParam2 /*468*/].f_264;
+			type = Global_2658291[iParam2 /*468*/].f_265;
+			type2 = Global_2658291[iParam2 /*468*/].f_264;
 			num = Global_2658291[iParam2 /*468*/].f_266;
 		}
 	
@@ -268578,7 +268578,7 @@ void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4,
 			iParam9 = iParam9;
 	
 		if (!bParam5)
-			func_2671(hash, PED::IS_PED_MALE(*uParam1), bParam4, &animDict, &animName, hash2, num, bParam10, iParam11);
+			func_2671(type, PED::IS_PED_MALE(*uParam1), bParam4, &animDict, &animName, type2, num, bParam10, iParam11);
 		else
 			func_2615(iParam7, Global_2658291[iParam2 /*468*/].f_267, *uParam1, bParam6, &animDict, &animName);
 	
@@ -268591,7 +268591,7 @@ void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4,
 				STREAMING::REQUEST_ANIM_DICT(&animDict);
 				STREAMING::REQUEST_ANIM_DICT(&animDict2);
 			
-				if (STREAMING::HAS_ANIM_DICT_LOADED(&animDict) && STREAMING::HAS_ANIM_DICT_LOADED(&animDict2) && func_2614(hash, bParam5) && func_2613(hash, bParam5))
+				if (STREAMING::HAS_ANIM_DICT_LOADED(&animDict) && STREAMING::HAS_ANIM_DICT_LOADED(&animDict2) && func_2614(type, bParam5) && func_2613(type, bParam5))
 				{
 					switch (uParam0->f_451)
 					{
@@ -268621,7 +268621,7 @@ void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4,
 									{
 										entityCoords = { ENTITY::GET_ENTITY_COORDS(*uParam1, true) };
 										unk113 = { entityCoords };
-										func_2605(&(uParam0->f_442), hash, bParam5, unk113);
+										func_2605(&(uParam0->f_442), type, bParam5, unk113);
 										uParam0->f_439 = PED::CREATE_SYNCHRONIZED_SCENE(entityCoords, ENTITY::GET_ENTITY_ROTATION(*uParam1, 2), 2);
 									}
 								
@@ -268655,10 +268655,10 @@ void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4,
 							{
 								if (!bParam5)
 								{
-									if (hash == 8)
+									if (type == PV_COMP_ACCS)
 										func_2604(uParam0, uParam1);
 								
-									if (hash == 9)
+									if (type == PV_COMP_TASK)
 										func_2603(uParam0, uParam1);
 								}
 							
@@ -268666,10 +268666,10 @@ void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4,
 								{
 									if (PED::GET_SYNCHRONIZED_SCENE_PHASE(uParam0->f_439) < 0.98f)
 									{
-										if (hash == 8)
+										if (type == PV_COMP_ACCS)
 											func_2604(uParam0, uParam1);
 									
-										if (hash == 9)
+										if (type == PV_COMP_TASK)
 											func_2603(uParam0, uParam1);
 									}
 									else
@@ -268688,9 +268688,9 @@ void func_2602(var uParam0, var uParam1, int iParam2, int iParam3, BOOL bParam4,
 				else
 				{
 					!STREAMING::HAS_ANIM_DICT_LOADED(&animDict);
-					!func_2614(hash, bParam5);
+					!func_2614(type, bParam5);
 					!STREAMING::HAS_ANIM_DICT_LOADED(&animDict2);
-					!func_2613(hash, bParam5);
+					!func_2613(type, bParam5);
 				}
 			}
 		}
@@ -268848,7 +268848,7 @@ void func_2604(var uParam0, var uParam1) // Position - 0x10FA90 (1112720)
 	return;
 }
 
-BOOL func_2605(var uParam0, Hash hParam1, BOOL bParam2, Vector3 vParam3, var uParam4, var uParam5) // Position - 0x10FCD4 (1113300)
+BOOL func_2605(var uParam0, ePedComponentType epctParam1, BOOL bParam2, Vector3 vParam3, var uParam4, var uParam5) // Position - 0x10FCD4 (1113300)
 {
 	Hash modelHash;
 	float heading;
@@ -268858,7 +268858,7 @@ BOOL func_2605(var uParam0, Hash hParam1, BOOL bParam2, Vector3 vParam3, var uPa
 	if (bParam2)
 		return true;
 
-	if (hParam1 == 68)
+	if (epctParam1 == 68)
 		modelHash = joaat("prop_cs_ciggy_01");
 	else
 		return true;
@@ -268870,7 +268870,7 @@ BOOL func_2605(var uParam0, Hash hParam1, BOOL bParam2, Vector3 vParam3, var uPa
 	{
 		NETWORK::RESERVE_NETWORK_MISSION_OBJECTS(NETWORK::GET_NUM_RESERVED_MISSION_OBJECTS(false, 0) + 1);
 	
-		if (func_2613(hParam1, bParam2))
+		if (func_2613(epctParam1, bParam2))
 		{
 			*uParam0 = OBJECT::CREATE_OBJECT(modelHash, vParam3, false, false, false);
 		
@@ -269389,13 +269389,13 @@ BOOL func_2612() // Position - 0x1108B0 (1116336)
 	return IS_BIT_SET(*Global_4718592.f_185511, 19);
 }
 
-BOOL func_2613(Hash hParam0, BOOL bParam1) // Position - 0x1108C5 (1116357)
+BOOL func_2613(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x1108C5 (1116357)
 {
 	Hash model;
 
 	if (!bParam1)
 	{
-		if (hParam0 == 68)
+		if (epctParam0 == 68)
 			model = joaat("prop_cs_ciggy_01");
 		else
 			return true;
@@ -269409,12 +269409,12 @@ BOOL func_2613(Hash hParam0, BOOL bParam1) // Position - 0x1108C5 (1116357)
 	return true;
 }
 
-BOOL func_2614(Hash hParam0, BOOL bParam1) // Position - 0x1108FD (1116413)
+BOOL func_2614(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x1108FD (1116413)
 {
 	if (bParam1)
 		return true;
 
-	if (hParam0 != 8 && hParam0 != 9)
+	if (epctParam0 != PV_COMP_ACCS && epctParam0 != PV_COMP_TASK)
 		return true;
 
 	return AUDIO::REQUEST_SCRIPT_AUDIO_BANK("DLC_GTAO/SNACKS", false, -1);
@@ -270703,8 +270703,8 @@ Vector3 func_2658() // Position - 0x11215C (1122652)
 int func_2659(var uParam0, ePedComponentType epctParam1) // Position - 0x1121A5 (1122725)
 {
 	if (PED::IS_PED_INJURED(uParam0->f_23[1]) && epctParam1 >= PV_COMP_HEAD)
-		if (Global_2658291[epctParam1 /*468*/].f_264 == 2)
-			if (Global_2658291[epctParam1 /*468*/].f_265 == 1 || Global_2658291[epctParam1 /*468*/].f_265 == 3 || Global_2658291[epctParam1 /*468*/].f_265 == 2 || Global_2658291[epctParam1 /*468*/].f_265 == 4)
+		if (Global_2658291[epctParam1 /*468*/].f_264 == PV_COMP_HAIR)
+			if (Global_2658291[epctParam1 /*468*/].f_265 == PV_COMP_BERD || Global_2658291[epctParam1 /*468*/].f_265 == PV_COMP_UPPR || Global_2658291[epctParam1 /*468*/].f_265 == PV_COMP_HAIR || Global_2658291[epctParam1 /*468*/].f_265 == PV_COMP_LOWR)
 				return 1;
 
 	return 0;
@@ -270916,7 +270916,7 @@ void func_2670(var uParam0, char* sParam1, char* sParam2, BOOL bParam3) // Posit
 	return;
 }
 
-void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sParam4, Hash hParam5, int iParam6, BOOL bParam7, int iParam8) // Position - 0x1125B3 (1123763)
+void func_2671(ePedComponentType epctParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sParam4, ePedComponentType epctParam5, int iParam6, BOOL bParam7, int iParam8) // Position - 0x1125B3 (1123763)
 {
 	if (bParam2)
 	{
@@ -270938,9 +270938,9 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 		return;
 	}
 
-	switch (hParam5)
+	switch (epctParam5)
 	{
-		case 1:
+		case PV_COMP_BERD:
 			switch (iParam6)
 			{
 				case 0:
@@ -270989,10 +270989,10 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 			}
 			break;
 	
-		case 2:
-			switch (hParam0)
+		case PV_COMP_HAIR:
+			switch (epctParam0)
 			{
-				case 5:
+				case PV_COMP_HAND:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@blow_kiss", 64);
@@ -271005,7 +271005,7 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 					}
 					break;
 			
-				case 1:
+				case PV_COMP_BERD:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@finger", 64);
@@ -271018,22 +271018,22 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 					}
 					break;
 			
-				case 2:
+				case PV_COMP_HAIR:
 					TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@rock", 64);
 					TEXT_LABEL_ASSIGN_STRING(sParam4, "rock", 64);
 					break;
 			
-				case 3:
+				case PV_COMP_UPPR:
 					TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@salute", 64);
 					TEXT_LABEL_ASSIGN_STRING(sParam4, "salute", 64);
 					break;
 			
-				case 4:
+				case PV_COMP_LOWR:
 					TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@wank", 64);
 					TEXT_LABEL_ASSIGN_STRING(sParam4, "wank", 64);
 					break;
 			
-				case 6:
+				case PV_COMP_FEET:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@air_shagging", 64);
@@ -271046,7 +271046,7 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 					}
 					break;
 			
-				case 7:
+				case PV_COMP_TEEF:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@dock", 64);
@@ -271059,7 +271059,7 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 					}
 					break;
 			
-				case 8:
+				case PV_COMP_ACCS:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@knuckle_crunch", 64);
@@ -271072,7 +271072,7 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 					}
 					break;
 			
-				case 9:
+				case PV_COMP_TASK:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@slow_clap", 64);
@@ -271085,7 +271085,7 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 					}
 					break;
 			
-				case 10:
+				case PV_COMP_DECL:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@face_palm", 64);
@@ -271098,7 +271098,7 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 					}
 					break;
 			
-				case 11:
+				case PV_COMP_JBIB:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@thumbs_up", 64);
@@ -271111,7 +271111,7 @@ void func_2671(Hash hParam0, BOOL bParam1, BOOL bParam2, char* sParam3, char* sP
 					}
 					break;
 			
-				case 12:
+				case PV_COMP_MAX:
 					if (bParam1)
 					{
 						TEXT_LABEL_ASSIGN_STRING(sParam3, "anim@mp_player_intcelebrationmale@jazz_hands", 64);
@@ -271821,7 +271821,7 @@ void func_2672(int iParam0, char* sParam1, char* sParam2) // Position - 0x1133CA
 	return;
 }
 
-BOOL func_2673(var uParam0, var uParam1, var uParam2, Ped pedParam3, BOOL bParam4, int iParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, BOOL bParam9, int iParam10, Hash hParam11, BOOL bParam12) // Position - 0x11340F (1127439)
+BOOL func_2673(var uParam0, var uParam1, var uParam2, Ped pedParam3, BOOL bParam4, int iParam5, BOOL bParam6, BOOL bParam7, BOOL bParam8, BOOL bParam9, int iParam10, ePedComponentType epctParam11, BOOL bParam12) // Position - 0x11340F (1127439)
 {
 	BOOL flag;
 	int i;
@@ -272084,7 +272084,7 @@ BOOL func_2673(var uParam0, var uParam1, var uParam2, Ped pedParam3, BOOL bParam
 			if (func_2612())
 				func_2674(uParam1);
 		
-			if (!func_2605(&(uParam1->f_442), hParam11, bParam9, entityCoords))
+			if (!func_2605(&(uParam1->f_442), epctParam11, bParam9, entityCoords))
 				flag = false;
 		}
 	}
@@ -272893,7 +272893,7 @@ char* func_2704(ePedComponentType epctParam0) // Position - 0x11466F (1132143)
 	return "mood_Normal_1";
 }
 
-BOOL func_2705(Ped pedParam0, Hash hParam1, Hash hParam2, BOOL bParam3, BOOL bParam4, BOOL bParam5) // Position - 0x1146F3 (1132275)
+BOOL func_2705(Ped pedParam0, ePedComponentType epctParam1, ePedComponentType epctParam2, BOOL bParam3, BOOL bParam4, BOOL bParam5) // Position - 0x1146F3 (1132275)
 {
 	var unk;
 	var unk10;
@@ -272910,7 +272910,7 @@ BOOL func_2705(Ped pedParam0, Hash hParam1, Hash hParam2, BOOL bParam3, BOOL bPa
 	unk10 = 8;
 	unk19 = 8;
 
-	if (hParam1 == 0)
+	if (epctParam1 == PV_COMP_HEAD)
 		num4 = 3;
 	else if (bParam3)
 		num4 = 1;
@@ -272919,7 +272919,7 @@ BOOL func_2705(Ped pedParam0, Hash hParam1, Hash hParam2, BOOL bParam3, BOOL bPa
 	else
 		num4 = 0;
 
-	func_2713(hParam1, hParam2, &unk, &unk10, &unk19, num4, bParam5);
+	func_2713(epctParam1, epctParam2, &unk, &unk10, &unk19, num4, bParam5);
 
 	if (!ENTITY::IS_ENTITY_DEAD(pedParam0, false))
 	{
@@ -273017,21 +273017,21 @@ int func_2712(Ped pedParam0) // Position - 0x114893 (1132691)
 	return pedPropIndex;
 }
 
-void func_2713(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4, int iParam5, BOOL bParam6) // Position - 0x1148A7 (1132711)
+void func_2713(ePedComponentType epctParam0, ePedComponentType epctParam1, var uParam2, var uParam3, var uParam4, int iParam5, BOOL bParam6) // Position - 0x1148A7 (1132711)
 {
 	func_2719(uParam4, 91, true);
 
-	switch (hParam0)
+	switch (epctParam0)
 	{
-		case 1:
-		case 0:
-			func_2718(hParam0, hParam1, uParam2, uParam3, uParam4, iParam5, bParam6);
+		case PV_COMP_BERD:
+		case PV_COMP_HEAD:
+			func_2718(epctParam0, epctParam1, uParam2, uParam3, uParam4, iParam5, bParam6);
 			break;
 	
-		case 2:
-			switch (hParam1)
+		case PV_COMP_HAIR:
+			switch (epctParam1)
 			{
-				case 3:
+				case PV_COMP_UPPR:
 					switch (iParam5)
 					{
 						case 0:
@@ -273200,7 +273200,7 @@ void func_2713(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4
 					}
 					break;
 			
-				case 5:
+				case PV_COMP_HAND:
 				case 24:
 					switch (iParam5)
 					{
@@ -274074,7 +274074,7 @@ void func_2713(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4
 					}
 					break;
 			
-				case 10:
+				case PV_COMP_DECL:
 					switch (iParam5)
 					{
 						case 0:
@@ -275912,19 +275912,19 @@ void func_2713(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4
 					}
 					break;
 			
-				case 0:
+				case PV_COMP_HEAD:
 					break;
 			}
 			break;
 	
-		case 3:
-			switch (hParam1)
+		case PV_COMP_UPPR:
+			switch (epctParam1)
 			{
-				case 0:
+				case PV_COMP_HEAD:
 					break;
 			
-				case 9:
-				case 11:
+				case PV_COMP_TASK:
+				case PV_COMP_JBIB:
 				case 13:
 				case 15:
 				case 19:
@@ -275934,11 +275934,11 @@ void func_2713(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4
 				case 34:
 				case 20:
 				case 22:
-					func_2713(2, 68, uParam2, uParam3, uParam4, 0, false);
+					func_2713(PV_COMP_HAIR, 68, uParam2, uParam3, uParam4, 0, false);
 					break;
 			
 				case 32:
-					func_2713(2, 69, uParam2, uParam3, uParam4, 0, false);
+					func_2713(PV_COMP_HAIR, 69, uParam2, uParam3, uParam4, 0, false);
 					break;
 			
 				case 17:
@@ -276004,16 +276004,16 @@ void func_2717(var uParam0, int iParam1, BOOL bParam2) // Position - 0x11ABDE (1
 	return;
 }
 
-void func_2718(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4, int iParam5, BOOL bParam6) // Position - 0x11ABF0 (1158128)
+void func_2718(ePedComponentType epctParam0, ePedComponentType epctParam1, var uParam2, var uParam3, var uParam4, int iParam5, BOOL bParam6) // Position - 0x11ABF0 (1158128)
 {
 	func_2719(uParam4, 91, true);
 
-	switch (hParam0)
+	switch (epctParam0)
 	{
-		case 1:
-			switch (hParam1)
+		case PV_COMP_BERD:
+			switch (epctParam1)
 			{
-				case 0:
+				case PV_COMP_HEAD:
 					switch (iParam5)
 					{
 						case 0:
@@ -276047,10 +276047,10 @@ void func_2718(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4
 			}
 			break;
 	
-		case 0:
-			switch (hParam1)
+		case PV_COMP_HEAD:
+			switch (epctParam1)
 			{
-				case 6:
+				case PV_COMP_FEET:
 				case 26:
 					if (bParam6)
 					{
@@ -276136,7 +276136,7 @@ void func_2718(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4
 					func_2719(uParam4, 116, true);
 					break;
 			
-				case 1:
+				case PV_COMP_BERD:
 					if (bParam6)
 					{
 						func_2717(uParam3, 16, true);
@@ -276215,11 +276215,11 @@ void func_2718(Hash hParam0, Hash hParam1, var uParam2, var uParam3, var uParam4
 					func_2719(uParam4, 108, true);
 					break;
 			
-				case 10:
+				case PV_COMP_DECL:
 					func_2719(uParam4, 28, true);
 					break;
 			
-				case 12:
+				case PV_COMP_MAX:
 					if (bParam6)
 					{
 						func_2717(uParam3, 3, true);
@@ -280079,13 +280079,13 @@ BOOL func_2820(BOOL bParam0) // Position - 0x120110 (1179920)
 	ePedComponentType type4;
 	ePedComponentType type5;
 	int num4;
-	int num5;
+	ePedComponentType type6;
 	BOOL flag4;
 	BOOL flag5;
-	int num6;
+	int num5;
 	Vehicle vehiclePedIsIn;
 	var unk14;
-	ePedComponentType type6;
+	ePedComponentType type7;
 
 	if (func_405())
 		return true;
@@ -280182,7 +280182,7 @@ BOOL func_2820(BOOL bParam0) // Position - 0x120110 (1179920)
 					type4 = func_1780(type2, false, 0);
 					type5 = func_1780(type3, false, 0);
 					num4 = Global_1048576.f_70;
-					num5 = Global_1048576.f_67;
+					type6 = Global_1048576.f_67;
 					uLocal_34614.f_420 = 666;
 				
 					if (func_2874())
@@ -280208,7 +280208,7 @@ BOOL func_2820(BOOL bParam0) // Position - 0x120110 (1179920)
 					}
 				}
 			
-				func_2630(&uLocal_34614, str, str2, flag5, num6);
+				func_2630(&uLocal_34614, str, str2, flag5, num5);
 			
 				if (bParam0)
 				{
@@ -280233,7 +280233,7 @@ BOOL func_2820(BOOL bParam0) // Position - 0x120110 (1179920)
 					{
 						if (func_1887())
 						{
-							func_2849(&uLocal_34614, str, 1, num4, num5, flag2);
+							func_2849(&uLocal_34614, str, 1, num4, type6, flag2);
 							uLocal_34614.f_420 = uLocal_34614.f_420 + 2333;
 						}
 						else if (func_1885())
@@ -280241,7 +280241,7 @@ BOOL func_2820(BOOL bParam0) // Position - 0x120110 (1179920)
 							if (epctLocal_34572.f_2 >= Global_1048576.f_74[Global_1048576.f_69 /*70*/].f_62)
 								flag4 = true;
 						
-							func_2849(&uLocal_34614, str, 0, num4, num5, flag4);
+							func_2849(&uLocal_34614, str, 0, num4, type6, flag4);
 							uLocal_34614.f_420 = uLocal_34614.f_420 + 2333;
 						}
 					
@@ -280432,7 +280432,7 @@ BOOL func_2820(BOOL bParam0) // Position - 0x120110 (1179920)
 				}
 			
 				unk14 = { uLocal_34614.f_431 };
-				type6 = uLocal_34614.f_420;
+				type7 = uLocal_34614.f_420;
 			
 				if (!IS_BIT_SET(iLocal_34571, 13))
 				{
@@ -280456,7 +280456,7 @@ BOOL func_2820(BOOL bParam0) // Position - 0x120110 (1179920)
 					}
 				}
 			
-				if (_STOPWATCH_IS_INITIALIZED(&unk14) && func_200(&unk14, type6, false) && func_2825() || IS_BIT_SET(iLocal_45325, 18) && func_2825())
+				if (_STOPWATCH_IS_INITIALIZED(&unk14) && func_200(&unk14, type7, false) && func_2825() || IS_BIT_SET(iLocal_45325, 18) && func_2825())
 					uLocal_34614.f_437 = 5;
 			}
 			break;
@@ -281413,7 +281413,7 @@ void func_2848(var uParam0, char* sParam1, ePedComponentType epctParam2, BOOL bP
 	return;
 }
 
-void func_2849(var uParam0, char* sParam1, int iParam2, int iParam3, int iParam4, BOOL bParam5) // Position - 0x121F09 (1187593)
+void func_2849(var uParam0, char* sParam1, int iParam2, int iParam3, ePedComponentType epctParam4, BOOL bParam5) // Position - 0x121F09 (1187593)
 {
 	char* str;
 	var text;
@@ -281423,7 +281423,7 @@ void func_2849(var uParam0, char* sParam1, int iParam2, int iParam3, int iParam4
 	TEXT_LABEL_ASSIGN_STRING(&text, "", 16);
 	TEXT_LABEL_ASSIGN_STRING(&text2, "", 16);
 	TEXT_LABEL_APPEND_INT(&text, iParam3, 16);
-	TEXT_LABEL_APPEND_INT(&text2, iParam4, 16);
+	TEXT_LABEL_APPEND_INT(&text2, epctParam4, 16);
 
 	if (iParam2 == 1)
 	{
@@ -284340,7 +284340,7 @@ BOOL func_2944(var uParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bPara
 											func_2487(*uParam0, PV_COMP_HEAD, PV_COMP_INVALID, PV_COMP_HEAD);
 											func_2487(*uParam0, PV_COMP_BERD, PV_COMP_INVALID, PV_COMP_HEAD);
 											func_2487(*uParam0, PV_COMP_HAIR, PV_COMP_INVALID, PV_COMP_HEAD);
-											func_2433(*uParam0, 14, PV_COMP_HEAD, 1, -1, 0, 0, 0, PV_COMP_INVALID, PV_COMP_INVALID, -1, false, false, false);
+											func_2433(*uParam0, 14, PV_COMP_HEAD, 1, -1, 0, 0, 0, -1, -1, -1, false, false, false);
 											PED::SET_PED_CONFIG_FLAG(*uParam0, 380, true);
 										}
 									}
@@ -287891,7 +287891,7 @@ void func_3009(var uParam0, var uParam1, var uParam2) // Position - 0x12A95A (12
 	return;
 }
 
-void func_3010(var uParam0, int iParam1) // Position - 0x12A999 (1223065)
+void func_3010(var uParam0, BOOL bParam1) // Position - 0x12A999 (1223065)
 {
 	if (!GRAPHICS::ANIMPOSTFX_IS_RUNNING("MP_Celeb_Preload_Fade"))
 	{
@@ -287901,8 +287901,8 @@ void func_3010(var uParam0, int iParam1) // Position - 0x12A999 (1223065)
 			AUDIO::PLAY_SOUND_FRONTEND(-1, "Pre_Screen_Stinger", "DLC_HEISTS_PREP_SCREEN_SOUNDS", false);
 			*uParam0 = 1;
 		
-			if (!_STOPWATCH_IS_INITIALIZED(iParam1))
-				func_201(iParam1, false, false);
+			if (!_STOPWATCH_IS_INITIALIZED(bParam1))
+				func_201(bParam1, false, false);
 		}
 	}
 
@@ -289674,16 +289674,16 @@ void func_3090(BOOL bParam0) // Position - 0x12CD60 (1232224)
 			type = Global_2686090.f_7142;
 		
 			if (type == PV_COMP_HEAD)
-				func_3091(type, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_RED, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+				func_3091(type, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_RED, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			else if (type > PV_COMP_HEAD)
-				func_3091(type, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+				func_3091(type, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 		}
 	}
 
 	return;
 }
 
-void func_3091(ePedComponentType epctParam0, char* sParam1, ePedComponentType epctParam2, eHudColour ehcParam3, int iParam4, BOOL bParam5, char* sParam6, int iParam7, int iParam8, int iParam9, int iParam10, eHudColour ehcParam11, BOOL bParam12, ePedComponentType epctParam13, BOOL bParam14, int iParam15, int iParam16, BOOL bParam17, eHudColour ehcParam18, int iParam19, BOOL bParam20, ePedComponentType epctParam21, BOOL bParam22, BOOL bParam23, eHudColour ehcParam24, int iParam25, eHudColour ehcParam26) // Position - 0x12CF2A (1232682)
+void func_3091(ePedComponentType epctParam0, char* sParam1, ePedComponentType epctParam2, eHudColour ehcParam3, int iParam4, BOOL bParam5, char* sParam6, int iParam7, int iParam8, int iParam9, int iParam10, eHudColour ehcParam11, BOOL bParam12, ePedComponentType epctParam13, BOOL bParam14, int iParam15, int iParam16, BOOL bParam17, eHudColour ehcParam18, int iParam19, BOOL bParam20, ePedComponentType epctParam21, BOOL bParam22, BOOL bParam23, ePedComponentType epctParam24, int iParam25, ePedComponentType epctParam26) // Position - 0x12CF2A (1232682)
 {
 	int num;
 	int i;
@@ -289728,9 +289728,9 @@ void func_3091(ePedComponentType epctParam0, char* sParam1, ePedComponentType ep
 		Global_1679103.f_4085.f_574[num] = epctParam21;
 		Global_1679103.f_4085.f_585[num] = bParam22;
 		Global_1679103.f_4085.f_596[num] = bParam23;
-		Global_1679103.f_4085.f_607[num] = ehcParam24;
+		Global_1679103.f_4085.f_607[num] = epctParam24;
 		Global_1679103.f_4085.f_194[num] = iParam25;
-		Global_1679103.f_4085.f_618[num] = ehcParam26;
+		Global_1679103.f_4085.f_618[num] = epctParam26;
 	
 		if (iParam15 == 5 && func_3093())
 			Global_1679103.f_1172 = 1;
@@ -289782,7 +289782,7 @@ BOOL func_3093() // Position - 0x12D1CF (1233359)
 	return false;
 }
 
-void func_3094(ePedComponentType epctParam0, char* sParam1, ePedComponentType epctParam2, ePedComponentType epctParam3, int iParam4, BOOL bParam5, char* sParam6, ePedComponentType epctParam7, BOOL bParam8, int iParam9, int iParam10, eHudColour ehcParam11, BOOL bParam12, eHudColour ehcParam13, ePedComponentType epctParam14, eHudColour ehcParam15) // Position - 0x12D20D (1233421)
+void func_3094(ePedComponentType epctParam0, char* sParam1, ePedComponentType epctParam2, ePedComponentType epctParam3, int iParam4, BOOL bParam5, char* sParam6, ePedComponentType epctParam7, BOOL bParam8, int iParam9, int iParam10, eHudColour ehcParam11, BOOL bParam12, eHudColour ehcParam13, ePedComponentType epctParam14, ePedComponentType epctParam15) // Position - 0x12D20D (1233421)
 {
 	int num;
 	int i;
@@ -289818,7 +289818,7 @@ void func_3094(ePedComponentType epctParam0, char* sParam1, ePedComponentType ep
 		Global_1679103.f_2872.f_475[num] = bParam12;
 		Global_1679103.f_2872.f_486[num] = ehcParam13;
 		Global_1679103.f_2872.f_497[num] = epctParam14;
-		Global_1679103.f_2872.f_508[num] = ehcParam15;
+		Global_1679103.f_2872.f_508[num] = epctParam15;
 	}
 
 	return;
@@ -290605,9 +290605,9 @@ void func_3126() // Position - 0x12E2CC (1237708)
 	return;
 }
 
-void func_3127(int iParam0) // Position - 0x12E33F (1237823)
+void func_3127(ePedComponentType epctParam0) // Position - 0x12E33F (1237823)
 {
-	uLocal_57206[epctLocal_17767 /*265*/].f_128 = iParam0;
+	uLocal_57206[epctLocal_17767 /*265*/].f_128 = epctParam0;
 	return;
 }
 
@@ -290855,12 +290855,12 @@ void func_3145() // Position - 0x12E6D9 (1238745)
 	if (Global_4718592.f_3605[type /*26968*/].f_8790[type2] == PV_COMP_HEAD)
 	{
 		type3 = func_480(uLocal_51059.f_1294, PV_COMP_HEAD, 2147483647);
-		func_3091(type3, "RVS_HUD_VAL", PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, false, "HUD_CASH" /*$~1~*/, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, type3, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+		func_3091(type3, "RVS_HUD_VAL", PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, false, "HUD_CASH" /*$~1~*/, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, type3, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 	}
 	else if (Global_4718592.f_3605[type /*26968*/].f_8790[type2] == PV_COMP_BERD)
 	{
 		type3 = func_480(uLocal_51059.f_1293, PV_COMP_HEAD, 2147483647);
-		func_3091(type3, "RVS_HUD_VAL", PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, false, "HUD_CASH" /*$~1~*/, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, type3, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+		func_3091(type3, "RVS_HUD_VAL", PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, false, "HUD_CASH" /*$~1~*/, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, type3, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 	}
 
 	return;
@@ -295198,7 +295198,7 @@ BOOL func_3253(int iParam0) // Position - 0x135203 (1266179)
 
 BOOL func_3254() // Position - 0x1352F3 (1266419)
 {
-	if (Global_2673271.f_1023.f_5 == -1)
+	if (Global_2673271.f_1023.f_5 == PV_COMP_INVALID)
 		return false;
 
 	return true;
@@ -295709,7 +295709,7 @@ void func_3271(Player plParam0, Player plParam1, Player plParam2, ePedComponentT
 		}
 	
 		if (epctParam3 > PV_COMP_HEAD && plParam1 != _INVALID_PLAYER_INDEX_0())
-			func_3091(epctParam3, &Global_2698356[0 /*16*/], PV_COMP_INVALID, HUD_COLOUR_GOLD, 12, true, 0, 0, 0, 0, 0, HUD_COLOUR_GOLD, false, PV_COMP_HEAD, false, 0, 0, false, ehcParam9, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam3, &Global_2698356[0 /*16*/], PV_COMP_INVALID, HUD_COLOUR_GOLD, 12, true, 0, 0, 0, 0, 0, HUD_COLOUR_GOLD, false, PV_COMP_HEAD, false, 0, 0, false, ehcParam9, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 	}
 
 	if (Global_2698350[1] != _INVALID_PLAYER_INDEX_0())
@@ -295721,7 +295721,7 @@ void func_3271(Player plParam0, Player plParam1, Player plParam2, ePedComponentT
 		}
 	
 		if (epctParam4 > PV_COMP_HEAD)
-			func_3091(epctParam4, &Global_2698356[1 /*16*/], PV_COMP_INVALID, HUD_COLOUR_SILVER, 11, true, 0, 0, 0, 0, 0, HUD_COLOUR_SILVER, false, PV_COMP_HEAD, false, 0, 0, false, ehcParam10, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam4, &Global_2698356[1 /*16*/], PV_COMP_INVALID, HUD_COLOUR_SILVER, 11, true, 0, 0, 0, 0, 0, HUD_COLOUR_SILVER, false, PV_COMP_HEAD, false, 0, 0, false, ehcParam10, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 	}
 
 	if (Global_2698350[2] != _INVALID_PLAYER_INDEX_0())
@@ -295733,22 +295733,22 @@ void func_3271(Player plParam0, Player plParam1, Player plParam2, ePedComponentT
 		}
 	
 		if (epctParam5 > PV_COMP_HEAD)
-			func_3091(epctParam5, &Global_2698356[2 /*16*/], PV_COMP_INVALID, HUD_COLOUR_BRONZE, 10, true, 0, 0, 0, 0, 0, HUD_COLOUR_BRONZE, false, PV_COMP_HEAD, false, 0, 0, false, ehcParam11, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam5, &Global_2698356[2 /*16*/], PV_COMP_INVALID, HUD_COLOUR_BRONZE, 10, true, 0, 0, 0, 0, 0, HUD_COLOUR_BRONZE, false, PV_COMP_HEAD, false, 0, 0, false, ehcParam11, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 	}
 
 	switch (iParam8)
 	{
 		case 0:
 			if (PLAYER::PLAYER_ID() != _INVALID_PLAYER_INDEX_0())
-				func_3091(epctParam6, PLAYER::GET_PLAYER_NAME(PLAYER::PLAYER_ID()), PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, true, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+				func_3091(epctParam6, PLAYER::GET_PLAYER_NAME(PLAYER::PLAYER_ID()), PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, true, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case 1:
-			func_3091(epctParam6, "HUD_USCORE" /*YOUR SCORE*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam6, "HUD_USCORE" /*YOUR SCORE*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case 2:
-			func_3091(epctParam6, "HUD_UBEST" /*YOUR BEST*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam6, "HUD_UBEST" /*YOUR BEST*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case 3:
@@ -296850,11 +296850,11 @@ int func_3303(const char* sParam0, char* sParam1, eHudColour ehcParam2, eHudColo
 		}
 	}
 
-	func_3304(8, sParam0, 1, sParam1, 0, 0, 0, 0, 1, 0, 0, 0);
+	func_3304(8, sParam0, 1, sParam1, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	return num;
 }
 
-void func_3304(int iParam0, char* sParam1, int iParam2, const char* sParam3, ePedComponentType epctParam4, ePedComponentType epctParam5, int iParam6, int iParam7, int iParam8, char* sParam9, char* sParam10, char* sParam11) // Position - 0x13798A (1276298)
+void func_3304(int iParam0, char* sParam1, int iParam2, const char* sParam3, ePedComponentType epctParam4, ePedComponentType epctParam5, ePedComponentType epctParam6, int iParam7, int iParam8, char* sParam9, char* sParam10, char* sParam11) // Position - 0x13798A (1276298)
 {
 	int num;
 
@@ -296870,7 +296870,7 @@ void func_3304(int iParam0, char* sParam1, int iParam2, const char* sParam3, ePe
 		TEXT_LABEL_ASSIGN_STRING(&(Global_1943908.f_5[num /*53*/].f_8), sParam1, 16);
 		Global_1943908.f_5[num /*53*/].f_2[0] = epctParam4;
 		Global_1943908.f_5[num /*53*/].f_2[1] = epctParam5;
-		Global_1943908.f_5[num /*53*/].f_2[2] = iParam6;
+		Global_1943908.f_5[num /*53*/].f_2[2] = epctParam6;
 		Global_1943908.f_5[num /*53*/].f_7 = iParam7;
 		Global_1943908.f_5[num /*53*/].f_6 = iParam8;
 		TEXT_LABEL_ASSIGN_STRING(&(Global_1943908.f_5[num /*53*/].f_12), sParam3, 64);
@@ -299319,9 +299319,9 @@ void func_3384() // Position - 0x13AF99 (1290137)
 				if (func_3489() && !func_3488())
 				{
 					if (type3 == PV_COMP_HEAD)
-						func_3094(type3, "MC_TLIVES", 30000, type4, 2, false, "", type4, false, 1, 1, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type3, "MC_TLIVES", 30000, type4, 2, false, "", type4, false, 1, 1, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 					else
-						func_3094(type3, "MC_TLIVES", PV_COMP_INVALID, type4, 2, false, "", type4, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type3, "MC_TLIVES", PV_COMP_INVALID, type4, 2, false, "", type4, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 				
 					if (IS_BIT_SET(Global_2686090.f_7141, 0))
 						Global_2686090.f_7144 = type3;
@@ -299352,9 +299352,9 @@ void func_3384() // Position - 0x13AF99 (1290137)
 				if (func_3489() && !func_3488())
 				{
 					if (type3 == PV_COMP_HEAD)
-						func_3094(type3, "MC_TLIVES", 30000, type4, 2, false, "", type4, false, 1, 1, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type3, "MC_TLIVES", 30000, type4, 2, false, "", type4, false, 1, 1, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 					else
-						func_3094(type3, "MC_TLIVES", PV_COMP_INVALID, type4, 2, false, "", type4, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type3, "MC_TLIVES", PV_COMP_INVALID, type4, 2, false, "", type4, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 				
 					if (IS_BIT_SET(Global_2686090.f_7141, 0))
 						Global_2686090.f_7144 = type3;
@@ -299392,9 +299392,9 @@ void func_3384() // Position - 0x13AF99 (1290137)
 						if (IS_BIT_SET(iLocal_45316, 16) && !IS_BIT_SET(Global_4718592.f_3605[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*26968*/].f_8520[uLocal_54551[uLocal_57206[epctLocal_17766 /*265*/].f_1]], 10))
 						{
 							if (type3 == PV_COMP_HEAD)
-								func_3094(type3, "MC_LIVES", 30000, type4, 2, false, "", type4, false, 1, 1, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+								func_3094(type3, "MC_LIVES", 30000, type4, 2, false, "", type4, false, 1, 1, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 							else
-								func_3094(type3, "MC_LIVES", PV_COMP_INVALID, type4, 2, false, "", type4, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+								func_3094(type3, "MC_LIVES", PV_COMP_INVALID, type4, 2, false, "", type4, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 						
 							MISC::SET_BIT(&(Global_2686090.f_7141), 3);
 						
@@ -299647,7 +299647,7 @@ int func_3389(char* sParam0, ePedComponentType epctParam1, BOOL bParam2, BOOL bP
 				}
 			}
 		
-			func_3304(14, sParam0, 1, &playerName, 0, 0, 0, 0, 1, 0, 0, 0);
+			func_3304(14, sParam0, 1, &playerName, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 		}
 	}
 
@@ -299704,7 +299704,7 @@ int _THEFEED_SHOW_MESSAGE(char* sParam0, BOOL bParam1) // Position - 0x13B94B (1
 
 	HUD::BEGIN_TEXT_COMMAND_THEFEED_POST(sParam0);
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(0, sParam0, num2, 0, 0, 0, 0, 0, 1, 0, 0, 0);
+	func_3304(0, sParam0, num2, 0, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	return num;
 }
 
@@ -299728,7 +299728,7 @@ void func_3396() // Position - 0x13BA0D (1292813)
 {
 	ePedComponentType type;
 	ePedComponentType type2;
-	int num;
+	ePedComponentType type3;
 
 	type = func_3147(true);
 	type2 = func_3146(true, true);
@@ -299737,10 +299737,10 @@ void func_3396() // Position - 0x13BA0D (1292813)
 	{
 		if (uLocal_12765 != uLocal_57206[epctLocal_17766 /*265*/].f_51)
 		{
-			num = uLocal_57206[epctLocal_17766 /*265*/].f_51 - uLocal_12765;
+			type3 = uLocal_57206[epctLocal_17766 /*265*/].f_51 - uLocal_12765;
 		
-			if (num > 0 || !IS_BIT_SET(Global_4718592.f_3605[type /*26968*/].f_8718[type2], 18))
-				func_3424(num, func_3427(), PV_COMP_BERD, &uLocal_13533, 0, 0, 0, 1060879236, 1024685244, 1.32f, true, -1, 0, 0, 0, -1082130432, 0);
+			if (type3 > PV_COMP_HEAD || !IS_BIT_SET(Global_4718592.f_3605[type /*26968*/].f_8718[type2], 18))
+				func_3424(type3, func_3427(), PV_COMP_BERD, &uLocal_13533, 0, 0, 0, 1060879236, 1024685244, 1.32f, true, -1, 0, 0, 0, -1082130432, 0);
 		
 			uLocal_12765 = uLocal_57206[epctLocal_17766 /*265*/].f_51;
 		}
@@ -300162,7 +300162,7 @@ BOOL func_3423(var uParam0) // Position - 0x13C318 (1295128)
 	return false;
 }
 
-void func_3424(int iParam0, Vector3 vParam1, var uParam2, var uParam3, ePedComponentType epctParam4, var uParam5, int iParam6, const char* sParam7, int iParam8, int iParam9, int iParam10, int iParam11, BOOL bParam12, int iParam13, int iParam14, int iParam15, int iParam16, int iParam17, int iParam18) // Position - 0x13C342 (1295170)
+void func_3424(ePedComponentType epctParam0, Vector3 vParam1, var uParam2, var uParam3, ePedComponentType epctParam4, var uParam5, int iParam6, const char* sParam7, int iParam8, int iParam9, int iParam10, int iParam11, BOOL bParam12, int iParam13, int iParam14, int iParam15, int iParam16, int iParam17, int iParam18) // Position - 0x13C342 (1295170)
 {
 	int num;
 	Vector3 screenX;
@@ -300194,7 +300194,7 @@ void func_3424(int iParam0, Vector3 vParam1, var uParam2, var uParam3, ePedCompo
 	uParam5->[num /*18*/] = screenX;
 	uParam5->[num /*18*/].f_1 = screenY;
 	uParam5->[num /*18*/].f_4 = 255;
-	uParam5->[num /*18*/].f_5 = iParam0;
+	uParam5->[num /*18*/].f_5 = epctParam0;
 	uParam5->[num /*18*/].f_6 = 1;
 	uParam5->[num /*18*/].f_2 = 0f;
 	uParam5->[num /*18*/].f_3 = epctParam4;
@@ -303972,12 +303972,12 @@ BOOL func_3530() // Position - 0x141EA4 (1318564)
 	return _STAT_GET_PACKED_BOOL(9539, -1);
 }
 
-int func_3531(int iParam0, eCharacter echParam1) // Position - 0x141EB4 (1318580)
+int func_3531(int iParam0, ePedComponentType epctParam1) // Position - 0x141EB4 (1318580)
 {
-	if (echParam1 < CHAR_MICHAEL || echParam1 > CHAR_ALL_PLAYERS_CONF)
+	if (epctParam1 < PV_COMP_HEAD || epctParam1 > PV_COMP_LOWR)
 		return 0;
 
-	return Global_2339[iParam0 /*29*/].f_19[echParam1];
+	return Global_2339[iParam0 /*29*/].f_19[epctParam1];
 }
 
 void func_3532(char* sParam0) // Position - 0x141EDE (1318622)
@@ -304315,7 +304315,7 @@ void func_3546() // Position - 0x142414 (1319956)
 			if (IS_BIT_SET(Global_4718592.f_26, 0) && !func_729() && bLocal_17768)
 			{
 				type3 = Global_4718592.f_3605[0 /*26968*/].f_33 - Global_4718592.f_111494[0];
-				func_3094(type3, "MC_OSCRLIMY", PV_COMP_INVALID, PV_COMP_BERD, 9, false, 0, PV_COMP_BERD, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+				func_3094(type3, "MC_OSCRLIMY", PV_COMP_INVALID, PV_COMP_BERD, 9, false, 0, PV_COMP_BERD, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 			}
 		}
 	
@@ -307970,7 +307970,7 @@ BOOL func_3613(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, 
 	return false;
 }
 
-void func_3614(const char* sParam0, BOOL bParam1) // Position - 0x147C83 (1342595)
+void func_3614(char* sParam0, BOOL bParam1) // Position - 0x147C83 (1342595)
 {
 	if (MISC::IS_STRING_NULL_OR_EMPTY(sParam0))
 		return;
@@ -309354,7 +309354,7 @@ void func_3666(int iParam0, int iParam1) // Position - 0x149A8A (1350282)
 	
 		num = uLocal_54551.f_2380[iParam0];
 		type = num - uLocal_54551.f_2375[iParam0];
-		func_3094(type, "MC_GTRGS_HUD" /*TARGETS REMAINING*/, PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, PV_COMP_BERD, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+		func_3094(type, "MC_GTRGS_HUD" /*TARGETS REMAINING*/, PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, PV_COMP_BERD, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 	}
 
 	return;
@@ -309708,7 +309708,7 @@ void func_3680() // Position - 0x14A0E0 (1351904)
 
 	if (func_1885())
 		if (func_3726(0))
-			func_3091(func_3725(), "MC_CHALSCR", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(func_3725(), "MC_CHALSCR", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 		else
 			func_3032(func_3725(), "MC_CHALTIME", 0, 0, PV_COMP_INVALID, 0, 2, false, HUD_COLOUR_WHITE, 0, 0, false, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, 0, false, -1);
 
@@ -310338,11 +310338,11 @@ void func_3682() // Position - 0x14B567 (1357159)
 						}
 						else if (uLocal_6534[j] >= 0)
 						{
-							func_3094(uLocal_6534[j], &unk, PV_COMP_INVALID, type, num, flag2, 0, type2, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+							func_3094(uLocal_6534[j], &unk, PV_COMP_INVALID, type, num, flag2, 0, type2, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 						}
 						else
 						{
-							func_3094(PV_COMP_HEAD, &unk, PV_COMP_INVALID, type, num, flag2, 0, type2, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+							func_3094(PV_COMP_HEAD, &unk, PV_COMP_INVALID, type, num, flag2, 0, type2, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 						}
 					}
 				}
@@ -310526,7 +310526,7 @@ void func_3685() // Position - 0x14BACD (1358541)
 					}
 					else
 					{
-						func_3094(unk26[j], &unk, PV_COMP_INVALID, type, num, flag2, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(unk26[j], &unk, PV_COMP_INVALID, type, num, flag2, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 					}
 				}
 			}
@@ -310675,9 +310675,9 @@ void func_3692() // Position - 0x14C0DA (1360090)
 {
 	if (!func_3070() && !func_3048() && !IS_BIT_SET(Global_4718592.f_3605[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*26968*/].f_8430[uLocal_54551[uLocal_57206[epctLocal_17766 /*265*/].f_1]], 0) && !func_3063() && !func_3694())
 		if (IS_BIT_SET(Global_4718592.f_3605[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*26968*/].f_8538[uLocal_54551[uLocal_57206[epctLocal_17766 /*265*/].f_1]], 26))
-			func_3091(uLocal_57206[epctLocal_17766 /*265*/].f_93, "MYKILL", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(uLocal_57206[epctLocal_17766 /*265*/].f_93, "MYKILL", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 		else
-			func_3091(uLocal_57206[epctLocal_17766 /*265*/].f_93, "FMMC_INDKC", PV_COMP_INVALID, HUD_COLOUR_YELLOW, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(uLocal_57206[epctLocal_17766 /*265*/].f_93, "FMMC_INDKC", PV_COMP_INVALID, HUD_COLOUR_YELLOW, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 
 	return;
 }
@@ -310699,9 +310699,9 @@ void func_3693() // Position - 0x14C1CA (1360330)
 		type = Global_1926563[num /*42*/].f_5;
 	
 		if (IS_BIT_SET(Global_4718592.f_3605[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*26968*/].f_8538[uLocal_54551[uLocal_57206[epctLocal_17766 /*265*/].f_1]], 21))
-			func_3091(type, "MYSCOR", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(type, "MYSCOR", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 		else
-			func_3091(type, "FMMC_INDSC", PV_COMP_INVALID, HUD_COLOUR_YELLOW, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(type, "FMMC_INDSC", PV_COMP_INVALID, HUD_COLOUR_YELLOW, 2, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 	}
 
 	return;
@@ -310878,15 +310878,15 @@ void func_3698(char* sParam0, ePedComponentType epctParam1, char* sParam2, ePedC
 			break;
 	
 		case -2:
-			func_3091(epctParam1, sParam0, PV_COMP_INVALID, HUD_COLOUR_WHITE, 11, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam1, sParam0, PV_COMP_INVALID, HUD_COLOUR_WHITE, 11, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case -1:
-			func_3091(epctParam1, sParam0, PV_COMP_INVALID, HUD_COLOUR_WHITE, 11, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam1, sParam0, PV_COMP_INVALID, HUD_COLOUR_WHITE, 11, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		default:
-			func_3091(epctParam1, sParam0, PV_COMP_INVALID, HUD_COLOUR_WHITE, 11, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam1, sParam0, PV_COMP_INVALID, HUD_COLOUR_WHITE, 11, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	}
 
@@ -310896,15 +310896,15 @@ void func_3698(char* sParam0, ePedComponentType epctParam1, char* sParam2, ePedC
 			break;
 	
 		case -2:
-			func_3091(epctParam3, sParam2, PV_COMP_INVALID, HUD_COLOUR_WHITE, 10, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam3, sParam2, PV_COMP_INVALID, HUD_COLOUR_WHITE, 10, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case -1:
-			func_3091(epctParam3, sParam2, PV_COMP_INVALID, HUD_COLOUR_WHITE, 10, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam3, sParam2, PV_COMP_INVALID, HUD_COLOUR_WHITE, 10, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		default:
-			func_3091(epctParam3, sParam2, PV_COMP_INVALID, HUD_COLOUR_WHITE, 10, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam3, sParam2, PV_COMP_INVALID, HUD_COLOUR_WHITE, 10, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	}
 
@@ -310914,15 +310914,15 @@ void func_3698(char* sParam0, ePedComponentType epctParam1, char* sParam2, ePedC
 			break;
 	
 		case -2:
-			func_3091(epctParam5, sParam4, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam5, sParam4, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case -1:
-			func_3091(epctParam5, sParam4, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam5, sParam4, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		default:
-			func_3091(epctParam5, sParam4, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam5, sParam4, PV_COMP_INVALID, HUD_COLOUR_WHITE, 9, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	}
 
@@ -310932,15 +310932,15 @@ void func_3698(char* sParam0, ePedComponentType epctParam1, char* sParam2, ePedC
 			break;
 	
 		case -2:
-			func_3091(epctParam7, sParam6, PV_COMP_INVALID, HUD_COLOUR_WHITE, 8, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam7, sParam6, PV_COMP_INVALID, HUD_COLOUR_WHITE, 8, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case -1:
-			func_3091(epctParam7, sParam6, PV_COMP_INVALID, HUD_COLOUR_WHITE, 8, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam7, sParam6, PV_COMP_INVALID, HUD_COLOUR_WHITE, 8, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		default:
-			func_3091(epctParam7, sParam6, PV_COMP_INVALID, HUD_COLOUR_WHITE, 8, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam7, sParam6, PV_COMP_INVALID, HUD_COLOUR_WHITE, 8, true, str, 0, 0, 0, 0, ehcParam16, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	}
 
@@ -310950,15 +310950,15 @@ void func_3698(char* sParam0, ePedComponentType epctParam1, char* sParam2, ePedC
 			break;
 	
 		case -2:
-			func_3091(epctParam9, sParam8, PV_COMP_INVALID, HUD_COLOUR_WHITE, 7, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam9, sParam8, PV_COMP_INVALID, HUD_COLOUR_WHITE, 7, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case -1:
-			func_3091(epctParam9, sParam8, PV_COMP_INVALID, HUD_COLOUR_WHITE, 7, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam9, sParam8, PV_COMP_INVALID, HUD_COLOUR_WHITE, 7, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		default:
-			func_3091(epctParam9, sParam8, PV_COMP_INVALID, HUD_COLOUR_WHITE, 7, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam9, sParam8, PV_COMP_INVALID, HUD_COLOUR_WHITE, 7, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	}
 
@@ -310968,15 +310968,15 @@ void func_3698(char* sParam0, ePedComponentType epctParam1, char* sParam2, ePedC
 			break;
 	
 		case -2:
-			func_3091(epctParam11, sParam10, PV_COMP_INVALID, HUD_COLOUR_WHITE, 6, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam11, sParam10, PV_COMP_INVALID, HUD_COLOUR_WHITE, 6, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case -1:
-			func_3091(epctParam11, sParam10, PV_COMP_INVALID, HUD_COLOUR_WHITE, 6, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam11, sParam10, PV_COMP_INVALID, HUD_COLOUR_WHITE, 6, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		default:
-			func_3091(epctParam11, sParam10, PV_COMP_INVALID, HUD_COLOUR_WHITE, 6, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam11, sParam10, PV_COMP_INVALID, HUD_COLOUR_WHITE, 6, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	}
 
@@ -310986,15 +310986,15 @@ void func_3698(char* sParam0, ePedComponentType epctParam1, char* sParam2, ePedC
 			break;
 	
 		case -2:
-			func_3091(epctParam13, sParam12, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam13, sParam12, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case -1:
-			func_3091(epctParam13, sParam12, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam13, sParam12, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		default:
-			func_3091(epctParam13, sParam12, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam13, sParam12, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	}
 
@@ -311004,15 +311004,15 @@ void func_3698(char* sParam0, ePedComponentType epctParam1, char* sParam2, ePedC
 			break;
 	
 		case -2:
-			func_3091(epctParam15, sParam14, PV_COMP_INVALID, HUD_COLOUR_WHITE, 4, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam15, sParam14, PV_COMP_INVALID, HUD_COLOUR_WHITE, 4, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 7, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		case -1:
-			func_3091(epctParam15, sParam14, PV_COMP_INVALID, HUD_COLOUR_WHITE, 4, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam15, sParam14, PV_COMP_INVALID, HUD_COLOUR_WHITE, 4, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 6, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	
 		default:
-			func_3091(epctParam15, sParam14, PV_COMP_INVALID, HUD_COLOUR_WHITE, 4, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(epctParam15, sParam14, PV_COMP_INVALID, HUD_COLOUR_WHITE, 4, true, str, 0, 0, 0, 0, ehcParam17, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			break;
 	}
 
@@ -317222,7 +317222,7 @@ void func_3821(ePedComponentType epctParam0, ePedComponentType epctParam1) // Po
 {
 	if (IS_BIT_SET(Global_4718592.f_24, 5))
 		AUDIO::PLAY_SOUND_FROM_COORD(-1, func_3823(epctParam0, epctParam1), func_21(uLocal_57206[epctLocal_17766 /*265*/].f_3), func_3822(epctParam0, epctParam1), true, 0, false);
-	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == 3 && PED::IS_PED_IN_ANY_VEHICLE(pedLocal_17765, false))
+	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == PV_COMP_UPPR && PED::IS_PED_IN_ANY_VEHICLE(pedLocal_17765, false))
 		AUDIO::PLAY_SOUND_FROM_ENTITY(-1, func_3823(epctParam0, epctParam1), PED::GET_VEHICLE_PED_IS_IN(pedLocal_17765, false), func_3822(epctParam0, epctParam1), true, 0);
 	else
 		AUDIO::PLAY_SOUND_FRONTEND(-1, func_3823(epctParam0, epctParam1), func_3822(epctParam0, epctParam1), false);
@@ -317236,9 +317236,9 @@ char* func_3822(ePedComponentType epctParam0, ePedComponentType epctParam1) // P
 		return "DLC_SR_TR_General_Sounds";
 	else if (func_872(*Global_4718592.f_132500) == 3)
 		return "Tripping_Sounds";
-	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == 0 || Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == 1)
+	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == PV_COMP_HEAD || Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == PV_COMP_BERD)
 		return "HUD_MINI_GAME_SOUNDSET";
-	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == 3)
+	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == PV_COMP_UPPR)
 		return "GTAO_Speed_Convoy_Soundset";
 
 	return "";
@@ -317250,11 +317250,11 @@ char* func_3823(ePedComponentType epctParam0, ePedComponentType epctParam1) // P
 		return "Checkpoint_Collect";
 	else if (func_872(*Global_4718592.f_132500) == 3)
 		return "checkpoint" /*CHECKPOINTS*/;
-	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == 0)
+	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == PV_COMP_HEAD)
 		return "CHECKPOINT_PERFECT";
-	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == 1)
+	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == PV_COMP_BERD)
 		return "CHECKPOINT_NORMAL";
-	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == 3)
+	else if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19421[epctParam1] == PV_COMP_UPPR)
 		return "Bomb_Disarmed";
 
 	return "";
@@ -317656,24 +317656,24 @@ BOOL func_3842(const char* sParam0, int iParam1, const char* sParam2) // Positio
 BOOL func_3843(ePedComponentType epctParam0, ePedComponentType epctParam1) // Position - 0x156A5E (1403486)
 {
 	BOOL flag;
-	int num;
 	ePedComponentType type;
+	ePedComponentType type2;
 	Vehicle vehiclePedIsIn;
 
 	flag = false;
-	num = Global_4718592.f_3605[epctParam0 /*26968*/].f_19475[epctParam1];
-	type = Global_4718592.f_3605[epctParam0 /*26968*/].f_19493[epctParam1];
+	type = Global_4718592.f_3605[epctParam0 /*26968*/].f_19475[epctParam1];
+	type2 = Global_4718592.f_3605[epctParam0 /*26968*/].f_19493[epctParam1];
 
 	if (NETWORK::NETWORK_DOES_NETWORK_ID_EXIST(iLocal_7042))
 	{
-		if (num > 0 && type != PV_COMP_INVALID)
+		if (type > PV_COMP_HEAD && type2 != PV_COMP_INVALID)
 		{
 			if (!_STOPWATCH_IS_INITIALIZED(&uLocal_9414))
 			{
-				func_3845(iLocal_7042, num, type);
+				func_3845(iLocal_7042, type, type2);
 				func_187(&uLocal_9414, false, false);
 			}
-			else if (func_3844(num, type))
+			else if (func_3844(type, type2))
 			{
 				iLocal_7042 = 0;
 				_STOPWATCH_DESTROY(&uLocal_9414);
@@ -317681,7 +317681,7 @@ BOOL func_3843(ePedComponentType epctParam0, ePedComponentType epctParam1) // Po
 			}
 			else if (func_501(&uLocal_9414, false, false) > 2000)
 			{
-				func_3845(iLocal_7042, num, type);
+				func_3845(iLocal_7042, type, type2);
 				_STOPWATCH_DESTROY(&uLocal_9414);
 			}
 		}
@@ -317695,9 +317695,9 @@ BOOL func_3843(ePedComponentType epctParam0, ePedComponentType epctParam1) // Po
 	{
 		flag = true;
 	
-		if (num > 0 && type != PV_COMP_INVALID)
+		if (type > PV_COMP_HEAD && type2 != PV_COMP_INVALID)
 		{
-			if (!func_3844(num, type))
+			if (!func_3844(type, type2))
 			{
 				if (PED::IS_PED_IN_ANY_VEHICLE(pedLocal_17765, false))
 				{
@@ -317728,25 +317728,25 @@ BOOL func_3843(ePedComponentType epctParam0, ePedComponentType epctParam1) // Po
 	return flag;
 }
 
-BOOL func_3844(int iParam0, ePedComponentType epctParam1) // Position - 0x156BAE (1403822)
+BOOL func_3844(ePedComponentType epctParam0, ePedComponentType epctParam1) // Position - 0x156BAE (1403822)
 {
 	int netId;
 
 	if (epctParam1 >= PV_COMP_HEAD)
 	{
-		switch (iParam0)
+		switch (epctParam0)
 		{
-			case 3:
+			case PV_COMP_UPPR:
 				if (epctParam1 < 50)
 					netId = uLocal_49625.f_644[epctParam1];
 				break;
 		
-			case 4:
+			case PV_COMP_LOWR:
 				if (epctParam1 < 32)
 					netId = uLocal_49625.f_644.f_81[epctParam1];
 				break;
 		
-			case 5:
+			case PV_COMP_HAND:
 				if (epctParam1 < 20)
 					netId = func_51(epctParam1);
 				break;
@@ -317756,7 +317756,7 @@ BOOL func_3844(int iParam0, ePedComponentType epctParam1) // Position - 0x156BAE
 	return NETWORK::NETWORK_DOES_NETWORK_ID_EXIST(netId);
 }
 
-void func_3845(int iParam0, int iParam1, ePedComponentType epctParam2) // Position - 0x156C1B (1403931)
+void func_3845(int iParam0, ePedComponentType epctParam1, ePedComponentType epctParam2) // Position - 0x156C1B (1403931)
 {
 	Hash eventData;
 	int playerBits;
@@ -317764,7 +317764,7 @@ void func_3845(int iParam0, int iParam1, ePedComponentType epctParam2) // Positi
 	eventData = 681303157;
 	eventData.f_1 = PLAYER::PLAYER_ID();
 	eventData.f_3 = iParam0;
-	eventData.f_4 = iParam1;
+	eventData.f_4 = epctParam1;
 	eventData.f_5 = epctParam2;
 	playerBits = func_76(true);
 
@@ -318051,7 +318051,7 @@ void func_3863(ePedComponentType epctParam0, ePedComponentType epctParam1) // Po
 	
 		if (VEHICLE::IS_VEHICLE_DRIVEABLE(veLocal_7041, false) && NETWORK::NETWORK_HAS_CONTROL_OF_ENTITY(veLocal_7041))
 		{
-			if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19475[epctParam1] > 0 && Global_4718592.f_3605[epctParam0 /*26968*/].f_19493[epctParam1] != PV_COMP_INVALID)
+			if (Global_4718592.f_3605[epctParam0 /*26968*/].f_19475[epctParam1] > PV_COMP_HEAD && Global_4718592.f_3605[epctParam0 /*26968*/].f_19493[epctParam1] != PV_COMP_INVALID)
 			{
 				if (!ENTITY::IS_ENTITY_A_MISSION_ENTITY(veLocal_7041) && !DECORATOR::DECOR_EXIST_ON(veLocal_7041, "Player_Vehicle"))
 					ENTITY::SET_ENTITY_AS_MISSION_ENTITY(veLocal_7041, false, true);
@@ -348790,12 +348790,12 @@ ePedComponentType func_4526(ePedComponentType epctParam0) // Position - 0x17D4E5
 	return func_4527(&uLocal_37858[epctParam0 /*2*/], false);
 }
 
-ePedComponentType func_4527(int iParam0, BOOL bParam1) // Position - 0x17D50C (1561868)
+ePedComponentType func_4527(BOOL bParam0, BOOL bParam1) // Position - 0x17D50C (1561868)
 {
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
-		return MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *iParam0));
+		return MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *bParam0));
 
-	return MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *iParam0));
+	return MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *bParam0));
 }
 
 void func_4528(ePedComponentType epctParam0, int iParam1, int iParam2, int iParam3, int iParam4, int iParam5) // Position - 0x17D544 (1561924)
@@ -349455,7 +349455,7 @@ void func_4541(ePedComponentType epctParam0) // Position - 0x17E1D1 (1565137)
 	return;
 }
 
-BOOL func_4542(Vehicle veParam0, float fParam1, int iParam2, BOOL bParam3, ePedComponentType epctParam4, int* piParam5, BOOL bParam6) // Position - 0x17E3B4 (1565620)
+BOOL func_4542(Vehicle veParam0, float fParam1, BOOL bParam2, BOOL bParam3, ePedComponentType epctParam4, int* piParam5, BOOL bParam6) // Position - 0x17E3B4 (1565620)
 {
 	char* fxName;
 	char* effectName;
@@ -349588,12 +349588,12 @@ BOOL func_4542(Vehicle veParam0, float fParam1, int iParam2, BOOL bParam3, ePedC
 		}
 		else
 		{
-			_STOPWATCH_DESTROY(iParam2);
+			_STOPWATCH_DESTROY(bParam2);
 		}
 	}
 	else
 	{
-		_STOPWATCH_DESTROY(iParam2);
+		_STOPWATCH_DESTROY(bParam2);
 	}
 
 	if (Global_4718592.f_218946[epctParam4 /*192*/].f_28 > 1f)
@@ -350222,24 +350222,24 @@ ePedComponentType func_4569(int iParam0) // Position - 0x17F325 (1569573)
 	return (Global_4718592.f_201914[iParam0 /*24*/].f_18 * 3) + Global_4718592.f_201914[iParam0 /*24*/].f_19;
 }
 
-BOOL func_4570(int iParam0, int iParam1, BOOL bParam2) // Position - 0x17F34E (1569614)
+BOOL func_4570(BOOL bParam0, int iParam1, BOOL bParam2) // Position - 0x17F34E (1569614)
 {
 	if (iParam1 == -1)
 		return true;
 
-	func_201(iParam0, bParam2, false);
+	func_201(bParam0, bParam2, false);
 
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam2)
 	{
-		if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *iParam0)) >= iParam1)
+		if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *bParam0)) >= iParam1)
 		{
-			_STOPWATCH_DESTROY(iParam0);
+			_STOPWATCH_DESTROY(bParam0);
 			return true;
 		}
 	}
-	else if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *iParam0)) >= iParam1)
+	else if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *bParam0)) >= iParam1)
 	{
-		_STOPWATCH_DESTROY(iParam0);
+		_STOPWATCH_DESTROY(bParam0);
 		return true;
 	}
 
@@ -350326,7 +350326,7 @@ void func_4575(var uParam0, var uParam1, ePedComponentType epctParam2) // Positi
 	return;
 }
 
-void func_4576(int iParam0, float fParam1, int iParam2) // Position - 0x17F56C (1570156)
+void func_4576(BOOL bParam0, float fParam1, int iParam2) // Position - 0x17F56C (1570156)
 {
 	Ped ped;
 	float entityHeading;
@@ -350345,9 +350345,9 @@ void func_4576(int iParam0, float fParam1, int iParam2) // Position - 0x17F56C (
 	entityCoords = { ENTITY::GET_ENTITY_COORDS(ped, true) };
 	groundZ = 0f;
 
-	if (_STOPWATCH_IS_INITIALIZED(iParam0))
+	if (_STOPWATCH_IS_INITIALIZED(bParam0))
 	{
-		if (func_200(iParam0, BUILTIN::ROUND(fParam1 * 1000f), false))
+		if (func_200(bParam0, BUILTIN::ROUND(fParam1 * 1000f), false))
 		{
 		}
 		else
@@ -350358,7 +350358,7 @@ void func_4576(int iParam0, float fParam1, int iParam2) // Position - 0x17F56C (
 	}
 	else
 	{
-		func_187(iParam0, false, false);
+		func_187(bParam0, false, false);
 		return;
 	}
 
@@ -361173,7 +361173,7 @@ void func_4982() // Position - 0x18EA01 (1632769)
 				TASK::CLEAR_PED_TASKS_IMMEDIATELY(pedLocal_17765);
 			}
 		
-			if (func_5002(CHAR_DETONATEBOMB, 3) && iLocal_15866 == 1)
+			if (func_5002(88, 3) && iLocal_15866 == 1)
 				func_5000();
 		}
 	}
@@ -361591,35 +361591,35 @@ void func_4999() // Position - 0x18F9A8 (1636776)
 
 void func_5000() // Position - 0x18FA3F (1636927)
 {
-	func_5001(88, CHAR_MULTIPLAYER);
+	func_5001(88, PV_COMP_UPPR);
 	func_2836(0);
 	iLocal_15866 = 0;
 	return;
 }
 
-void func_5001(int iParam0, eCharacter echParam1) // Position - 0x18FA57 (1636951)
+void func_5001(int iParam0, ePedComponentType epctParam1) // Position - 0x18FA57 (1636951)
 {
-	eCharacter character;
+	ePedComponentType type;
 
 	if (Global_118[iParam0 /*10*/].f_8 != 198)
 	{
-		if (echParam1 > 3)
+		if (epctParam1 > 3)
 		{
 		}
 		else
 		{
-			character = echParam1;
-			func_1421(iParam0, character, 0);
-			func_1420(iParam0, character, 0);
+			type = epctParam1;
+			func_1421(iParam0, type, 0);
+			func_1420(iParam0, type, 0);
 		}
 	}
 
 	return;
 }
 
-BOOL func_5002(eCharacter echParam0, int iParam1) // Position - 0x18FA8C (1637004)
+BOOL func_5002(ePedComponentType epctParam0, int iParam1) // Position - 0x18FA8C (1637004)
 {
-	if (func_1419(echParam0, iParam1) == 1)
+	if (func_1419(epctParam0, iParam1) == 1)
 		return true;
 
 	return false;
@@ -383136,28 +383136,28 @@ BOOL func_5618() // Position - 0x1ADA60 (1759840)
 	return false;
 }
 
-BOOL func_5619(int iParam0, BOOL bParam1, ePedComponentType epctParam2, BOOL bParam3) // Position - 0x1ADA9C (1759900)
+BOOL func_5619(BOOL bParam0, BOOL bParam1, ePedComponentType epctParam2, BOOL bParam3) // Position - 0x1ADA9C (1759900)
 {
-	if (PAD::IS_CONTROL_PRESSED(iParam0->f_4, iParam0->f_5) || PAD::IS_DISABLED_CONTROL_PRESSED(iParam0->f_4, iParam0->f_5) && bParam1)
+	if (PAD::IS_CONTROL_PRESSED(bParam0->f_4, bParam0->f_5) || PAD::IS_DISABLED_CONTROL_PRESSED(bParam0->f_4, bParam0->f_5) && bParam1)
 	{
-		if (!bParam3 || func_200(&(iParam0->f_2), 500, false))
+		if (!bParam3 || func_200(&(bParam0->f_2), 500, false))
 		{
-			if (!_STOPWATCH_IS_INITIALIZED(iParam0))
+			if (!_STOPWATCH_IS_INITIALIZED(bParam0))
 			{
-				func_201(iParam0, false, false);
+				func_201(bParam0, false, false);
 			}
-			else if (func_200(iParam0, epctParam2, false))
+			else if (func_200(bParam0, epctParam2, false))
 			{
-				_STOPWATCH_DESTROY(iParam0);
-				_STOPWATCH_DESTROY(&(iParam0->f_2));
+				_STOPWATCH_DESTROY(bParam0);
+				_STOPWATCH_DESTROY(&(bParam0->f_2));
 				return true;
 			}
 		}
 	}
 	else
 	{
-		_STOPWATCH_DESTROY(iParam0);
-		_STOPWATCH_DESTROY(&(iParam0->f_2));
+		_STOPWATCH_DESTROY(bParam0);
+		_STOPWATCH_DESTROY(&(bParam0->f_2));
 	}
 
 	return false;
@@ -383188,7 +383188,7 @@ void func_5620(int* piParam0, var uParam1) // Position - 0x1ADB29 (1760041)
 				if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_CANCEL))
 				{
 					fLocal_1741 = fLocal_1741 + 0f + (1000f * BUILTIN::TIMESTEP());
-					func_3172(BUILTIN::ROUND(fLocal_1741), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, 2, true, 255, PV_COMP_HEAD, -1082130432);
+					func_3172(BUILTIN::ROUND(fLocal_1741), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, 2, true, 255, PV_COMP_HEAD, -1082130432);
 					func_2756(2, 202, "HG_INT_04" /*Abort Hack (Hold)*/, &(uParam1->f_33), false, 402, false);
 				}
 				else
@@ -383200,7 +383200,7 @@ void func_5620(int* piParam0, var uParam1) // Position - 0x1ADB29 (1760041)
 			else if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_DELETE))
 			{
 				fLocal_1741 = fLocal_1741 + 0f + (1000f * BUILTIN::TIMESTEP());
-				func_3172(BUILTIN::ROUND(fLocal_1741), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, 2, true, 255, PV_COMP_HEAD, -1082130432);
+				func_3172(BUILTIN::ROUND(fLocal_1741), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, 2, true, 255, PV_COMP_HEAD, -1082130432);
 				func_2756(2, 214, "HG_INT_04" /*Abort Hack (Hold)*/, &(uParam1->f_33), false, 402, false);
 			}
 			else
@@ -385171,7 +385171,7 @@ void func_5684(Any* panParam0) // Position - 0x1B1110 (1773840)
 				if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_CANCEL))
 				{
 					fLocal_1324 = fLocal_1324 + 0f + (1000f * BUILTIN::TIMESTEP());
-					func_3172(BUILTIN::ROUND(fLocal_1324), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+					func_3172(BUILTIN::ROUND(fLocal_1324), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 					func_2756(2, 202, "HG_INT_04" /*Abort Hack (Hold)*/, &(panParam0->f_33), false, 402, false);
 				}
 				else
@@ -385183,7 +385183,7 @@ void func_5684(Any* panParam0) // Position - 0x1B1110 (1773840)
 			else if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_DELETE))
 			{
 				fLocal_1324 = fLocal_1324 + 0f + (1000f * BUILTIN::TIMESTEP());
-				func_3172(BUILTIN::ROUND(fLocal_1324), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+				func_3172(BUILTIN::ROUND(fLocal_1324), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 				func_2756(2, 214, "HG_INT_04" /*Abort Hack (Hold)*/, &(panParam0->f_33), false, 402, false);
 			}
 			else
@@ -386827,7 +386827,7 @@ void func_5736(Any* panParam0) // Position - 0x1B38A9 (1783977)
 		
 			if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_CANCEL))
 			{
-				func_3172(func_501(&(panParam0->f_750), false, false), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+				func_3172(func_501(&(panParam0->f_750), false, false), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 				func_2756(2, 202, "HG_INT_04" /*Abort Hack (Hold)*/, &(panParam0->f_33), false, 402, false);
 			}
 			else
@@ -388296,7 +388296,7 @@ void func_5785(Any* panParam0) // Position - 0x1B5DFD (1793533)
 		
 			if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_CANCEL))
 			{
-				func_3172(func_501(&(panParam0->f_750), false, false), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+				func_3172(func_501(&(panParam0->f_750), false, false), 1500, "HG_INT_04a" /*Aborting Hack*/, PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 				func_2756(2, 202, "HG_INT_04" /*Abort Hack (Hold)*/, &(panParam0->f_33), false, 402, false);
 			}
 			else
@@ -389575,9 +389575,9 @@ BOOL func_5823() // Position - 0x1B8042 (1802306)
 	return true;
 }
 
-void func_5824(int* piParam0, int iParam1, ePedComponentType epctParam2) // Position - 0x1B8071 (1802353)
+void func_5824(int* piParam0, BOOL bParam1, ePedComponentType epctParam2) // Position - 0x1B8071 (1802353)
 {
-	piParam0->f_1 = func_480(func_501(iParam1, false, false), PV_COMP_HEAD, epctParam2);
+	piParam0->f_1 = func_480(func_501(bParam1, false, false), PV_COMP_HEAD, epctParam2);
 	return;
 }
 
@@ -396897,7 +396897,7 @@ BOOL func_5929() // Position - 0x1CC4B9 (1885369)
 	num2 = uLocal_54551[num];
 
 	if (num2 < 17)
-		return Global_4718592.f_3605[num /*26968*/].f_19367[num2] == 2;
+		return Global_4718592.f_3605[num /*26968*/].f_19367[num2] == PV_COMP_HAIR;
 
 	return false;
 }
@@ -396959,7 +396959,7 @@ BOOL func_5933() // Position - 0x1CC5B7 (1885623)
 	num2 = uLocal_54551[num];
 
 	if (num2 < 17)
-		return Global_4718592.f_3605[num /*26968*/].f_19367[num2] == 1;
+		return Global_4718592.f_3605[num /*26968*/].f_19367[num2] == PV_COMP_BERD;
 
 	return false;
 }
@@ -400441,7 +400441,7 @@ BOOL func_5977(int* piParam0) // Position - 0x1D38B2 (1915058)
 		{
 			func_2901();
 			func_2895(true);
-			func_3172(uLocal_54551.f_2642, type, "BSMG_HUD_AMMOP", PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+			func_3172(uLocal_54551.f_2642, type, "BSMG_HUD_AMMOP", PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 		}
 	}
 
@@ -406180,7 +406180,7 @@ void func_6078(BOOL bParam0) // Position - 0x1DCFFF (1953791)
 	if (!bParam0)
 		TEXT_LABEL_ASSIGN_STRING(&unk, "BSMG_HUD_D", 16);
 
-	func_3172(epctLocal_20774, epctLocal_20773, &unk, PV_COMP_BERD, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+	func_3172(epctLocal_20774, epctLocal_20773, &unk, PV_COMP_BERD, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 	return;
 }
 
@@ -408717,7 +408717,7 @@ void func_6157(var uParam0, ePedComponentType epctParam1) // Position - 0x1E0A0E
 	}
 
 	func_5443("GLCMB_HELP", "GLCMB_HELP_MK", epctParam1, true);
-	func_3172(BUILTIN::ROUND(iLocal_28346.f_4), 100, "CUTG_HEAT", type, type2, 12, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+	func_3172(BUILTIN::ROUND(iLocal_28346.f_4), 100, "CUTG_HEAT", type, type2, 12, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 
 	if (func_5434(false, true))
 	{
@@ -412831,7 +412831,7 @@ void func_6226(var uParam0, BOOL bParam1) // Position - 0x1E75A2 (1996194)
 	}
 	else if (_STOPWATCH_IS_INITIALIZED(&(iLocal_24983.f_1217)))
 	{
-		func_3172(func_501(&(iLocal_24983.f_1217), false, false), 5500, "IW_DL", PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+		func_3172(func_501(&(iLocal_24983.f_1217), false, false), 5500, "IW_DL", PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 	}
 
 	return;
@@ -413196,12 +413196,12 @@ BOOL func_6247() // Position - 0x1E7F00 (1998592)
 	return func_6248(&(iLocal_24983.f_1217), 3500);
 }
 
-BOOL func_6248(int iParam0, ePedComponentType epctParam1) // Position - 0x1E7F15 (1998613)
+BOOL func_6248(BOOL bParam0, ePedComponentType epctParam1) // Position - 0x1E7F15 (1998613)
 {
-	if (!_STOPWATCH_IS_INITIALIZED(iParam0))
-		func_187(iParam0, false, false);
+	if (!_STOPWATCH_IS_INITIALIZED(bParam0))
+		func_187(bParam0, false, false);
 
-	return func_200(iParam0, epctParam1, false);
+	return func_200(bParam0, epctParam1, false);
 }
 
 BOOL func_6249() // Position - 0x1E7F38 (1998648)
@@ -413209,7 +413209,7 @@ BOOL func_6249() // Position - 0x1E7F38 (1998648)
 	if (func_6248(&(iLocal_24983.f_1217), 3500))
 		return 1;
 	else
-		func_3172(func_501(&(iLocal_24983.f_1217), false, false), 3500, "IW_UPL", PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+		func_3172(func_501(&(iLocal_24983.f_1217), false, false), 3500, "IW_UPL", PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 
 	return 0;
 }
@@ -417666,7 +417666,7 @@ BOOL func_6398(var uParam0) // Position - 0x1ED921 (2021665)
 		func_5007(uParam0, false, true);
 
 	if (func_6422(uParam0))
-		if (!func_5002(CHAR_DETONATEBOMB, 3))
+		if (!func_5002(88, 3))
 			func_6419(1);
 
 	func_6415(uParam0, true, false);
@@ -417719,7 +417719,7 @@ BOOL func_6398(var uParam0) // Position - 0x1ED921 (2021665)
 BOOL func_6399(var uParam0) // Position - 0x1EDABE (2022078)
 {
 	if (func_6422(uParam0))
-		return func_6400(CHAR_DETONATEBOMB);
+		return func_6400(88);
 
 	if (func_5439())
 		return false;
@@ -417743,11 +417743,11 @@ BOOL func_6399(var uParam0) // Position - 0x1EDABE (2022078)
 	return PAD::IS_DISABLED_CONTROL_JUST_PRESSED(PLAYER_CONTROL, INPUT_CONTEXT);
 }
 
-BOOL func_6400(eCharacter echParam0) // Position - 0x1EDB67 (2022247)
+BOOL func_6400(ePedComponentType epctParam0) // Position - 0x1EDB67 (2022247)
 {
 	if (Global_24098 || Global_24097 || Global_24099)
 	{
-		if (echParam0 == 130)
+		if (epctParam0 == 130)
 		{
 		}
 		else
@@ -417756,9 +417756,9 @@ BOOL func_6400(eCharacter echParam0) // Position - 0x1EDB67 (2022247)
 		}
 	}
 
-	if (Global_118[echParam0 /*10*/].f_8 != 198)
+	if (Global_118[epctParam0 /*10*/].f_8 != 198)
 		if (Global_21610.f_1 == 10)
-			if (Global_8778 == echParam0)
+			if (Global_8778 == epctParam0)
 				return true;
 			else
 				return false;
@@ -418228,7 +418228,7 @@ BOOL func_6418(var uParam0) // Position - 0x1EE660 (2025056)
 
 void func_6419(int iParam0) // Position - 0x1EE675 (2025077)
 {
-	func_1415(CHAR_DETONATEBOMB, CHAR_MULTIPLAYER, true);
+	func_1415(88, PV_COMP_UPPR, true);
 	func_6420(88);
 	iLocal_15866 = iParam0;
 	return;
@@ -424638,7 +424638,7 @@ void func_6557(int iParam0, int iParam1, int iParam2) // Position - 0x1F88EF (20
 	return;
 }
 
-void func_6558(int iParam0, int iParam1, int iParam2, Ped pedParam3, int iParam4, int iParam5) // Position - 0x1F8904 (2066692)
+void func_6558(int iParam0, int iParam1, int iParam2, Ped pedParam3, ePedComponentType epctParam4, int iParam5) // Position - 0x1F8904 (2066692)
 {
 	int num;
 
@@ -424663,7 +424663,7 @@ void func_6558(int iParam0, int iParam1, int iParam2, Ped pedParam3, int iParam4
 	Global_45961[num /*6*/].f_1 = iParam1;
 	Global_45961[num /*6*/].f_2 = iParam2;
 	Global_45961[num /*6*/].f_3 = pedParam3;
-	Global_45961[num /*6*/].f_4 = iParam4;
+	Global_45961[num /*6*/].f_4 = epctParam4;
 	Global_45961[num /*6*/].f_5 = iParam5;
 	return;
 }
@@ -427118,7 +427118,7 @@ void func_6642(int* piParam0) // Position - 0x1FC0B8 (2080952)
 	if (type3 != 18)
 		type4 = type3;
 
-	func_3172(type2, uLocal_49625.f_520[type /*18*/][uLocal_54551.f_1314[piParam0->f_1 /*5*/][type]], &unk, type4, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, flag, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+	func_3172(type2, uLocal_49625.f_520[type /*18*/][uLocal_54551.f_1314[piParam0->f_1 /*5*/][type]], &unk, type4, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, flag, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 
 	if (type2 < uLocal_49625.f_520[type /*18*/][uLocal_54551.f_1314[piParam0->f_1 /*5*/][type]])
 		func_6643(piParam0);
@@ -427677,41 +427677,41 @@ void func_6664(ePedComponentType epctParam0) // Position - 0x1FCF81 (2084737)
 	return;
 }
 
-void func_6665(Object obParam0, ePedComponentType epctParam1, int iParam2) // Position - 0x1FD05B (2084955)
+void func_6665(Object obParam0, ePedComponentType epctParam1, BOOL bParam2) // Position - 0x1FD05B (2084955)
 {
 	Ped pedIndexFromEntityIndex;
 	Vehicle vehicleIndexFromEntityIndex;
 	Vehicle vehicleIndexFromEntityIndex2;
 	Vehicle vehicle;
 
-	if (!_STOPWATCH_IS_INITIALIZED(iParam2))
-		func_201(iParam2, false, false);
+	if (!_STOPWATCH_IS_INITIALIZED(bParam2))
+		func_201(bParam2, false, false);
 
 	if (ENTITY::DOES_ENTITY_EXIST(obParam0))
-		iParam2->f_3 = { ENTITY::GET_ENTITY_COORDS(obParam0, false) };
+		bParam2->f_3 = { ENTITY::GET_ENTITY_COORDS(obParam0, false) };
 	else if (IS_BIT_SET(epctParam1->f_5, 1))
-		if (!IS_BIT_SET(iParam2->f_2, 2))
-			MISC::SET_BIT(&(iParam2->f_2), 2);
-	else if (!IS_BIT_SET(iParam2->f_2, 0))
-		MISC::SET_BIT(&(iParam2->f_2), 0);
+		if (!IS_BIT_SET(bParam2->f_2, 2))
+			MISC::SET_BIT(&(bParam2->f_2), 2);
+	else if (!IS_BIT_SET(bParam2->f_2, 0))
+		MISC::SET_BIT(&(bParam2->f_2), 0);
 
-	if (func_72(*iParam2, epctParam1->f_4, false))
+	if (func_72(*bParam2, epctParam1->f_4, false))
 	{
 		if (IS_BIT_SET(epctParam1->f_5, 0))
 		{
-			if (!IS_BIT_SET(iParam2->f_2, 2))
+			if (!IS_BIT_SET(bParam2->f_2, 2))
 			{
-				MISC::SET_BIT(&(iParam2->f_2), 3);
-				MISC::SET_BIT(&(iParam2->f_2), 2);
+				MISC::SET_BIT(&(bParam2->f_2), 3);
+				MISC::SET_BIT(&(bParam2->f_2), 2);
 			}
 		}
 		else
 		{
-			MISC::SET_BIT(&(iParam2->f_2), 3);
+			MISC::SET_BIT(&(bParam2->f_2), 3);
 		}
 	}
 
-	if (IS_BIT_SET(iParam2->f_2, 3) && !ENTITY::IS_ENTITY_DEAD(obParam0, false) && NETWORK::NETWORK_HAS_CONTROL_OF_ENTITY(obParam0))
+	if (IS_BIT_SET(bParam2->f_2, 3) && !ENTITY::IS_ENTITY_DEAD(obParam0, false) && NETWORK::NETWORK_HAS_CONTROL_OF_ENTITY(obParam0))
 	{
 		if (!ENTITY::IS_ENTITY_DEAD(obParam0, false) && ENTITY::IS_ENTITY_A_PED(obParam0) && NETWORK::NETWORK_HAS_CONTROL_OF_ENTITY(obParam0))
 		{
@@ -427721,17 +427721,17 @@ void func_6665(Object obParam0, ePedComponentType epctParam1, int iParam2) // Po
 	
 		ENTITY::SET_ENTITY_HEALTH(obParam0, 0, 0, 0);
 	
-		if (ENTITY::IS_ENTITY_A_VEHICLE(obParam0) && !IS_BIT_SET(iParam2->f_2, 2))
+		if (ENTITY::IS_ENTITY_A_VEHICLE(obParam0) && !IS_BIT_SET(bParam2->f_2, 2))
 		{
 			vehicleIndexFromEntityIndex = ENTITY::GET_VEHICLE_INDEX_FROM_ENTITY_INDEX(obParam0);
 			VEHICLE::SET_VEHICLE_ENGINE_HEALTH(vehicleIndexFromEntityIndex, 0f);
 			VEHICLE::SET_VEHICLE_BODY_HEALTH(vehicleIndexFromEntityIndex, 0f);
 		}
 	
-		MISC::SET_BIT(&(iParam2->f_2), 0);
+		MISC::SET_BIT(&(bParam2->f_2), 0);
 	}
 
-	if (IS_BIT_SET(iParam2->f_2, 2))
+	if (IS_BIT_SET(bParam2->f_2, 2))
 	{
 		if (_DOES_ENTITY_EXIST_AND_IS_ALIVE(obParam0) && ENTITY::IS_ENTITY_A_VEHICLE(obParam0))
 		{
@@ -427755,10 +427755,10 @@ void func_6665(Object obParam0, ePedComponentType epctParam1, int iParam2) // Po
 		}
 		else if (bLocal_17772)
 		{
-			FIRE::ADD_EXPLOSION(iParam2->f_3, 1, 1f, true, false, 1f, false);
+			FIRE::ADD_EXPLOSION(bParam2->f_3, 1, 1f, true, false, 1f, false);
 		}
 	
-		MISC::SET_BIT(&(iParam2->f_2), 0);
+		MISC::SET_BIT(&(bParam2->f_2), 0);
 	}
 
 	return;
@@ -427815,23 +427815,23 @@ Vehicle func_6667(var uParam0) // Position - 0x1FD2D9 (2085593)
 	return vehicle;
 }
 
-void func_6668(ePedComponentType epctParam0, int iParam1) // Position - 0x1FD309 (2085641)
+void func_6668(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x1FD309 (2085641)
 {
-	_STOPWATCH_DESTROY(iParam1);
-	MISC::CLEAR_BIT(&(iParam1->f_2), 1);
-	MISC::SET_BIT(&(iParam1->f_2), 0);
+	_STOPWATCH_DESTROY(bParam1);
+	MISC::CLEAR_BIT(&(bParam1->f_2), 1);
+	MISC::SET_BIT(&(bParam1->f_2), 0);
 	return;
 }
 
-BOOL func_6669(ePedComponentType epctParam0, int iParam1) // Position - 0x1FD329 (2085673)
+BOOL func_6669(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x1FD329 (2085673)
 {
 	int num;
 	int num2;
 
-	if (IS_BIT_SET(iParam1->f_2, 0))
+	if (IS_BIT_SET(bParam1->f_2, 0))
 		return 0;
 
-	if (IS_BIT_SET(iParam1->f_2, 1))
+	if (IS_BIT_SET(bParam1->f_2, 1))
 		return 1;
 
 	num = uLocal_57206[epctLocal_17766 /*265*/].f_1;
@@ -427846,10 +427846,10 @@ BOOL func_6669(ePedComponentType epctParam0, int iParam1) // Position - 0x1FD329
 	if (epctParam0->f_2 != -1 && num2 <= epctParam0->f_2)
 		return 0;
 
-	if (_STOPWATCH_IS_INITIALIZED(iParam1) && func_72(*iParam1, epctParam0->f_4, false))
+	if (_STOPWATCH_IS_INITIALIZED(bParam1) && func_72(*bParam1, epctParam0->f_4, false))
 		return 0;
 
-	MISC::SET_BIT(&(iParam1->f_2), 1);
+	MISC::SET_BIT(&(bParam1->f_2), 1);
 	return 1;
 }
 
@@ -427895,11 +427895,11 @@ float func_6671(Object obParam0) // Position - 0x1FD460 (2085984)
 	return (BUILTIN::TO_FLOAT(ENTITY::GET_ENTITY_HEALTH(obParam0)) / BUILTIN::TO_FLOAT(ENTITY::GET_ENTITY_MAX_HEALTH(obParam0))) * 100f;
 }
 
-void func_6672(int iParam0) // Position - 0x1FD483 (2086019)
+void func_6672(BOOL bParam0) // Position - 0x1FD483 (2086019)
 {
-	iParam0->f_2 = 0;
-	iParam0->f_3 = { 0f, 0f, 0f };
-	_STOPWATCH_DESTROY(iParam0);
+	bParam0->f_2 = 0;
+	bParam0->f_3 = { 0f, 0f, 0f };
+	_STOPWATCH_DESTROY(bParam0);
 	return;
 }
 
@@ -431509,7 +431509,7 @@ BOOL func_6810(ePedComponentType epctParam0, int* piParam1, var uParam2) // Posi
 	return true;
 }
 
-BOOL func_6811(int iParam0, var uParam1, int iParam2, int iParam3) // Position - 0x2021F3 (2105843)
+BOOL func_6811(int iParam0, var uParam1, int iParam2, BOOL bParam3) // Position - 0x2021F3 (2105843)
 {
 	int num;
 
@@ -431521,7 +431521,7 @@ BOOL func_6811(int iParam0, var uParam1, int iParam2, int iParam3) // Position -
 	else
 		num = uParam1->f_9[iParam2 /*28*/].f_6;
 
-	if (_STOPWATCH_IS_INITIALIZED(iParam3) && !func_72(*iParam3, num, false))
+	if (_STOPWATCH_IS_INITIALIZED(bParam3) && !func_72(*bParam3, num, false))
 		return false;
 
 	return true;
@@ -432845,7 +432845,7 @@ void func_6871() // Position - 0x203BA0 (2112416)
 			type2 = type + uLocal_17912[i];
 		
 			if (type > PV_COMP_HEAD)
-				func_3044(type, type2, &unk, PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, false, false, HUD_COLOUR_WHITE, true, HUD_COLOUR_PURE_WHITE, 255, false);
+				func_3044(type, type2, &unk, PV_COMP_INVALID, PV_COMP_BERD, 13, false, 0, 0, false, false, HUD_COLOUR_WHITE, true, HUD_COLOUR_PURE_WHITE, 255, false);
 		}
 	}
 
@@ -436144,7 +436144,7 @@ void func_6967(int* piParam0) // Position - 0x2090FB (2134267)
 
 	if (_STOPWATCH_IS_INITIALIZED(&uLocal_18069))
 		if (!func_200(&uLocal_18069, 3000, false))
-			func_3172(3000 - func_501(&uLocal_18069, false, false), 3000, "LOCK_TIME", PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+			func_3172(3000 - func_501(&uLocal_18069, false, false), 3000, "LOCK_TIME", PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 		else
 			func_6887(false, true);
 
@@ -446716,7 +446716,7 @@ BOOL func_7200(var uParam0) // Position - 0x220AF8 (2231032)
 		return false;
 	}
 
-	if (Global_4980736.f_68415[offset /*626*/].f_287 > -1 && Global_4980736.f_68415[offset /*626*/].f_288 > -1)
+	if (Global_4980736.f_68415[offset /*626*/].f_287 > -1 && Global_4980736.f_68415[offset /*626*/].f_288 > PV_COMP_INVALID)
 	{
 		if (Global_4980736.f_68415[offset /*626*/].f_287 == iLocal_46351.f_2726 && Global_4980736.f_68415[offset /*626*/].f_288 <= iLocal_46351.f_2727 && epctLocal_30046 >= Global_4980736.f_68415[offset /*626*/].f_288 && IS_BIT_SET(iLocal_45322, 1))
 		{
@@ -447819,7 +447819,7 @@ void func_7214(var uParam0) // Position - 0x2228E8 (2238696)
 											}
 										
 											type2 = Global_4980736.f_68415[uParam0->f_10 /*626*/].f_382;
-											func_3172(func_3310(&uLocal_49625.f_164[uParam0->f_10 /*2*/], false), uLocal_49625.f_447[type /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][type]], &unk3, type2, PV_COMP_INVALID, 2, -1f, -1f, false, 1, 0, 0, false, 0, flag4, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+											func_3172(func_3310(&uLocal_49625.f_164[uParam0->f_10 /*2*/], false), uLocal_49625.f_447[type /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][type]], &unk3, type2, PV_COMP_INVALID, 2, -1f, -1f, false, 1, 0, 0, false, 0, flag4, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 										}
 									}
 								}
@@ -455183,15 +455183,15 @@ void func_7520(var uParam0) // Position - 0x22D172 (2281842)
 	return;
 }
 
-void func_7521(var uParam0, ePedComponentType epctParam1, int iParam2) // Position - 0x22D285 (2282117)
+void func_7521(var uParam0, ePedComponentType epctParam1, BOOL bParam2) // Position - 0x22D285 (2282117)
 {
 	ePedComponentType type;
 
-	if (!IS_BIT_SET(Global_4980736.f_68415[uParam0->f_10 /*626*/].f_124, 23) || !uParam0->f_3 || !PED::IS_PED_IN_VEHICLE(pedLocal_17765, uParam0->f_12, true) || !_STOPWATCH_IS_INITIALIZED(iParam2) || func_72(*iParam2, epctParam1->f_4, false))
+	if (!IS_BIT_SET(Global_4980736.f_68415[uParam0->f_10 /*626*/].f_124, 23) || !uParam0->f_3 || !PED::IS_PED_IN_VEHICLE(pedLocal_17765, uParam0->f_12, true) || !_STOPWATCH_IS_INITIALIZED(bParam2) || func_72(*bParam2, epctParam1->f_4, false))
 		return;
 
 	HUD::DISPLAY_HELP_TEXT_THIS_FRAME("AMCH_BLOW" /*This vehicle will now self-destruct.*/, false);
-	type = epctParam1->f_4 - func_501(iParam2, false, false);
+	type = epctParam1->f_4 - func_501(bParam2, false, false);
 
 	if (type >= PV_COMP_HEAD)
 	{
@@ -455443,13 +455443,13 @@ void func_7524(var uParam0) // Position - 0x22D68C (2283148)
 												uLocal_11882[i /*33*/][uParam0->f_10] = func_3310(&uLocal_49625.f_164[uParam0->f_10 /*2*/], false);
 									
 										if (Global_4718592.f_111499[i] != PV_COMP_HEAD)
-											func_3172(uLocal_11882[i /*33*/][uParam0->f_10], uLocal_49625.f_447[i /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][i]], &Global_1837362[i /*16*/], type, PV_COMP_INVALID, num2, -1f, -1f, false, 1, 0, 0, false, 0, flag2, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+											func_3172(uLocal_11882[i /*33*/][uParam0->f_10], uLocal_49625.f_447[i /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][i]], &Global_1837362[i /*16*/], type, PV_COMP_INVALID, num2, -1f, -1f, false, 1, 0, 0, false, 0, flag2, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 										else
-											func_3172(uLocal_11882[i /*33*/][uParam0->f_10], uLocal_49625.f_447[i /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][i]], &unk4, type, PV_COMP_INVALID, num2, -1f, -1f, false, 1, 0, 0, false, 0, flag2, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+											func_3172(uLocal_11882[i /*33*/][uParam0->f_10], uLocal_49625.f_447[i /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][i]], &unk4, type, PV_COMP_INVALID, num2, -1f, -1f, false, 1, 0, 0, false, 0, flag2, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 									}
 									else
 									{
-										func_3172(func_3310(&uLocal_49625.f_164[uParam0->f_10 /*2*/], false), uLocal_49625.f_447[i /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][i]], &unk4, type, PV_COMP_INVALID, num2, -1f, -1f, false, 1, 0, 0, false, 0, flag2, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+										func_3172(func_3310(&uLocal_49625.f_164[uParam0->f_10 /*2*/], false), uLocal_49625.f_447[i /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][i]], &unk4, type, PV_COMP_INVALID, num2, -1f, -1f, false, 1, 0, 0, false, 0, flag2, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 									}
 								}
 							}
@@ -455461,7 +455461,7 @@ void func_7524(var uParam0) // Position - 0x22D68C (2283148)
 					if (!func_3070() && !func_3048() && !func_3268() && !IS_BIT_SET(Global_4718592.f_3605[num /*26968*/].f_8430[uLocal_54551.f_1052[uParam0->f_10 /*5*/][num]], 0) && !IS_BIT_SET(Global_4980736.f_68415[uParam0->f_10 /*626*/].f_118, 20))
 					{
 						if (func_79(&uLocal_49625.f_164[uParam0->f_10 /*2*/]) && func_3311(&uLocal_49625.f_164[uParam0->f_10 /*2*/]))
-							func_3172(func_3310(&uLocal_49625.f_164[uParam0->f_10 /*2*/], false), uLocal_49625.f_447[num /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][num]], &unk4, 18, PV_COMP_INVALID, 2, -1f, -1f, false, 1, 0, 0, false, 0, flag2, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+							func_3172(func_3310(&uLocal_49625.f_164[uParam0->f_10 /*2*/], false), uLocal_49625.f_447[num /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][num]], &unk4, 18, PV_COMP_INVALID, 2, -1f, -1f, false, 1, 0, 0, false, 0, flag2, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 					
 						if (func_79(&uLocal_49625.f_164[uParam0->f_10 /*2*/]) && IS_BIT_SET(Global_4980736.f_68415[uParam0->f_10 /*626*/].f_117, 19))
 							if (iLocal_46351.f_648[uParam0->f_10] != -1 && i == uLocal_57206[iLocal_46351.f_648[uParam0->f_10] /*265*/].f_1)
@@ -455516,7 +455516,7 @@ void func_7524(var uParam0) // Position - 0x22D68C (2283148)
 										TEXT_LABEL_ASSIGN_STRING(&unk20, "HACK_PROG", 16);
 										type2 = uLocal_49625.f_447[l /*18*/][uLocal_54551.f_1052[uParam0->f_10 /*5*/][l]];
 										type3 = func_3310(&uLocal_49625.f_164[uParam0->f_10 /*2*/], false);
-										func_3172(type3, type2, &unk20, PV_COMP_BERD, PV_COMP_INVALID, 9 + l, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+										func_3172(type3, type2, &unk20, PV_COMP_BERD, PV_COMP_INVALID, 9 + l, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 										break;
 									}
 								}
@@ -455595,7 +455595,7 @@ void func_7526(ePedComponentType epctParam0) // Position - 0x22DFBD (2285501)
 						else
 							uLocal_4700[i] = 0;
 					
-						func_3172(uLocal_4700[i], func_4324(epctParam0), &uLocal_4733[i /*16*/], PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, flag, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+						func_3172(uLocal_4700[i], func_4324(epctParam0), &uLocal_4733[i /*16*/], PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, flag, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 					}
 				}
 			}
@@ -458182,7 +458182,7 @@ BOOL func_7558() // Position - 0x2343E0 (2311136)
 
 BOOL _CONVERSATION_ADD_LINE(var uParam0, char* sParam1, const char* sParam2, int iParam3, int iParam4, int iParam5, int iParam6) // Position - 0x234573 (2311539)
 {
-	func_7568(uParam0, _CHAR_NULL, sParam1, iParam4, iParam5, iParam6);
+	func_7568(uParam0, 145, sParam1, iParam4, iParam5, iParam6);
 
 	if (iParam3 > 7)
 		if (iParam3 < 12)
@@ -458523,10 +458523,10 @@ void func_7567() // Position - 0x234ADF (2312927)
 	return;
 }
 
-void func_7568(var uParam0, eCharacter echParam1, char* sParam2, int iParam3, int iParam4, int iParam5) // Position - 0x234B36 (2313014)
+void func_7568(var uParam0, ePedComponentType epctParam1, char* sParam2, int iParam3, int iParam4, int iParam5) // Position - 0x234B36 (2313014)
 {
 	Global_22437 = { *uParam0 };
-	Global_8779 = echParam1;
+	Global_8779 = epctParam1;
 	TEXT_LABEL_ASSIGN_STRING(&Global_23053, sParam2, 24);
 	Global_23972 = iParam5;
 
@@ -465020,7 +465020,7 @@ BOOL func_7770(var uParam0) // Position - 0x23F269 (2355817)
 		}
 	}
 
-	if (Global_4980736.f_90320[type /*1269*/].f_730 > -1 && Global_4980736.f_90320[type /*1269*/].f_731 > -1)
+	if (Global_4980736.f_90320[type /*1269*/].f_730 > -1 && Global_4980736.f_90320[type /*1269*/].f_731 > PV_COMP_INVALID)
 	{
 		if (Global_4980736.f_90320[type /*1269*/].f_730 == iLocal_46351.f_2726 && Global_4980736.f_90320[type /*1269*/].f_731 <= iLocal_46351.f_2727 && epctLocal_30046 >= Global_4980736.f_90320[type /*1269*/].f_731 && IS_BIT_SET(iLocal_45322, 1))
 		{
@@ -468627,7 +468627,7 @@ void func_7850(int iParam0) // Position - 0x24549D (2380957)
 	if (type <= PV_COMP_HEAD)
 		return;
 
-	func_3172(type, Global_4980736.f_90320[iParam0 /*1269*/].f_1163.f_2 * 1000, "CELL_3091" /*Progress*/, PV_COMP_BERD, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+	func_3172(type, Global_4980736.f_90320[iParam0 /*1269*/].f_1163.f_2 * 1000, "CELL_3091" /*Progress*/, PV_COMP_BERD, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 	return;
 }
 
@@ -484502,7 +484502,7 @@ void func_8129(var uParam0) // Position - 0x2611A0 (2494880)
 						if (bLocal_17768)
 							if (uLocal_54551.f_640[uParam0->f_9 /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1] > -1 && uLocal_54551.f_640[uParam0->f_9 /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1] < 17)
 								if (!func_3070() && !func_3048() && !func_3268() && !IS_BIT_SET(Global_4718592.f_3605[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*26968*/].f_8430[uLocal_54551.f_640[uParam0->f_9 /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1]], 0) && !IS_BIT_SET(Global_4980736.f_90320[uParam0->f_9 /*1269*/].f_581, 12))
-									func_3172(func_498(uLocal_49625.f_250[uParam0->f_9]) + uLocal_54551.f_1536, uLocal_49625.f_374[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*18*/][uLocal_54551.f_640[uParam0->f_9 /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1]], "CON_TIME", 18, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+									func_3172(func_498(uLocal_49625.f_250[uParam0->f_9]) + uLocal_54551.f_1536, uLocal_49625.f_374[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*18*/][uLocal_54551.f_640[uParam0->f_9 /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1]], "CON_TIME", 18, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 			
 				if (IS_BIT_SET(Global_4718592.f_22, 23))
 				{
@@ -484999,7 +484999,7 @@ void func_8135(var uParam0) // Position - 0x26238D (2499469)
 		if (iLocal_36911 >= 9)
 			type = PV_COMP_FEET;
 	
-		func_3172(epctLocal_36910, 100, &unk3, type, PV_COMP_INVALID, num2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, flag, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+		func_3172(epctLocal_36910, 100, &unk3, type, PV_COMP_INVALID, num2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, flag, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 	}
 
 	return;
@@ -490600,9 +490600,9 @@ void func_8236(var uParam0) // Position - 0x26C5F7 (2541047)
 	return;
 }
 
-BOOL func_8237(Hash hParam0) // Position - 0x26C6E1 (2541281)
+BOOL func_8237(ePedComponentType epctParam0) // Position - 0x26C6E1 (2541281)
 {
-	switch (hParam0)
+	switch (epctParam0)
 	{
 		case joaat("A_C_Boar"):
 		case -1960214796:
@@ -507334,15 +507334,15 @@ void func_8596(ePedComponentType epctParam0) // Position - 0x28953F (2659647)
 													if (IS_BIT_SET(Global_4718592.f_38, 1) && !MISC::IS_STRING_NULL_OR_EMPTY(&Global_4718592.f_3605[type /*26968*/].f_18238[num /*16*/]))
 														unk = { Global_4718592.f_3605[type /*26968*/].f_18238[num /*16*/] };
 												
-													func_3172(BUILTIN::ROUND(uLocal_11781[epctParam0 /*5*/][i]), type2, &unk, type4, PV_COMP_INVALID, 2, -1f, -1f, false, 1, 1, num2, false, 0, true, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+													func_3172(BUILTIN::ROUND(uLocal_11781[epctParam0 /*5*/][i]), type2, &unk, type4, PV_COMP_INVALID, 2, -1f, -1f, false, 1, 1, num2, false, 0, true, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 												}
 												else if (type == i)
 												{
-													func_3172(BUILTIN::ROUND(uLocal_11781[epctParam0 /*5*/][i]), type3, &Global_1837362[i /*16*/], type4, PV_COMP_INVALID, 9, -1f, -1f, false, 1, 1, num2, false, 0, true, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+													func_3172(BUILTIN::ROUND(uLocal_11781[epctParam0 /*5*/][i]), type3, &Global_1837362[i /*16*/], type4, PV_COMP_INVALID, 9, -1f, -1f, false, 1, 1, num2, false, 0, true, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 												}
 												else
 												{
-													func_3172(BUILTIN::ROUND(uLocal_11781[epctParam0 /*5*/][i]), type3, &Global_1837362[i /*16*/], type4, PV_COMP_INVALID, 8 - i, -1f, -1f, false, 1, 1, num2, false, 0, true, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+													func_3172(BUILTIN::ROUND(uLocal_11781[epctParam0 /*5*/][i]), type3, &Global_1837362[i /*16*/], type4, PV_COMP_INVALID, 8 - i, -1f, -1f, false, 1, 1, num2, false, 0, true, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 												}
 											}
 										}
@@ -507402,11 +507402,11 @@ void func_8596(ePedComponentType epctParam0) // Position - 0x28953F (2659647)
 												if (IS_BIT_SET(Global_4718592.f_38, 1) && !MISC::IS_STRING_NULL_OR_EMPTY(&Global_4718592.f_3605[type /*26968*/].f_18238[num /*16*/]))
 													unk = { Global_4718592.f_3605[type /*26968*/].f_18238[num /*16*/] };
 											
-												func_3172(PV_COMP_HEAD, func_66(epctParam0, type), &unk, type5, PV_COMP_INVALID, 9, -1f, -1f, true, 1, 1, num2, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+												func_3172(PV_COMP_HEAD, func_66(epctParam0, type), &unk, type5, PV_COMP_INVALID, 9, -1f, -1f, true, 1, 1, num2, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 											}
 											else
 											{
-												func_3172(PV_COMP_HEAD, func_66(epctParam0, type), &Global_1837362[i /*16*/], type5, PV_COMP_INVALID, 8 - i, -1f, -1f, true, 1, 1, num2, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+												func_3172(PV_COMP_HEAD, func_66(epctParam0, type), &Global_1837362[i /*16*/], type5, PV_COMP_INVALID, 8 - i, -1f, -1f, true, 1, 1, num2, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 											}
 										}
 									}
@@ -525457,12 +525457,12 @@ BOOL func_9129(ePedComponentType epctParam0) // Position - 0x2A6A2C (2779692)
 	return false;
 }
 
-void func_9130(int iParam0, int iParam1, BOOL bParam2) // Position - 0x2A6A53 (2779731)
+void func_9130(int* piParam0, int iParam1, BOOL bParam2) // Position - 0x2A6A53 (2779731)
 {
 	if (bParam2)
-		MISC::SET_BIT(iParam0, iParam1);
+		MISC::SET_BIT(piParam0, iParam1);
 	else
-		MISC::CLEAR_BIT(iParam0, iParam1);
+		MISC::CLEAR_BIT(piParam0, iParam1);
 
 	return;
 }
@@ -539865,7 +539865,7 @@ void func_9456() // Position - 0x2BA441 (2860097)
 
 	if (func_3146(true, false) < 17)
 	{
-		if (Global_4718592.f_3605[func_3147(true) /*26968*/].f_1861[func_3146(true, true)] > -1)
+		if (Global_4718592.f_3605[func_3147(true) /*26968*/].f_1861[func_3146(true, true)] > PV_COMP_INVALID)
 		{
 			multiplier = BUILTIN::TO_FLOAT(Global_4718592.f_3605[func_3147(true) /*26968*/].f_1861[func_3146(true, true)]) / 100f;
 			PED::SET_AMBIENT_LAW_PED_ACCURACY_MODIFIER(multiplier);
@@ -540333,7 +540333,7 @@ void func_9459() // Position - 0x2BC619 (2868761)
 
 void func_9460() // Position - 0x2BC645 (2868805)
 {
-	int num;
+	ePedComponentType type;
 
 	if (!bLocal_17771 || Global_1574973 || !IS_BIT_SET(iLocal_45354, 29) || IS_BIT_SET(iLocal_45354, 30))
 		return;
@@ -540362,8 +540362,8 @@ void func_9460() // Position - 0x2BC645 (2868805)
 	if (func_2944(&pedLocal_11556, false, false, true, true, true, false, -1, -1, false))
 	{
 		MISC::SET_BIT(&iLocal_45354, 30);
-		num = pedLocal_11556.f_1;
-		func_3127(num);
+		type = pedLocal_11556.f_1;
+		func_3127(type);
 		func_354(2053762110, func_355(true, true));
 		func_6371();
 		func_201(&uLocal_13194, false, false);
@@ -541407,9 +541407,9 @@ ePedComponentType func_9478(int iParam0, int iParam1, int iParam2) // Position -
 	return PV_COMP_HEAD;
 }
 
-int func_9479(int iParam0, eCharacter echParam1) // Position - 0x2BDF91 (2875281)
+int func_9479(int iParam0, ePedComponentType epctParam1) // Position - 0x2BDF91 (2875281)
 {
-	return Global_114904.f_19154[echParam1 /*271*/].f_3[iParam0 /*12*/].f_3;
+	return Global_114904.f_19154[epctParam1 /*271*/].f_3[iParam0 /*12*/].f_3;
 }
 
 int func_9480(int iParam0, int iParam1) // Position - 0x2BDFAD (2875309)
@@ -553126,7 +553126,7 @@ void func_9621(var uParam0, var uParam1) // Position - 0x2CE1D3 (2941395)
 	return;
 }
 
-void func_9622(int iParam0) // Position - 0x2CE2BA (2941626)
+void func_9622(ePedComponentType epctParam0) // Position - 0x2CE2BA (2941626)
 {
 	int gameTimer;
 
@@ -553134,8 +553134,8 @@ void func_9622(int iParam0) // Position - 0x2CE2BA (2941626)
 		return;
 
 	gameTimer = MISC::GET_GAME_TIMER();
-	Global_46061 = gameTimer + iParam0;
-	Global_46062 = iParam0;
+	Global_46061 = gameTimer + epctParam0;
+	Global_46062 = epctParam0;
 	return;
 }
 
@@ -553152,13 +553152,13 @@ int func_9624(Ped pedParam0) // Position - 0x2CE2FE (2941694)
 	return func_9627(pedParam0, -1, true, -1082130432);
 }
 
-void func_9625(int iParam0, float fParam1, int iParam2, Cam caParam3) // Position - 0x2CE313 (2941715)
+void func_9625(ePedComponentType epctParam0, float fParam1, int iParam2, Cam caParam3) // Position - 0x2CE313 (2941715)
 {
-	func_9626(-1, iParam0, fParam1, iParam2, caParam3, true);
+	func_9626(PV_COMP_INVALID, epctParam0, fParam1, iParam2, caParam3, true);
 	return;
 }
 
-void func_9626(int iParam0, int iParam1, float fParam2, int iParam3, Cam caParam4, BOOL bParam5) // Position - 0x2CE329 (2941737)
+void func_9626(ePedComponentType epctParam0, ePedComponentType epctParam1, float fParam2, int iParam3, Cam caParam4, BOOL bParam5) // Position - 0x2CE329 (2941737)
 {
 	int gameTimer;
 
@@ -553169,7 +553169,7 @@ void func_9626(int iParam0, int iParam1, float fParam2, int iParam3, Cam caParam
 		return;
 
 	if (!bParam5)
-		if (iParam0 < 0)
+		if (epctParam0 < PV_COMP_HEAD)
 			return;
 
 	if (fParam2 < 0f || fParam2 > 5f)
@@ -553193,13 +553193,13 @@ void func_9626(int iParam0, int iParam1, float fParam2, int iParam3, Cam caParam
 
 	Global_46059 = true;
 	gameTimer = MISC::GET_GAME_TIMER();
-	Global_46061 = gameTimer + iParam0;
+	Global_46061 = gameTimer + epctParam0;
 
 	if (bParam5)
-		if (iParam0 == -1)
+		if (epctParam0 == PV_COMP_INVALID)
 			Global_46061 = -1;
 
-	Global_46062 = iParam1;
+	Global_46062 = epctParam1;
 	Global_46063 = fParam2;
 	Global_46065 = iParam3;
 	Global_46064 = iParam3;
@@ -553229,7 +553229,7 @@ int func_9627(Ped pedParam0, int iParam1, BOOL bParam2, int iParam3) // Position
 		return 1;
 
 	if (!bParam2)
-		if (iParam1 == 0 || iParam1 < 0)
+		if (iParam1 == PV_COMP_HEAD || iParam1 < PV_COMP_HEAD)
 			return 0;
 
 	num3 = func_9628();
@@ -559333,7 +559333,7 @@ void func_9783(ePedComponentType epctParam0, ePedComponentType epctParam1) // Po
 	else
 		str = "GR_RV";
 
-	func_3172(type, type2, str, PV_COMP_BERD, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+	func_3172(type, type2, str, PV_COMP_BERD, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 	return;
 }
 
@@ -561378,7 +561378,7 @@ BOOL func_9847(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x2D90B
 		if (num <= 0.25f)
 			type2 = PV_COMP_FEET;
 	
-		func_3172(type, epctParam0, "VEH_HEALTH" /*VEHICLE HEALTH*/, type2, PV_COMP_INVALID, 10, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+		func_3172(type, epctParam0, "VEH_HEALTH" /*VEHICLE HEALTH*/, type2, PV_COMP_INVALID, 10, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 		return true;
 	}
 
@@ -561712,7 +561712,7 @@ void func_9860() // Position - 0x2D9805 (2988037)
 			if (weaponHash == joaat("WEAPON_STUNGUN"))
 				pedAmmoByType = WEAPON::GET_PED_AMMO_BY_TYPE(pedLocal_17765, joaat("AMMO_STUNGUN"));
 		
-			func_3091(pedAmmoByType, "FMMC_STUN_AMMO", PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+			func_3091(pedAmmoByType, "FMMC_STUN_AMMO", PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 		}
 	}
 	else if (IS_BIT_SET(iLocal_45347, 5))
@@ -563125,7 +563125,7 @@ void func_9898(int iParam0, int iParam1) // Position - 0x2DB756 (2996054)
 		if (_STOPWATCH_IS_INITIALIZED(&uLocal_2505))
 		{
 			type3 = type - func_501(&uLocal_2505, false, false);
-			func_3172(type3, type, "GR_VS", PV_COMP_BERD, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+			func_3172(type3, type, "GR_VS", PV_COMP_BERD, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 		}
 	
 		if (IS_BIT_SET(iLocal_45327, 31) && !_STOPWATCH_IS_INITIALIZED(&uLocal_2505))
@@ -563173,7 +563173,7 @@ void func_9898(int iParam0, int iParam1) // Position - 0x2DB756 (2996054)
 		if (_STOPWATCH_IS_INITIALIZED(&uLocal_2505))
 		{
 			type4 = func_501(&uLocal_2505, false, false);
-			func_3172(type4 + iLocal_45386, type2, "GR_VS_CD", 15, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+			func_3172(type4 + iLocal_45386, type2, "GR_VS_CD", 15, PV_COMP_INVALID, 13, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 		}
 	}
 
@@ -571998,9 +571998,9 @@ void func_10106() // Position - 0x2E7D44 (3046724)
 {
 	ePedComponentType type;
 	ePedComponentType type2;
-	int num;
-	BOOL flag;
 	ePedComponentType type3;
+	BOOL flag;
+	ePedComponentType type4;
 
 	type = func_3147(false);
 	type2 = func_3146(false, true);
@@ -572011,25 +572011,25 @@ void func_10106() // Position - 0x2E7D44 (3046724)
 	if (!func_10109())
 		return;
 
-	num = Global_4718592.f_3605[type /*26968*/].f_19241[type2];
+	type3 = Global_4718592.f_3605[type /*26968*/].f_19241[type2];
 
-	if (Global_4718592.f_3605[type /*26968*/].f_19259[type2] > 0)
-		num = num + (epctLocal_17763 % Global_4718592.f_3605[type /*26968*/].f_19259[type2]);
+	if (Global_4718592.f_3605[type /*26968*/].f_19259[type2] > PV_COMP_HEAD)
+		type3 = type3 + (epctLocal_17763 % Global_4718592.f_3605[type /*26968*/].f_19259[type2]);
 
 	flag = false;
 
 	if (IS_BIT_SET(iLocal_45341, 26))
 	{
-		type3 = type2 + 1;
+		type4 = type2 + 1;
 	
-		if (func_471(type3))
+		if (func_471(type4))
 		{
-			if (Global_4718592.f_3605[type /*26968*/].f_19241[type3] != -1)
+			if (Global_4718592.f_3605[type /*26968*/].f_19241[type4] != PV_COMP_INVALID)
 			{
-				num = Global_4718592.f_3605[type /*26968*/].f_19241[type3];
+				type3 = Global_4718592.f_3605[type /*26968*/].f_19241[type4];
 			
-				if (Global_4718592.f_3605[type /*26968*/].f_19259[type3] > 0)
-					num = num + (epctLocal_17763 % Global_4718592.f_3605[type /*26968*/].f_19259[type3]);
+				if (Global_4718592.f_3605[type /*26968*/].f_19259[type4] > PV_COMP_HEAD)
+					type3 = type3 + (epctLocal_17763 % Global_4718592.f_3605[type /*26968*/].f_19259[type4]);
 			}
 		}
 	}
@@ -572037,33 +572037,33 @@ void func_10106() // Position - 0x2E7D44 (3046724)
 	if (PED::GET_PED_STEALTH_MOVEMENT(pedLocal_17765))
 		MISC::SET_BIT(&iLocal_45341, 12);
 
-	if (num == -1 && iLocal_11620 != -1)
-		num = iLocal_11620;
+	if (type3 == PV_COMP_INVALID && epctLocal_11620 != -1)
+		type3 = epctLocal_11620;
 
-	if (num != iLocal_11621 || IS_BIT_SET(iLocal_45344, 31))
+	if (type3 != epctLocal_11621 || IS_BIT_SET(iLocal_45344, 31))
 	{
-		if (IS_BIT_SET(iLocal_45321, 17 + type) && num != iLocal_11620)
+		if (IS_BIT_SET(iLocal_45321, 17 + type) && type3 != epctLocal_11620)
 		{
 			MISC::SET_BIT(&iLocal_45322, 5);
-			iLocal_11620 = num;
+			epctLocal_11620 = type3;
 		}
 	
 		func_10108();
 		pedLocal_11556 = pedLocal_17765;
 	
-		if (num == -2)
+		if (type3 == -2)
 		{
 			pedLocal_11556.f_1 = func_2408(type);
-			num = pedLocal_11556.f_1;
+			type3 = pedLocal_11556.f_1;
 			pedLocal_11556.f_2 = func_2978(type);
 		}
 		else
 		{
-			pedLocal_11556.f_1 = num;
+			pedLocal_11556.f_1 = type3;
 		}
 	
 		if (func_2944(&pedLocal_11556, false, false, true, true, true, false, -1, -1, false))
-			func_10107(&flag, num);
+			func_10107(&flag, type3);
 	}
 	else
 	{
@@ -572086,13 +572086,13 @@ void func_10106() // Position - 0x2E7D44 (3046724)
 	return;
 }
 
-void func_10107(var uParam0, int iParam1) // Position - 0x2E7F6E (3047278)
+void func_10107(var uParam0, ePedComponentType epctParam1) // Position - 0x2E7F6E (3047278)
 {
 	MISC::CLEAR_BIT(&iLocal_45322, 5);
 	MISC::CLEAR_BIT(&iLocal_45344, 31);
-	iLocal_11620 = -1;
-	iLocal_11621 = iParam1;
-	func_3127(iParam1);
+	epctLocal_11620 = PV_COMP_INVALID;
+	epctLocal_11621 = epctParam1;
+	func_3127(epctParam1);
 	*uParam0 = 1;
 	MISC::CLEAR_BIT(&iLocal_45341, 13);
 	func_354(2053762110, func_355(true, true));
@@ -572189,7 +572189,7 @@ void func_10114() // Position - 0x2E818A (3047818)
 	switch (iLocal_44382)
 	{
 		case 0:
-			if (epctLocal_44380 != 0)
+			if (epctLocal_44380 != PV_COMP_HEAD)
 				func_10153(1);
 			break;
 	
@@ -572261,7 +572261,7 @@ void func_10115() // Position - 0x2E833E (3048254)
 	ePedComponentType type;
 
 	MISC::SET_PLAYER_IS_IN_ANIMAL_FORM(false);
-	iLocal_11621 = -1;
+	epctLocal_11621 = -1;
 	func_3127(-1);
 	pedLocal_11556.f_6 = 1;
 	MISC::SET_BIT(&iLocal_45344, 31);
@@ -572276,7 +572276,7 @@ void func_10115() // Position - 0x2E833E (3048254)
 	if (Global_4718592.f_203587[type /*20*/].f_2 > PV_COMP_INVALID && func_10116(type, Global_4718592.f_3605[type /*26968*/].f_939))
 		func_3900(2, 2, false);
 
-	func_2482(pedLocal_17765, 11, func_2340(pedLocal_17765, PV_COMP_JBIB), 0, PV_COMP_HEAD);
+	func_2482(pedLocal_17765, 11, func_2340(pedLocal_17765, PV_COMP_JBIB), 0, 0);
 	func_2305(pedLocal_17765, false, false, PV_COMP_INVALID, true);
 	return;
 }
@@ -573523,12 +573523,12 @@ void func_10134(ePedComponentType epctParam0, int iParam1) // Position - 0x2EA1C
 
 void func_10135(Ped pedParam0, var uParam1, int iParam2, int iParam3) // Position - 0x2EA20A (3056138)
 {
-	eCharacter character;
+	ePedComponentType type;
 	ePedComponentType i;
 
 	if (!PED::IS_PED_INJURED(pedParam0))
 	{
-		character = _GET_PLAYER_CHARACTER_FROM_PED(pedParam0);
+		type = _GET_PLAYER_CHARACTER_FROM_PED(pedParam0);
 	
 		for (i = PV_COMP_HEAD; i < PV_COMP_MAX; i = i + 1)
 		{
@@ -573540,14 +573540,14 @@ void func_10135(Ped pedParam0, var uParam1, int iParam2, int iParam3) // Positio
 			func_10136(pedParam0, i, &uParam1->f_39[i], &uParam1->f_49[i], iParam2, 145);
 		}
 	
-		if (func_1425(character))
+		if (func_1425(type))
 		{
-			uParam1->f_59 = Global_114904.f_2370.f_539[character /*65*/].f_59;
-			uParam1->f_60 = Global_114904.f_2370.f_539[character /*65*/].f_60;
-			uParam1->f_61 = Global_114904.f_2370.f_539[character /*65*/].f_61;
-			uParam1->f_62 = Global_114904.f_2370.f_539[character /*65*/].f_62;
-			uParam1->f_63 = Global_114904.f_2370.f_539[character /*65*/].f_63;
-			uParam1->f_64 = Global_114904.f_2370.f_539[character /*65*/].f_64;
+			uParam1->f_59 = Global_114904.f_2370.f_539[type /*65*/].f_59;
+			uParam1->f_60 = Global_114904.f_2370.f_539[type /*65*/].f_60;
+			uParam1->f_61 = Global_114904.f_2370.f_539[type /*65*/].f_61;
+			uParam1->f_62 = Global_114904.f_2370.f_539[type /*65*/].f_62;
+			uParam1->f_63 = Global_114904.f_2370.f_539[type /*65*/].f_63;
+			uParam1->f_64 = Global_114904.f_2370.f_539[type /*65*/].f_64;
 		}
 		else if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && ENTITY::GET_ENTITY_MODEL(pedParam0) == ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()))
 		{
@@ -575061,19 +575061,19 @@ void func_10149() // Position - 0x2ECE4A (3067466)
 	return;
 }
 
-int func_10150(Hash hParam0) // Position - 0x2ECE5E (3067486)
+int func_10150(ePedComponentType epctParam0) // Position - 0x2ECE5E (3067486)
 {
-	if (hParam0 == joaat("P_Franklin_02"))
+	if (epctParam0 == joaat("P_Franklin_02"))
 		return 3;
-	else if (hParam0 == joaat("IG_LamarDavis_02"))
+	else if (epctParam0 == joaat("IG_LamarDavis_02"))
 		return 1;
-	else if (hParam0 == 1553815115)
+	else if (epctParam0 == 1553815115)
 		return 4;
 
 	return -1;
 }
 
-void func_10151(Hash hParam0, BOOL bParam1) // Position - 0x2ECE97 (3067543)
+void func_10151(ePedComponentType epctParam0, BOOL bParam1) // Position - 0x2ECE97 (3067543)
 {
 	if (MISC::GET_HASH_KEY(SCRIPT::GET_THIS_SCRIPT_NAME()) == _GET_CURRENT_SESSION_TYPE_SCRIPT_HASH())
 		return;
@@ -575081,13 +575081,13 @@ void func_10151(Hash hParam0, BOOL bParam1) // Position - 0x2ECE97 (3067543)
 	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(SCRIPT::GET_ID_OF_THIS_THREAD() == Global_2640098.f_67))
 		return;
 
-	if (hParam0 != Global_2640098.f_66)
+	if (epctParam0 != Global_2640098.f_66)
 	{
 		Global_2640098.f_55 = func_9675();
 		bParam1;
 		!PED::GET_PED_HEAD_BLEND_DATA(PLAYER::PLAYER_PED_ID(), &(Global_2640098.f_56));
 		Global_2640098.f_67 = SCRIPT::GET_ID_OF_THIS_THREAD();
-		Global_2640098.f_66 = hParam0;
+		Global_2640098.f_66 = epctParam0;
 		PLAYER::SET_PLAYER_MODEL(PLAYER::PLAYER_ID(), Global_2640098.f_66);
 		PED::SET_PED_COMPONENT_VARIATION(PLAYER::PLAYER_PED_ID(), PV_COMP_HEAD, 0, 0, 0);
 		func_10149();
@@ -575172,7 +575172,7 @@ ePedComponentType func_10156() // Position - 0x2ED14F (3068239)
 
 void func_10157(ePedComponentType epctParam0, ePedComponentType epctParam1) // Position - 0x2ED17F (3068287)
 {
-	Hash hash;
+	ePedComponentType hash;
 
 	if (!func_3429(epctParam0))
 		return;
@@ -575184,7 +575184,7 @@ void func_10157(ePedComponentType epctParam0, ePedComponentType epctParam1) // P
 
 	if (epctParam1 == -2)
 	{
-		hash = hLocal_44381;
+		hash = epctLocal_44381;
 		uLocal_57206[epctLocal_17767 /*265*/].f_234 = -1;
 	}
 	else if (epctParam1 > PV_COMP_INVALID)
@@ -575200,10 +575200,10 @@ void func_10158(Hash hParam0) // Position - 0x2ED1DD (3068381)
 {
 	if (func_9675() != hParam0)
 	{
-		if (hLocal_44381 == 0)
-			hLocal_44381 = func_9675();
-		else if (hLocal_44381 == hParam0)
-			hLocal_44381 = 0;
+		if (epctLocal_44381 == PV_COMP_HEAD)
+			epctLocal_44381 = func_9675();
+		else if (epctLocal_44381 == hParam0)
+			epctLocal_44381 = PV_COMP_HEAD;
 	
 		epctLocal_44380 = hParam0;
 	}
@@ -576411,7 +576411,7 @@ void func_10187(var uParam0, var uParam1, var uParam2, var uParam3) // Position 
 					weaponIndex = 0;
 					str = "VEH_WPN_AMMO";
 					vehicleWeaponRestrictedAmmo = VEHICLE::GET_VEHICLE_WEAPON_RESTRICTED_AMMO(PED::GET_VEHICLE_PED_IS_IN(PLAYER::PLAYER_PED_ID(), false), weaponIndex);
-					func_3094(vehicleWeaponRestrictedAmmo, str, PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+					func_3094(vehicleWeaponRestrictedAmmo, str, PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 				}
 			}
 			else
@@ -576508,7 +576508,7 @@ void func_10187(var uParam0, var uParam1, var uParam2, var uParam3) // Position 
 	
 		value = *uParam0 * 100f;
 		value2 = num * 100f;
-		func_3172(BUILTIN::ROUND(value), BUILTIN::ROUND(value2), str2, type, PV_COMP_INVALID, 11, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+		func_3172(BUILTIN::ROUND(value), BUILTIN::ROUND(value2), str2, type, PV_COMP_INVALID, 11, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 	}
 
 	return;
@@ -576722,7 +576722,7 @@ BOOL func_10195(Vector3 vParam0, var uParam1, var uParam2, float fParam3, float 
 	return BUILTIN::VDIST2(vParam0, fParam3) < BUILTIN::POW(fParam6, 2f);
 }
 
-void func_10196(int iParam0, ePedComponentType epctParam1) // Position - 0x2EF7F1 (3078129)
+void func_10196(BOOL bParam0, ePedComponentType epctParam1) // Position - 0x2EF7F1 (3078129)
 {
 	int i;
 	Player player;
@@ -576736,7 +576736,7 @@ void func_10196(int iParam0, ePedComponentType epctParam1) // Position - 0x2EF7F
 	if (func_762(PLAYER::PLAYER_ID()))
 		return;
 
-	if (_STOPWATCH_IS_INITIALIZED(iParam0) && !func_200(iParam0, epctParam1, false))
+	if (_STOPWATCH_IS_INITIALIZED(bParam0) && !func_200(bParam0, epctParam1, false))
 		return;
 
 	for (i = 0; i < 32; i = i + 1)
@@ -576782,11 +576782,11 @@ void func_10196(int iParam0, ePedComponentType epctParam1) // Position - 0x2EF7F
 								}
 								else
 								{
-									func_10197(playerIndex, iParam0, flag);
+									func_10197(playerIndex, bParam0, flag);
 								}
 							}
 						
-							func_10197(playerIndex, iParam0, flag);
+							func_10197(playerIndex, bParam0, flag);
 						}
 					}
 				
@@ -576797,11 +576797,11 @@ void func_10196(int iParam0, ePedComponentType epctParam1) // Position - 0x2EF7F
 						}
 						else
 						{
-							func_10197(playerIndex, iParam0, flag);
+							func_10197(playerIndex, bParam0, flag);
 						}
 					}
 				
-					func_10197(playerIndex, iParam0, flag);
+					func_10197(playerIndex, bParam0, flag);
 				}
 			}
 		}
@@ -576810,7 +576810,7 @@ void func_10196(int iParam0, ePedComponentType epctParam1) // Position - 0x2EF7F
 	return;
 }
 
-void func_10197(ePedComponentType epctParam0, int iParam1, BOOL bParam2) // Position - 0x2EF8FF (3078399)
+void func_10197(ePedComponentType epctParam0, BOOL bParam1, BOOL bParam2) // Position - 0x2EF8FF (3078399)
 {
 	Vehicle vehiclePedIsIn;
 	float num;
@@ -576833,7 +576833,7 @@ void func_10197(ePedComponentType epctParam0, int iParam1, BOOL bParam2) // Posi
 		if (!bParam2)
 			num = 0.1f;
 	
-		func_187(iParam1, false, false);
+		func_187(bParam1, false, false);
 	
 		if (num > 0.05f)
 			func_10198(epctParam0, num);
@@ -577168,7 +577168,7 @@ void func_10212(ePedComponentType epctParam0, ePedComponentType epctParam1) // P
 
 void func_10213(ePedComponentType epctParam0, ePedComponentType epctParam1) // Position - 0x2F023F (3080767)
 {
-	if (Global_4718592.f_3605[epctParam0 /*26968*/].f_22035[epctParam1 /*35*/].f_30 == PV_COMP_INVALID && hLocal_44381 == 0)
+	if (Global_4718592.f_3605[epctParam0 /*26968*/].f_22035[epctParam1 /*35*/].f_30 == PV_COMP_INVALID && epctLocal_44381 == PV_COMP_HEAD)
 		return;
 
 	func_10157(epctParam0, Global_4718592.f_3605[epctParam0 /*26968*/].f_22035[epctParam1 /*35*/].f_30);
@@ -580917,7 +580917,7 @@ void func_10366() // Position - 0x2F520C (3101196)
 	return;
 }
 
-void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
+void func_10367(BOOL bParam0) // Position - 0x2F52B6 (3101366)
 {
 	BOOL flag;
 	ePedComponentType type;
@@ -580993,7 +580993,7 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 
 	if (iLocal_7426 != 0)
 	{
-		func_10819(iParam0);
+		func_10819(bParam0);
 		return;
 	}
 
@@ -581010,13 +581010,13 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 	{
 		if (func_176(epctLocal_17763, false, false) && !func_174())
 		{
-			func_10819(iParam0);
+			func_10819(bParam0);
 			return;
 		}
 	
 		if (func_61(true))
 		{
-			func_10819(iParam0);
+			func_10819(bParam0);
 			return;
 		}
 	
@@ -581111,7 +581111,7 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 	
 		if (type4 == PV_COMP_HEAD && !flag4 && !func_10820() && !func_174())
 		{
-			func_10819(iParam0);
+			func_10819(bParam0);
 			return;
 		}
 	
@@ -581119,7 +581119,7 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 		{
 			if (!func_10812(type))
 			{
-				func_10819(iParam0);
+				func_10819(bParam0);
 				return;
 			}
 		
@@ -581127,7 +581127,7 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 			{
 				if (IS_BIT_SET(Global_4718592.f_3605[type /*26968*/].f_8592[type2], 7))
 				{
-					func_10819(iParam0);
+					func_10819(bParam0);
 					return;
 				}
 			}
@@ -581137,7 +581137,7 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 	
 		if (!flag3)
 		{
-			func_10819(iParam0);
+			func_10819(bParam0);
 			return;
 		}
 	}
@@ -581189,19 +581189,19 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 			{
 				if (!PED::IS_PED_JACKING(pedLocal_17765) && !PED::IS_PED_BEING_JACKED(pedLocal_17765) && !HUD::IS_PAUSE_MENU_ACTIVE() || flag2 && !(IS_BIT_SET(Global_4718592.f_3605[type /*26968*/].f_14458, 21) && func_729()) && !IS_BIT_SET(iLocal_46351.f_1, 16))
 				{
-					func_201(iParam0, false, false);
+					func_201(bParam0, false, false);
 				
-					if (_STOPWATCH_IS_INITIALIZED(iParam0) && func_4527(iParam0, false) > 1000)
+					if (_STOPWATCH_IS_INITIALIZED(bParam0) && func_4527(bParam0, false) > 1000)
 						PAD::DISABLE_CONTROL_ACTION(PLAYER_CONTROL, INPUT_VEH_EXIT, true);
 				
-					if (func_200(iParam0, 1000, false) || flag2)
+					if (func_200(bParam0, 1000, false) || flag2)
 					{
-						timeDifference2 = NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *iParam0);
+						timeDifference2 = NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *bParam0);
 					
 						if (!flag2 && !func_3066())
 						{
 							num = 10;
-							func_3172(timeDifference2 - 1000, 1500, "TRI_WARP" /*RESPAWNING*/, PV_COMP_FEET, PV_COMP_INVALID, num, -1f, -1f, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+							func_3172(timeDifference2 - 1000, 1500, "TRI_WARP" /*RESPAWNING*/, PV_COMP_FEET, PV_COMP_INVALID, num, -1f, -1f, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 						}
 					
 						flag8 = true;
@@ -581265,13 +581265,13 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 				}
 				else
 				{
-					_STOPWATCH_DESTROY(iParam0);
+					_STOPWATCH_DESTROY(bParam0);
 				}
 			}
 		}
 		else
 		{
-			_STOPWATCH_DESTROY(iParam0);
+			_STOPWATCH_DESTROY(bParam0);
 		}
 	}
 
@@ -581788,7 +581788,7 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 			if (!PAD::IS_CONTROL_PRESSED(PLAYER_CONTROL, INPUT_VEH_EXIT) && !PAD::IS_DISABLED_CONTROL_PRESSED(PLAYER_CONTROL, INPUT_VEH_EXIT))
 			{
 				_STOPWATCH_DESTROY(&uLocal_5248);
-				_STOPWATCH_DESTROY(iParam0);
+				_STOPWATCH_DESTROY(bParam0);
 				_STOPWATCH_DESTROY(&uLocal_4693);
 				_STOPWATCH_DESTROY(&uLocal_4695);
 				_STOPWATCH_DESTROY(&uLocal_4697);
@@ -581799,7 +581799,7 @@ void func_10367(int iParam0) // Position - 0x2F52B6 (3101366)
 				if (func_501(&uLocal_5248, false, false) > type3)
 				{
 					_STOPWATCH_DESTROY(&uLocal_5248);
-					_STOPWATCH_DESTROY(iParam0);
+					_STOPWATCH_DESTROY(bParam0);
 					_STOPWATCH_DESTROY(&uLocal_4693);
 					_STOPWATCH_DESTROY(&uLocal_4695);
 					_STOPWATCH_DESTROY(&uLocal_4697);
@@ -599589,7 +599589,7 @@ void func_10551(ePedComponentType epctParam0, int iParam1) // Position - 0x30BFC
 {
 	int bossId1;
 	int bossId2;
-	ePedComponentType bossType;
+	int bossType;
 	int reason;
 
 	if (iParam1 != -1)
@@ -599637,7 +599637,7 @@ void func_10551(ePedComponentType epctParam0, int iParam1) // Position - 0x30BFC
 		}
 		else
 		{
-			bossType = PV_COMP_INVALID;
+			bossType = -1;
 		}
 	
 		STATS::PLAYSTATS_VEH_DEL(bossId1, bossId2, bossType, Global_1583765[epctParam0 /*143*/].f_66, reason);
@@ -601449,7 +601449,7 @@ BOOL func_10609() // Position - 0x30E6B9 (3204793)
 
 BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4, int iParam5, int iParam6, ePedComponentType epctParam7) // Position - 0x30E6E6 (3204838)
 {
-	Hash i;
+	ePedComponentType i;
 	int num;
 	BOOL flag;
 	float x1;
@@ -601482,22 +601482,22 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 	int num8;
 	BOOL flag2;
 	int num9;
-	Hash hash;
+	ePedComponentType type5;
 	float num10;
 	float num11;
 	float num12;
-	ePedComponentType type5;
+	ePedComponentType type6;
 	int num13;
 	int randomIntInRange;
 	BOOL flag3;
 	int num14;
 	BOOL flag4;
 	int num15;
-	ePedComponentType type6;
+	ePedComponentType type7;
 	var unk98;
 	var unk99;
 	var unk105;
-	ePedComponentType type7;
+	ePedComponentType type8;
 	Player playerFromGamerHandle;
 	BOOL flag5;
 	BOOL flag6;
@@ -602119,10 +602119,10 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 			
 				if (NETWORK::NETWORK_IS_ACTIVITY_SESSION())
 				{
-					type6 = func_10423(&num15);
+					type7 = func_10423(&num15);
 				
-					if (type6 < 17)
-						if (IS_BIT_SET(Global_4718592.f_3605[num15 /*26968*/].f_8664[type6], 12) && !Global_1574992 || IS_BIT_SET(Global_4718592.f_3605[num15 /*26968*/].f_8664[type6], 13))
+					if (type7 < 17)
+						if (IS_BIT_SET(Global_4718592.f_3605[num15 /*26968*/].f_8664[type7], 12) && !Global_1574992 || IS_BIT_SET(Global_4718592.f_3605[num15 /*26968*/].f_8664[type7], 13))
 							flag4 = 1;
 				}
 			
@@ -602310,13 +602310,13 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 						if (!flag2)
 						{
 							num9 = 999;
-							hash = -1;
+							type5 = PV_COMP_INVALID;
 						
 							for (i = 0; i < 4; i = i + 1)
 							{
 								if (unk83[i] < num9)
 								{
-									hash = i;
+									type5 = i;
 									num10 = unk93[i];
 									num9 = unk83[i];
 								}
@@ -602325,14 +602325,14 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 									if (unk93[i] > num10)
 									{
 										num10 = unk93[i];
-										hash = i;
+										type5 = i;
 									}
 								}
 							}
 						
-							if (!(hash == -1) && num9 < num8)
+							if (!(type5 == PV_COMP_INVALID) && num9 < num8)
 							{
-								unk59 = { unk70[hash /*3*/] };
+								unk59 = { unk70[type5 /*3*/] };
 								flag2 = true;
 							}
 						}
@@ -602377,9 +602377,9 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 			
 				if (func_10725(0, -1) > PV_COMP_HEAD)
 				{
-					i = 0;
+					i = PV_COMP_HEAD;
 				
-					for (i = 0; i < 36; i = i + 1)
+					for (i = PV_COMP_HEAD; i < 36; i = i + 1)
 					{
 						type2 = func_10725(i, -1);
 					
@@ -602493,9 +602493,9 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 			
 				if (func_10725(0, -1) > PV_COMP_HEAD)
 				{
-					i = 0;
+					i = PV_COMP_HEAD;
 				
-					for (i = 0; i < 36; i = i + 1)
+					for (i = PV_COMP_HEAD; i < 36; i = i + 1)
 					{
 						type2 = func_10725(i, -1);
 					
@@ -603112,23 +603112,23 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 					default:
 						if (Global_2635562.f_490 == 39)
 						{
-							type7 = func_10681(func_10682(PLAYER::PLAYER_ID()));
+							type8 = func_10681(func_10682(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 40)
 						{
-							type7 = func_4217(func_4218(PLAYER::PLAYER_ID()));
+							type8 = func_4217(func_4218(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 41)
 						{
-							type7 = func_4197(func_7134(PLAYER::PLAYER_ID()));
+							type8 = func_4197(func_7134(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 42)
 						{
-							type7 = func_4205(func_1625(PLAYER::PLAYER_ID()));
+							type8 = func_4205(func_1625(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 43)
 						{
-							type7 = func_4191(func_4192(PLAYER::PLAYER_ID()));
+							type8 = func_4191(func_4192(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 44)
 						{
@@ -603137,93 +603137,93 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 								playerFromGamerHandle = NETWORK::NETWORK_GET_PLAYER_FROM_GAMER_HANDLE(&(Global_2686090.f_6809));
 							
 								if (playerFromGamerHandle != _INVALID_PLAYER_INDEX_0())
-									type7 = func_10679(func_10680(playerFromGamerHandle));
+									type8 = func_10679(func_10680(playerFromGamerHandle));
 							}
 							else
 							{
-								type7 = func_10679(func_10680(PLAYER::PLAYER_ID()));
+								type8 = func_10679(func_10680(PLAYER::PLAYER_ID()));
 							}
 						}
 						else if (Global_2635562.f_490 == 45)
 						{
-							type7 = 123;
+							type8 = 123;
 						}
 						else if (Global_2635562.f_490 == 46)
 						{
-							type7 = func_10677(func_10678(PLAYER::PLAYER_ID()));
+							type8 = func_10677(func_10678(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 48)
 						{
-							type7 = func_1619(func_1620(PLAYER::PLAYER_ID()));
+							type8 = func_1619(func_1620(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 49)
 						{
-							type7 = 146;
+							type8 = 146;
 						}
 						else if (Global_2635562.f_490 == 50)
 						{
 							Global_2733002.f_613 = 1;
-							type7 = 147;
+							type8 = 147;
 						}
 						else if (Global_2635562.f_490 == 54)
 						{
-							type7 = 154;
+							type8 = 154;
 						}
 						else if (Global_2635562.f_490 == 55)
 						{
-							type7 = func_10675(func_10676(PLAYER::PLAYER_ID()));
+							type8 = func_10675(func_10676(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 56)
 						{
-							type7 = func_10674(func_10687(PLAYER::PLAYER_ID()));
+							type8 = func_10674(func_10687(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 59)
 						{
-							type7 = 148;
+							type8 = 148;
 						}
 						else if (Global_2635562.f_490 == 65)
 						{
-							type7 = 160;
+							type8 = 160;
 						}
 						else if (Global_2635562.f_490 == 66)
 						{
-							type7 = 161;
+							type8 = 161;
 						}
 						else if (Global_2635562.f_490 == 70)
 						{
-							type7 = func_10672(func_10673(PLAYER::PLAYER_ID()));
+							type8 = func_10672(func_10673(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 76)
 						{
-							type7 = func_10670(func_10671(PLAYER::PLAYER_ID()));
+							type8 = func_10670(func_10671(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 78)
 						{
-							type7 = func_4178(func_4179(PLAYER::PLAYER_ID()));
+							type8 = func_4178(func_4179(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 79)
 						{
-							type7 = func_10668(func_10669(PLAYER::PLAYER_ID()));
+							type8 = func_10668(func_10669(PLAYER::PLAYER_ID()));
 						}
 						else if (Global_2635562.f_490 == 80)
 						{
-							type7 = 174;
+							type8 = 174;
 						}
 						else if (Global_2635562.f_490 == 84)
 						{
-							type7 = 177;
+							type8 = 177;
 						}
 						else if (Global_2635562.f_490 == 85)
 						{
-							type7 = 178;
+							type8 = 178;
 						}
 						else if (Global_2635562.f_490 == 86)
 						{
-							type7 = 179;
+							type8 = 179;
 						}
 					
-						if (type7 != PV_COMP_INVALID)
-							func_10647(type7, &(Global_2635562.f_556), &(Global_2635562.f_556.f_3), Global_2640098.f_26);
+						if (type8 != PV_COMP_INVALID)
+							func_10647(type8, &(Global_2635562.f_556), &(Global_2635562.f_556.f_3), Global_2640098.f_26);
 						break;
 				}
 			
@@ -603252,10 +603252,10 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 			case 31:
 				if (func_2792(PLAYER::PLAYER_ID()))
 				{
-					type5 = func_10644(PLAYER::PLAYER_ID(), true);
+					type6 = func_10644(PLAYER::PLAYER_ID(), true);
 				
-					if (!(type5 == _INVALID_PLAYER_INDEX_0()))
-						Global_2635562.f_556 = { func_10712(type5) };
+					if (!(type6 == _INVALID_PLAYER_INDEX_0()))
+						Global_2635562.f_556 = { func_10712(type6) };
 					else
 						Global_2635562.f_556 = { func_10712(PLAYER::PLAYER_ID()) };
 				}
@@ -603286,10 +603286,10 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 			case 33:
 				if (func_2792(PLAYER::PLAYER_ID()))
 				{
-					type5 = func_10644(PLAYER::PLAYER_ID(), true);
+					type6 = func_10644(PLAYER::PLAYER_ID(), true);
 				
-					if (!(type5 == _INVALID_PLAYER_INDEX_0()))
-						Global_2635562.f_556 = { func_10712(type5) };
+					if (!(type6 == _INVALID_PLAYER_INDEX_0()))
+						Global_2635562.f_556 = { func_10712(type6) };
 					else
 						Global_2635562.f_556 = { func_10712(PLAYER::PLAYER_ID()) };
 				}
@@ -604159,9 +604159,9 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 		
 			func_1264(&unk7[0 /*3*/], &unk7.f_16[0], &unk111);
 		
-			for (i = 0; i < 5; i = i + 1)
+			for (i = PV_COMP_HEAD; i < PV_COMP_HAND; i = i + 1)
 			{
-				if (i < Global_2643675.f_162 && i > 0)
+				if (i < Global_2643675.f_162 && i > PV_COMP_HEAD)
 				{
 					unk7[i /*3*/] = { Global_2643675[i /*3*/] };
 					unk7.f_16[i] = Global_2643675.f_121[i];
@@ -604181,11 +604181,11 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 
 	if (Global_2635562.f_588 == 4)
 	{
-		for (i = 0; i < 5; i = i + 1)
+		for (i = PV_COMP_HEAD; i < PV_COMP_HAND; i = i + 1)
 		{
 			unk7[i /*3*/] = { Global_2635562.f_556.f_18 };
 		
-			if (i == 0 && Global_2635562.f_490 == 26 && Global_2635562.f_556.f_25 && func_10615(&unk7[i /*3*/], func_1180(unk7[i /*3*/], 1008981770)))
+			if (i == PV_COMP_HEAD && Global_2635562.f_490 == 26 && Global_2635562.f_556.f_25 && func_10615(&unk7[i /*3*/], func_1180(unk7[i /*3*/], 1008981770)))
 			{
 			}
 			else
@@ -604230,16 +604230,16 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 			}
 		}
 	
-		for (i = 0; i < 5; i = i + 1)
+		for (i = PV_COMP_HEAD; i < PV_COMP_HAND; i = i + 1)
 		{
 			if (func_1140(Global_2635562.f_490) && !func_1180(unk7[i /*3*/], 0.01f) && !func_10789())
 			{
-				if (i == 4 || BUILTIN::VMAG(unk7[i + 1 /*3*/]) == 0f)
+				if (i == PV_COMP_LOWR || BUILTIN::VMAG(unk7[i + 1 /*3*/]) == 0f)
 				{
 					if (Global_2635562.f_589 == 4 || Global_2635562.f_589 == 3 && Global_2635562.f_591 < 2)
 					{
 						Global_2635562.f_588 = Global_2635562.f_589;
-						i = 5;
+						i = PV_COMP_HAND;
 					}
 					else if (Global_2635562.f_556.f_24)
 					{
@@ -604254,12 +604254,12 @@ BOOL func_10610(var uParam0, int iParam1, BOOL bParam2, int iParam3, int iParam4
 			}
 			else if (func_1249(unk7[i /*3*/], 3.5f, true, true, false, false, false, false, false) || func_1240(unk7[i /*3*/], 0.5f, PLAYER::PLAYER_ID(), 0, 0) || Global_2635562.f_45.f_305)
 			{
-				if (i == 4 || BUILTIN::VMAG(unk7[i + 1 /*3*/]) == 0f)
+				if (i == PV_COMP_LOWR || BUILTIN::VMAG(unk7[i + 1 /*3*/]) == 0f)
 				{
 					if (Global_2635562.f_589 == 4 || Global_2635562.f_589 == 3 && Global_2635562.f_591 < 2)
 					{
 						Global_2635562.f_588 = Global_2635562.f_589;
-						i = 5;
+						i = PV_COMP_HAND;
 					}
 					else if (Global_2635562.f_556.f_24)
 					{
@@ -604720,7 +604720,7 @@ ePedComponentType func_10636(ePedComponentType epctParam0) // Position - 0x315B3
 	if (func_92(epctParam0))
 		return Global_1983166[epctParam0 /*149*/].f_145.f_2;
 
-	return PV_COMP_INVALID;
+	return -1;
 }
 
 Vector3 func_10637() // Position - 0x315B57 (3234647)
@@ -608274,7 +608274,7 @@ void func_10716(var uParam0, var uParam1, var uParam2, var uParam3) // Position 
 	{
 		if (Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_260.f_39 > PV_COMP_HEAD)
 			*uParam3 = Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_260.f_39;
-		else if (Global_2635148.f_1 > 0)
+		else if (Global_2635148.f_1 > PV_COMP_HEAD)
 			*uParam3 = Global_2635148.f_1;
 		else
 			*uParam3 = num;
@@ -608288,7 +608288,7 @@ void func_10716(var uParam0, var uParam1, var uParam2, var uParam3) // Position 
 	{
 		if (Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_260.f_39 > PV_COMP_HEAD)
 			*uParam3 = Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_260.f_39;
-		else if (Global_2635148.f_1 > 0)
+		else if (Global_2635148.f_1 > PV_COMP_HEAD)
 			*uParam3 = Global_2635148.f_1;
 		else
 			*uParam3 = num;
@@ -612014,10 +612014,10 @@ BOOL func_10818(Vehicle veParam0) // Position - 0x320B9F (3279775)
 	return num;
 }
 
-void func_10819(int iParam0) // Position - 0x320BE1 (3279841)
+void func_10819(BOOL bParam0) // Position - 0x320BE1 (3279841)
 {
-	if (_STOPWATCH_IS_INITIALIZED(iParam0))
-		_STOPWATCH_DESTROY(iParam0);
+	if (_STOPWATCH_IS_INITIALIZED(bParam0))
+		_STOPWATCH_DESTROY(bParam0);
 
 	return;
 }
@@ -612034,7 +612034,7 @@ BOOL func_10820() // Position - 0x320BF8 (3279864)
 		num2 = uLocal_54551[num];
 	
 		if (num2 < 17)
-			return Global_4718592.f_3605[num /*26968*/].f_6089[num2] != 0 && IS_BIT_SET(Global_4980736.f_197738[0 /*4201*/][0 /*70*/].f_5, 1);
+			return Global_4718592.f_3605[num /*26968*/].f_6089[num2] != PV_COMP_HEAD && IS_BIT_SET(Global_4980736.f_197738[0 /*4201*/][0 /*70*/].f_5, 1);
 	
 		return false;
 	}
@@ -618554,7 +618554,7 @@ int func_11008(char* sParam0, ePedComponentType epctParam1, ePedComponentType ep
 		HUD::SET_COLOUR_OF_NEXT_TEXT_COMPONENT(func_3293(epctParam2, -2, true, false, false));
 		HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(func_3391(&unk17));
 		num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-		func_3304(54, sParam0, 1, &unk, PV_COMP_HEAD, PV_COMP_HEAD, 0, 0f, 1, sParam3, &unk17, 0);
+		func_3304(54, sParam0, 1, &unk, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0f, 1, sParam3, &unk17, 0);
 	}
 
 	return num;
@@ -623746,7 +623746,7 @@ void func_11132(float fParam0, float fParam1, float fParam2, float fParam3, int 
 	func_354(-1140092619, func_355(true, true));
 	func_11137();
 
-	if (Global_2640098.f_66 == 0 || func_6567(PLAYER::PLAYER_PED_ID()))
+	if (Global_2640098.f_66 == PV_COMP_HEAD || func_6567(PLAYER::PLAYER_PED_ID()))
 		func_11136(PLAYER::PLAYER_PED_ID());
 
 	Global_2733002.f_3733 = 1;
@@ -650198,12 +650198,12 @@ ePedComponentType func_11410(eCharacter echParam0) // Position - 0x35CF2B (35264
 	return ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID());
 }
 
-Hash func_11411() // Position - 0x35CF96 (3526550)
+ePedComponentType func_11411() // Position - 0x35CF96 (3526550)
 {
 	if (func_2428())
 		return Global_2640098.f_66;
 
-	return 0;
+	return PV_COMP_HEAD;
 }
 
 void func_11412(ePedComponentType epctParam0) // Position - 0x35CFAF (3526575)
@@ -652292,7 +652292,7 @@ int func_11499(char* sParam0, const char* sParam1, ePedComponentType epctParam2)
 	HUD::SET_COLOUR_OF_NEXT_TEXT_COMPONENT(epctParam2);
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(sParam1);
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(53, sParam0, 1, sParam1, PV_COMP_HEAD, PV_COMP_HEAD, 0, 0, 1, 0, 0, 0);
+	func_3304(53, sParam0, 1, sParam1, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	return num;
 }
 
@@ -652564,7 +652564,7 @@ void func_11511(var uParam0) // Position - 0x3604BD (3540157)
 					AUDIO::PLAY_SOUND_FRONTEND(-1, "Faster_Bar_Full", "RESPAWN_ONLINE_SOUNDSET", true);
 		
 			if (func_11522() != 5 && !func_11489() && !IS_BIT_SET(Global_2673271.f_1762.f_756, 20))
-				func_3172(9000, 9000, "KS_RESPAWN_B" /*RESPAWNING*/, PV_COMP_FEET, PV_COMP_HEAD, 2, -1f, -1f, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+				func_3172(9000, 9000, "KS_RESPAWN_B" /*RESPAWNING*/, PV_COMP_FEET, PV_COMP_HEAD, 2, -1f, -1f, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 		}
 		else
 		{
@@ -652579,7 +652579,7 @@ void func_11511(var uParam0) // Position - 0x3604BD (3540157)
 							MISC::SET_BIT(&(Global_2673271.f_1762.f_756), 11);
 				
 					if (!flag)
-						func_3172(num - *uParam0, num, "KS_RESPAWN_B" /*RESPAWNING*/, PV_COMP_FEET, PV_COMP_HEAD, 2, -1f, -1f, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+						func_3172(num - *uParam0, num, "KS_RESPAWN_B" /*RESPAWNING*/, PV_COMP_FEET, PV_COMP_HEAD, 2, -1f, -1f, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 				}
 			}
 		
@@ -652591,7 +652591,7 @@ void func_11511(var uParam0) // Position - 0x3604BD (3540157)
 	else if (func_11522() != 5 && !func_11489() && !IS_BIT_SET(Global_2673271.f_1762.f_756, 20))
 	{
 		if (!flag)
-			func_3172(9000, 9000, "KS_RESPAWN_B" /*RESPAWNING*/, PV_COMP_FEET, PV_COMP_HEAD, 2, -1f, -1f, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+			func_3172(9000, 9000, "KS_RESPAWN_B" /*RESPAWNING*/, PV_COMP_FEET, PV_COMP_HEAD, 2, -1f, -1f, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 	}
 
 	return;
@@ -652953,7 +652953,7 @@ BOOL func_11526() // Position - 0x361151 (3543377)
 {
 	if (Global_2640098.f_68 != 0 && Global_2640098.f_68 < MISC::GET_FRAME_COUNT())
 	{
-		if (Global_2640098.f_55 != 0)
+		if (Global_2640098.f_55 != PV_COMP_HEAD)
 		{
 			if (!(func_9675() == Global_2640098.f_55))
 			{
@@ -653258,11 +653258,11 @@ void func_11536() // Position - 0x36166D (3544685)
 	return;
 }
 
-BOOL func_11537(eCharacter echParam0) // Position - 0x36177A (3544954)
+BOOL func_11537(ePedComponentType epctParam0) // Position - 0x36177A (3544954)
 {
-	if (Global_118[echParam0 /*10*/].f_8 != 198)
+	if (Global_118[epctParam0 /*10*/].f_8 != 198)
 		if (Global_21610.f_1 == 9)
-			if (Global_8778 == echParam0)
+			if (Global_8778 == epctParam0)
 				return true;
 			else
 				return false;
@@ -654039,7 +654039,7 @@ void func_11558() // Position - 0x36289B (3549339)
 void func_11559(int iParam0, int iParam1) // Position - 0x3628DE (3549406)
 {
 	int num;
-	eCharacter character;
+	ePedComponentType type;
 	int num2;
 	var unk;
 
@@ -654047,25 +654047,25 @@ void func_11559(int iParam0, int iParam1) // Position - 0x3628DE (3549406)
 
 	if (func_9630() && num > -1)
 	{
-		character = CHAR_LESTER;
+		type = PV_COMP_MAX;
 		num2 = 2;
 	
 		switch (num)
 		{
 			case 0:
-				character = CHAR_LESTER;
+				type = PV_COMP_MAX;
 				break;
 		}
 	
 		TEXT_LABEL_ASSIGN_STRING(&unk, "MC_EMAIL_", 16);
 		TEXT_LABEL_APPEND_INT(&unk, num, 16);
-		func_11560(character, &unk, num2, 0, 1, 0, 0, true, 0, 0);
+		func_11560(type, &unk, num2, 0, 1, 0, 0, true, 0, 0);
 	}
 
 	return;
 }
 
-BOOL func_11560(eCharacter echParam0, const char* sParam1, int iParam2, int iParam3, int iParam4, int iParam5, int iParam6, BOOL bParam7, int iParam8, int iParam9) // Position - 0x362947 (3549511)
+BOOL func_11560(ePedComponentType epctParam0, const char* sParam1, int iParam2, int iParam3, int iParam4, int iParam5, int iParam6, BOOL bParam7, int iParam8, int iParam9) // Position - 0x362947 (3549511)
 {
 	int num;
 	char* str;
@@ -654085,7 +654085,7 @@ BOOL func_11560(eCharacter echParam0, const char* sParam1, int iParam2, int iPar
 	str4 = "NULL";
 	num4 = 3;
 
-	if (func_11561(echParam0, sParam1, iParam2, num, str, str2, num2, iParam3, iParam4, iParam5, bParam7, iParam8, iParam9, num3, str3, str4, num4) == 1)
+	if (func_11561(epctParam0, sParam1, iParam2, num, str, str2, num2, iParam3, iParam4, iParam5, bParam7, iParam8, iParam9, num3, str3, str4, num4) == 1)
 	{
 		if (bParam7 == true)
 		{
@@ -654099,7 +654099,7 @@ BOOL func_11560(eCharacter echParam0, const char* sParam1, int iParam2, int iPar
 	return 0;
 }
 
-int func_11561(eCharacter echParam0, const char* sParam1, int iParam2, int iParam3, char* sParam4, char* sParam5, int iParam6, int iParam7, int iParam8, int iParam9, BOOL bParam10, int iParam11, int iParam12, int iParam13, char* sParam14, char* sParam15, int iParam16) // Position - 0x3629B3 (3549619)
+int func_11561(ePedComponentType epctParam0, const char* sParam1, int iParam2, int iParam3, char* sParam4, char* sParam5, int iParam6, int iParam7, int iParam8, int iParam9, BOOL bParam10, int iParam11, int iParam12, int iParam13, char* sParam14, char* sParam15, int iParam16) // Position - 0x3629B3 (3549619)
 {
 	int num;
 	int num2;
@@ -654112,21 +654112,21 @@ int func_11561(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 	switch (iParam16)
 	{
 		case 0:
-			if (Global_21610 == CHAR_MICHAEL)
+			if (Global_21610 == PV_COMP_HEAD)
 				num = 0;
 			else
 				num = 1;
 			break;
 	
 		case 2:
-			if (Global_21610 == CHAR_TREVOR)
+			if (Global_21610 == PV_COMP_HAIR)
 				num = 0;
 			else
 				num = 1;
 			break;
 	
 		case 1:
-			if (Global_21610 == CHAR_FRANKLIN)
+			if (Global_21610 == PV_COMP_BERD)
 				num = 0;
 			else
 				num = 1;
@@ -654161,7 +654161,7 @@ int func_11561(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 
 	func_11568(Global_4524828);
 	TEXT_LABEL_ASSIGN_STRING(&Global_4521275[Global_4524828 /*296*/], sParam1, 64);
-	Global_4521275[Global_4524828 /*296*/].f_17 = echParam0;
+	Global_4521275[Global_4524828 /*296*/].f_17 = epctParam0;
 
 	if (iParam2 == 0)
 	{
@@ -654209,19 +654209,19 @@ int func_11561(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 	{
 		switch (Global_21610)
 		{
-			case CHAR_MICHAEL:
+			case PV_COMP_HEAD:
 				func_11567(0);
 				break;
 		
-			case CHAR_FRANKLIN:
+			case PV_COMP_BERD:
 				func_11567(1);
 				break;
 		
-			case CHAR_TREVOR:
+			case PV_COMP_HAIR:
 				func_11567(2);
 				break;
 		
-			case CHAR_MULTIPLAYER:
+			case PV_COMP_UPPR:
 				func_11567(3);
 				break;
 		
@@ -654266,15 +654266,15 @@ int func_11561(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 		{
 			switch (Global_21610)
 			{
-				case CHAR_MICHAEL:
+				case PV_COMP_HEAD:
 					TEXT_LABEL_ASSIGN_STRING(&Global_21599, "Phone_SoundSet_Michael", 24);
 					break;
 			
-				case CHAR_TREVOR:
+				case PV_COMP_HAIR:
 					TEXT_LABEL_ASSIGN_STRING(&Global_21599, "Phone_SoundSet_Trevor", 24);
 					break;
 			
-				case CHAR_FRANKLIN:
+				case PV_COMP_BERD:
 					TEXT_LABEL_ASSIGN_STRING(&Global_21599, "Phone_SoundSet_Franklin", 24);
 					break;
 			
@@ -654299,38 +654299,38 @@ int func_11561(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 		}
 	}
 
-	if (Global_1978584 != -1 && echParam0 == Global_1978584)
+	if (Global_1978584 != PV_COMP_INVALID && epctParam0 == Global_1978584)
 		num2 = 1;
 
-	func_11562(echParam0, sParam1, num2, func_1871(PLAYER::PLAYER_ID()));
+	func_11562(epctParam0, sParam1, num2, func_1871(PLAYER::PLAYER_ID()));
 	return 1;
 }
 
-void func_11562(eCharacter echParam0, const char* sParam1, BOOL bParam2, ePedComponentType epctParam3) // Position - 0x362DCC (3550668)
+void func_11562(ePedComponentType epctParam0, const char* sParam1, BOOL bParam2, ePedComponentType epctParam3) // Position - 0x362DCC (3550668)
 {
-	eCharacter character;
+	ePedComponentType type;
 
 	if (!func_7562())
 		return;
 
-	character = echParam0;
-	character.f_1 = -1180597171;
-	character.f_2 = MISC::GET_HASH_KEY(sParam1);
-	character.f_3 = 0;
-	character.f_4 = bParam2;
-	character.f_5 = epctParam3;
-	character.f_6 = Global_1978567.f_7;
-	character.f_7 = Global_1978567.f_8;
-	character.f_8 = Global_1978567.f_9;
-	character.f_9 = Global_1978567.f_10;
-	character.f_10 = Global_1978567.f_11;
-	character.f_11 = Global_1978567.f_12;
-	character.f_12 = Global_1978567.f_13;
-	character.f_13 = Global_1978567.f_14;
-	STATS::PLAYSTATS_NPC_PHONE(&character);
+	type = epctParam0;
+	type.f_1 = -1180597171;
+	type.f_2 = MISC::GET_HASH_KEY(sParam1);
+	type.f_3 = 0;
+	type.f_4 = bParam2;
+	type.f_5 = epctParam3;
+	type.f_6 = Global_1978567.f_7;
+	type.f_7 = Global_1978567.f_8;
+	type.f_8 = Global_1978567.f_9;
+	type.f_9 = Global_1978567.f_10;
+	type.f_10 = Global_1978567.f_11;
+	type.f_11 = Global_1978567.f_12;
+	type.f_12 = Global_1978567.f_13;
+	type.f_13 = Global_1978567.f_14;
+	STATS::PLAYSTATS_NPC_PHONE(&type);
 
 	if (bParam2)
-		Global_1978584 = -1;
+		Global_1978584 = PV_COMP_INVALID;
 
 	return;
 }
@@ -654448,15 +654448,15 @@ void func_11563(int iParam0) // Position - 0x362E67 (3550823)
 								{
 									switch (Global_21610)
 									{
-										case CHAR_MICHAEL:
+										case PV_COMP_HEAD:
 											value3 = Global_46105;
 											break;
 									
-										case CHAR_FRANKLIN:
+										case PV_COMP_BERD:
 											value3 = Global_46106;
 											break;
 									
-										case CHAR_TREVOR:
+										case PV_COMP_HAIR:
 											value3 = Global_46107;
 											break;
 									
@@ -655630,7 +655630,7 @@ void func_11600() // Position - 0x364AB9 (3558073)
 		if (!IS_BIT_SET(iLocal_45344, 5))
 		{
 			if (func_11603())
-				if (!func_5002(CHAR_DETONATEBOMB, 3))
+				if (!func_5002(88, 3))
 					func_6419(2);
 			else
 				func_11602(false);
@@ -655645,7 +655645,7 @@ void func_11600() // Position - 0x364AB9 (3558073)
 		return;
 	}
 
-	if (func_6400(CHAR_DETONATEBOMB) && iLocal_40789 == -1)
+	if (func_6400(88) && iLocal_40789 == -1)
 	{
 		func_11601(epctLocal_17767);
 		func_11602(true);
@@ -655672,7 +655672,7 @@ void func_11601(ePedComponentType epctParam0) // Position - 0x364B4C (3558220)
 
 void func_11602(BOOL bParam0) // Position - 0x364B87 (3558279)
 {
-	if (func_5002(CHAR_DETONATEBOMB, 3) && bParam0 || !func_6400(88) && iLocal_15866 == 2)
+	if (func_5002(88, 3) && bParam0 || !func_6400(88) && iLocal_15866 == 2)
 		func_5000();
 
 	return;
@@ -655979,12 +655979,12 @@ void func_11610() // Position - 0x365016 (3559446)
 		else if (func_11613())
 			func_11611();
 
-	if (!func_5002(_CHAR_TAXI_IS, 3))
+	if (!func_5002(130, 3))
 	{
 		type = func_372(1196, -1);
 	
 		if (IS_BIT_SET(type, 30))
-			func_1415(_CHAR_TAXI_IS, CHAR_MULTIPLAYER, false);
+			func_1415(130, PV_COMP_UPPR, false);
 	}
 
 	return;
@@ -659389,9 +659389,9 @@ BOOL func_11745(Vector3 vParam0, var uParam1, var uParam2) // Position - 0x3699C
 	return false;
 }
 
-void func_11746(Hash hParam0) // Position - 0x369A9C (3578524)
+void func_11746(ePedComponentType epctParam0) // Position - 0x369A9C (3578524)
 {
-	Global_1950198.f_3984 = hParam0;
+	Global_1950198.f_3984 = epctParam0;
 	return;
 }
 
@@ -665193,10 +665193,10 @@ void func_11897() // Position - 0x371543 (3609923)
 			
 				if (uLocal_54551[j] > -1 && uLocal_54551[j] < 17)
 				{
-					if (Global_4718592.f_3605[j /*26968*/].f_19439[uLocal_54551[j]] != -1)
+					if (Global_4718592.f_3605[j /*26968*/].f_19439[uLocal_54551[j]] != PV_COMP_INVALID)
 						iLocal_46351.f_2370 = func_927(Global_4718592.f_3605[j /*26968*/].f_19439[uLocal_54551[j]]);
 				
-					if (Global_4718592.f_3605[j /*26968*/].f_19457[uLocal_54551[j]] != -1)
+					if (Global_4718592.f_3605[j /*26968*/].f_19457[uLocal_54551[j]] != PV_COMP_INVALID)
 						iLocal_46351.f_2371 = func_926(Global_4718592.f_3605[j /*26968*/].f_19457[uLocal_54551[j]]);
 				}
 			
@@ -679220,8 +679220,8 @@ ePedComponentType func_12137(var uParam0) // Position - 0x38A90E (3713294)
 void func_12138(var uParam0, var uParam1, char* sParam2, int iParam3, int iParam4, BOOL bParam5) // Position - 0x38A920 (3713312)
 {
 	BOOL flag;
-	int num;
 	ePedComponentType type;
+	ePedComponentType type2;
 	BOOL flag2;
 	var unk;
 	BOOL flag3;
@@ -679235,17 +679235,17 @@ void func_12138(var uParam0, var uParam1, char* sParam2, int iParam3, int iParam
 	if (!MISC::IS_STRING_NULL_OR_EMPTY(&(Global_1048576.f_14)) && func_415(PLAYER::PLAYER_ID()))
 		flag = true;
 
-	num = Global_1048576.f_70 - 1;
-
-	if (num < 1)
-		num = 1;
-	else if (num > Global_1048576.f_67)
-		num = Global_1048576.f_67;
-
-	type = Global_2685150.f_669.f_12;
+	type = Global_1048576.f_70 - 1;
 
 	if (type < PV_COMP_BERD)
 		type = PV_COMP_BERD;
+	else if (type > Global_1048576.f_67)
+		type = Global_1048576.f_67;
+
+	type2 = Global_2685150.f_669.f_12;
+
+	if (type2 < PV_COMP_BERD)
+		type2 = PV_COMP_BERD;
 
 	unk = { func_12033(sParam2, &flag2, func_12142(), 1) };
 
@@ -679254,7 +679254,7 @@ void func_12138(var uParam0, var uParam1, char* sParam2, int iParam3, int iParam
 
 	if (bParam5)
 	{
-		func_12141(&(uParam1->f_258), &(uParam1->f_352.f_66), "FMMC_PL_LEAD" /*Playlist - ~a~ - ~1~ of ~1~*/, sParam2, num, Global_1048576.f_67, false);
+		func_12141(&(uParam1->f_258), &(uParam1->f_352.f_66), "FMMC_PL_LEAD" /*Playlist - ~a~ - ~1~ of ~1~*/, sParam2, type, Global_1048576.f_67, false);
 	}
 	else if (flag)
 	{
@@ -679266,9 +679266,9 @@ void func_12138(var uParam0, var uParam1, char* sParam2, int iParam3, int iParam
 	else if (func_12028(iParam3) && iParam3 != 27)
 	{
 		if (flag2)
-			func_12139(&(uParam1->f_258), &(uParam1->f_352.f_66), func_12032(flag2), &unk, type, false);
+			func_12139(&(uParam1->f_258), &(uParam1->f_352.f_66), func_12032(flag2), &unk, type2, false);
 		else
-			func_12139(&(uParam1->f_258), &(uParam1->f_352.f_66), "FMMC_RD_LBD" /*Round ~1~ - ~a~*/, sParam2, type, false);
+			func_12139(&(uParam1->f_258), &(uParam1->f_352.f_66), "FMMC_RD_LBD" /*Round ~1~ - ~a~*/, sParam2, type2, false);
 	}
 	else
 	{
@@ -679408,7 +679408,7 @@ void func_12140(var uParam0, var uParam1, char* sParam2, BOOL bParam3) // Positi
 	return;
 }
 
-void func_12141(var uParam0, var uParam1, char* sParam2, char* sParam3, int iParam4, int iParam5, BOOL bParam6) // Position - 0x38AD87 (3714439)
+void func_12141(var uParam0, var uParam1, char* sParam2, char* sParam3, ePedComponentType epctParam4, ePedComponentType epctParam5, BOOL bParam6) // Position - 0x38AD87 (3714439)
 {
 	if (bParam6)
 		GRAPHICS::SET_SCRIPT_GFX_DRAW_ORDER(1);
@@ -679422,8 +679422,8 @@ void func_12141(var uParam0, var uParam1, char* sParam2, char* sParam3, int iPar
 			HUD::SET_TEXT_CENTRE(false);
 			HUD::BEGIN_TEXT_COMMAND_DISPLAY_TEXT(sParam2);
 			HUD::ADD_TEXT_COMPONENT_SUBSTRING_KEYBOARD_DISPLAY(sParam3);
-			HUD::ADD_TEXT_COMPONENT_INTEGER(iParam4);
-			HUD::ADD_TEXT_COMPONENT_INTEGER(iParam5);
+			HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam4);
+			HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam5);
 			HUD::END_TEXT_COMMAND_DISPLAY_TEXT(func_11993(*uParam0), func_11992(uParam0->f_1), 0);
 		}
 	}
@@ -689673,15 +689673,15 @@ float func_12322(ePedComponentType epctParam0) // Position - 0x399790 (3774352)
 
 int func_12323(ePedComponentType epctParam0) // Position - 0x399904 (3774724)
 {
-	eCharacter character;
+	ePedComponentType type;
 	int num;
 	int i;
 	var unk;
 	BOOL flag;
 
-	character = _GET_CURRENT_PLAYER_CHARACTER();
+	type = _GET_CURRENT_PLAYER_CHARACTER();
 
-	if (epctParam0 == PV_COMP_HEAD || !func_1425(character))
+	if (epctParam0 == PV_COMP_HEAD || !func_1425(type))
 		return -1;
 
 	num = 7;
@@ -689786,7 +689786,7 @@ int func_12323(ePedComponentType epctParam0) // Position - 0x399904 (3774724)
 
 	if (num != 7)
 	{
-		switch (func_12324(num, character))
+		switch (func_12324(num, type))
 		{
 			case 1:
 				return 3;
@@ -689801,12 +689801,12 @@ int func_12323(ePedComponentType epctParam0) // Position - 0x399904 (3774724)
 	else
 	{
 		unk = 6;
-		unk[0] = func_12324(1, character);
-		unk[1] = func_12324(3, character);
-		unk[2] = func_12324(2, character);
-		unk[3] = func_12324(4, character);
-		unk[4] = func_12324(5, character);
-		unk[5] = func_12324(0, character);
+		unk[0] = func_12324(1, type);
+		unk[1] = func_12324(3, type);
+		unk[2] = func_12324(2, type);
+		unk[3] = func_12324(4, type);
+		unk[4] = func_12324(5, type);
+		unk[5] = func_12324(0, type);
 		flag = false;
 	
 		for (i = 0; i < 6; i = i + 1)
@@ -689844,7 +689844,7 @@ int func_12323(ePedComponentType epctParam0) // Position - 0x399904 (3774724)
 	return -1;
 }
 
-int func_12324(int iParam0, eCharacter echParam1) // Position - 0x399B60 (3775328)
+int func_12324(int iParam0, ePedComponentType epctParam1) // Position - 0x399B60 (3775328)
 {
 	int num;
 	int num2;
@@ -689906,17 +689906,17 @@ int func_12324(int iParam0, eCharacter echParam1) // Position - 0x399B60 (377532
 		return 0;
 	}
 
-	num5 = func_9479(num, echParam1);
+	num5 = func_9479(num, epctParam1);
 
-	if (func_9479(num2, echParam1) < num5)
-		num5 = func_9479(num2, echParam1);
+	if (func_9479(num2, epctParam1) < num5)
+		num5 = func_9479(num2, epctParam1);
 
-	if (func_9479(num3, echParam1) < num5)
-		num5 = func_9479(num3, echParam1);
+	if (func_9479(num3, epctParam1) < num5)
+		num5 = func_9479(num3, epctParam1);
 
 	if (num4 != -1)
-		if (func_9479(num4, echParam1) < num5)
-			num5 = func_9479(num4, echParam1);
+		if (func_9479(num4, epctParam1) < num5)
+			num5 = func_9479(num4, epctParam1);
 
 	return num5;
 }
@@ -700479,9 +700479,9 @@ int func_12475(char* sParam0, ePedComponentType epctParam1, BOOL bParam2) // Pos
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
 
 	if (bParam2)
-		func_3304(3, sParam0, 2, "", epctParam1, 0, 0, 0, 1, 0, 0, 0);
+		func_3304(3, sParam0, 2, "", epctParam1, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	else
-		func_3304(3, sParam0, 1, "", epctParam1, 0, 0, 0, 1, 0, 0, 0);
+		func_3304(3, sParam0, 1, "", epctParam1, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 
 	return num;
 }
@@ -700637,9 +700637,9 @@ BOOL func_12486() // Position - 0x3AEEAE (3862190)
 	{
 		case 15:
 		case 14:
-		case 11:
+		case PV_COMP_JBIB:
 		case 13:
-		case 12:
+		case PV_COMP_MAX:
 		case 122:
 			return true;
 	
@@ -700650,7 +700650,7 @@ BOOL func_12486() // Position - 0x3AEEAE (3862190)
 	return false;
 }
 
-Hash func_12487() // Position - 0x3AEEE8 (3862248)
+ePedComponentType func_12487() // Position - 0x3AEEE8 (3862248)
 {
 	return Global_2686090.f_1.f_2823;
 }
@@ -704866,7 +704866,7 @@ void func_12551(int iParam0, var uParam1, BOOL bParam2, BOOL bParam3, int iParam
 	return;
 }
 
-BOOL func_12552(int iParam0, var uParam1, int iParam2) // Position - 0x3B6CDE (3894494)
+BOOL func_12552(BOOL bParam0, var uParam1, int iParam2) // Position - 0x3B6CDE (3894494)
 {
 	if (!NETWORK::NETWORK_IS_GAME_IN_PROGRESS())
 		return false;
@@ -704874,9 +704874,9 @@ BOOL func_12552(int iParam0, var uParam1, int iParam2) // Position - 0x3B6CDE (3
 	if (iParam2 == -1)
 		return true;
 
-	func_201(iParam0, false, false);
+	func_201(bParam0, false, false);
 
-	if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(*uParam1, *iParam0)) >= iParam2)
+	if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(*uParam1, *bParam0)) >= iParam2)
 		return true;
 
 	return false;
@@ -706710,7 +706710,7 @@ void func_12626(var uParam0, char* sParam1, char* sParam2, const char* sParam3, 
 		HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(text);
 		GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 	
-		if (Global_1048576.f_67 <= 1)
+		if (Global_1048576.f_67 <= PV_COMP_BERD)
 		{
 			GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING("STRING");
 			HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME("");
@@ -706878,7 +706878,7 @@ void func_12626(var uParam0, char* sParam1, char* sParam2, const char* sParam3, 
 		HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(text);
 		GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 	
-		if (Global_1048576.f_67 <= 1)
+		if (Global_1048576.f_67 <= PV_COMP_BERD)
 		{
 			GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING("STRING");
 			HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME("");
@@ -707077,7 +707077,7 @@ void func_12626(var uParam0, char* sParam1, char* sParam2, const char* sParam3, 
 		HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(text);
 		GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 	
-		if (Global_1048576.f_67 <= 1)
+		if (Global_1048576.f_67 <= PV_COMP_BERD)
 		{
 			GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING("STRING");
 			HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME("");
@@ -714176,7 +714176,7 @@ void func_12800() // Position - 0x3C441E (3949598)
 BOOL func_12801(ePedComponentType epctParam0) // Position - 0x3C442E (3949614)
 {
 	if (epctParam0 != _INVALID_PLAYER_INDEX_0())
-		return Global_2658291[epctParam0 /*468*/].f_325.f_20 != -1;
+		return Global_2658291[epctParam0 /*468*/].f_325.f_20 != PV_COMP_INVALID;
 
 	return false;
 }
@@ -714916,7 +714916,7 @@ BOOL func_12837() // Position - 0x3C52A3 (3953315)
 void func_12838(int iParam0) // Position - 0x3C52B4 (3953332)
 {
 	if (iParam0 != -1)
-		if (Global_1950198.f_5358 == -1)
+		if (Global_1950198.f_5358 == PV_COMP_INVALID)
 			Global_1950198.f_5358 = iParam0;
 
 	return;
@@ -728076,7 +728076,7 @@ void func_13203(int iParam0) // Position - 0x3D7984 (4028804)
 
 int func_13204(int iParam0) // Position - 0x3D79CF (4028879)
 {
-	if (Global_1988202.f_21 == 0)
+	if (Global_1988202.f_21 == false)
 		func_13228(iParam0);
 
 	return func_13205();
@@ -728084,7 +728084,7 @@ int func_13204(int iParam0) // Position - 0x3D79CF (4028879)
 
 int func_13205() // Position - 0x3D79EB (4028907)
 {
-	if (Global_1988202.f_21 == 0)
+	if (Global_1988202.f_21 == false)
 	{
 		if (!func_1873(60, false, false) || !func_13189(Global_1988202[0]))
 			return 3;
@@ -728103,7 +728103,7 @@ int func_13205() // Position - 0x3D79EB (4028907)
 
 	if (_NETSHOPPING_SHOULD_USE_TRANSACTION_SYSTEM())
 	{
-		if (Global_1988202.f_21 == 0)
+		if (Global_1988202.f_21 == false)
 		{
 			Global_1988202.f_22 = 0;
 		
@@ -728608,11 +728608,11 @@ BOOL func_13222() // Position - 0x3D82E1 (4031201)
 	
 		switch (Global_1988202.f_21)
 		{
-			case 0:
+			case false:
 				func_13225();
 				break;
 		
-			case 1:
+			case true:
 				num = func_12388();
 			
 				if (num >= 0 && num < 15)
@@ -733410,7 +733410,7 @@ void func_13373(var uParam0) // Position - 0x3DED2C (4058412)
 
 int func_13374(var uParam0) // Position - 0x3DED3F (4058431)
 {
-	if (Global_1988202.f_21 == 0)
+	if (Global_1988202.f_21 == false)
 		func_13388();
 
 	return func_13375();
@@ -733418,7 +733418,7 @@ int func_13374(var uParam0) // Position - 0x3DED3F (4058431)
 
 int func_13375() // Position - 0x3DED59 (4058457)
 {
-	if (Global_1988202.f_21 == 0)
+	if (Global_1988202.f_21 == false)
 	{
 		if (!func_1873(60, false, false))
 			return 3;
@@ -733437,7 +733437,7 @@ int func_13375() // Position - 0x3DED59 (4058457)
 
 	if (_NETSHOPPING_SHOULD_USE_TRANSACTION_SYSTEM())
 	{
-		if (Global_1988202.f_21 == 0)
+		if (Global_1988202.f_21 == false)
 		{
 			Global_1988202.f_22 = 0;
 		
@@ -733593,11 +733593,11 @@ BOOL func_13384() // Position - 0x3DF0A4 (4059300)
 	
 		switch (Global_1988202.f_21)
 		{
-			case 0:
+			case false:
 				func_13385();
 				break;
 		
-			case 1:
+			case true:
 				num = func_12388();
 			
 				if (num >= 0 && num < 15)
@@ -736448,7 +736448,7 @@ void func_13513(var uParam0) // Position - 0x3E2CE6 (4074726)
 
 int func_13514(var uParam0) // Position - 0x3E2CF9 (4074745)
 {
-	if (Global_1988202.f_21 == 0)
+	if (Global_1988202.f_21 == false)
 		func_13539();
 
 	return func_13515();
@@ -736456,7 +736456,7 @@ int func_13514(var uParam0) // Position - 0x3E2CF9 (4074745)
 
 int func_13515() // Position - 0x3E2D13 (4074771)
 {
-	if (Global_1988202.f_21 == 0)
+	if (Global_1988202.f_21 == false)
 	{
 		if (!func_1873(60, false, false))
 			return 3;
@@ -736475,7 +736475,7 @@ int func_13515() // Position - 0x3E2D13 (4074771)
 
 	if (_NETSHOPPING_SHOULD_USE_TRANSACTION_SYSTEM())
 	{
-		if (Global_1988202.f_21 == 0)
+		if (Global_1988202.f_21 == false)
 		{
 			Global_1988202.f_22 = 0;
 		
@@ -736761,11 +736761,11 @@ BOOL func_13535() // Position - 0x3E3334 (4076340)
 	
 		switch (Global_1988202.f_21)
 		{
-			case 0:
+			case false:
 				func_13536();
 				break;
 		
-			case 1:
+			case true:
 				num = func_12388();
 			
 				if (num >= 0 && num < 15)
@@ -761128,7 +761128,7 @@ void func_14089(char* sParam0, ePedComponentType epctParam1) // Position - 0x409
 
 int func_14090(var uParam0) // Position - 0x409B28 (4234024)
 {
-	if (Global_1988202.f_21 == 0)
+	if (Global_1988202.f_21 == false)
 		func_14116();
 
 	return func_14091(4236135, 4234623);
@@ -761136,7 +761136,7 @@ int func_14090(var uParam0) // Position - 0x409B28 (4234024)
 
 int func_14091(function funcParam0, function funcParam1) // Position - 0x409B4A (4234058)
 {
-	if (Global_1988202.f_21 == 0)
+	if (Global_1988202.f_21 == false)
 	{
 		if (!func_1873(60, false, false))
 			return 3;
@@ -761155,7 +761155,7 @@ int func_14091(function funcParam0, function funcParam1) // Position - 0x409B4A 
 
 	if (_NETSHOPPING_SHOULD_USE_TRANSACTION_SYSTEM())
 	{
-		if (Global_1988202.f_21 == 0)
+		if (Global_1988202.f_21 == false)
 		{
 			Global_1988202.f_22 = 0;
 		
@@ -761206,11 +761206,11 @@ BOOL func_14092(function funcParam0) // Position - 0x409C54 (4234324)
 	
 		switch (Global_1988202.f_21)
 		{
-			case 0:
+			case false:
 				funcParam0();
 				break;
 		
-			case 1:
+			case true:
 				num = func_12388();
 			
 				if (num >= 0 && num < 15)
@@ -776511,12 +776511,12 @@ int func_14617(int iParam0, int* piParam1) // Position - 0x420698 (4327064)
 	type = func_2917();
 
 	if (type == PV_COMP_HEAD)
-		if (Global_1982585 == 0)
+		if (Global_1982585 == false)
 			Global_1982586 = 0;
 		else
 			Global_1982586 = 1;
 	else if (type == PV_COMP_BERD)
-		if (Global_1982585 == 0)
+		if (Global_1982585 == false)
 			Global_1982586 = 4;
 		else
 			Global_1982586 = 5;
@@ -803235,7 +803235,7 @@ int func_15324(var uParam0, var uParam1) // Position - 0x44A5C9 (4498889)
 int func_15325(var uParam0, var uParam1) // Position - 0x44A7F2 (4499442)
 {
 	int num;
-	Hash entityModel;
+	ePedComponentType entityModel;
 	Vehicle vehiclePedIsIn;
 	int num2;
 
@@ -803369,7 +803369,7 @@ void func_15326(var uParam0) // Position - 0x44AAC8 (4500168)
 	return;
 }
 
-Hash func_15327() // Position - 0x44AAE3 (4500195)
+ePedComponentType func_15327() // Position - 0x44AAE3 (4500195)
 {
 	return Global_1950198.f_5186.f_3;
 }
@@ -803377,7 +803377,7 @@ Hash func_15327() // Position - 0x44AAE3 (4500195)
 int func_15328(var uParam0, var uParam1) // Position - 0x44AAF4 (4500212)
 {
 	int num;
-	Hash entityModel;
+	ePedComponentType entityModel;
 	var unk;
 	int i;
 
@@ -803391,7 +803391,7 @@ int func_15328(var uParam0, var uParam1) // Position - 0x44AAF4 (4500212)
 	unk = 3;
 	func_15326(&entityModel);
 
-	if (entityModel == 0)
+	if (entityModel == PV_COMP_HEAD)
 		return 1;
 
 	uParam1->f_243 = func_15312();
@@ -819718,7 +819718,7 @@ BOOL func_15792(ePedComponentType epctParam0) // Position - 0x461129 (4591913)
 
 BOOL func_15793(ePedComponentType epctParam0) // Position - 0x461166 (4591974)
 {
-	Hash hash;
+	ePedComponentType type;
 	int num;
 	int num2;
 	var gamerHandle;
@@ -819729,14 +819729,14 @@ BOOL func_15793(ePedComponentType epctParam0) // Position - 0x461166 (4591974)
 	if (epctParam0 == PLAYER::PLAYER_ID())
 		return func_15795(epctParam0);
 
-	hash = func_15794(epctParam0);
+	type = func_15794(epctParam0);
 
-	switch (hash)
+	switch (type)
 	{
-		case 0:
+		case PV_COMP_HEAD:
 			return true;
 	
-		case 1:
+		case PV_COMP_BERD:
 			num = func_12400();
 			num2 = { func_12934(epctParam0) };
 		
@@ -819744,11 +819744,11 @@ BOOL func_15793(ePedComponentType epctParam0) // Position - 0x461166 (4591974)
 				return true;
 			break;
 	
-		case 2:
+		case PV_COMP_HAIR:
 			gamerHandle = { GET_GAMER_HANDLE_PLAYER(epctParam0) };
 			return NETWORK::NETWORK_IS_FRIEND(&gamerHandle);
 	
-		case 3:
+		case PV_COMP_UPPR:
 			num = func_12400();
 			num2 = { func_12934(epctParam0) };
 			gamerHandle = { GET_GAMER_HANDLE_PLAYER(epctParam0) };
@@ -819757,12 +819757,12 @@ BOOL func_15793(ePedComponentType epctParam0) // Position - 0x461166 (4591974)
 				return true;
 			break;
 	
-		case 4:
+		case PV_COMP_LOWR:
 			if (func_2962(true))
 				return func_1206(epctParam0, PLAYER::PLAYER_ID());
 			break;
 	
-		case 5:
+		case PV_COMP_HAND:
 			gamerHandle = { GET_GAMER_HANDLE_PLAYER(epctParam0) };
 			num = func_12400();
 			num2 = { func_12934(epctParam0) };
@@ -819776,17 +819776,17 @@ BOOL func_15793(ePedComponentType epctParam0) // Position - 0x461166 (4591974)
 				return true;
 			break;
 	
-		case 6:
+		case PV_COMP_FEET:
 			return false;
 	}
 
 	return false;
 }
 
-Hash func_15794(ePedComponentType epctParam0) // Position - 0x4612C4 (4592324)
+ePedComponentType func_15794(ePedComponentType epctParam0) // Position - 0x4612C4 (4592324)
 {
 	if (epctParam0 == _INVALID_PLAYER_INDEX_0() || !func_15795(epctParam0))
-		return 6;
+		return PV_COMP_FEET;
 
 	return Global_1845250[epctParam0 /*880*/].f_260.f_439.f_4;
 }
@@ -838100,7 +838100,7 @@ ePedComponentType func_16232(ePedComponentType epctParam0) // Position - 0x47E49
 	if (func_92(epctParam0))
 		return Global_1983166[epctParam0 /*149*/].f_73.f_21;
 
-	return PV_COMP_INVALID;
+	return -1;
 }
 
 BOOL func_16233() // Position - 0x47E4B6 (4711606)
@@ -875940,10 +875940,10 @@ void func_17027(BOOL bParam0) // Position - 0x4BA37B (4957051)
 	return;
 }
 
-BOOL func_17028(Player plParam0) // Position - 0x4BA3F0 (4957168)
+BOOL func_17028(ePedComponentType epctParam0) // Position - 0x4BA3F0 (4957168)
 {
-	if (plParam0 != _INVALID_PLAYER_INDEX_0())
-		return IS_BIT_SET(Global_2658291[plParam0 /*468*/].f_325.f_2, 24);
+	if (epctParam0 != _INVALID_PLAYER_INDEX_0())
+		return IS_BIT_SET(Global_2658291[epctParam0 /*468*/].f_325.f_2, 24);
 
 	return false;
 }
@@ -912415,10 +912415,10 @@ int func_17722(var uParam0, Player plParam1, BOOL bParam2) // Position - 0x4F7B2
 	return 0;
 }
 
-BOOL func_17723(Player plParam0) // Position - 0x4F7FB3 (5210035)
+BOOL func_17723(ePedComponentType epctParam0) // Position - 0x4F7FB3 (5210035)
 {
-	if (plParam0 != _INVALID_PLAYER_INDEX_0())
-		return IS_BIT_SET(Global_2658291[plParam0 /*468*/].f_325.f_1, 27);
+	if (epctParam0 != _INVALID_PLAYER_INDEX_0())
+		return IS_BIT_SET(Global_2658291[epctParam0 /*468*/].f_325.f_1, 27);
 
 	return false;
 }
@@ -914692,10 +914692,10 @@ char* func_17793(ePedComponentType epctParam0, var uParam1, var uParam2) // Posi
 	return "";
 }
 
-BOOL func_17794(Player plParam0, Hash hParam1, int iParam2) // Position - 0x4FB60E (5223950)
+BOOL func_17794(Player plParam0, ePedComponentType epctParam1, int iParam2) // Position - 0x4FB60E (5223950)
 {
 	if (Global_1845250[plParam0 /*880*/].f_808 >= 0)
-		if (hParam1 != -1 && Global_1845250[plParam0 /*880*/].f_808.f_1 == hParam1)
+		if (epctParam1 != -1 && Global_1845250[plParam0 /*880*/].f_808.f_1 == epctParam1)
 			return 1;
 		else if (iParam2 != -1 && Global_1845250[plParam0 /*880*/].f_808.f_2 == iParam2)
 			return 1;
@@ -914795,7 +914795,7 @@ int func_17798(var uParam0, var uParam1, var uParam2) // Position - 0x4FB778 (52
 				if (func_17725(*uParam0, &type, &unk, true, false) && func_17766(PLAYER::PLAYER_ID(), func_17728(*uParam0)) && type == PLAYER::PLAYER_ID())
 					if (func_13019(PED::GET_VEHICLE_PED_IS_IN(PLAYER::PLAYER_PED_ID(), false), true) && func_17795(PLAYER::PLAYER_ID(), PV_COMP_INVALID, 1))
 						return 0;
-					else if (func_1767(PED::GET_VEHICLE_PED_IS_IN(PLAYER::PLAYER_PED_ID(), false), true) && func_17794(PLAYER::PLAYER_ID(), -1, 1))
+					else if (func_1767(PED::GET_VEHICLE_PED_IS_IN(PLAYER::PLAYER_PED_ID(), false), true) && func_17794(PLAYER::PLAYER_ID(), PV_COMP_INVALID, 1))
 						return 0;
 		
 			if (func_17725(*uParam0, &type, &unk, true, false))
@@ -940072,7 +940072,7 @@ BOOL func_18233(int* piParam0) // Position - 0x52380B (5388299)
 	return 1;
 }
 
-BOOL func_18234(var uParam0, ePedComponentType epctParam1, ePedComponentType epctParam2, int iParam3) // Position - 0x523827 (5388327)
+BOOL func_18234(var uParam0, ePedComponentType epctParam1, ePedComponentType epctParam2, BOOL bParam3) // Position - 0x523827 (5388327)
 {
 	if (uParam0->f_5 && epctParam1 == PV_COMP_HEAD)
 		epctParam1 = PV_COMP_BERD;
@@ -940080,10 +940080,10 @@ BOOL func_18234(var uParam0, ePedComponentType epctParam1, ePedComponentType epc
 	switch (epctParam1)
 	{
 		case PV_COMP_BERD:
-			return epctParam2 - func_501(iParam3, false, false) <= 500;
+			return epctParam2 - func_501(bParam3, false, false) <= 500;
 	
 		case PV_COMP_HAIR:
-			return epctParam2 - func_501(iParam3, false, false) <= 200;
+			return epctParam2 - func_501(bParam3, false, false) <= 200;
 	}
 
 	return false;
@@ -947532,7 +947532,7 @@ void func_18475(var uParam0, var uParam1, int* piParam2) // Position - 0x52D1E7 
 		if (func_200(&(piParam2->f_5), 5000, false))
 			_STOPWATCH_DESTROY(&(piParam2->f_5));
 	
-		func_3044(type, uParam0->f_2, "TS_VOTE", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, 0, false, false, HUD_COLOUR_WHITE, true, HUD_COLOUR_PURE_WHITE, 255, false);
+		func_3044(type, uParam0->f_2, "TS_VOTE", PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, 0, false, false, HUD_COLOUR_WHITE, true, HUD_COLOUR_PURE_WHITE, 255, false);
 	}
 
 	return;
@@ -948495,7 +948495,7 @@ void func_18513() // Position - 0x52E7BD (5433277)
 	return;
 }
 
-BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84B (5433419)
+BOOL func_18514(BOOL bParam0, var uParam1, BOOL bParam2) // Position - 0x52E84B (5433419)
 {
 	BOOL flag;
 	char* entryLine2;
@@ -948505,7 +948505,7 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 	if (func_376())
 		return true;
 
-	if (func_18736(piParam0) && func_18737(uParam1))
+	if (func_18736(bParam0) && func_18737(uParam1))
 	{
 		if (IS_BIT_SET(uParam1->f_128, 5))
 		{
@@ -948528,17 +948528,17 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 	{
 		if (func_18732())
 		{
-			func_18706(piParam0, uParam1, true, false);
+			func_18706(bParam0, uParam1, true, false);
 			return true;
 		}
 		else if (func_18704())
 		{
-			func_18706(piParam0, uParam1, false, true);
+			func_18706(bParam0, uParam1, false, true);
 			return true;
 		}
 	
 		func_18703();
-		func_18702(uParam1, piParam2);
+		func_18702(uParam1, bParam2);
 		func_2895(false);
 		HUD::HIDE_SCRIPTED_HUD_COMPONENT_THIS_FRAME(HUD_WEAPON_WHEEL);
 		HUD::HIDE_HUD_COMPONENT_THIS_FRAME(HUD_RETICLE);
@@ -948546,8 +948546,8 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 		HUD::DISPLAY_RADAR(false);
 		HUD::HIDE_HELP_TEXT_THIS_FRAME();
 		func_18701();
-		func_18698(piParam0, uParam1);
-		func_18694(piParam0, uParam1);
+		func_18698(bParam0, uParam1);
+		func_18694(bParam0, uParam1);
 	
 		if (!IS_BIT_SET(uParam1->f_128, 7))
 		{
@@ -948567,7 +948567,7 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 	switch (func_18692())
 	{
 		case 0:
-			if (IS_BIT_SET(piParam0->f_124, 1))
+			if (IS_BIT_SET(bParam0->f_124, 1))
 			{
 				if (!func_18689())
 				{
@@ -948578,17 +948578,17 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 				func_18687();
 			}
 		
-			if (func_18736(piParam0))
+			if (func_18736(bParam0))
 			{
 				if (!func_352())
 				{
 					func_18686();
 				
-					if (func_18683(piParam0, uParam1))
+					if (func_18683(bParam0, uParam1))
 					{
 						if (uParam1->f_132 == 0)
 						{
-							func_18676(piParam0, uParam1);
+							func_18676(bParam0, uParam1);
 						
 							if (func_18737(uParam1))
 							{
@@ -948602,7 +948602,7 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 								}
 							}
 						}
-						else if (func_18628(piParam0, &(uParam1->f_10), uParam1->f_132, uParam1->f_133, uParam1->f_126))
+						else if (func_18628(bParam0, &(uParam1->f_10), uParam1->f_132, uParam1->f_133, uParam1->f_126))
 						{
 							if (uParam1->f_10)
 							{
@@ -948632,39 +948632,39 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 			break;
 	
 		case 1:
-			if (Global_262145.f_10192 && IS_BIT_SET(piParam0->f_105, 8) || IS_BIT_SET(piParam0->f_105, 9) || IS_BIT_SET(piParam0->f_105, 12) || IS_BIT_SET(piParam0->f_105, 13) || IS_BIT_SET(piParam0->f_105, 14) || IS_BIT_SET(piParam0->f_105, 15) || IS_BIT_SET(piParam0->f_105, 16) || IS_BIT_SET(piParam0->f_105, 17) || IS_BIT_SET(piParam0->f_105, 19) || IS_BIT_SET(piParam0->f_105, 20) || IS_BIT_SET(piParam0->f_105, 21) || IS_BIT_SET(piParam0->f_105, 23) || IS_BIT_SET(piParam0->f_105, 24) || IS_BIT_SET(piParam0->f_105, 25) || IS_BIT_SET(piParam0->f_105, 26) || IS_BIT_SET(piParam0->f_105, 27))
+			if (Global_262145.f_10192 && IS_BIT_SET(bParam0->f_105, 8) || IS_BIT_SET(bParam0->f_105, 9) || IS_BIT_SET(bParam0->f_105, 12) || IS_BIT_SET(bParam0->f_105, 13) || IS_BIT_SET(bParam0->f_105, 14) || IS_BIT_SET(bParam0->f_105, 15) || IS_BIT_SET(bParam0->f_105, 16) || IS_BIT_SET(bParam0->f_105, 17) || IS_BIT_SET(bParam0->f_105, 19) || IS_BIT_SET(bParam0->f_105, 20) || IS_BIT_SET(bParam0->f_105, 21) || IS_BIT_SET(bParam0->f_105, 23) || IS_BIT_SET(bParam0->f_105, 24) || IS_BIT_SET(bParam0->f_105, 25) || IS_BIT_SET(bParam0->f_105, 26) || IS_BIT_SET(bParam0->f_105, 27))
 			{
-				if (func_195(piParam0))
+				if (func_195(bParam0))
 					func_18734(4);
 			}
 			else if (func_18623(uParam1))
 			{
-				func_18606(piParam0, uParam1, true, flag);
+				func_18606(bParam0, uParam1, true, flag);
 				func_18605();
 			
 				if (func_18604())
 					func_18603();
 			
 				func_18602();
-				func_18601(piParam0, uParam1);
+				func_18601(bParam0, uParam1);
 				MISC::CLEAR_BIT(&Global_2621446, 0);
 				func_18734(2);
 			}
 			break;
 	
 		case 2:
-			func_18600(piParam0, uParam1, flag);
+			func_18600(bParam0, uParam1, flag);
 			func_18587(uParam1);
 			func_18583(uParam1);
 		
-			if (func_18582(piParam0, uParam1) || func_18581())
+			if (func_18582(bParam0, uParam1) || func_18581())
 			{
 				uParam1->f_131 = uParam1->f_131 + 1;
 			
 				if (func_18580() || func_18581())
 				{
 					func_18578(uParam1);
-					func_18706(piParam0, uParam1, false, false);
+					func_18706(bParam0, uParam1, false, false);
 				
 					if (func_18581())
 						func_18577();
@@ -948679,7 +948679,7 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 					func_18734(3);
 				}
 			}
-			else if (func_195(piParam0))
+			else if (func_195(bParam0))
 			{
 				func_18734(4);
 			}
@@ -948691,7 +948691,7 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 					if (NETWORK::NETWORK_GET_PLATFORM_PARTY_MEMBER_COUNT() > 1)
 						entryLine2 = "FM_CSC_QUITP";
 			
-				if (piParam0->f_4 > 1)
+				if (bParam0->f_4 > 1)
 					HUD::SET_WARNING_MESSAGE_WITH_HEADER("FM_CSC_QUIT" /*Confirm*/, "FM_END_QUIT" /*Are you sure you want to quit the voting screen? You will be separated from the current group of players.*/, 36, entryLine2, false, -1, 0, 0, true, 0);
 				else
 					HUD::SET_WARNING_MESSAGE_WITH_HEADER("FM_CSC_QUIT" /*Confirm*/, "FM_END_1QUIT" /*Are you sure you want to quit the voting screen?*/, 36, entryLine2, false, -1, 0, 0, true, 0);
@@ -948699,20 +948699,20 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 				if (func_12238())
 				{
 					AUDIO::PLAY_SOUND_FRONTEND(-1, "EXIT", "HUD_FRONTEND_DEFAULT_SOUNDSET", true);
-					func_18571(piParam0, 20);
+					func_18571(bParam0, 20);
 					func_18735(uParam1);
 					func_18734(4);
 				}
 			}
 			else if (!HUD::IS_WARNING_MESSAGE_ACTIVE())
 			{
-				func_18569(piParam0, uParam1);
+				func_18569(bParam0, uParam1);
 			
 				if (func_18568(uParam1))
 					if (uParam1->f_125 != 0)
-						func_18533(piParam0, uParam1, 0);
+						func_18533(bParam0, uParam1, 0);
 				else
-					func_18525(piParam0, uParam1);
+					func_18525(bParam0, uParam1);
 			
 				func_18524(uParam1);
 				func_18519(uParam1);
@@ -948722,11 +948722,11 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 		case 3:
 			func_18578(uParam1);
 		
-			if (func_188(piParam0) && func_357(piParam0) == 1)
+			if (func_188(bParam0) && func_357(bParam0) == 1)
 			{
-				if (func_18518(piParam0))
+				if (func_18518(bParam0))
 				{
-					func_18515(piParam0, uParam1, flag);
+					func_18515(bParam0, uParam1, flag);
 					func_18734(2);
 				}
 			}
@@ -948735,7 +948735,7 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 		case 4:
 			if (!_STOPWATCH_IS_INITIALIZED(&(uParam1->f_138)))
 			{
-				func_18706(piParam0, uParam1, false, false);
+				func_18706(bParam0, uParam1, false, false);
 				func_18576();
 				func_201(&(uParam1->f_138), false, false);
 			}
@@ -948749,17 +948749,17 @@ BOOL func_18514(int* piParam0, var uParam1, int* piParam2) // Position - 0x52E84
 	return false;
 }
 
-void func_18515(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x52ED92 (5434770)
+void func_18515(BOOL bParam0, var uParam1, BOOL bParam2) // Position - 0x52ED92 (5434770)
 {
 	func_18517(uParam1, false);
-	func_18516(piParam0, uParam1, bParam2);
-	func_18600(piParam0, uParam1, bParam2);
+	func_18516(bParam0, uParam1, bParam2);
+	func_18600(bParam0, uParam1, bParam2);
 	return;
 }
 
-void func_18516(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x52EDB5 (5434805)
+void func_18516(BOOL bParam0, var uParam1, BOOL bParam2) // Position - 0x52EDB5 (5434805)
 {
-	func_18606(piParam0, uParam1, true, bParam2);
+	func_18606(bParam0, uParam1, true, bParam2);
 	return;
 }
 
@@ -948771,10 +948771,10 @@ void func_18517(var uParam0, BOOL bParam1) // Position - 0x52EDC8 (5434824)
 	return;
 }
 
-BOOL func_18518(int* piParam0) // Position - 0x52EDE8 (5434856)
+BOOL func_18518(BOOL bParam0) // Position - 0x52EDE8 (5434856)
 {
-	if (_STOPWATCH_IS_INITIALIZED(&(piParam0->f_2)))
-		if (func_200(&(piParam0->f_2), 1500, false))
+	if (_STOPWATCH_IS_INITIALIZED(&(bParam0->f_2)))
+		if (func_200(&(bParam0->f_2), 1500, false))
 			return true;
 
 	return false;
@@ -948888,21 +948888,21 @@ void func_18524(var uParam0) // Position - 0x52EF8E (5435278)
 	return;
 }
 
-void func_18525(int* piParam0, var uParam1) // Position - 0x52EFDD (5435357)
+void func_18525(BOOL bParam0, var uParam1) // Position - 0x52EFDD (5435357)
 {
 	int i;
 	int num;
 	int num2;
 
 	num = func_18532(uParam1);
-	num2 = func_18531(piParam0);
+	num2 = func_18531(bParam0);
 
 	if (func_18530(num))
 		num2 = 0;
 
-	if (func_18527(piParam0, uParam1))
+	if (func_18527(bParam0, uParam1))
 	{
-		func_18571(piParam0, num);
+		func_18571(bParam0, num);
 	
 		for (i = 0; i < 21; i = i + 1)
 		{
@@ -948923,7 +948923,7 @@ void func_18526(int iParam0) // Position - 0x52F037 (5435447)
 	return;
 }
 
-BOOL func_18527(int* piParam0, var uParam1) // Position - 0x52F056 (5435478)
+BOOL func_18527(BOOL bParam0, var uParam1) // Position - 0x52F056 (5435478)
 {
 	int num;
 	int num2;
@@ -948947,22 +948947,22 @@ BOOL func_18527(int* piParam0, var uParam1) // Position - 0x52F056 (5435478)
 							if (func_18532(uParam1) == 18)
 								return true;
 							else
-								func_18533(piParam0, uParam1, 18);
+								func_18533(bParam0, uParam1, 18);
 					else if (num2 == 7)
-						if (!func_194(piParam0) && !func_362(piParam0) && !func_360(piParam0))
+						if (!func_194(bParam0) && !func_362(bParam0) && !func_360(bParam0))
 							if (func_18532(uParam1) == 19)
 								return true;
 							else
-								func_18533(piParam0, uParam1, 19);
+								func_18533(bParam0, uParam1, 19);
 					else if (num2 == 8)
 						if (func_18532(uParam1) == 20)
 							return true;
 						else
-							func_18533(piParam0, uParam1, 20);
+							func_18533(bParam0, uParam1, 20);
 					else if (func_18532(uParam1) == num2)
 						return true;
 					else
-						func_18533(piParam0, uParam1, num2);
+						func_18533(bParam0, uParam1, num2);
 	}
 
 	return false;
@@ -949007,11 +949007,11 @@ BOOL func_18530(int iParam0) // Position - 0x52F215 (5435925)
 	return false;
 }
 
-int func_18531(int* piParam0) // Position - 0x52F23E (5435966)
+int func_18531(BOOL bParam0) // Position - 0x52F23E (5435966)
 {
-	if (func_194(piParam0))
+	if (func_194(bParam0))
 		return 12;
-	else if (func_193(piParam0))
+	else if (func_193(bParam0))
 		return 6;
 
 	return 0;
@@ -949022,25 +949022,25 @@ int func_18532(var uParam0) // Position - 0x52F265 (5436005)
 	return uParam0->f_125;
 }
 
-void func_18533(int* piParam0, var uParam1, int iParam2) // Position - 0x52F271 (5436017)
+void func_18533(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52F271 (5436017)
 {
 	BOOL flag;
 
 	flag = false;
 	uParam1->f_125 = iParam2;
-	func_18534(piParam0, uParam1);
-	func_18600(piParam0, uParam1, flag);
+	func_18534(bParam0, uParam1);
+	func_18600(bParam0, uParam1, flag);
 	return;
 }
 
-void func_18534(int* piParam0, var uParam1) // Position - 0x52F294 (5436052)
+void func_18534(BOOL bParam0, var uParam1) // Position - 0x52F294 (5436052)
 {
-	func_18557(piParam0, uParam1);
-	func_18535(piParam0, uParam1);
+	func_18557(bParam0, uParam1);
+	func_18535(bParam0, uParam1);
 	return;
 }
 
-void func_18535(int* piParam0, var uParam1) // Position - 0x52F2AC (5436076)
+void func_18535(BOOL bParam0, var uParam1) // Position - 0x52F2AC (5436076)
 {
 	int num;
 	int num2;
@@ -949060,14 +949060,14 @@ void func_18535(int* piParam0, var uParam1) // Position - 0x52F2AC (5436076)
 	BOOL flag2;
 
 	num = func_18532(uParam1);
-	num2 = func_18531(piParam0);
+	num2 = func_18531(bParam0);
 
 	if (func_18568(uParam1))
 		return;
 
 	if (func_18556(num) || func_18555(num))
 	{
-		if (func_18554(piParam0) && num + num2 == 0)
+		if (func_18554(bParam0) && num + num2 == 0)
 		{
 			type = Global_4718592;
 			flag2 = true;
@@ -949140,15 +949140,15 @@ void func_18535(int* piParam0, var uParam1) // Position - 0x52F2AC (5436076)
 		}
 		else
 		{
-			type = func_18548(piParam0, uParam1, num + num2);
-			value = func_18547(piParam0, uParam1, num + num2);
-			value2 = func_18546(piParam0, uParam1, num + num2);
-			vector = { func_18545(piParam0, uParam1, num + num2) };
-			value3 = func_18544(piParam0, uParam1, num + num2);
-			type2 = func_18543(piParam0, uParam1, num + num2, false);
-			type3 = func_18542(piParam0, uParam1, num + num2);
-			value4 = func_18541(piParam0, uParam1, num + num2);
-			unk = { func_18540(piParam0, uParam1, num + num2) };
+			type = func_18548(bParam0, uParam1, num + num2);
+			value = func_18547(bParam0, uParam1, num + num2);
+			value2 = func_18546(bParam0, uParam1, num + num2);
+			vector = { func_18545(bParam0, uParam1, num + num2) };
+			value3 = func_18544(bParam0, uParam1, num + num2);
+			type2 = func_18543(bParam0, uParam1, num + num2, false);
+			type3 = func_18542(bParam0, uParam1, num + num2);
+			value4 = func_18541(bParam0, uParam1, num + num2);
+			unk = { func_18540(bParam0, uParam1, num + num2) };
 			value5 = func_18549(uParam1, num + num2, false);
 		}
 	
@@ -949423,86 +949423,86 @@ char* func_18539(ePedComponentType epctParam0, ePedComponentType epctParam1, ePe
 	return str;
 }
 
-struct<6> func_18540(int* piParam0, var uParam1, int iParam2) // Position - 0x52FA70 (5438064)
+struct<6> func_18540(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52FA70 (5438064)
 {
 	var unk;
 
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_3[uParam1->f_106[iParam2] /*6*/];
 
 	TEXT_LABEL_ASSIGN_STRING(&unk, func_18553(), 24);
 	return unk;
 }
 
-BOOL func_18541(int* piParam0, var uParam1, int iParam2) // Position - 0x52FAB7 (5438135)
+BOOL func_18541(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52FAB7 (5438135)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return IS_BIT_SET(Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_82, 14);
 
 	return IS_BIT_SET(Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_82, 14);
 }
 
-ePedComponentType func_18542(int* piParam0, var uParam1, int iParam2) // Position - 0x52FB0B (5438219)
+ePedComponentType func_18542(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52FB0B (5438219)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return PV_COMP_HEAD;
 
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_86;
 }
 
-ePedComponentType func_18543(int* piParam0, var uParam1, int iParam2, BOOL bParam3) // Position - 0x52FB47 (5438279)
+ePedComponentType func_18543(BOOL bParam0, var uParam1, int iParam2, BOOL bParam3) // Position - 0x52FB47 (5438279)
 {
-	if (func_18548(piParam0, uParam1, iParam2) == PV_COMP_HAIR || func_18548(piParam0, uParam1, iParam2) == PV_COMP_BERD)
-		if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (func_18548(bParam0, uParam1, iParam2) == PV_COMP_HAIR || func_18548(bParam0, uParam1, iParam2) == PV_COMP_BERD)
+		if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 			return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_74;
 		else
 			return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_74;
 
-	if (func_18548(piParam0, uParam1, iParam2) != PV_COMP_HEAD)
+	if (func_18548(bParam0, uParam1, iParam2) != PV_COMP_HEAD)
 		return PV_COMP_HEAD;
 
-	if (!IS_BIT_SET(piParam0->f_125, iParam2))
+	if (!IS_BIT_SET(bParam0->f_125, iParam2))
 		if (func_432(Global_794954.f_144215[uParam1->f_106[iParam2] /*13*/].f_1, Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_86))
 			return 129;
 		else if (Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_74 == PV_COMP_HAIR)
 			return PV_COMP_HAIR;
 
 	if (bParam3)
-		if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(piParam0->f_125, iParam2)), 7))
+		if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(bParam0->f_125, iParam2)), 7))
 			return PV_COMP_HAND;
-		else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(piParam0->f_125, iParam2)), 10))
+		else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(bParam0->f_125, iParam2)), 10))
 			return PV_COMP_FEET;
-	else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(piParam0->f_125, iParam2)), 7))
+	else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(bParam0->f_125, iParam2)), 7))
 		return PV_COMP_TEEF;
-	else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(piParam0->f_125, iParam2)), 10))
+	else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(bParam0->f_125, iParam2)), 10))
 		return PV_COMP_LOWR;
-	else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(piParam0->f_125, iParam2)), 24))
+	else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(bParam0->f_125, iParam2)), 24))
 		return 165;
-	else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(piParam0->f_125, iParam2)), 1))
+	else if (IS_BIT_SET(func_214(uParam1->f_106[iParam2], IS_BIT_SET(bParam0->f_125, iParam2)), 1))
 		return PV_COMP_TASK;
 
 	return PV_COMP_HEAD;
 }
 
-int func_18544(int* piParam0, var uParam1, int iParam2) // Position - 0x52FCE8 (5438696)
+int func_18544(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52FCE8 (5438696)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_79;
 
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_79;
 }
 
-Vector3 func_18545(int* piParam0, var uParam1, int iParam2) // Position - 0x52FD36 (5438774)
+Vector3 func_18545(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52FD36 (5438774)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_62;
 
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_62;
 }
 
-ePedComponentType func_18546(int* piParam0, var uParam1, int iParam2) // Position - 0x52FD88 (5438856)
+ePedComponentType func_18546(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52FD88 (5438856)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_77;
 
 	if (Global_794954.f_144215[uParam1->f_106[iParam2] /*13*/].f_2 != -1 && Global_262145.f_4557[Global_794954.f_144215[uParam1->f_106[iParam2] /*13*/].f_2] != PV_COMP_INVALID)
@@ -949511,9 +949511,9 @@ ePedComponentType func_18546(int* piParam0, var uParam1, int iParam2) // Positio
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_77;
 }
 
-ePedComponentType func_18547(int* piParam0, var uParam1, int iParam2) // Position - 0x52FE36 (5439030)
+ePedComponentType func_18547(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52FE36 (5439030)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_75;
 
 	if (Global_794954.f_144215[uParam1->f_106[iParam2] /*13*/].f_2 != -1 && Global_262145.f_4608[Global_794954.f_144215[uParam1->f_106[iParam2] /*13*/].f_2] != PV_COMP_INVALID)
@@ -949522,9 +949522,9 @@ ePedComponentType func_18547(int* piParam0, var uParam1, int iParam2) // Positio
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_75;
 }
 
-ePedComponentType func_18548(int* piParam0, var uParam1, int iParam2) // Position - 0x52FEE4 (5439204)
+ePedComponentType func_18548(BOOL bParam0, var uParam1, int iParam2) // Position - 0x52FEE4 (5439204)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_71;
 
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_71;
@@ -949562,12 +949562,12 @@ const char* func_18553() // Position - 0x52FFBE (5439422)
 	return HUD::GET_FILENAME_FOR_AUDIO_CONVERSATION("CREATOR_RSC" /*Rockstar*/);
 }
 
-BOOL func_18554(int* piParam0) // Position - 0x52FFCF (5439439)
+BOOL func_18554(BOOL bParam0) // Position - 0x52FFCF (5439439)
 {
-	if (func_192(piParam0))
-		if (!func_193(piParam0))
-			if (!func_194(piParam0))
-				if (func_357(piParam0) != 2)
+	if (func_192(bParam0))
+		if (!func_193(bParam0))
+			if (!func_194(bParam0))
+				if (func_357(bParam0) != 2)
 					return true;
 
 	return false;
@@ -949589,7 +949589,7 @@ BOOL func_18556(int iParam0) // Position - 0x530018 (5439512)
 	return false;
 }
 
-void func_18557(int* piParam0, var uParam1) // Position - 0x53002C (5439532)
+void func_18557(BOOL bParam0, var uParam1) // Position - 0x53002C (5439532)
 {
 	var unk;
 	const char* str;
@@ -949603,12 +949603,12 @@ void func_18557(int* piParam0, var uParam1) // Position - 0x53002C (5439532)
 	int i;
 
 	num = func_18532(uParam1);
-	num2 = func_18531(piParam0);
+	num2 = func_18531(bParam0);
 
 	if (func_18556(num))
 	{
-		str = func_18565(func_18567(piParam0, uParam1, num + num2), 500);
-		unk = { func_18563(uParam1, num + num2, IS_BIT_SET(piParam0->f_125, num + num2)) };
+		str = func_18565(func_18567(bParam0, uParam1, num + num2), 500);
+		unk = { func_18563(uParam1, num + num2, IS_BIT_SET(bParam0->f_125, num + num2)) };
 	}
 	else
 	{
@@ -949620,7 +949620,7 @@ void func_18557(int* piParam0, var uParam1) // Position - 0x53002C (5439532)
 	value2 = func_89(PLAYER::PLAYER_ID(), 0);
 	num3 = 0;
 
-	if (func_18554(piParam0))
+	if (func_18554(bParam0))
 		num3 = 1;
 
 	GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD(uParam1->f_105, "SET_SELECTION");
@@ -949752,9 +949752,9 @@ const char* func_18566() // Position - 0x5302BE (5440190)
 	return HUD::GET_FILENAME_FOR_AUDIO_CONVERSATION("CREATOR_NO_T" /*No translation.*/);
 }
 
-int func_18567(int* piParam0, var uParam1, int iParam2) // Position - 0x5302CF (5440207)
+int func_18567(BOOL bParam0, var uParam1, int iParam2) // Position - 0x5302CF (5440207)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_60;
 
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_60;
@@ -949765,7 +949765,7 @@ BOOL func_18568(var uParam0) // Position - 0x53031D (5440285)
 	return IS_BIT_SET(uParam0->f_128, 1);
 }
 
-void func_18569(int* piParam0, var uParam1) // Position - 0x53032B (5440299)
+void func_18569(BOOL bParam0, var uParam1) // Position - 0x53032B (5440299)
 {
 	int num;
 	var unk;
@@ -949810,7 +949810,7 @@ void func_18569(int* piParam0, var uParam1) // Position - 0x53032B (5440299)
 			else
 				num2 = 3;
 		
-			func_18570(piParam0, uParam1, num2, 1);
+			func_18570(bParam0, uParam1, num2, 1);
 		}
 		else
 		{
@@ -949830,7 +949830,7 @@ void func_18569(int* piParam0, var uParam1) // Position - 0x53032B (5440299)
 				else
 					uParam1->f_854 = 0;
 			else
-				func_18570(piParam0, uParam1, num2, 0);
+				func_18570(bParam0, uParam1, num2, 0);
 		}
 	}
 
@@ -949843,14 +949843,14 @@ void func_18569(int* piParam0, var uParam1) // Position - 0x53032B (5440299)
 			else
 				num2 = 2;
 		
-			func_18570(piParam0, uParam1, num2, 0);
+			func_18570(bParam0, uParam1, num2, 0);
 		}
 	}
 
 	return;
 }
 
-void func_18570(int* piParam0, var uParam1, int iParam2, int iParam3) // Position - 0x5304BD (5440701)
+void func_18570(BOOL bParam0, var uParam1, int iParam2, int iParam3) // Position - 0x5304BD (5440701)
 {
 	if (func_89(PLAYER::PLAYER_ID(), 0))
 		return;
@@ -949864,44 +949864,44 @@ void func_18570(int* piParam0, var uParam1, int iParam2, int iParam3) // Positio
 				{
 					case 0:
 						if (func_18528())
-							func_18533(piParam0, uParam1, 18);
+							func_18533(bParam0, uParam1, 18);
 						else
-							func_18533(piParam0, uParam1, 3);
+							func_18533(bParam0, uParam1, 3);
 						break;
 				
 					case 1:
-						if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
-							func_18533(piParam0, uParam1, 4);
+						if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
+							func_18533(bParam0, uParam1, 4);
 						else
-							func_18533(piParam0, uParam1, 19);
+							func_18533(bParam0, uParam1, 19);
 						break;
 				
 					case 2:
-						func_18533(piParam0, uParam1, 20);
+						func_18533(bParam0, uParam1, 20);
 						break;
 				
 					case 3:
-						func_18533(piParam0, uParam1, 0);
+						func_18533(bParam0, uParam1, 0);
 						break;
 				
 					case 4:
-						func_18533(piParam0, uParam1, 1);
+						func_18533(bParam0, uParam1, 1);
 						break;
 				
 					case 5:
-						func_18533(piParam0, uParam1, 2);
+						func_18533(bParam0, uParam1, 2);
 						break;
 				
 					case 18:
-						func_18533(piParam0, uParam1, 3);
+						func_18533(bParam0, uParam1, 3);
 						break;
 				
 					case 19:
-						func_18533(piParam0, uParam1, 4);
+						func_18533(bParam0, uParam1, 4);
 						break;
 				
 					case 20:
-						func_18533(piParam0, uParam1, 5);
+						func_18533(bParam0, uParam1, 5);
 						break;
 				}
 				break;
@@ -949910,45 +949910,45 @@ void func_18570(int* piParam0, var uParam1, int iParam2, int iParam3) // Positio
 				switch (func_18532(uParam1))
 				{
 					case 0:
-						func_18533(piParam0, uParam1, 3);
+						func_18533(bParam0, uParam1, 3);
 						break;
 				
 					case 1:
-						func_18533(piParam0, uParam1, 4);
+						func_18533(bParam0, uParam1, 4);
 						break;
 				
 					case 2:
-						func_18533(piParam0, uParam1, 5);
+						func_18533(bParam0, uParam1, 5);
 						break;
 				
 					case 3:
 						if (func_18528())
-							func_18533(piParam0, uParam1, 18);
+							func_18533(bParam0, uParam1, 18);
 						else
-							func_18533(piParam0, uParam1, 0);
+							func_18533(bParam0, uParam1, 0);
 						break;
 				
 					case 4:
-						if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
-							func_18533(piParam0, uParam1, 1);
+						if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
+							func_18533(bParam0, uParam1, 1);
 						else
-							func_18533(piParam0, uParam1, 19);
+							func_18533(bParam0, uParam1, 19);
 						break;
 				
 					case 5:
-						func_18533(piParam0, uParam1, 20);
+						func_18533(bParam0, uParam1, 20);
 						break;
 				
 					case 18:
-						func_18533(piParam0, uParam1, 0);
+						func_18533(bParam0, uParam1, 0);
 						break;
 				
 					case 19:
-						func_18533(piParam0, uParam1, 1);
+						func_18533(bParam0, uParam1, 1);
 						break;
 				
 					case 20:
-						func_18533(piParam0, uParam1, 2);
+						func_18533(bParam0, uParam1, 2);
 						break;
 				}
 				break;
@@ -949957,48 +949957,48 @@ void func_18570(int* piParam0, var uParam1, int iParam2, int iParam3) // Positio
 				switch (func_18532(uParam1))
 				{
 					case 0:
-						func_18533(piParam0, uParam1, 2);
+						func_18533(bParam0, uParam1, 2);
 						break;
 				
 					case 1:
-						func_18533(piParam0, uParam1, 0);
+						func_18533(bParam0, uParam1, 0);
 						break;
 				
 					case 2:
-						func_18533(piParam0, uParam1, 1);
+						func_18533(bParam0, uParam1, 1);
 						break;
 				
 					case 3:
-						func_18533(piParam0, uParam1, 5);
+						func_18533(bParam0, uParam1, 5);
 						break;
 				
 					case 4:
-						func_18533(piParam0, uParam1, 3);
+						func_18533(bParam0, uParam1, 3);
 						break;
 				
 					case 5:
-						func_18533(piParam0, uParam1, 4);
+						func_18533(bParam0, uParam1, 4);
 						break;
 				
 					case 18:
-						func_18533(piParam0, uParam1, 20);
+						func_18533(bParam0, uParam1, 20);
 						break;
 				
 					case 19:
 						if (func_18528())
-							func_18533(piParam0, uParam1, 18);
+							func_18533(bParam0, uParam1, 18);
 						else
-							func_18533(piParam0, uParam1, 20);
+							func_18533(bParam0, uParam1, 20);
 						break;
 				
 					case 20:
-						if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
+						if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
 							if (func_18528())
-								func_18533(piParam0, uParam1, 18);
+								func_18533(bParam0, uParam1, 18);
 							else
-								func_18533(piParam0, uParam1, 20);
+								func_18533(bParam0, uParam1, 20);
 						else
-							func_18533(piParam0, uParam1, 19);
+							func_18533(bParam0, uParam1, 19);
 						break;
 				}
 				break;
@@ -950007,47 +950007,47 @@ void func_18570(int* piParam0, var uParam1, int iParam2, int iParam3) // Positio
 				switch (func_18532(uParam1))
 				{
 					case 0:
-						func_18533(piParam0, uParam1, 1);
+						func_18533(bParam0, uParam1, 1);
 						break;
 				
 					case 1:
-						func_18533(piParam0, uParam1, 2);
+						func_18533(bParam0, uParam1, 2);
 						break;
 				
 					case 2:
-						func_18533(piParam0, uParam1, 0);
+						func_18533(bParam0, uParam1, 0);
 						break;
 				
 					case 3:
-						func_18533(piParam0, uParam1, 4);
+						func_18533(bParam0, uParam1, 4);
 						break;
 				
 					case 4:
-						func_18533(piParam0, uParam1, 5);
+						func_18533(bParam0, uParam1, 5);
 						break;
 				
 					case 5:
-						func_18533(piParam0, uParam1, 3);
+						func_18533(bParam0, uParam1, 3);
 						break;
 				
 					case 18:
-						if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
-							func_18533(piParam0, uParam1, 20);
+						if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
+							func_18533(bParam0, uParam1, 20);
 						else
-							func_18533(piParam0, uParam1, 19);
+							func_18533(bParam0, uParam1, 19);
 						break;
 				
 					case 19:
-						func_18533(piParam0, uParam1, 20);
+						func_18533(bParam0, uParam1, 20);
 						break;
 				
 					case 20:
 						if (func_18528())
-							func_18533(piParam0, uParam1, 18);
-						else if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
-							func_18533(piParam0, uParam1, 20);
+							func_18533(bParam0, uParam1, 18);
+						else if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
+							func_18533(bParam0, uParam1, 20);
 						else
-							func_18533(piParam0, uParam1, 19);
+							func_18533(bParam0, uParam1, 19);
 						break;
 				}
 				break;
@@ -950061,48 +950061,48 @@ void func_18570(int* piParam0, var uParam1, int iParam2, int iParam3) // Positio
 				switch (func_18532(uParam1))
 				{
 					case 0:
-						func_18533(piParam0, uParam1, 20);
+						func_18533(bParam0, uParam1, 20);
 						break;
 				
 					case 1:
-						func_18533(piParam0, uParam1, 0);
+						func_18533(bParam0, uParam1, 0);
 						break;
 				
 					case 2:
-						func_18533(piParam0, uParam1, 1);
+						func_18533(bParam0, uParam1, 1);
 						break;
 				
 					case 3:
-						func_18533(piParam0, uParam1, 2);
+						func_18533(bParam0, uParam1, 2);
 						break;
 				
 					case 4:
-						func_18533(piParam0, uParam1, 3);
+						func_18533(bParam0, uParam1, 3);
 						break;
 				
 					case 5:
-						func_18533(piParam0, uParam1, 4);
+						func_18533(bParam0, uParam1, 4);
 						break;
 				
 					case 18:
-						func_18533(piParam0, uParam1, 5);
+						func_18533(bParam0, uParam1, 5);
 						break;
 				
 					case 19:
 						if (func_18528())
-							func_18533(piParam0, uParam1, 18);
+							func_18533(bParam0, uParam1, 18);
 						else
-							func_18533(piParam0, uParam1, 5);
+							func_18533(bParam0, uParam1, 5);
 						break;
 				
 					case 20:
-						if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
+						if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
 							if (func_18528())
-								func_18533(piParam0, uParam1, 18);
+								func_18533(bParam0, uParam1, 18);
 							else
-								func_18533(piParam0, uParam1, 5);
+								func_18533(bParam0, uParam1, 5);
 						else
-							func_18533(piParam0, uParam1, 19);
+							func_18533(bParam0, uParam1, 19);
 						break;
 				}
 				break;
@@ -950111,47 +950111,47 @@ void func_18570(int* piParam0, var uParam1, int iParam2, int iParam3) // Positio
 				switch (func_18532(uParam1))
 				{
 					case 0:
-						func_18533(piParam0, uParam1, 1);
+						func_18533(bParam0, uParam1, 1);
 						break;
 				
 					case 1:
-						func_18533(piParam0, uParam1, 2);
+						func_18533(bParam0, uParam1, 2);
 						break;
 				
 					case 2:
-						func_18533(piParam0, uParam1, 3);
+						func_18533(bParam0, uParam1, 3);
 						break;
 				
 					case 3:
-						func_18533(piParam0, uParam1, 4);
+						func_18533(bParam0, uParam1, 4);
 						break;
 				
 					case 4:
-						func_18533(piParam0, uParam1, 5);
+						func_18533(bParam0, uParam1, 5);
 						break;
 				
 					case 5:
 						if (func_18528())
-							func_18533(piParam0, uParam1, 18);
-						else if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
-							func_18533(piParam0, uParam1, 20);
+							func_18533(bParam0, uParam1, 18);
+						else if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
+							func_18533(bParam0, uParam1, 20);
 						else
-							func_18533(piParam0, uParam1, 19);
+							func_18533(bParam0, uParam1, 19);
 						break;
 				
 					case 18:
-						if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
-							func_18533(piParam0, uParam1, 20);
+						if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
+							func_18533(bParam0, uParam1, 20);
 						else
-							func_18533(piParam0, uParam1, 19);
+							func_18533(bParam0, uParam1, 19);
 						break;
 				
 					case 19:
-						func_18533(piParam0, uParam1, 20);
+						func_18533(bParam0, uParam1, 20);
 						break;
 				
 					case 20:
-						func_18533(piParam0, uParam1, 0);
+						func_18533(bParam0, uParam1, 0);
 						break;
 				}
 				break;
@@ -950161,19 +950161,19 @@ void func_18570(int* piParam0, var uParam1, int iParam2, int iParam3) // Positio
 	return;
 }
 
-void func_18571(int* piParam0, int iParam1) // Position - 0x530B4B (5442379)
+void func_18571(BOOL bParam0, int iParam1) // Position - 0x530B4B (5442379)
 {
 	int num;
 	Player player;
 
-	num = func_18531(piParam0);
+	num = func_18531(bParam0);
 
 	if (func_18530(iParam1))
 		num = 0;
 
 	player = PLAYER::PLAYER_ID();
 
-	if (func_18573(piParam0, iParam1))
+	if (func_18573(bParam0, iParam1))
 	{
 		if (!IS_BIT_SET(Global_1845250[player /*880*/].f_6, iParam1 + num))
 		{
@@ -950211,9 +950211,9 @@ void func_18572(int iParam0, int iParam1) // Position - 0x530C0E (5442574)
 	return;
 }
 
-BOOL func_18573(int* piParam0, int iParam1) // Position - 0x530C4D (5442637)
+BOOL func_18573(BOOL bParam0, int iParam1) // Position - 0x530C4D (5442637)
 {
-	if (func_194(piParam0) || func_362(piParam0) || func_360(piParam0))
+	if (func_194(bParam0) || func_362(bParam0) || func_360(bParam0))
 		if (iParam1 == 19)
 			return false;
 
@@ -950291,13 +950291,13 @@ BOOL func_18581() // Position - 0x530D67 (5442919)
 	return Global_2685150.f_859;
 }
 
-BOOL func_18582(int* piParam0, var uParam1) // Position - 0x530D76 (5442934)
+BOOL func_18582(BOOL bParam0, var uParam1) // Position - 0x530D76 (5442934)
 {
 	if (uParam1->f_131 == 0)
-		if (func_193(piParam0))
+		if (func_193(bParam0))
 			return true;
 	else if (uParam1->f_131 == 1)
-		if (func_194(piParam0))
+		if (func_194(bParam0))
 			return true;
 
 	return false;
@@ -950722,15 +950722,15 @@ BOOL func_18599(ePedComponentType epctParam0) // Position - 0x5313F6 (5444598)
 	return IS_BIT_SET(Global_1845250[epctParam0 /*880*/].f_879, 0);
 }
 
-void func_18600(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x53140C (5444620)
+void func_18600(BOOL bParam0, var uParam1, BOOL bParam2) // Position - 0x53140C (5444620)
 {
-	if (uParam1->f_127 != piParam0->f_5)
+	if (uParam1->f_127 != bParam0->f_5)
 	{
 		if (!IS_BIT_SET(uParam1->f_128, 0))
 			MISC::SET_BIT(&(uParam1->f_128), 0);
 	
-		func_18606(piParam0, uParam1, false, bParam2);
-		uParam1->f_127 = piParam0->f_5;
+		func_18606(bParam0, uParam1, false, bParam2);
+		uParam1->f_127 = bParam0->f_5;
 	}
 	else if (IS_BIT_SET(uParam1->f_128, 0))
 	{
@@ -950740,9 +950740,9 @@ void func_18600(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x53140C
 	return;
 }
 
-void func_18601(int* piParam0, var uParam1) // Position - 0x53145A (5444698)
+void func_18601(BOOL bParam0, var uParam1) // Position - 0x53145A (5444698)
 {
-	if (piParam0->f_4 > 16)
+	if (bParam0->f_4 > 16)
 	{
 		if (!IS_BIT_SET(uParam1->f_128, 14))
 		{
@@ -950818,19 +950818,19 @@ void func_18605() // Position - 0x531577 (5444983)
 	return;
 }
 
-void func_18606(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Position - 0x531595 (5445013)
+void func_18606(BOOL bParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Position - 0x531595 (5445013)
 {
-	func_18622(piParam0, uParam1);
+	func_18622(bParam0, uParam1);
 
 	if (bParam2)
-		func_18612(piParam0, uParam1, bParam3);
+		func_18612(bParam0, uParam1, bParam3);
 
-	func_18534(piParam0, uParam1);
-	func_18607(piParam0, uParam1);
+	func_18534(bParam0, uParam1);
+	func_18607(bParam0, uParam1);
 	return;
 }
 
-void func_18607(int* piParam0, var uParam1) // Position - 0x5315C4 (5445060)
+void func_18607(BOOL bParam0, var uParam1) // Position - 0x5315C4 (5445060)
 {
 	int i;
 	int value;
@@ -950838,14 +950838,14 @@ void func_18607(int* piParam0, var uParam1) // Position - 0x5315C4 (5445060)
 
 	for (i = 0; i < 21; i = i + 1)
 	{
-		if (func_18611(piParam0, i))
+		if (func_18611(bParam0, i))
 		{
 			value = func_18558(i);
 			value2 = func_18610(i);
 			GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD(uParam1->f_105, "SET_GRID_ITEM_VOTE");
 			GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(value);
-			GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(piParam0->f_30[i]);
-			GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(func_18609(piParam0, i));
+			GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(bParam0->f_30[i]);
+			GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(func_18609(bParam0, i));
 			GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_BOOL(value2);
 			GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_BOOL(func_18608(uParam1, value2));
 			GRAPHICS::END_SCALEFORM_MOVIE_METHOD();
@@ -950874,13 +950874,13 @@ BOOL func_18608(var uParam0, BOOL bParam1) // Position - 0x53163C (5445180)
 	return false;
 }
 
-int func_18609(int* piParam0, int iParam1) // Position - 0x531681 (5445249)
+int func_18609(BOOL bParam0, int iParam1) // Position - 0x531681 (5445249)
 {
 	int num;
 
-	if (iParam1 == func_191(piParam0, false))
+	if (iParam1 == func_191(bParam0, false))
 		num = 18;
-	else if (piParam0->f_30[iParam1] != 0)
+	else if (bParam0->f_30[iParam1] != 0)
 		num = 6;
 	else
 		num = 1;
@@ -950893,12 +950893,12 @@ BOOL func_18610(int iParam0) // Position - 0x5316B3 (5445299)
 	return IS_BIT_SET(Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_6, iParam0);
 }
 
-BOOL func_18611(int* piParam0, int iParam1) // Position - 0x5316CB (5445323)
+BOOL func_18611(BOOL bParam0, int iParam1) // Position - 0x5316CB (5445323)
 {
 	if (!func_18556(iParam1))
 		return true;
 
-	if (func_194(piParam0))
+	if (func_194(bParam0))
 	{
 		switch (iParam1)
 		{
@@ -950911,7 +950911,7 @@ BOOL func_18611(int* piParam0, int iParam1) // Position - 0x5316CB (5445323)
 				return true;
 		}
 	}
-	else if (func_193(piParam0))
+	else if (func_193(bParam0))
 	{
 		switch (iParam1)
 		{
@@ -950941,7 +950941,7 @@ BOOL func_18611(int* piParam0, int iParam1) // Position - 0x5316CB (5445323)
 	return false;
 }
 
-void func_18612(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x531790 (5445520)
+void func_18612(BOOL bParam0, var uParam1, BOOL bParam2) // Position - 0x531790 (5445520)
 {
 	int i;
 	int value;
@@ -950969,12 +950969,12 @@ void func_18612(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x531790
 
 	unk = 18;
 	unk290 = 18;
-	value2 = func_18621(piParam0);
+	value2 = func_18621(bParam0);
 
 	for (i = 0; i < 18; i = i + 1)
 	{
 		unk290[i] = NETWORK::TEXTURE_DOWNLOAD_GET_NAME(Global_1057862[i /*5*/]);
-		unk[i /*16*/] = { func_18563(uParam1, i, IS_BIT_SET(piParam0->f_125, i)) };
+		unk[i /*16*/] = { func_18563(uParam1, i, IS_BIT_SET(bParam0->f_125, i)) };
 	}
 
 	for (i = 0; i < 21; i = i + 1)
@@ -950983,7 +950983,7 @@ void func_18612(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x531790
 			if (i != 0)
 				return;
 	
-		if (func_18611(piParam0, i))
+		if (func_18611(bParam0, i))
 		{
 			GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD(uParam1->f_105, "SET_GRID_ITEM");
 			value = func_18558(i);
@@ -950991,7 +950991,7 @@ void func_18612(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x531790
 		
 			if (!func_18556(i))
 			{
-				componentType = func_18620(piParam0, i, false);
+				componentType = func_18620(bParam0, i, false);
 			
 				if (func_18561(i))
 				{
@@ -951028,14 +951028,14 @@ void func_18612(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x531790
 			}
 			else
 			{
-				type = func_18548(piParam0, uParam1, i);
-				type2 = func_18543(piParam0, uParam1, i, false);
-				type3 = func_18543(piParam0, uParam1, i, true);
-				value3 = func_18541(piParam0, uParam1, i);
-				flag2 = func_18619(piParam0, uParam1, i);
-				type4 = func_18618(piParam0, uParam1, i);
-				type5 = func_18542(piParam0, uParam1, i);
-				unk309 = { func_18617(piParam0, uParam1, i) };
+				type = func_18548(bParam0, uParam1, i);
+				type2 = func_18543(bParam0, uParam1, i, false);
+				type3 = func_18543(bParam0, uParam1, i, true);
+				value3 = func_18541(bParam0, uParam1, i);
+				flag2 = func_18619(bParam0, uParam1, i);
+				type4 = func_18618(bParam0, uParam1, i);
+				type5 = func_18542(bParam0, uParam1, i);
+				unk309 = { func_18617(bParam0, uParam1, i) };
 				hashKey = MISC::GET_HASH_KEY(&unk309);
 				value4 = 0f;
 				value5 = 0f;
@@ -951070,9 +951070,9 @@ void func_18612(int* piParam0, var uParam1, BOOL bParam2) // Position - 0x531790
 					value6 = 1f;
 				}
 			
-				flag = func_18614(piParam0, uParam1, i);
+				flag = func_18614(bParam0, uParam1, i);
 			
-				if (func_18554(piParam0))
+				if (func_18554(bParam0))
 				{
 					if (i == 0)
 					{
@@ -951187,9 +951187,9 @@ int func_18613(BOOL bParam0) // Position - 0x531C20 (5446688)
 	return num;
 }
 
-BOOL func_18614(int* piParam0, var uParam1, int iParam2) // Position - 0x531C36 (5446710)
+BOOL func_18614(BOOL bParam0, var uParam1, int iParam2) // Position - 0x531C36 (5446710)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return 0;
 	else
 		return 1;
@@ -951298,31 +951298,31 @@ int func_18616(ePedComponentType epctParam0, ePedComponentType epctParam1, BOOL 
 	return 0;
 }
 
-struct<6> func_18617(int* piParam0, var uParam1, int iParam2) // Position - 0x531E12 (5447186)
+struct<6> func_18617(BOOL bParam0, var uParam1, int iParam2) // Position - 0x531E12 (5447186)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/];
 
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/];
 }
 
-ePedComponentType func_18618(int* piParam0, var uParam1, int iParam2) // Position - 0x531E60 (5447264)
+ePedComponentType func_18618(BOOL bParam0, var uParam1, int iParam2) // Position - 0x531E60 (5447264)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return PV_COMP_HEAD;
 
 	return Global_794954.f_144215[uParam1->f_106[iParam2] /*13*/].f_1;
 }
 
-BOOL func_18619(int* piParam0, var uParam1, int iParam2) // Position - 0x531E9F (5447327)
+BOOL func_18619(BOOL bParam0, var uParam1, int iParam2) // Position - 0x531E9F (5447327)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return IS_BIT_SET(Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_82, 17);
 
 	return IS_BIT_SET(Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_82, 17);
 }
 
-char* func_18620(int* piParam0, int iParam1, BOOL bParam2) // Position - 0x531EF3 (5447411)
+char* func_18620(BOOL bParam0, int iParam1, BOOL bParam2) // Position - 0x531EF3 (5447411)
 {
 	if (func_18555(iParam1))
 		return "FM_NXT_TREP" /*Replay*/;
@@ -951330,7 +951330,7 @@ char* func_18620(int* piParam0, int iParam1, BOOL bParam2) // Position - 0x531EF
 	if (func_18561(iParam1))
 		if (bParam2)
 			return "FM_NXT_TREF" /*Refresh*/;
-		else if (func_193(piParam0) || func_194(piParam0))
+		else if (func_193(bParam0) || func_194(bParam0))
 			return "FM_NXT_TREFN" /*Refresh(~1~)*/;
 		else
 			return "FM_NXT_TREFN" /*Refresh(~1~)*/;
@@ -951341,20 +951341,20 @@ char* func_18620(int* piParam0, int iParam1, BOOL bParam2) // Position - 0x531EF
 	return "";
 }
 
-int func_18621(int* piParam0) // Position - 0x531F61 (5447521)
+int func_18621(BOOL bParam0) // Position - 0x531F61 (5447521)
 {
 	int num;
 
 	if (func_1890(*Global_4718592.f_132500, true))
 		return 0;
 
-	if (func_194(piParam0))
+	if (func_194(bParam0))
 	{
 		return 0;
 	}
-	else if (func_193(piParam0))
+	else if (func_193(bParam0))
 	{
-		num = func_364(piParam0);
+		num = func_364(bParam0);
 	
 		if (num == 1 || num == 0)
 			return 0;
@@ -951362,16 +951362,16 @@ int func_18621(int* piParam0) // Position - 0x531F61 (5447521)
 			return 1;
 	}
 
-	return func_364(piParam0);
+	return func_364(bParam0);
 }
 
-void func_18622(int* piParam0, var uParam1) // Position - 0x531FC2 (5447618)
+void func_18622(BOOL bParam0, var uParam1) // Position - 0x531FC2 (5447618)
 {
 	GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD(uParam1->f_105, "SET_TITLE");
 	func_2750("FM_NXT_J_TIT" /*Vote on the next Job*/);
 	GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING("FM_NXT_VCNT" /*~1~/~1~ Votes*/);
-	HUD::ADD_TEXT_COMPONENT_INTEGER(piParam0->f_52);
-	HUD::ADD_TEXT_COMPONENT_INTEGER(piParam0->f_4);
+	HUD::ADD_TEXT_COMPONENT_INTEGER(bParam0->f_52);
+	HUD::ADD_TEXT_COMPONENT_INTEGER(bParam0->f_4);
 	GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 	GRAPHICS::END_SCALEFORM_MOVIE_METHOD();
 	return;
@@ -951436,7 +951436,7 @@ void func_18627(var uParam0, int iParam1) // Position - 0x5320E1 (5447905)
 	return;
 }
 
-BOOL func_18628(int* piParam0, var uParam1, int iParam2, int iParam3, var uParam4) // Position - 0x5320EF (5447919)
+BOOL func_18628(BOOL bParam0, var uParam1, int iParam2, int iParam3, var uParam4) // Position - 0x5320EF (5447919)
 {
 	int i;
 	int num;
@@ -951478,9 +951478,9 @@ BOOL func_18628(int* piParam0, var uParam1, int iParam2, int iParam3, var uParam
 				{
 					if (IS_BIT_SET(iParam2, num) && uParam1->f_13 < 16)
 					{
-						if (!MISC::IS_STRING_NULL_OR_EMPTY(&piParam0->f_131[num /*6*/]))
+						if (!MISC::IS_STRING_NULL_OR_EMPTY(&bParam0->f_131[num /*6*/]))
 						{
-							Global_1050156.f_1195[uParam1->f_13 /*6*/] = { piParam0->f_131[num /*6*/] };
+							Global_1050156.f_1195[uParam1->f_13 /*6*/] = { bParam0->f_131[num /*6*/] };
 							uParam1->f_13 = uParam1->f_13 + 1;
 						}
 					}
@@ -953241,16 +953241,16 @@ void func_18675(BOOL bParam0) // Position - 0x534E6B (5459563)
 	return;
 }
 
-void func_18676(int* piParam0, var uParam1) // Position - 0x534E85 (5459589)
+void func_18676(BOOL bParam0, var uParam1) // Position - 0x534E85 (5459589)
 {
 	if (!IS_BIT_SET(Global_1057862.f_94, 0))
-		if (func_18677(piParam0, &Global_1057862, uParam1))
+		if (func_18677(bParam0, &Global_1057862, uParam1))
 			MISC::SET_BIT(&(Global_1057862.f_94), 0);
 
 	return;
 }
 
-BOOL func_18677(int* piParam0, var uParam1, var uParam2) // Position - 0x534EB3 (5459635)
+BOOL func_18677(BOOL bParam0, var uParam1, var uParam2) // Position - 0x534EB3 (5459635)
 {
 	BOOL num;
 	int i;
@@ -953272,7 +953272,7 @@ BOOL func_18677(int* piParam0, var uParam1, var uParam2) // Position - 0x534EB3 
 
 	for (i = 0; i <= 11; i = i + 1)
 	{
-		if (i == 0 && func_192(piParam0))
+		if (i == 0 && func_192(bParam0))
 		{
 			if (!IS_BIT_SET(uParam1->f_91, i))
 			{
@@ -953300,9 +953300,9 @@ BOOL func_18677(int* piParam0, var uParam1, var uParam2) // Position - 0x534EB3 
 		}
 		else if (!IS_BIT_SET(uParam1->f_91, i))
 		{
-			unk = { func_216(uParam2->f_106[i], IS_BIT_SET(piParam0->f_125, i)) };
+			unk = { func_216(uParam2->f_106[i], IS_BIT_SET(bParam0->f_125, i)) };
 		
-			if (func_18678(&uParam1->[i /*5*/], &unk, func_18680(piParam0, uParam2, i), 1, func_18679(piParam0, uParam2, i), false))
+			if (func_18678(&uParam1->[i /*5*/], &unk, func_18680(bParam0, uParam2, i), 1, func_18679(bParam0, uParam2, i), false))
 			{
 				if (uParam1->[i /*5*/].f_4 || uParam1->[i /*5*/].f_3 > 1)
 				{
@@ -953399,17 +953399,17 @@ BOOL func_18678(var uParam0, const char* sParam1, int iParam2, int iParam3, int 
 	return false;
 }
 
-int func_18679(int* piParam0, var uParam1, int iParam2) // Position - 0x535166 (5460326)
+int func_18679(BOOL bParam0, var uParam1, int iParam2) // Position - 0x535166 (5460326)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_73;
 
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_73;
 }
 
-int func_18680(int* piParam0, var uParam1, int iParam2) // Position - 0x5351B4 (5460404)
+int func_18680(BOOL bParam0, var uParam1, int iParam2) // Position - 0x5351B4 (5460404)
 {
-	if (IS_BIT_SET(piParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
+	if (IS_BIT_SET(bParam0->f_125, iParam2) && uParam1->f_106[iParam2] < 300)
 		return Global_958977.f_1804[uParam1->f_106[iParam2] /*95*/].f_72;
 
 	return Global_794954.f_4[uParam1->f_106[iParam2] /*95*/].f_72;
@@ -953483,25 +953483,25 @@ BOOL func_18682(var uParam0, char* sParam1, char* sParam2, int iParam3) // Posit
 	return false;
 }
 
-BOOL func_18683(int* piParam0, var uParam1) // Position - 0x5352F0 (5460720)
+BOOL func_18683(BOOL bParam0, var uParam1) // Position - 0x5352F0 (5460720)
 {
-	if (func_311(piParam0) == -1)
+	if (func_311(bParam0) == -1)
 	{
 	}
-	else if (uParam1->f_129 >= func_311(piParam0))
+	else if (uParam1->f_129 >= func_311(bParam0))
 	{
 		return true;
 	}
-	else if (func_192(piParam0) && uParam1->f_129 == 0)
+	else if (func_192(bParam0) && uParam1->f_129 == 0)
 	{
 		uParam1->f_129 = uParam1->f_129 + 1;
 	}
-	else if (MISC::IS_STRING_NULL_OR_EMPTY(&piParam0->f_131[uParam1->f_129 /*6*/]))
+	else if (MISC::IS_STRING_NULL_OR_EMPTY(&bParam0->f_131[uParam1->f_129 /*6*/]))
 	{
 		func_18674(uParam1);
 		uParam1->f_129 = uParam1->f_129 + 1;
 	}
-	else if (func_18684(&piParam0->f_131[uParam1->f_129 /*6*/], uParam1, uParam1->f_137))
+	else if (func_18684(&bParam0->f_131[uParam1->f_129 /*6*/], uParam1, uParam1->f_137))
 	{
 		uParam1->f_106[uParam1->f_129] = uParam1->f_1;
 		func_18674(uParam1);
@@ -954211,9 +954211,9 @@ void func_18693(BOOL bParam0, BOOL bParam1) // Position - 0x535DFB (5463547)
 	return;
 }
 
-void func_18694(int* piParam0, var uParam1) // Position - 0x535E1C (5463580)
+void func_18694(BOOL bParam0, var uParam1) // Position - 0x535E1C (5463580)
 {
-	if (func_193(piParam0))
+	if (func_193(bParam0))
 	{
 		if (!IS_BIT_SET(Global_1057862.f_94, 2))
 		{
@@ -954224,7 +954224,7 @@ void func_18694(int* piParam0, var uParam1) // Position - 0x535E1C (5463580)
 		}
 		else if (!IS_BIT_SET(Global_1057862.f_94, 1))
 		{
-			if (func_18695(piParam0, &Global_1057862, uParam1))
+			if (func_18695(bParam0, &Global_1057862, uParam1))
 				MISC::SET_BIT(&(Global_1057862.f_94), 1);
 		}
 	}
@@ -954232,7 +954232,7 @@ void func_18694(int* piParam0, var uParam1) // Position - 0x535E1C (5463580)
 	return;
 }
 
-BOOL func_18695(int* piParam0, var uParam1, var uParam2) // Position - 0x535E7C (5463676)
+BOOL func_18695(BOOL bParam0, var uParam1, var uParam2) // Position - 0x535E7C (5463676)
 {
 	BOOL num;
 	int i;
@@ -954248,9 +954248,9 @@ BOOL func_18695(int* piParam0, var uParam1, var uParam2) // Position - 0x535E7C 
 	{
 		if (!IS_BIT_SET(uParam1->f_91, i))
 		{
-			unk = { func_216(uParam2->f_106[i], IS_BIT_SET(piParam0->f_125, i)) };
+			unk = { func_216(uParam2->f_106[i], IS_BIT_SET(bParam0->f_125, i)) };
 		
-			if (func_18678(&uParam1->[i /*5*/], &unk, func_18680(piParam0, uParam2, i), 1, func_18679(piParam0, uParam2, i), false))
+			if (func_18678(&uParam1->[i /*5*/], &unk, func_18680(bParam0, uParam2, i), 1, func_18679(bParam0, uParam2, i), false))
 			{
 				if (uParam1->[i /*5*/].f_4 || uParam1->[i /*5*/].f_3 > 1)
 				{
@@ -954309,16 +954309,16 @@ void func_18697(var uParam0) // Position - 0x535F9D (5463965)
 	return;
 }
 
-void func_18698(int* piParam0, var uParam1) // Position - 0x535FEA (5464042)
+void func_18698(BOOL bParam0, var uParam1) // Position - 0x535FEA (5464042)
 {
 	if (!IS_BIT_SET(uParam1->f_128, 2))
-		if (func_18699(piParam0, uParam1))
+		if (func_18699(bParam0, uParam1))
 			MISC::SET_BIT(&(uParam1->f_128), 2);
 
 	return;
 }
 
-BOOL func_18699(int* piParam0, var uParam1) // Position - 0x536010 (5464080)
+BOOL func_18699(BOOL bParam0, var uParam1) // Position - 0x536010 (5464080)
 {
 	int i;
 	BOOL num;
@@ -954327,7 +954327,7 @@ BOOL func_18699(int* piParam0, var uParam1) // Position - 0x536010 (5464080)
 
 	for (i = 0; i < 18; i = i + 1)
 	{
-		if (func_18700(func_18567(piParam0, uParam1, i), &Global_1057960[i /*3*/]))
+		if (func_18700(func_18567(bParam0, uParam1, i), &Global_1057960[i /*3*/]))
 		{
 		}
 		else
@@ -954395,7 +954395,7 @@ void func_18701() // Position - 0x5360EE (5464302)
 	return;
 }
 
-void func_18702(var uParam0, int* piParam1) // Position - 0x5360FE (5464318)
+void func_18702(var uParam0, BOOL bParam1) // Position - 0x5360FE (5464318)
 {
 	int num;
 	int num2;
@@ -954403,7 +954403,7 @@ void func_18702(var uParam0, int* piParam1) // Position - 0x5360FE (5464318)
 	var unk;
 	char* str2;
 
-	num = Global_262145.f_9574 - MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(piParam1, NETWORK::GET_NETWORK_TIME()));
+	num = Global_262145.f_9574 - MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(bParam1, NETWORK::GET_NETWORK_TIME()));
 	num2 = BUILTIN::ROUND((float)num * 0.001f);
 	str = "END_LBD_CONT" /*Continuing (~a~)*/;
 	unk = { func_2762() };
@@ -954541,7 +954541,7 @@ BOOL func_18705(Hash hParam0) // Position - 0x5363DA (5465050)
 	return false;
 }
 
-void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Position - 0x536418 (5465112)
+void func_18706(BOOL bParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Position - 0x536418 (5465112)
 {
 	BOOL flag;
 	BOOL flag2;
@@ -954578,7 +954578,7 @@ void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Posit
 	
 		if (num2 != -1)
 		{
-			piParam0->f_8 = -1;
+			bParam0->f_8 = -1;
 			num = 1;
 		}
 	}
@@ -954592,24 +954592,24 @@ void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Posit
 		func_18726();
 		Global_1926537.f_9 = 1;
 	}
-	else if (func_18691(uParam1) || func_206(piParam0) || func_18581())
+	else if (func_18691(uParam1) || func_206(bParam0) || func_18581())
 	{
 		Global_1926537.f_9 = 6;
 	}
-	else if (func_18725(piParam0, false))
+	else if (func_18725(bParam0, false))
 	{
 		Global_1926537.f_9 = 3;
 		func_18730();
 	}
-	else if (func_190(piParam0))
+	else if (func_190(bParam0))
 	{
-		if (func_18725(piParam0, true) && func_18724())
+		if (func_18725(bParam0, true) && func_18724())
 		{
 			func_18730();
 			Global_1926537.f_9 = 3;
 			flag = true;
 		}
-		else if (func_18723(piParam0) && func_18722())
+		else if (func_18723(bParam0) && func_18722())
 		{
 			func_18730();
 			Global_1926537.f_9 = 2;
@@ -954632,18 +954632,18 @@ void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Posit
 		case 2:
 			if (num2 == -1)
 			{
-				if (flag && piParam0->f_9 != -1)
+				if (flag && bParam0->f_9 != -1)
 				{
-					if (func_18721(piParam0))
-						num2 = uParam1->f_106[piParam0->f_9];
+					if (func_18721(bParam0))
+						num2 = uParam1->f_106[bParam0->f_9];
 				
-					flag2 = IS_BIT_SET(piParam0->f_125, piParam0->f_9);
+					flag2 = IS_BIT_SET(bParam0->f_125, bParam0->f_9);
 					num = 1;
 				}
-				else if (piParam0->f_8 != -1)
+				else if (bParam0->f_8 != -1)
 				{
-					num2 = uParam1->f_106[piParam0->f_8];
-					flag2 = IS_BIT_SET(piParam0->f_125, piParam0->f_8);
+					num2 = uParam1->f_106[bParam0->f_8];
+					flag2 = IS_BIT_SET(bParam0->f_125, bParam0->f_8);
 					num = 1;
 				}
 			}
@@ -954651,7 +954651,7 @@ void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Posit
 			if (num == 1)
 			{
 				func_18720();
-				func_18719(piParam0->f_4);
+				func_18719(bParam0->f_4);
 			
 				if (func_18718(*Global_4718592.f_132500))
 				{
@@ -954747,7 +954747,7 @@ void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Posit
 			
 				func_18717(type);
 			
-				if (func_192(piParam0) && piParam0->f_8 == 0 || num2 == -1)
+				if (func_192(bParam0) && bParam0->f_8 == 0 || num2 == -1)
 				{
 					if (Global_4718592 == PV_COMP_HAIR && *Global_4718592.f_121628 == 6 || *Global_4718592.f_121628 == 7 || *Global_4718592.f_121628 == 18 || *Global_4718592.f_121628 == 19)
 						func_18716();
@@ -954796,7 +954796,7 @@ void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Posit
 				func_12219();
 		
 			Global_1926537 = true;
-			Global_1926537.f_23 = { piParam0->f_128 };
+			Global_1926537.f_23 = { bParam0->f_128 };
 			Global_1926537.f_17 = { Global_4718592.f_132793 };
 			MISC::CLEAR_BIT(&(Global_1845250[player /*880*/].f_879), 1);
 			break;
@@ -954807,7 +954807,7 @@ void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Posit
 			break;
 	}
 
-	func_18707(piParam0, flag, flag3);
+	func_18707(bParam0, flag, flag3);
 	func_12209();
 	func_12207(Global_1926537.f_9);
 	Global_2658291[PLAYER::PLAYER_ID() /*468*/].f_227 = { Global_1926537.f_23 };
@@ -954815,7 +954815,7 @@ void func_18706(int* piParam0, var uParam1, BOOL bParam2, BOOL bParam3) // Posit
 	return;
 }
 
-void func_18707(int* piParam0, BOOL bParam1, BOOL bParam2) // Position - 0x536AB2 (5466802)
+void func_18707(BOOL bParam0, BOOL bParam1, BOOL bParam2) // Position - 0x536AB2 (5466802)
 {
 	var unk;
 	Player player;
@@ -954873,10 +954873,10 @@ void func_18707(int* piParam0, BOOL bParam1, BOOL bParam2) // Position - 0x536AB
 
 	if (num >= 0 && num <= 17)
 	{
-		if (num == 0 && func_192(piParam0))
+		if (num == 0 && func_192(bParam0))
 			TEXT_LABEL_APPEND_INT(&(unk.f_9), 21, 32);
 		else
-			TEXT_LABEL_COPY(&(unk.f_9), { piParam0->f_131[num /*6*/] }, 8);
+			TEXT_LABEL_COPY(&(unk.f_9), { bParam0->f_131[num /*6*/] }, 8);
 	}
 	else
 	{
@@ -954886,13 +954886,13 @@ void func_18707(int* piParam0, BOOL bParam1, BOOL bParam2) // Position - 0x536AB
 
 	if (bParam1)
 	{
-		func_18708(piParam0, &unk, piParam0->f_9, bParam2);
-		unk.f_26 = num != piParam0->f_9;
+		func_18708(bParam0, &unk, bParam0->f_9, bParam2);
+		unk.f_26 = num != bParam0->f_9;
 	}
 	else
 	{
-		func_18708(piParam0, &unk, piParam0->f_8, bParam2);
-		unk.f_26 = num != piParam0->f_8;
+		func_18708(bParam0, &unk, bParam0->f_8, bParam2);
+		unk.f_26 = num != bParam0->f_8;
 	}
 
 	Global_1057193.f_1 = unk.f_26;
@@ -954901,18 +954901,18 @@ void func_18707(int* piParam0, BOOL bParam1, BOOL bParam2) // Position - 0x536AB
 	return;
 }
 
-void func_18708(int* piParam0, var uParam1, int iParam2, BOOL bParam3) // Position - 0x536D6E (5467502)
+void func_18708(BOOL bParam0, var uParam1, int iParam2, BOOL bParam3) // Position - 0x536D6E (5467502)
 {
 	TEXT_LABEL_ASSIGN_STRING(&(uParam1->f_17), "", 32);
 
 	if (bParam3)
 		TEXT_LABEL_APPEND_INT(&(uParam1->f_17), 21, 32);
 	else if (iParam2 >= 0 && iParam2 <= 17)
-		TEXT_LABEL_COPY(&(uParam1->f_17), { piParam0->f_131[iParam2 /*6*/] }, 8);
-	else if (piParam0->f_8 == -1)
+		TEXT_LABEL_COPY(&(uParam1->f_17), { bParam0->f_131[iParam2 /*6*/] }, 8);
+	else if (bParam0->f_8 == -1)
 		TEXT_LABEL_APPEND_INT(&(uParam1->f_17), 23, 32);
 	else
-		TEXT_LABEL_APPEND_INT(&(uParam1->f_17), piParam0->f_8, 32);
+		TEXT_LABEL_APPEND_INT(&(uParam1->f_17), bParam0->f_8, 32);
 
 	return;
 }
@@ -955025,13 +955025,13 @@ void func_18720() // Position - 0x536F8C (5468044)
 	return;
 }
 
-BOOL func_18721(int* piParam0) // Position - 0x536F9B (5468059)
+BOOL func_18721(BOOL bParam0) // Position - 0x536F9B (5468059)
 {
 	int i;
 
 	for (i = 0; i < 21; i = i + 1)
 	{
-		if (piParam0->f_30[i] > 0)
+		if (bParam0->f_30[i] > 0)
 			return true;
 	}
 
@@ -955046,12 +955046,12 @@ int func_18722() // Position - 0x536FC7 (5468103)
 	return 0;
 }
 
-int func_18723(int* piParam0) // Position - 0x537155 (5468501)
+int func_18723(BOOL bParam0) // Position - 0x537155 (5468501)
 {
-	if (piParam0->f_9 == -1)
+	if (bParam0->f_9 == -1)
 		return 0;
 
-	if (piParam0->f_9 == 0 || piParam0->f_9 == 1 || piParam0->f_9 == 2 || piParam0->f_9 == 3 || piParam0->f_9 == 4 || piParam0->f_9 == 5)
+	if (bParam0->f_9 == 0 || bParam0->f_9 == 1 || bParam0->f_9 == 2 || bParam0->f_9 == 3 || bParam0->f_9 == 4 || bParam0->f_9 == 5)
 		return 1;
 
 	return 0;
@@ -955062,12 +955062,12 @@ BOOL func_18724() // Position - 0x5371B3 (5468595)
 	return IS_BIT_SET(Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_6, 18);
 }
 
-BOOL func_18725(int* piParam0, BOOL bParam1) // Position - 0x5371CB (5468619)
+BOOL func_18725(BOOL bParam0, BOOL bParam1) // Position - 0x5371CB (5468619)
 {
 	if (bParam1)
-		if (piParam0->f_9 == 18)
+		if (bParam0->f_9 == 18)
 			return true;
-	else if (piParam0->f_8 == 18)
+	else if (bParam0->f_8 == 18)
 		return true;
 
 	return false;
@@ -955192,9 +955192,9 @@ void func_18735(var uParam0) // Position - 0x537479 (5469305)
 	return;
 }
 
-BOOL func_18736(int* piParam0) // Position - 0x53748B (5469323)
+BOOL func_18736(BOOL bParam0) // Position - 0x53748B (5469323)
 {
-	return IS_BIT_SET(piParam0->f_105, 1);
+	return IS_BIT_SET(bParam0->f_105, 1);
 }
 
 BOOL func_18737(var uParam0) // Position - 0x537499 (5469337)
@@ -955314,9 +955314,9 @@ void func_18738() // Position - 0x5374A7 (5469351)
 			uLocal_13300[type] = num5;
 	
 		if (IS_BIT_SET(Global_4718592.f_3605[type /*26968*/].f_20332[num /*4*/].f_1, 1))
-			func_3172(num5 - uLocal_13300[type], num5, &Global_4718592.f_3605[type /*26968*/].f_18238[num /*16*/], PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+			func_3172(num5 - uLocal_13300[type], num5, &Global_4718592.f_3605[type /*26968*/].f_18238[num /*16*/], PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 		else
-			func_3172(uLocal_13300[type], num5, &Global_4718592.f_3605[type /*26968*/].f_18238[num /*16*/], PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+			func_3172(uLocal_13300[type], num5, &Global_4718592.f_3605[type /*26968*/].f_18238[num /*16*/], PV_COMP_BERD, PV_COMP_INVALID, 2, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 	}
 
 	iLocal_13289 = MISC::GET_GAME_TIMER();
@@ -956965,7 +956965,7 @@ void func_18779(int iParam0, var uParam1) // Position - 0x53979A (5478298)
 
 void func_18780() // Position - 0x539801 (5478401)
 {
-	eCharacter character;
+	ePedComponentType type;
 	int i;
 	int num;
 	BOOL flag;
@@ -957045,11 +957045,11 @@ void func_18780() // Position - 0x539801 (5478401)
 									MISC::SET_BIT(&address, 6);
 								
 									if (IS_BIT_SET(Global_4718592.f_13, 31))
-										character = _CHAR_UNK2;
+										type = 136;
 									else if (Global_4718592.f_112337[i /*44*/].f_40 != PV_COMP_INVALID)
-										character = func_18841(Global_4718592.f_112337[i /*44*/].f_40);
+										type = func_18841(Global_4718592.f_112337[i /*44*/].f_40);
 									else
-										character = func_18840(*Global_4718592.f_132967);
+										type = func_18840(*Global_4718592.f_132967);
 								
 									if (!MISC::IS_STRING_NULL_OR_EMPTY(&Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/]))
 										num = num + 1;
@@ -957098,7 +957098,7 @@ void func_18780() // Position - 0x539801 (5478401)
 											
 												TEXT_LABEL_APPEND_INT(&unk, num4, 24);
 											
-												if (func_18782(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &unk, 0, false, address))
+												if (func_18782(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &unk, 0, false, address))
 												{
 													MISC::SET_BIT(&iLocal_2634, i);
 													_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957108,7 +957108,7 @@ void func_18780() // Position - 0x539801 (5478401)
 											}
 											else if (num == 1)
 											{
-												if (func_18781(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], false, address))
+												if (func_18781(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], false, address))
 												{
 													MISC::SET_BIT(&iLocal_2634, i);
 													_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957118,7 +957118,7 @@ void func_18780() // Position - 0x539801 (5478401)
 											}
 											else if (num == 2)
 											{
-												if (func_18782(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], 0, false, address))
+												if (func_18782(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], 0, false, address))
 												{
 													MISC::SET_BIT(&iLocal_2634, i);
 													_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957129,7 +957129,7 @@ void func_18780() // Position - 0x539801 (5478401)
 										}
 										else if (num == 1)
 										{
-											if (func_18782(character, "MIS_CUST_TXT2" /*~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], 0, false, address))
+											if (func_18782(type, "MIS_CUST_TXT2" /*~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], 0, false, address))
 											{
 												MISC::SET_BIT(&iLocal_2634, i);
 												_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957139,7 +957139,7 @@ void func_18780() // Position - 0x539801 (5478401)
 										}
 										else if (num == 2)
 										{
-											if (func_18782(character, "MIS_CUST_TXT3" /*~a~~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], false, address))
+											if (func_18782(type, "MIS_CUST_TXT3" /*~a~~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], false, address))
 											{
 												MISC::SET_BIT(&iLocal_2634, i);
 												_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957162,11 +957162,11 @@ void func_18780() // Position - 0x539801 (5478401)
 						MISC::SET_BIT(&address, 6);
 					
 						if (IS_BIT_SET(Global_4718592.f_13, 31))
-							character = _CHAR_UNK2;
+							type = 136;
 						else if (Global_4718592.f_112337[i /*44*/].f_40 != PV_COMP_INVALID)
-							character = func_18841(Global_4718592.f_112337[i /*44*/].f_40);
+							type = func_18841(Global_4718592.f_112337[i /*44*/].f_40);
 						else
-							character = func_18840(*Global_4718592.f_132967);
+							type = func_18840(*Global_4718592.f_132967);
 					
 						if (!MISC::IS_STRING_NULL_OR_EMPTY(&Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/]))
 							num = num + 1;
@@ -957215,7 +957215,7 @@ void func_18780() // Position - 0x539801 (5478401)
 								
 									TEXT_LABEL_APPEND_INT(&unk, num4, 24);
 								
-									if (func_18782(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &unk, 0, false, address))
+									if (func_18782(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &unk, 0, false, address))
 									{
 										MISC::SET_BIT(&iLocal_2634, i);
 										_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957225,7 +957225,7 @@ void func_18780() // Position - 0x539801 (5478401)
 								}
 								else if (num == 1)
 								{
-									if (func_18781(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], false, address))
+									if (func_18781(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], false, address))
 									{
 										MISC::SET_BIT(&iLocal_2634, i);
 										_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957235,7 +957235,7 @@ void func_18780() // Position - 0x539801 (5478401)
 								}
 								else if (num == 2)
 								{
-									if (func_18782(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], 0, false, address))
+									if (func_18782(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], 0, false, address))
 									{
 										MISC::SET_BIT(&iLocal_2634, i);
 										_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957246,7 +957246,7 @@ void func_18780() // Position - 0x539801 (5478401)
 							}
 							else if (num == 1)
 							{
-								if (func_18782(character, "MIS_CUST_TXT2" /*~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], 0, false, address))
+								if (func_18782(type, "MIS_CUST_TXT2" /*~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], 0, false, address))
 								{
 									MISC::SET_BIT(&iLocal_2634, i);
 									_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957256,7 +957256,7 @@ void func_18780() // Position - 0x539801 (5478401)
 							}
 							else if (num == 2)
 							{
-								if (func_18782(character, "MIS_CUST_TXT3" /*~a~~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], false, address))
+								if (func_18782(type, "MIS_CUST_TXT3" /*~a~~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], false, address))
 								{
 									MISC::SET_BIT(&iLocal_2634, i);
 									_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957306,11 +957306,11 @@ void func_18780() // Position - 0x539801 (5478401)
 							MISC::SET_BIT(&address, 6);
 						
 							if (IS_BIT_SET(Global_4718592.f_13, 31))
-								character = _CHAR_UNK2;
+								type = 136;
 							else if (Global_4718592.f_112337[i /*44*/].f_40 != PV_COMP_INVALID)
-								character = func_18841(Global_4718592.f_112337[i /*44*/].f_40);
+								type = func_18841(Global_4718592.f_112337[i /*44*/].f_40);
 							else
-								character = func_18840(*Global_4718592.f_132967);
+								type = func_18840(*Global_4718592.f_132967);
 						
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/]))
 								num = num + 1;
@@ -957359,7 +957359,7 @@ void func_18780() // Position - 0x539801 (5478401)
 									
 										TEXT_LABEL_APPEND_INT(&unk, num4, 24);
 									
-										if (func_18782(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &unk, 0, false, address))
+										if (func_18782(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &unk, 0, false, address))
 										{
 											MISC::SET_BIT(&iLocal_2634, i);
 											_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957369,7 +957369,7 @@ void func_18780() // Position - 0x539801 (5478401)
 									}
 									else if (num == 1)
 									{
-										if (func_18781(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], false, address))
+										if (func_18781(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], false, address))
 										{
 											MISC::SET_BIT(&iLocal_2634, i);
 											_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957379,7 +957379,7 @@ void func_18780() // Position - 0x539801 (5478401)
 									}
 									else if (num == 2)
 									{
-										if (func_18782(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], 0, false, address))
+										if (func_18782(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], 0, false, address))
 										{
 											MISC::SET_BIT(&iLocal_2634, i);
 											_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957390,7 +957390,7 @@ void func_18780() // Position - 0x539801 (5478401)
 								}
 								else if (num == 1)
 								{
-									if (func_18782(character, "MIS_CUST_TXT2" /*~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], 0, false, address))
+									if (func_18782(type, "MIS_CUST_TXT2" /*~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], 0, false, address))
 									{
 										MISC::SET_BIT(&iLocal_2634, i);
 										_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957400,7 +957400,7 @@ void func_18780() // Position - 0x539801 (5478401)
 								}
 								else if (num == 2)
 								{
-									if (func_18782(character, "MIS_CUST_TXT3" /*~a~~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], false, address))
+									if (func_18782(type, "MIS_CUST_TXT3" /*~a~~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], false, address))
 									{
 										MISC::SET_BIT(&iLocal_2634, i);
 										_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957423,11 +957423,11 @@ void func_18780() // Position - 0x539801 (5478401)
 				MISC::SET_BIT(&address, 6);
 			
 				if (IS_BIT_SET(Global_4718592.f_13, 31))
-					character = _CHAR_UNK2;
+					type = 136;
 				else if (Global_4718592.f_112337[i /*44*/].f_40 != PV_COMP_INVALID)
-					character = func_18841(Global_4718592.f_112337[i /*44*/].f_40);
+					type = func_18841(Global_4718592.f_112337[i /*44*/].f_40);
 				else
-					character = func_18840(*Global_4718592.f_132967);
+					type = func_18840(*Global_4718592.f_132967);
 			
 				if (!MISC::IS_STRING_NULL_OR_EMPTY(&Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/]))
 					num = num + 1;
@@ -957476,7 +957476,7 @@ void func_18780() // Position - 0x539801 (5478401)
 						
 							TEXT_LABEL_APPEND_INT(&unk, num4, 24);
 						
-							if (func_18782(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &unk, 0, false, address))
+							if (func_18782(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &unk, 0, false, address))
 							{
 								MISC::SET_BIT(&iLocal_2634, i);
 								_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957486,7 +957486,7 @@ void func_18780() // Position - 0x539801 (5478401)
 						}
 						else if (num == 1)
 						{
-							if (func_18781(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], false, address))
+							if (func_18781(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], false, address))
 							{
 								MISC::SET_BIT(&iLocal_2634, i);
 								_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957496,7 +957496,7 @@ void func_18780() // Position - 0x539801 (5478401)
 						}
 						else if (num == 2)
 						{
-							if (func_18782(character, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], 0, false, address))
+							if (func_18782(type, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], 0, false, address))
 							{
 								MISC::SET_BIT(&iLocal_2634, i);
 								_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957507,7 +957507,7 @@ void func_18780() // Position - 0x539801 (5478401)
 					}
 					else if (num == 1)
 					{
-						if (func_18782(character, "MIS_CUST_TXT2" /*~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], 0, false, address))
+						if (func_18782(type, "MIS_CUST_TXT2" /*~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], 0, false, address))
 						{
 							MISC::SET_BIT(&iLocal_2634, i);
 							_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957517,7 +957517,7 @@ void func_18780() // Position - 0x539801 (5478401)
 					}
 					else if (num == 2)
 					{
-						if (func_18782(character, "MIS_CUST_TXT3" /*~a~~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], false, address))
+						if (func_18782(type, "MIS_CUST_TXT3" /*~a~~a~~a~*/, " ", true, -99, &Global_4718592.f_112337[i /*44*/].f_6[0 /*16*/], &Global_4718592.f_112337[i /*44*/].f_6[1 /*16*/], false, address))
 						{
 							MISC::SET_BIT(&iLocal_2634, i);
 							_STOPWATCH_DESTROY(&uLocal_2613[i /*2*/]);
@@ -957533,7 +957533,7 @@ void func_18780() // Position - 0x539801 (5478401)
 	return;
 }
 
-BOOL func_18781(eCharacter echParam0, const char* sParam1, BOOL bParam2, int iParam3) // Position - 0x539DAF (5479855)
+BOOL func_18781(ePedComponentType epctParam0, const char* sParam1, BOOL bParam2, int iParam3) // Position - 0x539DAF (5479855)
 {
 	char* str;
 	BOOL flag;
@@ -957542,10 +957542,10 @@ BOOL func_18781(eCharacter echParam0, const char* sParam1, BOOL bParam2, int iPa
 	str = 0;
 	flag = false;
 	num = -99;
-	return func_18782(echParam0, sParam1, str, flag, num, str, str, bParam2, iParam3);
+	return func_18782(epctParam0, sParam1, str, flag, num, str, str, bParam2, iParam3);
 }
 
-BOOL func_18782(eCharacter echParam0, const char* sParam1, char* sParam2, BOOL bParam3, int iParam4, const char* sParam5, const char* sParam6, BOOL bParam7, int iParam8) // Position - 0x539DD8 (5479896)
+BOOL func_18782(ePedComponentType epctParam0, const char* sParam1, char* sParam2, BOOL bParam3, int iParam4, const char* sParam5, const char* sParam6, BOOL bParam7, int iParam8) // Position - 0x539DD8 (5479896)
 {
 	var unk;
 	int num;
@@ -957556,10 +957556,10 @@ BOOL func_18782(eCharacter echParam0, const char* sParam1, char* sParam2, BOOL b
 	if (bParam7)
 		num = 5;
 
-	return func_18783(&unk, echParam0, func_18836(), sParam1, num, 3, iParam8, sParam2, bParam3, iParam4, sParam5, sParam6, PV_COMP_INVALID);
+	return func_18783(&unk, epctParam0, func_18836(), sParam1, num, 3, iParam8, sParam2, bParam3, iParam4, sParam5, sParam6, PV_COMP_INVALID);
 }
 
-BOOL func_18783(var uParam0, eCharacter echParam1, char* sParam2, const char* sParam3, int iParam4, int iParam5, int iParam6, char* sParam7, BOOL bParam8, int iParam9, const char* sParam10, const char* sParam11, ePedComponentType epctParam12) // Position - 0x539E11 (5479953)
+BOOL func_18783(var uParam0, ePedComponentType epctParam1, char* sParam2, const char* sParam3, int iParam4, int iParam5, int iParam6, char* sParam7, BOOL bParam8, int iParam9, const char* sParam10, const char* sParam11, ePedComponentType epctParam12) // Position - 0x539E11 (5479953)
 {
 	Hash hashKey;
 	Hash hash;
@@ -957596,7 +957596,7 @@ BOOL func_18783(var uParam0, eCharacter echParam1, char* sParam2, const char* sP
 			return false;
 	
 		func_18828();
-		return func_18790(uParam0, echParam1, epctParam12, sParam2, sParam3, iParam4, iParam5, iParam6, sParam7, bParam8, iParam9, sParam10, sParam11);
+		return func_18790(uParam0, epctParam1, epctParam12, sParam2, sParam3, iParam4, iParam5, iParam6, sParam7, bParam8, iParam9, sParam10, sParam11);
 	}
 
 	if (!func_18789(iParam4))
@@ -957673,7 +957673,7 @@ BOOL func_18789(int iParam0) // Position - 0x539FE9 (5480425)
 	return iParam0 > Global_1674248.f_40.f_8;
 }
 
-BOOL func_18790(var uParam0, eCharacter echParam1, ePedComponentType epctParam2, char* sParam3, const char* sParam4, int iParam5, int iParam6, int iParam7, char* sParam8, BOOL bParam9, int iParam10, const char* sParam11, const char* sParam12) // Position - 0x539FFC (5480444)
+BOOL func_18790(var uParam0, ePedComponentType epctParam1, ePedComponentType epctParam2, char* sParam3, const char* sParam4, int iParam5, int iParam6, int iParam7, char* sParam8, BOOL bParam9, int iParam10, const char* sParam11, const char* sParam12) // Position - 0x539FFC (5480444)
 {
 	var unk;
 
@@ -957688,7 +957688,7 @@ BOOL func_18790(var uParam0, eCharacter echParam1, ePedComponentType epctParam2,
 	if (iParam5 == 4)
 	{
 		TEXT_LABEL_ASSIGN_STRING(&unk, "CELL_226" /*Accept?*/, 16);
-		return func_18822(uParam0, echParam1, sParam3, sParam4, &unk);
+		return func_18822(uParam0, epctParam1, sParam3, sParam4, &unk);
 	}
 
 	if (iParam5 == 1 || iParam5 == 7)
@@ -957696,32 +957696,32 @@ BOOL func_18790(var uParam0, eCharacter echParam1, ePedComponentType epctParam2,
 		if (iParam6 == 2)
 			return func_18825(uParam0, sParam3, sParam4);
 	
-		return func_18815(uParam0, echParam1, sParam3, sParam4, iParam7);
+		return func_18815(uParam0, epctParam1, sParam3, sParam4, iParam7);
 	}
 
 	if (iParam5 == 5)
-		return func_18814(echParam1, epctParam2, sParam4, iParam7, sParam8, bParam9, iParam10, sParam11, sParam12);
+		return func_18814(epctParam1, epctParam2, sParam4, iParam7, sParam8, bParam9, iParam10, sParam11, sParam12);
 
 	if (iParam5 == 2)
-		return func_18803(echParam1, epctParam2, sParam4, iParam7, sParam8, bParam9, iParam10, sParam11, sParam12);
+		return func_18803(epctParam1, epctParam2, sParam4, iParam7, sParam8, bParam9, iParam10, sParam11, sParam12);
 
 	if (iParam5 == 3)
-		return func_18802(echParam1, epctParam2, sParam4, iParam7, sParam8, bParam9, iParam10, sParam11, sParam12);
+		return func_18802(epctParam1, epctParam2, sParam4, iParam7, sParam8, bParam9, iParam10, sParam11, sParam12);
 
 	if (iParam5 == 6)
-		return func_18791(echParam1, epctParam2, sParam4, iParam7, sParam8, bParam9, iParam10, sParam11, sParam12);
+		return func_18791(epctParam1, epctParam2, sParam4, iParam7, sParam8, bParam9, iParam10, sParam11, sParam12);
 
 	return false;
 }
 
-BOOL func_18791(eCharacter echParam0, ePedComponentType epctParam1, const char* sParam2, int iParam3, char* sParam4, BOOL bParam5, int iParam6, const char* sParam7, const char* sParam8) // Position - 0x53A0F7 (5480695)
+BOOL func_18791(ePedComponentType epctParam0, ePedComponentType epctParam1, const char* sParam2, int iParam3, char* sParam4, BOOL bParam5, int iParam6, const char* sParam7, const char* sParam8) // Position - 0x53A0F7 (5480695)
 {
 	BOOL flag;
 
 	func_18801();
 	flag = true;
 
-	if (func_18793(echParam0, epctParam1, sParam2, flag, iParam3, sParam4, bParam5, iParam6, sParam7, sParam8))
+	if (func_18793(epctParam0, epctParam1, sParam2, flag, iParam3, sParam4, bParam5, iParam6, sParam7, sParam8))
 	{
 		func_18792(120000);
 		return 1;
@@ -957737,7 +957737,7 @@ void func_18792(int iParam0) // Position - 0x53A12E (5480750)
 	return;
 }
 
-BOOL func_18793(eCharacter echParam0, ePedComponentType epctParam1, const char* sParam2, BOOL bParam3, int iParam4, char* sParam5, BOOL bParam6, int iParam7, const char* sParam8, const char* sParam9) // Position - 0x53A151 (5480785)
+BOOL func_18793(ePedComponentType epctParam0, ePedComponentType epctParam1, const char* sParam2, BOOL bParam3, int iParam4, char* sParam5, BOOL bParam6, int iParam7, const char* sParam8, const char* sParam9) // Position - 0x53A151 (5480785)
 {
 	ePedComponentType type;
 	int num;
@@ -957756,7 +957756,7 @@ BOOL func_18793(eCharacter echParam0, ePedComponentType epctParam1, const char* 
 	type = _INVALID_PLAYER_INDEX_0();
 	num = 0;
 
-	if (echParam0 == _CHAR_NULL)
+	if (epctParam0 == 145)
 	{
 		type = epctParam1;
 		playerName = PLAYER::GET_PLAYER_NAME(type);
@@ -957809,9 +957809,9 @@ BOOL func_18793(eCharacter echParam0, ePedComponentType epctParam1, const char* 
 	flag2 = false;
 
 	if (!(num2 == 0) || !MISC::IS_STRING_NULL_OR_EMPTY(playerName))
-		flag2 = func_18797(echParam0, sParam2, num7, string1, num3, playerName, num2, num8, 1, num6, 0, flag, num5, 0, num4, sParam8, sParam9);
+		flag2 = func_18797(epctParam0, sParam2, num7, string1, num3, playerName, num2, num8, 1, num6, 0, flag, num5, 0, num4, sParam8, sParam9);
 	else
-		flag2 = func_11560(echParam0, sParam2, num7, num8, 1, num6, 0, flag, num5, 0);
+		flag2 = func_11560(epctParam0, sParam2, num7, num8, 1, num6, 0, flag, num5, 0);
 
 	if (!flag2)
 		return 0;
@@ -957844,7 +957844,7 @@ void func_18796() // Position - 0x53A2C1 (5481153)
 	return;
 }
 
-BOOL func_18797(eCharacter echParam0, const char* sParam1, int iParam2, char* sParam3, int iParam4, const char* sParam5, int iParam6, int iParam7, int iParam8, int iParam9, int iParam10, BOOL bParam11, int iParam12, int iParam13, int iParam14, const char* sParam15, const char* sParam16) // Position - 0x53A2D2 (5481170)
+BOOL func_18797(ePedComponentType epctParam0, const char* sParam1, int iParam2, char* sParam3, int iParam4, const char* sParam5, int iParam6, int iParam7, int iParam8, int iParam9, int iParam10, BOOL bParam11, int iParam12, int iParam13, int iParam14, const char* sParam15, const char* sParam16) // Position - 0x53A2D2 (5481170)
 {
 	int num;
 
@@ -957868,7 +957868,7 @@ BOOL func_18797(eCharacter echParam0, const char* sParam1, int iParam2, char* sP
 
 	num = 3;
 
-	if (func_11561(echParam0, sParam1, iParam2, iParam6, sParam3, sParam5, iParam4, iParam7, iParam8, iParam9, bParam11, iParam12, iParam13, iParam14, sParam15, sParam16, num) == 1)
+	if (func_11561(epctParam0, sParam1, iParam2, iParam6, sParam3, sParam5, iParam4, iParam7, iParam8, iParam9, bParam11, iParam12, iParam13, iParam14, sParam15, sParam16, num) == 1)
 	{
 		if (bParam11 == true)
 		{
@@ -957987,24 +957987,24 @@ void func_18801() // Position - 0x53A461 (5481569)
 	return;
 }
 
-BOOL func_18802(eCharacter echParam0, ePedComponentType epctParam1, const char* sParam2, int iParam3, char* sParam4, BOOL bParam5, int iParam6, const char* sParam7, const char* sParam8) // Position - 0x53A472 (5481586)
+BOOL func_18802(ePedComponentType epctParam0, ePedComponentType epctParam1, const char* sParam2, int iParam3, char* sParam4, BOOL bParam5, int iParam6, const char* sParam7, const char* sParam8) // Position - 0x53A472 (5481586)
 {
 	BOOL flag;
 
 	func_18801();
 	flag = false;
-	return func_18793(echParam0, epctParam1, sParam2, flag, iParam3, sParam4, bParam5, iParam6, sParam7, sParam8);
+	return func_18793(epctParam0, epctParam1, sParam2, flag, iParam3, sParam4, bParam5, iParam6, sParam7, sParam8);
 }
 
-BOOL func_18803(eCharacter echParam0, ePedComponentType epctParam1, const char* sParam2, int iParam3, char* sParam4, BOOL bParam5, int iParam6, const char* sParam7, const char* sParam8) // Position - 0x53A499 (5481625)
+BOOL func_18803(ePedComponentType epctParam0, ePedComponentType epctParam1, const char* sParam2, int iParam3, char* sParam4, BOOL bParam5, int iParam6, const char* sParam7, const char* sParam8) // Position - 0x53A499 (5481625)
 {
 	BOOL flag;
 
 	flag = false;
-	return func_18804(echParam0, epctParam1, sParam2, flag, iParam3, sParam4, bParam5, iParam6, sParam7, sParam8);
+	return func_18804(epctParam0, epctParam1, sParam2, flag, iParam3, sParam4, bParam5, iParam6, sParam7, sParam8);
 }
 
-BOOL func_18804(eCharacter echParam0, ePedComponentType epctParam1, const char* sParam2, BOOL bParam3, int iParam4, char* sParam5, BOOL bParam6, int iParam7, const char* sParam8, const char* sParam9) // Position - 0x53A4BC (5481660)
+BOOL func_18804(ePedComponentType epctParam0, ePedComponentType epctParam1, const char* sParam2, BOOL bParam3, int iParam4, char* sParam5, BOOL bParam6, int iParam7, const char* sParam8, const char* sParam9) // Position - 0x53A4BC (5481660)
 {
 	ePedComponentType type;
 	int num;
@@ -958023,7 +958023,7 @@ BOOL func_18804(eCharacter echParam0, ePedComponentType epctParam1, const char* 
 	type = _INVALID_PLAYER_INDEX_0();
 	num = 0;
 
-	if (echParam0 == _CHAR_NULL)
+	if (epctParam0 == 145)
 	{
 		type = epctParam1;
 		playerName = PLAYER::GET_PLAYER_NAME(type);
@@ -958078,9 +958078,9 @@ BOOL func_18804(eCharacter echParam0, ePedComponentType epctParam1, const char* 
 	flag2 = false;
 
 	if (!(num2 == 0) || !MISC::IS_STRING_NULL_OR_EMPTY(playerName))
-		flag2 = func_18813(echParam0, sParam2, num7, string1, num3, playerName, num2, num8, 1, num6, 0, flag, num5, 0, num4, sParam8, sParam9);
+		flag2 = func_18813(epctParam0, sParam2, num7, string1, num3, playerName, num2, num8, 1, num6, 0, flag, num5, 0, num4, sParam8, sParam9);
 	else
-		flag2 = _SEND_TEXT_MESSAGE_FROM_CHARACTER_2(echParam0, sParam2, num7, num8, 1, num6, 0, flag, num5, 0);
+		flag2 = _SEND_TEXT_MESSAGE_FROM_CHARACTER_2(epctParam0, sParam2, num7, num8, 1, num6, 0, flag, num5, 0);
 
 	if (!flag2)
 		return false;
@@ -958138,7 +958138,7 @@ BOOL _SEND_TEXT_MESSAGE_FROM_CHARACTER_2(eCharacter echParam0, const char* sPara
 	return 0;
 }
 
-int func_18807(eCharacter echParam0, const char* sParam1, int iParam2, int iParam3, char* sParam4, const char* sParam5, int iParam6, int iParam7, int iParam8, int iParam9, BOOL bParam10, int iParam11, int iParam12, int iParam13, const char* sParam14, const char* sParam15, int iParam16) // Position - 0x53A6AA (5482154)
+int func_18807(ePedComponentType epctParam0, const char* sParam1, int iParam2, int iParam3, char* sParam4, const char* sParam5, int iParam6, int iParam7, int iParam8, int iParam9, BOOL bParam10, int iParam11, int iParam12, int iParam13, const char* sParam14, const char* sParam15, int iParam16) // Position - 0x53A6AA (5482154)
 {
 	int num;
 	int num2;
@@ -958151,21 +958151,21 @@ int func_18807(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 	switch (iParam16)
 	{
 		case 0:
-			if (Global_21610 == CHAR_MICHAEL)
+			if (Global_21610 == PV_COMP_HEAD)
 				num = 0;
 			else
 				num = 1;
 			break;
 	
 		case 2:
-			if (Global_21610 == CHAR_TREVOR)
+			if (Global_21610 == PV_COMP_HAIR)
 				num = 0;
 			else
 				num = 1;
 			break;
 	
 		case 1:
-			if (Global_21610 == CHAR_FRANKLIN)
+			if (Global_21610 == PV_COMP_BERD)
 				num = 0;
 			else
 				num = 1;
@@ -958200,7 +958200,7 @@ int func_18807(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 
 	func_18809(Global_24051);
 	TEXT_LABEL_ASSIGN_STRING(&Global_114904.f_14148[Global_24051 /*104*/], sParam1, 64);
-	Global_114904.f_14148[Global_24051 /*104*/].f_17 = echParam0;
+	Global_114904.f_14148[Global_24051 /*104*/].f_17 = epctParam0;
 
 	if (iParam2 == 0)
 	{
@@ -958261,22 +958261,22 @@ int func_18807(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 		{
 			switch (Global_21610)
 			{
-				case CHAR_MICHAEL:
+				case PV_COMP_HEAD:
 					func_11567(0);
 					Global_10186 = 0;
 					break;
 			
-				case CHAR_FRANKLIN:
+				case PV_COMP_BERD:
 					func_11567(1);
 					Global_10186 = 1;
 					break;
 			
-				case CHAR_TREVOR:
+				case PV_COMP_HAIR:
 					func_11567(2);
 					Global_10186 = 2;
 					break;
 			
-				case CHAR_MULTIPLAYER:
+				case PV_COMP_UPPR:
 					func_11567(3);
 					Global_10186 = 3;
 					break;
@@ -958333,15 +958333,15 @@ int func_18807(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 		{
 			switch (Global_21610)
 			{
-				case CHAR_MICHAEL:
+				case PV_COMP_HEAD:
 					TEXT_LABEL_ASSIGN_STRING(&Global_21599, "Phone_SoundSet_Michael", 24);
 					break;
 			
-				case CHAR_TREVOR:
+				case PV_COMP_HAIR:
 					TEXT_LABEL_ASSIGN_STRING(&Global_21599, "Phone_SoundSet_Trevor", 24);
 					break;
 			
-				case CHAR_FRANKLIN:
+				case PV_COMP_BERD:
 					TEXT_LABEL_ASSIGN_STRING(&Global_21599, "Phone_SoundSet_Franklin", 24);
 					break;
 			
@@ -958366,38 +958366,38 @@ int func_18807(eCharacter echParam0, const char* sParam1, int iParam2, int iPara
 		}
 	}
 
-	if (Global_1978584 != -1 && echParam0 == Global_1978584)
+	if (Global_1978584 != PV_COMP_INVALID && epctParam0 == Global_1978584)
 		num2 = 1;
 
-	func_18808(echParam0, sParam1, num2, func_1871(PLAYER::PLAYER_ID()));
+	func_18808(epctParam0, sParam1, num2, func_1871(PLAYER::PLAYER_ID()));
 	return 1;
 }
 
-void func_18808(eCharacter echParam0, char* sParam1, BOOL bParam2, ePedComponentType epctParam3) // Position - 0x53AB99 (5483417)
+void func_18808(ePedComponentType epctParam0, char* sParam1, BOOL bParam2, ePedComponentType epctParam3) // Position - 0x53AB99 (5483417)
 {
-	eCharacter character;
+	ePedComponentType type;
 
 	if (!func_7562())
 		return;
 
-	character = echParam0;
-	character.f_1 = 1654525105;
-	character.f_2 = MISC::GET_HASH_KEY(sParam1);
-	character.f_3 = 0;
-	character.f_4 = bParam2;
-	character.f_5 = epctParam3;
-	character.f_6 = Global_1978567.f_7;
-	character.f_7 = Global_1978567.f_8;
-	character.f_8 = Global_1978567.f_9;
-	character.f_9 = Global_1978567.f_10;
-	character.f_10 = Global_1978567.f_11;
-	character.f_11 = Global_1978567.f_12;
-	character.f_12 = Global_1978567.f_13;
-	character.f_13 = Global_1978567.f_14;
-	STATS::PLAYSTATS_NPC_PHONE(&character);
+	type = epctParam0;
+	type.f_1 = 1654525105;
+	type.f_2 = MISC::GET_HASH_KEY(sParam1);
+	type.f_3 = 0;
+	type.f_4 = bParam2;
+	type.f_5 = epctParam3;
+	type.f_6 = Global_1978567.f_7;
+	type.f_7 = Global_1978567.f_8;
+	type.f_8 = Global_1978567.f_9;
+	type.f_9 = Global_1978567.f_10;
+	type.f_10 = Global_1978567.f_11;
+	type.f_11 = Global_1978567.f_12;
+	type.f_12 = Global_1978567.f_13;
+	type.f_13 = Global_1978567.f_14;
+	STATS::PLAYSTATS_NPC_PHONE(&type);
 
 	if (bParam2)
-		Global_1978584 = -1;
+		Global_1978584 = PV_COMP_INVALID;
 
 	return;
 }
@@ -958560,7 +958560,7 @@ int func_18812() // Position - 0x53AE7C (5484156)
 	return 1;
 }
 
-BOOL func_18813(eCharacter echParam0, const char* sParam1, int iParam2, char* sParam3, int iParam4, const char* sParam5, int iParam6, int iParam7, int iParam8, int iParam9, int iParam10, BOOL bParam11, int iParam12, int iParam13, int iParam14, const char* sParam15, const char* sParam16) // Position - 0x53AFE4 (5484516)
+BOOL func_18813(ePedComponentType epctParam0, const char* sParam1, int iParam2, char* sParam3, int iParam4, const char* sParam5, int iParam6, int iParam7, int iParam8, int iParam9, int iParam10, BOOL bParam11, int iParam12, int iParam13, int iParam14, const char* sParam15, const char* sParam16) // Position - 0x53AFE4 (5484516)
 {
 	int num;
 
@@ -958585,13 +958585,13 @@ BOOL func_18813(eCharacter echParam0, const char* sParam1, int iParam2, char* sP
 	MISC::CLEAR_BIT(&Global_9463, 10);
 	num = 3;
 
-	if (func_18807(echParam0, sParam1, iParam2, iParam6, sParam3, sParam5, iParam4, iParam7, iParam8, iParam9, bParam11, iParam12, iParam13, iParam14, sParam15, sParam16, num) == 1)
+	if (func_18807(epctParam0, sParam1, iParam2, iParam6, sParam3, sParam5, iParam4, iParam7, iParam8, iParam9, bParam11, iParam12, iParam13, iParam14, sParam15, sParam16, num) == 1)
 	{
 		if (bParam11 == true)
 		{
 			Global_10187 = iParam10;
-			Global_10090[3 /*6*/] = { _GET_CHARACTER_NAME(echParam0) };
-			Global_10167 = echParam0;
+			Global_10090[3 /*6*/] = { _GET_CHARACTER_NAME(epctParam0) };
+			Global_10167 = epctParam0;
 			TEXT_LABEL_ASSIGN_STRING(&Global_10168, sParam5, 64);
 			MISC::SET_BIT(&Global_9463, 1);
 			MISC::SET_BIT(&Global_9463, 7);
@@ -958603,7 +958603,7 @@ BOOL func_18813(eCharacter echParam0, const char* sParam1, int iParam2, char* sP
 	return 0;
 }
 
-BOOL func_18814(eCharacter echParam0, ePedComponentType epctParam1, const char* sParam2, int iParam3, char* sParam4, BOOL bParam5, int iParam6, const char* sParam7, const char* sParam8) // Position - 0x53B090 (5484688)
+BOOL func_18814(ePedComponentType epctParam0, ePedComponentType epctParam1, const char* sParam2, int iParam3, char* sParam4, BOOL bParam5, int iParam6, const char* sParam7, const char* sParam8) // Position - 0x53B090 (5484688)
 {
 	BOOL flag;
 
@@ -958615,7 +958615,7 @@ BOOL func_18814(eCharacter echParam0, ePedComponentType epctParam1, const char* 
 	func_18805();
 	flag = true;
 
-	if (func_18804(echParam0, epctParam1, sParam2, flag, iParam3, sParam4, bParam5, iParam6, sParam7, sParam8))
+	if (func_18804(epctParam0, epctParam1, sParam2, flag, iParam3, sParam4, bParam5, iParam6, sParam7, sParam8))
 	{
 		func_18792(120000);
 		return 1;
@@ -958624,7 +958624,7 @@ BOOL func_18814(eCharacter echParam0, ePedComponentType epctParam1, const char* 
 	return 0;
 }
 
-BOOL func_18815(var uParam0, eCharacter echParam1, char* sParam2, const char* sParam3, int iParam4) // Position - 0x53B0E2 (5484770)
+BOOL func_18815(var uParam0, ePedComponentType epctParam1, char* sParam2, const char* sParam3, int iParam4) // Position - 0x53B0E2 (5484770)
 {
 	BOOL flag;
 	int num;
@@ -958640,9 +958640,9 @@ BOOL func_18815(var uParam0, eCharacter echParam1, char* sParam2, const char* sP
 		num = 9;
 
 	if (IS_BIT_SET(iParam4, 4))
-		flag = func_18821(uParam0, echParam1, sParam2, sParam3, num, 0, 0, true);
+		flag = func_18821(uParam0, epctParam1, sParam2, sParam3, num, 0, 0, true);
 	else
-		flag = func_18820(uParam0, echParam1, sParam2, sParam3, num, 0, 0, true);
+		flag = func_18820(uParam0, epctParam1, sParam2, sParam3, num, 0, 0, true);
 
 	if (flag)
 	{
@@ -958691,9 +958691,9 @@ void func_18819(int iParam0) // Position - 0x53B1AF (5484975)
 	return;
 }
 
-BOOL func_18820(var uParam0, eCharacter echParam1, char* sParam2, const char* sParam3, int iParam4, int iParam5, int iParam6, BOOL bParam7) // Position - 0x53B1D0 (5485008)
+BOOL func_18820(var uParam0, ePedComponentType epctParam1, char* sParam2, const char* sParam3, int iParam4, int iParam5, int iParam6, BOOL bParam7) // Position - 0x53B1D0 (5485008)
 {
-	func_7568(uParam0, echParam1, sParam2, iParam5, iParam6, 0);
+	func_7568(uParam0, epctParam1, sParam2, iParam5, iParam6, 0);
 	Global_23031 = false;
 	Global_22990 = true;
 	Global_22997 = false;
@@ -958708,9 +958708,9 @@ BOOL func_18820(var uParam0, eCharacter echParam1, char* sParam2, const char* sP
 	return func_7560(sParam3, iParam4, bParam7);
 }
 
-BOOL func_18821(var uParam0, eCharacter echParam1, char* sParam2, const char* sParam3, int iParam4, int iParam5, int iParam6, BOOL bParam7) // Position - 0x53B21E (5485086)
+BOOL func_18821(var uParam0, ePedComponentType epctParam1, char* sParam2, const char* sParam3, int iParam4, int iParam5, int iParam6, BOOL bParam7) // Position - 0x53B21E (5485086)
 {
-	func_7568(uParam0, echParam1, sParam2, iParam5, iParam6, 0);
+	func_7568(uParam0, epctParam1, sParam2, iParam5, iParam6, 0);
 	Global_23031 = true;
 	Global_22990 = true;
 	Global_22997 = false;
@@ -958725,14 +958725,14 @@ BOOL func_18821(var uParam0, eCharacter echParam1, char* sParam2, const char* sP
 	return func_7560(sParam3, iParam4, bParam7);
 }
 
-BOOL func_18822(var uParam0, eCharacter echParam1, char* sParam2, const char* sParam3, char* sParam4) // Position - 0x53B26C (5485164)
+BOOL func_18822(var uParam0, ePedComponentType epctParam1, char* sParam2, const char* sParam3, char* sParam4) // Position - 0x53B26C (5485164)
 {
 	!PED::IS_PED_INJURED(PLAYER::PLAYER_PED_ID());
 
 	if (TASK::IS_PED_SPRINTING(PLAYER::PLAYER_PED_ID()))
 		return 0;
 
-	if (func_18824(uParam0, echParam1, sParam2, sParam3, 9, sParam4, 0, 0, true))
+	if (func_18824(uParam0, epctParam1, sParam2, sParam3, 9, sParam4, 0, 0, true))
 	{
 		func_18823();
 		func_18818();
@@ -958751,9 +958751,9 @@ void func_18823() // Position - 0x53B2BE (5485246)
 	return;
 }
 
-BOOL func_18824(var uParam0, eCharacter echParam1, char* sParam2, const char* sParam3, int iParam4, char* sParam5, int iParam6, int iParam7, BOOL bParam8) // Position - 0x53B2CA (5485258)
+BOOL func_18824(var uParam0, ePedComponentType epctParam1, char* sParam2, const char* sParam3, int iParam4, char* sParam5, int iParam6, int iParam7, BOOL bParam8) // Position - 0x53B2CA (5485258)
 {
-	func_7568(uParam0, echParam1, sParam2, iParam6, iParam7, 0);
+	func_7568(uParam0, epctParam1, sParam2, iParam6, iParam7, 0);
 	Global_23031 = false;
 	Global_22990 = true;
 	Global_22997 = false;
@@ -958901,7 +958901,7 @@ BOOL func_18839() // Position - 0x53B4E8 (5485800)
 	return func_2650();
 }
 
-eCharacter func_18840(int iParam0) // Position - 0x53B4F4 (5485812)
+ePedComponentType func_18840(int iParam0) // Position - 0x53B4F4 (5485812)
 {
 	int num;
 
@@ -958913,7 +958913,7 @@ eCharacter func_18840(int iParam0) // Position - 0x53B4F4 (5485812)
 	return num;
 }
 
-eCharacter func_18841(ePedComponentType epctParam0) // Position - 0x53B511 (5485841)
+ePedComponentType func_18841(ePedComponentType epctParam0) // Position - 0x53B511 (5485841)
 {
 	switch (epctParam0)
 	{
@@ -958921,55 +958921,55 @@ eCharacter func_18841(ePedComponentType epctParam0) // Position - 0x53B511 (5485
 			return func_18842();
 	
 		case 1:
-			return CHAR_CHENG;
+			return 21;
 	
 		case 2:
-			return _CHAR_TAOS_TRANSLATOR;
+			return 163;
 	
 		case 3:
-			return CHAR_TW;
+			return 165;
 	
 		case 4:
-			return CHAR_BOATSITE2;
+			return 79;
 	
 		case 5:
-			return _CHAR_UNK3;
+			return 137;
 	
 		case 6:
-			return CHAR_MIGUEL_MADROZA;
+			return 167;
 	
 		case 7:
-			return CHAR_PAVEL;
+			return 169;
 	
 		case 8:
-			return CHAR_ISLDJ4;
+			return 171;
 	
 		case 9:
-			return CHAR_SESSANTA;
+			return 172;
 	
 		case 10:
-			return CHAR_KDJ;
+			return 173;
 	
 		case 11:
-			return CHAR_FRANK_IMANI_CONF;
+			return 177;
 	
 		case 12:
-			return CHAR_ULP;
+			return 182;
 	
 		case 13:
-			return CHAR_DAX;
+			return 188;
 	
 		case 14:
-			return CHAR_AIRMECH;
+			return 190;
 	
 		case 15:
-			return CHAR_VINCENTXM4;
+			return 197;
 	
 		case 16:
-			return CHAR_S24_JENETTE;
+			return 201;
 	
 		case 17:
-			return CHAR_OSCAR2;
+			return 204;
 	
 		case 18:
 			return 210;
@@ -958978,10 +958978,10 @@ eCharacter func_18841(ePedComponentType epctParam0) // Position - 0x53B511 (5485
 		
 	}
 
-	return CHAR_LESTER;
+	return PV_COMP_MAX;
 }
 
-eCharacter func_18842() // Position - 0x53B5F5 (5486069)
+ePedComponentType func_18842() // Position - 0x53B5F5 (5486069)
 {
 	if (func_18843())
 		func_1420(157, Global_21610, 1);
@@ -960169,7 +960169,7 @@ BOOL func_18859(ePedComponentType epctParam0, var uParam1, char* sParam2, char* 
 		if (PED::IS_PED_SWIMMING(pedLocal_17765) || ENTITY::GET_ENTITY_SUBMERGED_LEVEL(pedLocal_17765) >= 1f)
 			return false;
 	
-		if (func_18841(Global_4718592.f_133089[epctParam0 /*237*/].f_127) != CHAR_LESTER)
+		if (func_18841(Global_4718592.f_133089[epctParam0 /*237*/].f_127) != PV_COMP_MAX)
 		{
 			if (IS_BIT_SET(Global_4718592.f_133089[epctParam0 /*237*/].f_23, 23))
 			{
@@ -960843,13 +960843,13 @@ void func_18884(var uParam0, var uParam1) // Position - 0x53E11D (5497117)
 		{
 			if (IS_BIT_SET(Global_4718592.f_133089[*uParam1 /*237*/].f_18, 28))
 			{
-				if (func_18841(Global_4718592.f_133089[*uParam1 /*237*/].f_127) != CHAR_LESTER && func_18841(Global_4718592.f_133089[*uParam1 /*237*/].f_127) != _CHAR_UNK3)
+				if (func_18841(Global_4718592.f_133089[*uParam1 /*237*/].f_127) != PV_COMP_MAX && func_18841(Global_4718592.f_133089[*uParam1 /*237*/].f_127) != 137)
 				{
 					if (!func_5002(func_18841(Global_4718592.f_133089[*uParam1 /*237*/].f_127), 3))
 					{
 						if (!IS_BIT_SET(iLocal_11063, Global_4718592.f_133089[*uParam1 /*237*/].f_127))
 						{
-							func_1415(func_18841(Global_4718592.f_133089[*uParam1 /*237*/].f_127), CHAR_MULTIPLAYER, false);
+							func_1415(func_18841(Global_4718592.f_133089[*uParam1 /*237*/].f_127), PV_COMP_UPPR, false);
 							MISC::SET_BIT(&iLocal_11063, Global_4718592.f_133089[*uParam1 /*237*/].f_127);
 						}
 						else
@@ -968090,7 +968090,7 @@ void func_19155(Vehicle veParam0, BOOL bParam1) // Position - 0x5491DF (5542367)
 				}
 			
 				num4 = 7;
-				func_3172(type, num, "VEH_HEALTH" /*VEHICLE HEALTH*/, type5, PV_COMP_INVALID, num4, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, HUD_COLOUR_WHITE, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
+				func_3172(type, num, "VEH_HEALTH" /*VEHICLE HEALTH*/, type5, PV_COMP_INVALID, num4, -1082130432, -1082130432, false, 1, 0, 0, false, 0, false, 0, HUD_COLOUR_PURE_WHITE, PV_COMP_BERD, false, PV_COMP_BERD, false, 0, HUD_COLOUR_WHITE, PV_COMP_INVALID, false, PV_COMP_INVALID, -1082130432, -1082130432, false, PV_COMP_BERD, 0, false, HUD_COLOUR_WHITE, PV_COMP_INVALID, 0, -1, true, 255, PV_COMP_HEAD, -1082130432);
 				MISC::SET_BIT(&iLocal_45394, 0);
 			}
 		}
@@ -982434,7 +982434,7 @@ void func_19234(int iParam0) // Position - 0x55D317 (5624599)
 	return;
 }
 
-BOOL func_19235(var uParam0, int iParam1) // Position - 0x55D32E (5624622)
+BOOL func_19235(Any* panParam0, int iParam1) // Position - 0x55D32E (5624622)
 {
 	int num;
 	int num2;
@@ -982444,9 +982444,9 @@ BOOL func_19235(var uParam0, int iParam1) // Position - 0x55D32E (5624622)
 	num2 = num / 32;
 	offset = num % 32;
 
-	if (IS_BIT_SET(uParam0->[num2], offset))
+	if (IS_BIT_SET(panParam0->[num2], offset))
 	{
-		MISC::CLEAR_BIT(&uParam0->[num2], offset);
+		MISC::CLEAR_BIT(&panParam0->[num2], offset);
 		return true;
 	}
 
@@ -982459,7 +982459,7 @@ void func_19236(int iParam0) // Position - 0x55D365 (5624677)
 	return;
 }
 
-BOOL func_19237(var uParam0, int iParam1) // Position - 0x55D37C (5624700)
+BOOL func_19237(Any* panParam0, int iParam1) // Position - 0x55D37C (5624700)
 {
 	int num;
 	int num2;
@@ -982469,9 +982469,9 @@ BOOL func_19237(var uParam0, int iParam1) // Position - 0x55D37C (5624700)
 	num2 = num / 32;
 	offset = num % 32;
 
-	if (!IS_BIT_SET(uParam0->[num2], offset))
+	if (!IS_BIT_SET(panParam0->[num2], offset))
 	{
-		MISC::SET_BIT(&uParam0->[num2], offset);
+		MISC::SET_BIT(&panParam0->[num2], offset);
 		return true;
 	}
 
@@ -986764,7 +986764,7 @@ void func_19358() // Position - 0x563A29 (5650985)
 					}
 					else
 					{
-						func_3094(iLocal_46351.f_1337[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*18*/][uLocal_54551[uLocal_57206[epctLocal_17766 /*265*/].f_1]], str, PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(iLocal_46351.f_1337[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*18*/][uLocal_54551[uLocal_57206[epctLocal_17766 /*265*/].f_1]], str, PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 					}
 				}
 			}
@@ -991810,11 +991810,11 @@ void func_19532(BOOL bParam0) // Position - 0x569FAF (5676975)
 			func_3095();
 		
 			if (type < PV_COMP_HEAD)
-				func_3091(99, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+				func_3091(99, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			else if (type == PV_COMP_HEAD)
-				func_3091(type, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_RED, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+				func_3091(type, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_RED, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 			else
-				func_3091(type, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+				func_3091(type, "FMMC_THERM_CHGS" /*THERMAL CHARGES*/, PV_COMP_INVALID, HUD_COLOUR_WHITE, 13, false, 0, 0, 0, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 0, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 		
 			MISC::SET_BIT(&(Global_2686090.f_7141), 3);
 		
@@ -992337,13 +992337,13 @@ void func_19549() // Position - 0x56ADC8 (5680584)
 			num = 4;
 		}
 	
-		func_3091(PV_COMP_BERD, str, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, false, "", 0, 0f, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, num, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+		func_3091(PV_COMP_BERD, str, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, false, "", 0, 0f, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, num, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 	}
 	else if (Global_1574508 == true)
 	{
 		str = "HUD_VEH_GUN" /*MACHINE GUN*/;
 		num = 9;
-		func_3091(Global_1574508.f_1, str, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, false, "", 0, 0f, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, num, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+		func_3091(Global_1574508.f_1, str, PV_COMP_INVALID, HUD_COLOUR_WHITE, 5, false, "", 0, 0f, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, num, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 	}
 
 	return;
@@ -992409,35 +992409,35 @@ void func_19551() // Position - 0x56AF8F (5681039)
 					type = iLocal_46351.f_1135[iLocal_46351.f_75[uLocal_57206[epctLocal_17766 /*265*/].f_1] /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1] - num;
 				
 					if (type > PV_COMP_HEAD)
-						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 				}
 				else if (num2 == 22)
 				{
 					type = iLocal_46351.f_1135[iLocal_46351.f_75[uLocal_57206[epctLocal_17766 /*265*/].f_1] /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1] - iLocal_46351.f_1861[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*5*/][0];
 				
 					if (type > PV_COMP_HEAD)
-						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 				}
 				else if (num2 == 23)
 				{
 					type = iLocal_46351.f_1135[iLocal_46351.f_75[uLocal_57206[epctLocal_17766 /*265*/].f_1] /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1] - iLocal_46351.f_1861[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*5*/][1];
 				
 					if (type > PV_COMP_HEAD)
-						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 				}
 				else if (num2 == 24)
 				{
 					type = iLocal_46351.f_1135[iLocal_46351.f_75[uLocal_57206[epctLocal_17766 /*265*/].f_1] /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1] - iLocal_46351.f_1861[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*5*/][2];
 				
 					if (type > PV_COMP_HEAD)
-						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 				}
 				else if (num2 == 25)
 				{
 					type = iLocal_46351.f_1135[iLocal_46351.f_75[uLocal_57206[epctLocal_17766 /*265*/].f_1] /*5*/][uLocal_57206[epctLocal_17766 /*265*/].f_1] - iLocal_46351.f_1861[uLocal_57206[epctLocal_17766 /*265*/].f_1 /*5*/][3];
 				
 					if (type > PV_COMP_HEAD)
-						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, HUD_COLOUR_WHITE, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, HUD_COLOUR_PURE_WHITE);
+						func_3094(type, "MC_PKILLS", PV_COMP_INVALID, PV_COMP_BERD, 2, false, 0, HUD_COLOUR_WHITE, false, 0, 0, HUD_COLOUR_PURE_WHITE, false, HUD_COLOUR_PURE_WHITE, PV_COMP_INVALID, PV_COMP_HEAD);
 				}
 			}
 		}
@@ -992472,7 +992472,7 @@ void func_19552(int iParam0) // Position - 0x56B2B1 (5681841)
 		num = 1.5f * num2;
 
 	if (num != 1f)
-		func_3091(PV_COMP_HEAD, "HUD_KSTREAK" /*KILLSTREAK*/, 4000, HUD_COLOUR_WHITE, 13, false, "", 1, num, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 5, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, HUD_COLOUR_WHITE, -1, HUD_COLOUR_PURE_WHITE);
+		func_3091(PV_COMP_HEAD, "HUD_KSTREAK" /*KILLSTREAK*/, 4000, HUD_COLOUR_WHITE, 13, false, "", 1, num, 0, 0, HUD_COLOUR_PURE_WHITE, false, PV_COMP_HEAD, false, 5, 0, false, HUD_COLOUR_PURE_WHITE, 255, false, PV_COMP_HEAD, false, false, PV_COMP_BERD, -1, PV_COMP_HEAD);
 
 	return;
 }
@@ -997962,13 +997962,13 @@ void func_19691(int iParam0, int iParam1, int iParam2) // Position - 0x5724DE (5
 
 void func_19692(Ped pedParam0, Cam caParam1, int iParam2) // Position - 0x5725B6 (5711286)
 {
+	ePedComponentType type;
 	int num;
 	int num2;
 	int num3;
 	int num4;
 	int num5;
 	int num6;
-	int num7;
 
 	if (pedParam0 == 0)
 		return;
@@ -997982,48 +997982,48 @@ void func_19692(Ped pedParam0, Cam caParam1, int iParam2) // Position - 0x5725B6
 	if (func_13166(pedParam0) + iParam2 > 15)
 		iParam2 = 15 - func_13166(pedParam0);
 
-	num = 20000;
+	type = 20000;
 
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS())
-		num = num * 3;
+		type = type * 3;
 	else if (MISC::ARE_STRINGS_EQUAL(SCRIPT::GET_THIS_SCRIPT_NAME(), "ob_drinking_shots"))
-		num = num * 2;
+		type = type * 2;
 
 	if (!func_6567(pedParam0))
 	{
-		func_9627(pedParam0, num, false, -1082130432);
-		func_9626(num, num, 0.3f, func_19696(), caParam1, false);
-		num2 = func_9629(pedParam0);
+		func_9627(pedParam0, type, false, -1082130432);
+		func_9626(type, type, 0.3f, func_19696(), caParam1, false);
+		num = func_9629(pedParam0);
 	
-		if (num2 == -1)
+		if (num == -1)
 		{
-			num3 = func_13167(num2);
+			num2 = func_13167(num);
 		
-			if (!(num3 == -1))
-				Global_45880[num3 /*5*/].f_3 = Global_45880[num3 /*5*/].f_3 + iParam2;
+			if (!(num2 == -1))
+				Global_45880[num2 /*5*/].f_3 = Global_45880[num2 /*5*/].f_3 + iParam2;
 		}
 	}
 	else
 	{
-		num4 = func_9629(pedParam0);
-		num5 = -1;
+		num3 = func_9629(pedParam0);
+		num4 = -1;
 	
-		if (num4 == -1)
+		if (num3 == -1)
 		{
-			num5 = func_13167(num4);
+			num4 = func_13167(num3);
 		
-			if (!(num5 == -1))
-				Global_45880[num5 /*5*/].f_3 = Global_45880[num5 /*5*/].f_3 + iParam2;
+			if (!(num4 == -1))
+				Global_45880[num4 /*5*/].f_3 = Global_45880[num4 /*5*/].f_3 + iParam2;
 		}
 	
 		if (Global_46061 == 0 || Global_46061 <= MISC::GET_GAME_TIMER())
 		{
-			func_9626(num, num, 0.3f, func_19696(), caParam1, false);
+			func_9626(type, type, 0.3f, func_19696(), caParam1, false);
 		}
 		else
 		{
-			Global_46061 = Global_46061 + num;
-			func_19694(pedParam0, num);
+			Global_46061 = Global_46061 + type;
+			func_19694(pedParam0, type);
 		}
 	}
 
@@ -998035,26 +998035,26 @@ void func_19692(Ped pedParam0, Cam caParam1, int iParam2) // Position - 0x5725B6
 			TEXT_LABEL_ASSIGN_STRING(&Global_46068, "DRUNK", 16);
 	}
 
-	num6 = func_9629(pedParam0);
+	num5 = func_9629(pedParam0);
 
-	if (num6 == -1)
+	if (num5 == -1)
 	{
-		num7 = func_13167(num6);
-		!(num7 == -1);
+		num6 = func_13167(num5);
+		!(num6 == -1);
 		return;
 	}
 
-	func_19693(1, num6, 3, pedParam0, iParam2);
+	func_19693(1, num5, 3, pedParam0, iParam2);
 	return;
 }
 
 void func_19693(int iParam0, int iParam1, int iParam2, Ped pedParam3, int iParam4) // Position - 0x572754 (5711700)
 {
-	func_6558(iParam0, iParam1, iParam2, pedParam3, 0, iParam4);
+	func_6558(iParam0, iParam1, iParam2, pedParam3, PV_COMP_HEAD, iParam4);
 	return;
 }
 
-void func_19694(Ped pedParam0, int iParam1) // Position - 0x57276B (5711723)
+void func_19694(Ped pedParam0, ePedComponentType epctParam1) // Position - 0x57276B (5711723)
 {
 	int num;
 	int num2;
@@ -998065,7 +998065,7 @@ void func_19694(Ped pedParam0, int iParam1) // Position - 0x57276B (5711723)
 	if (!ENTITY::DOES_ENTITY_EXIST(pedParam0))
 		return;
 
-	if (iParam1 < 0)
+	if (epctParam1 < PV_COMP_HEAD)
 		return;
 
 	num = func_9629(pedParam0);
@@ -998077,20 +998077,20 @@ void func_19694(Ped pedParam0, int iParam1) // Position - 0x57276B (5711723)
 	
 		if (!(num2 == -1))
 		{
-			Global_45849[num2 /*6*/].f_3 = Global_45849[num2 /*6*/].f_3 + iParam1;
-			Global_45849[num2 /*6*/].f_2 = Global_45849[num2 /*6*/].f_2 + iParam1;
+			Global_45849[num2 /*6*/].f_3 = Global_45849[num2 /*6*/].f_3 + epctParam1;
+			Global_45849[num2 /*6*/].f_2 = Global_45849[num2 /*6*/].f_2 + epctParam1;
 		}
 	
 		return;
 	}
 
-	func_19695(1, num, 2, iParam1);
+	func_19695(1, num, 2, epctParam1);
 	return;
 }
 
-void func_19695(int iParam0, int iParam1, int iParam2, int iParam3) // Position - 0x5727EA (5711850)
+void func_19695(int iParam0, int iParam1, int iParam2, ePedComponentType epctParam3) // Position - 0x5727EA (5711850)
 {
-	func_6558(iParam0, iParam1, iParam2, 0, iParam3, 1);
+	func_6558(iParam0, iParam1, iParam2, 0, epctParam3, 1);
 	return;
 }
 
@@ -1008535,8 +1008535,8 @@ void func_19950() // Position - 0x581F95 (5775253)
 				if (Global_1836529[i] != PV_COMP_HEAD)
 					Global_1836529[i] = PV_COMP_HEAD;
 			
-				if (Global_1836562[i] != 0)
-					Global_1836562[i] = 0;
+				if (Global_1836562[i] != PV_COMP_HEAD)
+					Global_1836562[i] = PV_COMP_HEAD;
 			}
 		}
 	}
@@ -1017955,7 +1017955,7 @@ int func_20169(int iParam0, ePedComponentType epctParam1) // Position - 0x58D44A
 
 void func_20170() // Position - 0x58ED64 (5827940)
 {
-	Hash model;
+	ePedComponentType model;
 	int num;
 
 	if (func_20174())
@@ -1018002,22 +1018002,22 @@ void func_20170() // Position - 0x58ED64 (5827940)
 	return;
 }
 
-void func_20171(Hash hParam0) // Position - 0x58EE32 (5828146)
+void func_20171(ePedComponentType epctParam0) // Position - 0x58EE32 (5828146)
 {
 	if (!func_2428())
 		return;
 
-	if (hParam0 == joaat("P_Franklin_02"))
+	if (epctParam0 == joaat("P_Franklin_02"))
 		Global_1836595 = true;
-	else if (hParam0 == joaat("IG_LamarDavis_02"))
+	else if (epctParam0 == joaat("IG_LamarDavis_02"))
 		Global_1836596 = 1;
 
 	return;
 }
 
-eHudColour func_20172(Hash hParam0) // Position - 0x58EE66 (5828198)
+eHudColour func_20172(ePedComponentType epctParam0) // Position - 0x58EE66 (5828198)
 {
-	if (hParam0 == joaat("P_Franklin_02") || hParam0 == joaat("IG_LamarDavis_02"))
+	if (epctParam0 == joaat("P_Franklin_02") || epctParam0 == joaat("IG_LamarDavis_02"))
 		return HUD_COLOUR_FRANKLIN;
 
 	return -1;
@@ -1020908,11 +1020908,11 @@ void func_20265(var uParam0) // Position - 0x592A1F (5843487)
 void func_20266() // Position - 0x592A65 (5843557)
 {
 	int num;
-	Player player;
-	int num2;
 	ePedComponentType type;
+	int num2;
+	ePedComponentType type2;
 
-	player = -1;
+	type = PV_COMP_INVALID;
 
 	if (!IS_BIT_SET(iLocal_45322, 0))
 	{
@@ -1020921,20 +1020921,20 @@ void func_20266() // Position - 0x592A65 (5843557)
 			if (func_412() && func_411())
 			{
 				num2 = func_2233(uLocal_57206[epctLocal_17767 /*265*/].f_1);
-				type = Global_1926563[num2 /*42*/].f_1;
+				type2 = Global_1926563[num2 /*42*/].f_1;
 			
 				if (iLocal_46351.f_1418 > 1 && !Global_1574971)
 				{
-					player = PLAYER::NETWORK_PLAYER_ID_TO_INT();
+					type = PLAYER::NETWORK_PLAYER_ID_TO_INT();
 				
-					if (player != -1)
-						Global_1845250[player /*880*/].f_11.f_5 = type;
+					if (type != PV_COMP_INVALID)
+						Global_1845250[type /*880*/].f_11.f_5 = type2;
 				}
 			
 				if (func_539(uLocal_57206[epctLocal_17766 /*265*/].f_1, iLocal_46351.f_2349, 0, -1))
-					num = func_2232(func_1793(iLocal_46351.f_2349), player);
+					num = func_2232(func_1793(iLocal_46351.f_2349), type);
 				else
-					num = func_2232(func_1793(uLocal_57206[epctLocal_17767 /*265*/].f_1), player);
+					num = func_2232(func_1793(uLocal_57206[epctLocal_17767 /*265*/].f_1), type);
 			
 				epctLocal_34572.f_3 = num;
 				MISC::SET_BIT(&iLocal_45322, 0);
@@ -1027600,7 +1027600,7 @@ void func_20460(BOOL bParam0) // Position - 0x59C648 (5883464)
 			if (PED::IS_PED_GETTING_INTO_A_VEHICLE(PLAYER::PLAYER_PED_ID()) || TASK::GET_SCRIPT_TASK_STATUS(PLAYER::PLAYER_PED_ID(), SCRIPT_TASK_ENTER_VEHICLE) == 1 || TASK::GET_SCRIPT_TASK_STATUS(PLAYER::PLAYER_PED_ID(), SCRIPT_TASK_ENTER_VEHICLE) == 0)
 				TASK::CLEAR_PED_TASKS(PLAYER::PLAYER_PED_ID());
 	
-		if (Global_2673271.f_1023.f_5 != -1)
+		if (Global_2673271.f_1023.f_5 != PV_COMP_INVALID)
 			Global_2673271.f_1023.f_17 = 1;
 	
 		if (!Global_2673271.f_1023.f_10)
@@ -1027625,7 +1027625,7 @@ void func_20461(BOOL bParam0) // Position - 0x59C713 (5883667)
 			if (PED::IS_PED_GETTING_INTO_A_VEHICLE(PLAYER::PLAYER_PED_ID()) || TASK::GET_SCRIPT_TASK_STATUS(PLAYER::PLAYER_PED_ID(), SCRIPT_TASK_ENTER_VEHICLE) == 1 || TASK::GET_SCRIPT_TASK_STATUS(PLAYER::PLAYER_PED_ID(), SCRIPT_TASK_ENTER_VEHICLE) == 0)
 				TASK::CLEAR_PED_TASKS(PLAYER::PLAYER_PED_ID());
 	
-		if (Global_2673271.f_1023.f_5 != -1)
+		if (Global_2673271.f_1023.f_5 != PV_COMP_INVALID)
 			Global_2673271.f_1023.f_17 = 1;
 	
 		if (!Global_2673271.f_1023.f_11)
@@ -1040442,7 +1040442,7 @@ void func_20650() // Position - 0x5AEFA9 (5959593)
 		if (!INTERIOR::IS_INTERIOR_ENTITY_SET_ACTIVE(interiorAtCoordsWithType, "unlocked"))
 			INTERIOR::ACTIVATE_INTERIOR_ENTITY_SET(interiorAtCoordsWithType, "unlocked");
 	
-		func_20761(CHAR_BEVERLY, 0);
+		func_20761(50, 0);
 		INTERIOR::REFRESH_INTERIOR(interiorAtCoordsWithType);
 		func_1691(true);
 	}
@@ -1040450,14 +1040450,14 @@ void func_20650() // Position - 0x5AEFA9 (5959593)
 	if (IS_BIT_SET(*Global_4718592.f_185511, 5))
 	{
 		interiorAtCoordsWithType2 = INTERIOR::GET_INTERIOR_AT_COORDS_WITH_TYPE(-811.2679f, 179.3344f, 75.7408f, "v_Michael");
-		func_20761(CHAR_ORTEGA, 0);
-		func_20761(CHAR_ONEIL, 0);
-		func_20761(CHAR_PATRICIA, 0);
-		func_20761(CHAR_PEGASUS_DELIVERY, 0);
-		func_20761(CHAR_LIFEINVADER, 0);
-		func_20761(CHAR_TANISHA, 0);
-		func_20761(CHAR_DENISE, 0);
-		func_20761(CHAR_MOLLY, 0);
+		func_20761(38, 0);
+		func_20761(39, 0);
+		func_20761(40, 0);
+		func_20761(41, 0);
+		func_20761(42, 0);
+		func_20761(43, 0);
+		func_20761(44, 0);
+		func_20761(45, 0);
 		INTERIOR::REFRESH_INTERIOR(interiorAtCoordsWithType2);
 		func_1691(true);
 	}
@@ -1040468,8 +1040468,8 @@ void func_20650() // Position - 0x5AEFA9 (5959593)
 		func_1685(4, false);
 		func_20759(4, false);
 		INTERIOR::REFRESH_INTERIOR(interiorAtCoordsWithType3);
-		func_20761(CHAR_BOATSITE, 0);
-		func_20761(CHAR_MILSITE, 0);
+		func_20761(139, 0);
+		func_20761(140, 0);
 		func_1691(true);
 	}
 
@@ -1040477,8 +1040477,8 @@ void func_20650() // Position - 0x5AEFA9 (5959593)
 	{
 		interiorAtCoordsWithType4 = INTERIOR::GET_INTERIOR_AT_COORDS_WITH_TYPE(119.6f, -1286.6f, 29.3f, "v_strip3");
 		INTERIOR::REFRESH_INTERIOR(interiorAtCoordsWithType4);
-		func_20761(CHAR_CARSITE3, 0);
-		func_20761(_CHAR_GANGAPP_SECUROSERV, 0);
+		func_20761(81, 0);
+		func_20761(82, 0);
 		func_1691(true);
 	}
 
@@ -1045458,11 +1045458,11 @@ BOOL func_20729() // Position - 0x5B65D0 (5989840)
 	char* iplName;
 	int randomIntInRange;
 
-	if (Global_1978632 == 0)
+	if (Global_1978632 == false)
 	{
 		if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS())
 		{
-			if (Global_2649159.f_1263 == 0)
+			if (Global_2649159.f_1263 == false)
 				return false;
 			else
 				Global_1978632 = Global_2649159.f_1263;
@@ -1045472,13 +1045472,13 @@ BOOL func_20729() // Position - 0x5B65D0 (5989840)
 			randomIntInRange = MISC::GET_RANDOM_INT_IN_RANGE(0, 1000);
 		
 			if (randomIntInRange < 500)
-				Global_1978632 = 1;
+				Global_1978632 = true;
 			else
 				Global_1978632 = 2;
 		}
 	}
 
-	if (Global_1978632 == 1)
+	if (Global_1978632 == true)
 		iplName = "h4_islandx_disc_StrandedWhale";
 	else if (Global_1978632 == 2)
 		iplName = "h4_islandx_disc_StrandedShark";
@@ -1046287,57 +1046287,57 @@ BOOL func_20760(int iParam0) // Position - 0x5B74D5 (5993685)
 	return false;
 }
 
-void func_20761(eCharacter echParam0, int iParam1) // Position - 0x5B7506 (5993734)
+void func_20761(ePedComponentType epctParam0, int iParam1) // Position - 0x5B7506 (5993734)
 {
 	int num;
 
-	if (echParam0 != 226)
+	if (epctParam0 != 226)
 	{
 		if (Global_80280)
-			num = Global_44403[echParam0];
+			num = Global_44403[epctParam0];
 		else
-			num = Global_114904.f_7268[echParam0];
+			num = Global_114904.f_7268[epctParam0];
 	
-		if (num != iParam1 || IS_BIT_SET(Global_40229[echParam0 / 32], echParam0 % 32))
+		if (num != iParam1 || IS_BIT_SET(Global_40229[epctParam0 / 32], epctParam0 % 32))
 		{
 			if (iParam1 == 4 || iParam1 == 3 || iParam1 == 5 || iParam1 == 6 || iParam1 == 2)
 			{
-				MISC::SET_BIT(&Global_40238[echParam0 / 32], echParam0 % 32);
-				Global_40701[echParam0] = iParam1;
+				MISC::SET_BIT(&Global_40238[epctParam0 / 32], epctParam0 % 32);
+				Global_40701[epctParam0] = iParam1;
 			}
 			else if (Global_80280)
 			{
-				Global_44403[echParam0] = iParam1;
+				Global_44403[epctParam0] = iParam1;
 			}
 			else
 			{
-				Global_114904.f_7268[echParam0] = iParam1;
+				Global_114904.f_7268[epctParam0] = iParam1;
 			}
 		
-			MISC::SET_BIT(&Global_40229[echParam0 / 32], echParam0 % 32);
-			func_20763(echParam0);
+			MISC::SET_BIT(&Global_40229[epctParam0 / 32], epctParam0 % 32);
+			func_20763(epctParam0);
 		
-			if (IS_BIT_SET(Global_40229[echParam0 / 32], echParam0 % 32))
-				func_20762(echParam0);
+			if (IS_BIT_SET(Global_40229[epctParam0 / 32], epctParam0 % 32))
+				func_20762(epctParam0);
 		}
 	}
 
 	return;
 }
 
-void func_20762(eCharacter echParam0) // Position - 0x5B75F3 (5993971)
+void func_20762(ePedComponentType epctParam0) // Position - 0x5B75F3 (5993971)
 {
-	if (!IS_BIT_SET(Global_41172.f_228[echParam0 / 32], echParam0 % 23))
+	if (!IS_BIT_SET(Global_41172.f_228[epctParam0 / 32], epctParam0 % 23))
 	{
-		MISC::SET_BIT(&Global_41172.f_228[echParam0 / 32], echParam0 % 23);
-		Global_41172[Global_41172.f_227] = echParam0;
+		MISC::SET_BIT(&Global_41172.f_228[epctParam0 / 32], epctParam0 % 23);
+		Global_41172[Global_41172.f_227] = epctParam0;
 		Global_41172.f_227 = Global_41172.f_227 + 1;
 	}
 
 	return;
 }
 
-void func_20763(eCharacter echParam0) // Position - 0x5B763E (5994046)
+void func_20763(ePedComponentType epctParam0) // Position - 0x5B763E (5994046)
 {
 	Vector3 vector;
 	BOOL flag;
@@ -1046356,10 +1046356,10 @@ void func_20763(eCharacter echParam0) // Position - 0x5B763E (5994046)
 	if (PED::IS_PED_INJURED(PLAYER::PLAYER_PED_ID()))
 		return;
 
-	vector = { func_20769(echParam0) };
+	vector = { func_20769(epctParam0) };
 
 	if (IS_BIT_SET(vector.f_4, 2))
-		func_20767(echParam0, &vector);
+		func_20767(epctParam0, &vector);
 
 	if (!OBJECT::IS_DOOR_REGISTERED_WITH_SYSTEM(vector.f_5))
 		if (CUTSCENE::IS_CUTSCENE_PLAYING())
@@ -1046369,15 +1046369,15 @@ void func_20763(eCharacter echParam0) // Position - 0x5B763E (5994046)
 	flag2 = false;
 	distanceBetweenCoords = MISC::GET_DISTANCE_BETWEEN_COORDS(vector, ENTITY::GET_ENTITY_COORDS(PLAYER::PLAYER_PED_ID(), true), true);
 
-	if (IS_BIT_SET(Global_40238[echParam0 / 32], echParam0 % 32) && Global_40701[echParam0] == 2 && distanceBetweenCoords > 210f)
+	if (IS_BIT_SET(Global_40238[epctParam0 / 32], epctParam0 % 32) && Global_40701[epctParam0] == 2 && distanceBetweenCoords > 210f)
 	{
-		MISC::CLEAR_BIT(&Global_40238[echParam0 / 32], echParam0 % 32);
-		Global_40247[echParam0] = 0;
+		MISC::CLEAR_BIT(&Global_40238[epctParam0 / 32], epctParam0 % 32);
+		Global_40247[epctParam0] = 0;
 	}
 
 	if (SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH(joaat("startup_positioning")) == 0)
 	{
-		if (IS_BIT_SET(Global_40474[echParam0 / 32], echParam0 % 32))
+		if (IS_BIT_SET(Global_40474[epctParam0 / 32], epctParam0 % 32))
 		{
 			if (distanceBetweenCoords < 25f)
 			{
@@ -1046390,24 +1046390,24 @@ void func_20763(eCharacter echParam0) // Position - 0x5B763E (5994046)
 			
 				if (interior == interiorAtCoords && interior != 0)
 				{
-					MISC::SET_BIT(&Global_40238[echParam0 / 32], echParam0 % 32);
-					Global_40701[echParam0] = 3;
-					MISC::SET_BIT(&Global_40229[echParam0 / 32], echParam0 % 32);
+					MISC::SET_BIT(&Global_40238[epctParam0 / 32], epctParam0 % 32);
+					Global_40701[epctParam0] = 3;
+					MISC::SET_BIT(&Global_40229[epctParam0 / 32], epctParam0 % 32);
 				}
 			}
 		
-			MISC::CLEAR_BIT(&Global_40474[echParam0 / 32], echParam0 % 32);
+			MISC::CLEAR_BIT(&Global_40474[epctParam0 / 32], epctParam0 % 32);
 		}
 	}
 
-	if (IS_BIT_SET(Global_40238[echParam0 / 32], echParam0 % 32))
+	if (IS_BIT_SET(Global_40238[epctParam0 / 32], epctParam0 % 32))
 	{
-		num = Global_40701[echParam0];
+		num = Global_40701[epctParam0];
 	}
 	else if (IS_BIT_SET(vector.f_4, 0))
 	{
 		if (Global_114904.f_9092)
-			num = func_20765(echParam0);
+			num = func_20765(epctParam0);
 		else
 			num = 0;
 	
@@ -1046423,14 +1046423,14 @@ void func_20763(eCharacter echParam0) // Position - 0x5B763E (5994046)
 	}
 	else
 	{
-		num = Global_114904.f_7268[echParam0];
+		num = Global_114904.f_7268[epctParam0];
 	}
 
-	if (Global_40928[echParam0] != num)
+	if (Global_40928[epctParam0] != num)
 		flag = true;
 
-	if (IS_BIT_SET(Global_40229[echParam0 / 32], echParam0 % 32))
-		if (!IS_BIT_SET(Global_40238[echParam0 / 32], echParam0 % 32) || Global_40247[echParam0] == 0 && Global_40701[echParam0] != 2)
+	if (IS_BIT_SET(Global_40229[epctParam0 / 32], epctParam0 % 32))
+		if (!IS_BIT_SET(Global_40238[epctParam0 / 32], epctParam0 % 32) || Global_40247[epctParam0] == 0 && Global_40701[epctParam0] != 2)
 			flag = true;
 
 	if (flag)
@@ -1046529,18 +1046529,18 @@ void func_20763(eCharacter echParam0) // Position - 0x5B763E (5994046)
 	
 		if (flag2)
 		{
-			MISC::CLEAR_BIT(&Global_40229[echParam0 / 32], echParam0 % 32);
-			Global_40928[echParam0] = num;
+			MISC::CLEAR_BIT(&Global_40229[epctParam0 / 32], epctParam0 % 32);
+			Global_40928[epctParam0] = num;
 		}
 	}
 
-	if (IS_BIT_SET(Global_40238[echParam0 / 32], echParam0 % 32) && Global_40701[echParam0] != 2)
+	if (IS_BIT_SET(Global_40238[epctParam0 / 32], epctParam0 % 32) && Global_40701[epctParam0] != 2)
 	{
-		MISC::SET_BIT(&Global_40229[echParam0 / 32], echParam0 % 32);
-		func_20762(echParam0);
+		MISC::SET_BIT(&Global_40229[epctParam0 / 32], epctParam0 % 32);
+		func_20762(epctParam0);
 	
-		if (Global_40247[echParam0] < 2)
-			Global_40247[echParam0] = Global_40247[echParam0] + 1;
+		if (Global_40247[epctParam0] < 2)
+			Global_40247[epctParam0] = Global_40247[epctParam0] + 1;
 	}
 
 	return;
@@ -1046574,21 +1046574,21 @@ BOOL func_20764() // Position - 0x5B7B04 (5995268)
 
 int func_20765(int iParam0) // Position - 0x5B7B83 (5995395)
 {
-	eCharacter character;
+	ePedComponentType type;
 
-	character = _GET_CURRENT_PLAYER_CHARACTER();
+	type = _GET_CURRENT_PLAYER_CHARACTER();
 
 	if (func_20766(iParam0))
 		return 1;
 
-	if (iParam0 == CHAR_BARRY)
+	if (iParam0 == 49)
 	{
-		if (character == CHAR_FRANKLIN)
+		if (type == PV_COMP_BERD)
 			if (IS_BIT_SET(Global_114904.f_7236[5], 0) || IS_BIT_SET(Global_114904.f_7236[6], 0))
 				return 0;
 	
-		if (func_1425(character))
-			if (IS_BIT_SET(Global_97431[5], character))
+		if (func_1425(type))
+			if (IS_BIT_SET(Global_97431[5], type))
 				return 0;
 	}
 
@@ -1046603,12 +1046603,12 @@ int func_20765(int iParam0) // Position - 0x5B7B83 (5995395)
 		case 44:
 		case 45:
 		case 46:
-			if (character == CHAR_MICHAEL)
+			if (type == PV_COMP_HEAD)
 				if (IS_BIT_SET(Global_114904.f_7236[0], 0))
 					return 0;
 		
-			if (func_1425(character))
-				if (IS_BIT_SET(Global_97431[0], character))
+			if (func_1425(type))
+				if (IS_BIT_SET(Global_97431[0], type))
 					if (iParam0 != 40)
 						return 0;
 					else
@@ -1046618,54 +1046618,54 @@ int func_20765(int iParam0) // Position - 0x5B7B83 (5995395)
 		case 47:
 		case 48:
 		case 49:
-			if (character == CHAR_FRANKLIN)
+			if (type == PV_COMP_BERD)
 				if (IS_BIT_SET(Global_114904.f_7236[5], 0))
 					return 0;
 		
-			if (func_1425(character))
-				if (IS_BIT_SET(Global_97431[5], character))
+			if (func_1425(type))
+				if (IS_BIT_SET(Global_97431[5], type))
 					return 0;
 			break;
 	
 		case 50:
-			if (character == CHAR_FRANKLIN)
+			if (type == PV_COMP_BERD)
 				if (IS_BIT_SET(Global_114904.f_7236[6], 0))
 					return 0;
 		
-			if (func_1425(character))
-				if (IS_BIT_SET(Global_97431[6], character))
+			if (func_1425(type))
+				if (IS_BIT_SET(Global_97431[6], type))
 					return 0;
 			break;
 	
 		case 51:
 		case 52:
-			if (character == CHAR_TREVOR)
+			if (type == PV_COMP_HAIR)
 			{
 				if (IS_BIT_SET(Global_114904.f_7236[2], 0))
 					return 0;
 			
-				if (func_1425(character))
-					if (IS_BIT_SET(Global_97431[2], character))
+				if (func_1425(type))
+					if (IS_BIT_SET(Global_97431[2], type))
 						return 0;
 			}
-			else if (character == CHAR_MICHAEL)
+			else if (type == PV_COMP_HEAD)
 			{
 				if (IS_BIT_SET(Global_114904.f_7236[1], 0))
 					return 0;
 			
-				if (func_1425(character))
-					if (IS_BIT_SET(Global_97431[1], character))
+				if (func_1425(type))
+					if (IS_BIT_SET(Global_97431[1], type))
 						return 0;
 			}
 			break;
 	
 		case 53:
-			if (character == CHAR_TREVOR)
+			if (type == PV_COMP_HAIR)
 				if (IS_BIT_SET(Global_114904.f_7236[3], 0))
 					return 0;
 		
-			if (func_1425(character))
-				if (IS_BIT_SET(Global_97431[3], character))
+			if (func_1425(type))
+				if (IS_BIT_SET(Global_97431[3], type))
 					return 0;
 			break;
 	
@@ -1046676,11 +1046676,11 @@ int func_20765(int iParam0) // Position - 0x5B7B83 (5995395)
 	return 1;
 }
 
-BOOL func_20766(eCharacter echParam0) // Position - 0x5B7DAB (5995947)
+BOOL func_20766(ePedComponentType epctParam0) // Position - 0x5B7DAB (5995947)
 {
 	Hash entityModel;
 
-	if (echParam0 == CHAR_PATRICIA || echParam0 == CHAR_BARRY || echParam0 == CHAR_DOM)
+	if (epctParam0 == 40 || epctParam0 == 49 || epctParam0 == 52)
 	{
 		if (!PED::IS_PED_INJURED(PLAYER::PLAYER_PED_ID()))
 		{
@@ -1053136,7 +1053136,7 @@ void func_20859(int iParam0, ePedComponentType epctParam1, BOOL bParam2, BOOL bP
 							HUD::REMOVE_BLIP(&(Global_2709274.f_553));
 					
 						type7 = 100 + Global_2709901;
-						func_5001(200, CHAR_MULTIPLAYER);
+						func_5001(200, PV_COMP_UPPR);
 					}
 				}
 			
@@ -1055818,7 +1055818,7 @@ int func_20894(const char* sParam0, ePedComponentType epctParam1, ePedComponentT
 	HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam1);
 	HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam2);
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(4, sParam0, 1, "", epctParam1, epctParam2, 0, 0, 1, 0, 0, 0);
+	func_3304(4, sParam0, 1, "", epctParam1, epctParam2, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	return num;
 }
 
@@ -1059326,7 +1059326,7 @@ int func_20926(const char* sParam0) // Position - 0x5CCFF3 (6082547)
 	HUD::BEGIN_TEXT_COMMAND_THEFEED_POST(text);
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(sParam0);
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(2, text, 0, sParam0, 0, 0, 0, 0, 1, 0, 0, 0);
+	func_3304(2, text, 0, sParam0, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	return num;
 }
 
@@ -1068115,17 +1068115,17 @@ void func_21081(int iParam0) // Position - 0x5DA252 (6136402)
 	return;
 }
 
-int func_21082(char* sParam0, char* sParam1, int iParam2, int iParam3) // Position - 0x5DA455 (6136917)
+int func_21082(char* sParam0, char* sParam1, ePedComponentType epctParam2, ePedComponentType epctParam3) // Position - 0x5DA455 (6136917)
 {
 	int num;
 
 	num = -1;
 	HUD::BEGIN_TEXT_COMMAND_THEFEED_POST(sParam0);
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(sParam1);
-	HUD::ADD_TEXT_COMPONENT_INTEGER(iParam2);
-	HUD::ADD_TEXT_COMPONENT_INTEGER(iParam3);
+	HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam2);
+	HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam3);
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(10, sParam0, 1, sParam1, iParam2, iParam3, 0, 0, 1, 0, 0, 0);
+	func_3304(10, sParam0, 1, sParam1, epctParam2, epctParam3, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	return num;
 }
 
@@ -1068915,10 +1068915,10 @@ void func_21122(int iParam0) // Position - 0x5DB386 (6140806)
 	ePedComponentType i;
 	ePedComponentType type;
 	int timeB;
-	int num;
-	int num2;
-	var unk10;
 	ePedComponentType type2;
+	int num;
+	var unk10;
+	ePedComponentType type3;
 
 	if (SCRIPT::GET_EVENT_DATA(SCRIPT_EVENT_QUEUE_NETWORK, iParam0, &eventData, 10))
 	{
@@ -1068985,27 +1068985,27 @@ void func_21122(int iParam0) // Position - 0x5DB386 (6140806)
 				iLocal_46351.f_1413 = iLocal_46351.f_1413 - eventData.f_4;
 		}
 	
-		num = eventData.f_4 / 1000;
+		type2 = eventData.f_4 / 1000;
 	
 		if (eventData.f_7)
 		{
-			func_21126("AT_INC_STEAL", eventData.f_1, PLAYER::INT_TO_PLAYERINDEX(eventData.f_8), num, -2147483647, HUD_COLOUR_PURE_WHITE, false, false);
+			func_21126("AT_INC_STEAL", eventData.f_1, PLAYER::INT_TO_PLAYERINDEX(eventData.f_8), type2, -2147483647, HUD_COLOUR_PURE_WHITE, false, false);
 		}
 		else if (eventData.f_6 != -1)
 		{
-			func_21125("AT_INCT", NETWORK::NETWORK_GET_PLAYER_INDEX(PLAYER::INT_TO_PARTICIPANTINDEX(eventData.f_6)), num, HUD_COLOUR_PURE_WHITE, false, false);
+			func_21125("AT_INCT", NETWORK::NETWORK_GET_PLAYER_INDEX(PLAYER::INT_TO_PARTICIPANTINDEX(eventData.f_6)), type2, HUD_COLOUR_PURE_WHITE, false, false);
 		}
 		else
 		{
-			num2 = 70;
-			func_21124("CPI_TG", eventData.f_4, false, num2);
+			num = 70;
+			func_21124("CPI_TG", eventData.f_4, false, num);
 		}
 	
 		if (uLocal_57206[epctLocal_17767 /*265*/].f_1 == eventData.f_3 && bLocal_17771)
 		{
 			unk10 = { func_21123(pedLocal_17765) };
-			type2 = func_2851(eventData.f_3, epctLocal_17763, false);
-			func_3424(num, unk10, type2, &uLocal_13533, 0, 0, 0, 1060879236, 1024685244, 1059648963, false, -1, 0, 0, 0, -1082130432, 0);
+			type3 = func_2851(eventData.f_3, epctLocal_17763, false);
+			func_3424(type2, unk10, type3, &uLocal_13533, 0, 0, 0, 1060879236, 1024685244, 1059648963, false, -1, 0, 0, 0, -1082130432, 0);
 		}
 	}
 
@@ -1069031,7 +1069031,7 @@ Vector3 func_21123(Ped pedParam0) // Position - 0x5DB545 (6141253)
 	return num;
 }
 
-int func_21124(char* sParam0, int iParam1, BOOL bParam2, int iParam3) // Position - 0x5DB5A9 (6141353)
+int func_21124(char* sParam0, ePedComponentType epctParam1, BOOL bParam2, int iParam3) // Position - 0x5DB5A9 (6141353)
 {
 	int num;
 	var unk;
@@ -1069040,18 +1069040,18 @@ int func_21124(char* sParam0, int iParam1, BOOL bParam2, int iParam3) // Positio
 	HUD::BEGIN_TEXT_COMMAND_THEFEED_POST(sParam0);
 
 	if (iParam3 != -1)
-		HUD::ADD_TEXT_COMPONENT_SUBSTRING_TIME(iParam1, iParam3);
+		HUD::ADD_TEXT_COMPONENT_SUBSTRING_TIME(epctParam1, iParam3);
 	else if (!bParam2)
-		HUD::ADD_TEXT_COMPONENT_SUBSTRING_TIME(iParam1, 7);
+		HUD::ADD_TEXT_COMPONENT_SUBSTRING_TIME(epctParam1, 7);
 	else
-		HUD::ADD_TEXT_COMPONENT_SUBSTRING_TIME(iParam1, 2055);
+		HUD::ADD_TEXT_COMPONENT_SUBSTRING_TIME(epctParam1, 2055);
 
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(17, sParam0, 1, &unk, iParam1, 0, 0, 0, 1, 0, 0, 0);
+	func_3304(17, sParam0, 1, &unk, epctParam1, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	return num;
 }
 
-int func_21125(char* sParam0, ePedComponentType epctParam1, int iParam2, eHudColour ehcParam3, BOOL bParam4, BOOL bParam5) // Position - 0x5DB602 (6141442)
+int func_21125(char* sParam0, ePedComponentType epctParam1, ePedComponentType epctParam2, eHudColour ehcParam3, BOOL bParam4, BOOL bParam5) // Position - 0x5DB602 (6141442)
 {
 	int num;
 	var unk;
@@ -1069073,15 +1069073,15 @@ int func_21125(char* sParam0, ePedComponentType epctParam1, int iParam2, eHudCol
 		if (!(ehcParam3 == HUD_COLOUR_PURE_WHITE))
 			HUD::SET_COLOUR_OF_NEXT_TEXT_COMPONENT(ehcParam3);
 	
-		HUD::ADD_TEXT_COMPONENT_INTEGER(iParam2);
+		HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam2);
 		num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-		func_3304(27, sParam0, 1, &unk, iParam2, 0, 0, 0, 1, 0, 0, 0);
+		func_3304(27, sParam0, 1, &unk, epctParam2, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	}
 
 	return num;
 }
 
-int func_21126(char* sParam0, ePedComponentType epctParam1, ePedComponentType epctParam2, int iParam3, int iParam4, eHudColour ehcParam5, BOOL bParam6, BOOL bParam7) // Position - 0x5DB69A (6141594)
+int func_21126(char* sParam0, ePedComponentType epctParam1, ePedComponentType epctParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, eHudColour ehcParam5, BOOL bParam6, BOOL bParam7) // Position - 0x5DB69A (6141594)
 {
 	int num;
 	var unk;
@@ -1069113,14 +1069113,14 @@ int func_21126(char* sParam0, ePedComponentType epctParam1, ePedComponentType ep
 		if (!(ehcParam5 == HUD_COLOUR_PURE_WHITE))
 			HUD::SET_COLOUR_OF_NEXT_TEXT_COMPONENT(ehcParam5);
 	
-		HUD::ADD_TEXT_COMPONENT_INTEGER(iParam3);
+		HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam3);
 	
 		if (!(ehcParam5 == HUD_COLOUR_PURE_WHITE))
 			HUD::SET_COLOUR_OF_NEXT_TEXT_COMPONENT(ehcParam5);
 	
-		HUD::ADD_TEXT_COMPONENT_INTEGER(iParam4);
+		HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam4);
 		num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-		func_3304(41, sParam0, 1, &unk, iParam3, iParam4, 0, 0f, 1, &unk17, 0, 0);
+		func_3304(41, sParam0, 1, &unk, epctParam3, epctParam4, PV_COMP_HEAD, 0f, 1, &unk17, 0, 0);
 	}
 
 	return num;
@@ -1069131,7 +1069131,7 @@ void func_21127(int iParam0) // Position - 0x5DB78E (6141838)
 	struct<9> eventData;
 	ePedComponentType i;
 	int num;
-	int num2;
+	ePedComponentType type;
 
 	if (SCRIPT::GET_EVENT_DATA(SCRIPT_EVENT_QUEUE_NETWORK, iParam0, &eventData, 9))
 	{
@@ -1069192,13 +1069192,13 @@ void func_21127(int iParam0) // Position - 0x5DB78E (6141838)
 				iLocal_46351.f_1413 = iLocal_46351.f_1413 + eventData.f_4;
 		}
 	
-		num2 = eventData.f_4 / 1000;
+		type = eventData.f_4 / 1000;
 	
 		if (!eventData.f_7)
 			if (eventData.f_8)
-				func_21125("DT_DEST", eventData.f_1, num2, HUD_COLOUR_PURE_WHITE, false, false);
+				func_21125("DT_DEST", eventData.f_1, type, HUD_COLOUR_PURE_WHITE, false, false);
 			else
-				func_21125("VNJOB_MRSPWN", eventData.f_1, num2, HUD_COLOUR_PURE_WHITE, false, false);
+				func_21125("VNJOB_MRSPWN", eventData.f_1, type, HUD_COLOUR_PURE_WHITE, false, false);
 	
 		fLocal_13373 = 5f;
 	}
@@ -1071496,7 +1071496,7 @@ int func_21163(char* sParam0, ePedComponentType epctParam1, ePedComponentType ep
 			}
 		}
 	
-		func_3304(14, sParam0, 1, &playerName, 0, 0, 0, 0, 1, 0, 0, 0);
+		func_3304(14, sParam0, 1, &playerName, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	}
 
 	return num;
@@ -1071662,7 +1071662,7 @@ int func_21169(char* sParam0, const char* sParam1, Player plParam2, ePedComponen
 	HUD::SET_COLOUR_OF_NEXT_TEXT_COMPONENT(epctParam3);
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(sParam1);
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(34, sParam0, 1, &unk, 0, 0, 0, 0f, 0, sParam1, 0, 0);
+	func_3304(34, sParam0, 1, &unk, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0f, 0, sParam1, 0, 0);
 	return num;
 }
 
@@ -1075472,7 +1075472,7 @@ int func_21307(char* sParam0, ePedComponentType epctParam1, ePedComponentType ep
 			}
 		}
 	
-		func_3304(14, sParam0, 1, &playerName, 0, 0, 0, 0, 1, 0, 0, 0);
+		func_3304(14, sParam0, 1, &playerName, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	}
 
 	return num;
@@ -1076224,7 +1076224,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 	BOOL flag;
 	BOOL flag2;
 	var unk13;
-	int num;
+	ePedComponentType type2;
 	ePedComponentType hudColorIndex;
 	int r;
 	int g;
@@ -1076233,9 +1076233,9 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 	var unk19;
 	var unk25;
 	var unk31;
-	ePedComponentType type2;
-	var unk37;
 	ePedComponentType type3;
+	var unk37;
+	ePedComponentType type4;
 	var unk53;
 	var unk57;
 	char* str;
@@ -1076250,7 +1076250,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 		if (func_21344(eventData.f_3))
 			return;
 	
-		num = 0;
+		type2 = PV_COMP_HEAD;
 		type = eventData.f_1;
 	
 		if (_NETWORK_IS_PLAYER_VALID(type, false, false))
@@ -1076301,24 +1076301,24 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 		
 			if (eventData.f_8 > -1 && eventData.f_8 < 4 && eventData.f_7 > -1 && eventData.f_7 < 17 && eventData.f_3 != -45588949 && eventData.f_3 != 2038481323 && eventData.f_3 != 335609191)
 			{
-				type2 = Global_4718592.f_3605[eventData.f_8 /*26968*/].f_19151[eventData.f_7];
+				type3 = Global_4718592.f_3605[eventData.f_8 /*26968*/].f_19151[eventData.f_7];
 			
 				if (eventData.f_3 == 880419819 || eventData.f_3 == 1380865615 || eventData.f_3 == 855223209)
-					type2 = Global_4718592.f_3605[eventData.f_8 /*26968*/].f_19169[eventData.f_7];
+					type3 = Global_4718592.f_3605[eventData.f_8 /*26968*/].f_19169[eventData.f_7];
 			
-				unk37 = { func_1577(type2) };
+				unk37 = { func_1577(type3) };
 			
 				if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk37))
 				{
 					if (_NETWORK_IS_PLAYER_VALID(PLAYER::PLAYER_ID(), false, true))
 					{
-						type3 = eventData.f_12;
+						type4 = eventData.f_12;
 					
-						if (type3 == _INVALID_PLAYER_INDEX_0())
-							type3 = type;
+						if (type4 == _INVALID_PLAYER_INDEX_0())
+							type4 = type;
 					
-						if (_NETWORK_IS_PLAYER_VALID(type3, false, true))
-							func_21343("TCK_PCUSTOM", &unk37, type3, HUD_COLOUR_PURE_WHITE, false);
+						if (_NETWORK_IS_PLAYER_VALID(type4, false, true))
+							func_21343("TCK_PCUSTOM", &unk37, type4, HUD_COLOUR_PURE_WHITE, false);
 					}
 				
 					return;
@@ -1076471,13 +1076471,13 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						else if (eventData.f_5 >= 0 && eventData.f_5 < 4)
 							if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 								if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-									func_21342("TCK_YTARVCUST", &unk19, 0);
+									func_21342("TCK_YTARVCUST", &unk19, PV_COMP_HEAD);
 								else
 									_THEFEED_SHOW_MESSAGE("TCK_YTARVVEH", false);
 							else if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
 								func_21341("TCK_T1ARVCUST", &Global_1837362[eventData.f_5 /*16*/], &unk19);
 							else
-								func_21342("TCK_T1ARVEH", &Global_1837362[eventData.f_5 /*16*/], 0);
+								func_21342("TCK_T1ARVEH", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 					break;
 			
 				case -1027887123:
@@ -1076631,13 +1076631,13 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						{
 							if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 								if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-									func_21342("TCK_YTSLCUST", &unk19, 0);
+									func_21342("TCK_YTSLCUST", &unk19, PV_COMP_HEAD);
 								else
 									_THEFEED_SHOW_MESSAGE("TCK_YTSL", false);
 							else if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
 								func_21341("TCK_T1SLCUST", &Global_1837362[eventData.f_5 /*16*/], &unk19);
 							else
-								func_21342("TCK_T1SL", &Global_1837362[eventData.f_5 /*16*/], 0);
+								func_21342("TCK_T1SL", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 						}
 						else if (eventData.f_6 == 13)
 						{
@@ -1076768,36 +1076768,36 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 							}
 							else if (func_238(PLAYER::PLAYER_ID()))
 							{
-								num = 11;
+								type2 = PV_COMP_JBIB;
 							
 								if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19) && !*Global_4718592.f_133069)
 								{
-									func_21337("CTF_DELCUST", &unk19, type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_DELCUST", &unk19, type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 1)
 								{
-									func_21337("CTF_TKDELB", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_TKDELB", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 2)
 								{
-									func_21337("CTF_TKDELC", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_TKDELC", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 7)
 								{
-									func_21337("CTF_TKDELD", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_TKDELD", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 8)
 								{
-									func_21337("CTF_TKDELL", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_TKDELL", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 3)
 								{
-									num = 13;
-									func_21337("CTF_TKDELF", "", type, hudColorIndex, num, hudColorIndex);
+									type2 = 13;
+									func_21337("CTF_TKDELF", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else
 								{
-									func_21337("CTF_DELOBJ", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_DELOBJ", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 							}
 							else if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk25))
@@ -1076854,36 +1076854,36 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						{
 							if (func_238(PLAYER::PLAYER_ID()))
 							{
-								num = 10;
+								type2 = PV_COMP_DECL;
 							
 								if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19) && !*Global_4718592.f_133069)
 								{
-									func_21337("CTF_DRPCUST", &unk19, type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_DRPCUST", &unk19, type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 1)
 								{
-									func_21337("CTF_TKDRPB", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_TKDRPB", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 2)
 								{
-									func_21337("CTF_TKDRPC", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_TKDRPC", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 3)
 								{
-									num = 12;
-									func_21337("CTF_TKDRPF", "", type, hudColorIndex, num, hudColorIndex);
+									type2 = PV_COMP_MAX;
+									func_21337("CTF_TKDRPF", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 7)
 								{
-									func_21337("CTF_TKDRPD", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_TKDRPD", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else if (eventData.f_6 == 8)
 								{
-									func_21337("CTF_TKDRPL", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_TKDRPL", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 								else
 								{
-									func_21337("CTF_DRPOBJ", "", type, hudColorIndex, num, hudColorIndex);
+									func_21337("CTF_DRPOBJ", "", type, hudColorIndex, type2, hudColorIndex);
 								}
 							}
 							else if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
@@ -1076923,7 +1076923,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19) && !*Global_4718592.f_133069)
 						{
 							TEXT_LABEL_ASSIGN_STRING(&unk19, func_2287(&unk19), 24);
-							func_21342("TCK_AIDRPOBJC", &unk19, 0);
+							func_21342("TCK_AIDRPOBJC", &unk19, PV_COMP_HEAD);
 						}
 						else if (eventData.f_6 == 1)
 						{
@@ -1076967,7 +1076967,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						{
 							if (func_238(PLAYER::PLAYER_ID()))
 							{
-								num = 10;
+								type2 = PV_COMP_DECL;
 							
 								if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19) && !*Global_4718592.f_133069)
 								{
@@ -1076976,7 +1076976,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 									if (eventData.f_6 == 4)
 										str2 = "CTF_COLTAR";
 								
-									func_21337(str2, &unk19, type, hudColorIndex, num, hudColorIndex);
+									func_21337(str2, &unk19, type, hudColorIndex, type2, hudColorIndex);
 								}
 								else
 								{
@@ -1076993,7 +1076993,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 									else if (eventData.f_6 == 3)
 									{
 										str3 = "CTF_TKPF";
-										num = 12;
+										type2 = PV_COMP_MAX;
 									}
 									else if (eventData.f_6 == 7)
 									{
@@ -1077008,7 +1077008,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 										str3 = "CTF_COLTAR";
 									}
 								
-									func_21337(str3, "", type, hudColorIndex, num, hudColorIndex);
+									func_21337(str3, "", type, hudColorIndex, type2, hudColorIndex);
 								}
 							}
 							else if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
@@ -1077199,7 +1077199,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 						{
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-								func_21342("TCK_YTHELDCUST", &unk19, 0);
+								func_21342("TCK_YTHELDCUST", &unk19, PV_COMP_HEAD);
 							else
 								_THEFEED_SHOW_MESSAGE("TCK_YTHELDAREA", false);
 						}
@@ -1077211,7 +1077211,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
 								func_21341("TCK_T1HELDCUST", &Global_1837362[eventData.f_5 /*16*/], &unk19);
 							else
-								func_21342("TCK_T1HELDAREA", &Global_1837362[eventData.f_5 /*16*/], 0);
+								func_21342("TCK_T1HELDAREA", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 						}
 					}
 					break;
@@ -1077225,7 +1077225,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 						{
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-								func_21342("TCK_YTCONCUST", &unk19, 0);
+								func_21342("TCK_YTCONCUST", &unk19, PV_COMP_HEAD);
 							else
 								_THEFEED_SHOW_MESSAGE("TCK_YTCONAREA", false);
 						}
@@ -1077245,7 +1077245,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 							}
 							else
 							{
-								func_21342("TCK_T1CONAREA", &Global_1837362[eventData.f_5 /*16*/], 0);
+								func_21342("TCK_T1CONAREA", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 							}
 						}
 					}
@@ -1077260,13 +1077260,13 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 							if (func_560(PLAYER::PLAYER_PED_ID(), Global_4980736.f_5[eventData.f_6 /*336*/].f_1[eventData.f_5 /*3*/], true) > 30f)
 								if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 									if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-										func_21342("TCK_YTARVCUST", &unk19, 0);
+										func_21342("TCK_YTARVCUST", &unk19, PV_COMP_HEAD);
 									else
 										_THEFEED_SHOW_MESSAGE("TCK_YTARVLOC", false);
 								else if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
 									func_21341("TCK_TARVCUST", &Global_1837362[eventData.f_5 /*16*/], &unk19);
 								else
-									func_21342("TCK_T1ARVLOC", &Global_1837362[eventData.f_5 /*16*/], 0);
+									func_21342("TCK_T1ARVLOC", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 					break;
 			
 				case -525333579:
@@ -1077278,7 +1077278,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 							if (func_720() || func_560(PLAYER::PLAYER_PED_ID(), Global_4980736.f_5[eventData.f_6 /*336*/].f_1[eventData.f_5 /*3*/], true) > 30f)
 								if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 									if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-										func_21342("TCK_YTLVECUST", &unk19, 0);
+										func_21342("TCK_YTLVECUST", &unk19, PV_COMP_HEAD);
 									else if (func_720())
 										func_3389("TCK_T1LVELOC", type, false, false, false, true, false);
 									else
@@ -1077286,7 +1077286,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 								else if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
 									func_21341("TCK_YTLVECUST", &Global_1837362[eventData.f_5 /*16*/], &unk19);
 								else
-									func_21342("TCK_T1LVELOC", &Global_1837362[eventData.f_5 /*16*/], 0);
+									func_21342("TCK_T1LVELOC", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 					break;
 			
 				case 1778055293:
@@ -1077356,7 +1077356,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 						{
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-								func_21342("TCK_YTPROCUST", &unk19, 0);
+								func_21342("TCK_YTPROCUST", &unk19, PV_COMP_HEAD);
 							else
 								_THEFEED_SHOW_MESSAGE("TCK_YTPROPED", false);
 						}
@@ -1077368,7 +1077368,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
 								func_21341("TCK_T1PROCUST", &Global_1837362[eventData.f_5 /*16*/], &unk19);
 							else
-								func_21342("TCK_T1PROPED", &Global_1837362[eventData.f_5 /*16*/], 0);
+								func_21342("TCK_T1PROPED", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 						}
 					}
 					break;
@@ -1077382,7 +1077382,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 						{
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-								func_21342("TCK_YTPROCUST", &unk19, 0);
+								func_21342("TCK_YTPROCUST", &unk19, PV_COMP_HEAD);
 							else
 								_THEFEED_SHOW_MESSAGE("TCK_YTPROVEH", false);
 						}
@@ -1077394,7 +1077394,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
 								func_21341("TCK_T1PROCUST", &Global_1837362[eventData.f_5 /*16*/], &unk19);
 							else
-								func_21342("TCK_T1PROVEH", &Global_1837362[eventData.f_5 /*16*/], 0);
+								func_21342("TCK_T1PROVEH", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 						}
 					}
 					break;
@@ -1077408,7 +1077408,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5)
 						{
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
-								func_21342("TCK_YTPROCUST", &unk19, 0);
+								func_21342("TCK_YTPROCUST", &unk19, PV_COMP_HEAD);
 							else
 								_THEFEED_SHOW_MESSAGE("TCK_YTPROOBJ", false);
 						}
@@ -1077420,7 +1077420,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 							if (!MISC::IS_STRING_NULL_OR_EMPTY(&unk19))
 								func_21341("TCK_T1PROCUST", &Global_1837362[eventData.f_5 /*16*/], &unk19);
 							else
-								func_21342("TCK_T1PROOBJ", &Global_1837362[eventData.f_5 /*16*/], 0);
+								func_21342("TCK_T1PROOBJ", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 						}
 					}
 					break;
@@ -1077440,7 +1077440,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 						if (PLAYER::GET_PLAYER_TEAM(PLAYER::PLAYER_ID()) == eventData.f_5 || Global_4718592.f_114052[eventData.f_6 /*55*/].f_10[eventData.f_5] == PV_COMP_BERD)
 							_THEFEED_SHOW_MESSAGE("TCK_YTMASK", false);
 						else
-							func_21342("TCK_T1MASK", &Global_1837362[eventData.f_5 /*16*/], 0);
+							func_21342("TCK_T1MASK", &Global_1837362[eventData.f_5 /*16*/], PV_COMP_HEAD);
 					}
 					break;
 			
@@ -1077542,7 +1077542,7 @@ void func_21336(int iParam0) // Position - 0x5E684E (6187086)
 	return;
 }
 
-int func_21337(char* sParam0, const char* sParam1, ePedComponentType epctParam2, ePedComponentType epctParam3, int iParam4, ePedComponentType epctParam5) // Position - 0x5E8EE4 (6196964)
+int func_21337(char* sParam0, const char* sParam1, ePedComponentType epctParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, ePedComponentType epctParam5) // Position - 0x5E8EE4 (6196964)
 {
 	int num;
 	var unk;
@@ -1077567,14 +1077567,14 @@ int func_21337(char* sParam0, const char* sParam1, ePedComponentType epctParam2,
 		HUD::ADD_TEXT_COMPONENT_SUBSTRING_KEYBOARD_DISPLAY(sParam1);
 	}
 
-	HUD::END_TEXT_COMMAND_THEFEED_POST_UNLOCK_TU_WITH_COLOR(&unk, iParam4, "", num2, epctParam3, 1);
+	HUD::END_TEXT_COMMAND_THEFEED_POST_UNLOCK_TU_WITH_COLOR(&unk, epctParam4, "", num2, epctParam3, 1);
 	HUD::THEFEED_RESET_ALL_PARAMETERS();
-	func_3304(35, sParam0, 1, sParam1, iParam4, 0, 0, 0f, 0, &unk, 0, 0);
+	func_3304(35, sParam0, 1, sParam1, epctParam4, PV_COMP_HEAD, PV_COMP_HEAD, 0f, 0, &unk, 0, 0);
 	!MISC::IS_STRING_NULL_OR_EMPTY(sParam1);
 	return num;
 }
 
-int func_21338(char* sParam0, const char* sParam1, ePedComponentType epctParam2, int iParam3, eHudColour ehcParam4) // Position - 0x5E8F75 (6197109)
+int func_21338(char* sParam0, const char* sParam1, ePedComponentType epctParam2, ePedComponentType epctParam3, eHudColour ehcParam4) // Position - 0x5E8F75 (6197109)
 {
 	int num;
 	var unk;
@@ -1077587,12 +1077587,12 @@ int func_21338(char* sParam0, const char* sParam1, ePedComponentType epctParam2,
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(func_3391(&unk));
 	HUD::SET_COLOUR_OF_NEXT_TEXT_COMPONENT(ehcParam4);
 
-	if (iParam3 != 0)
-		HUD::ADD_TEXT_COMPONENT_INTEGER(iParam3);
+	if (epctParam3 != PV_COMP_HEAD)
+		HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam3);
 
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(sParam1);
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(35, sParam0, 1, sParam1, iParam3, 0, 0, 0f, 0, &unk, 0, 0);
+	func_3304(35, sParam0, 1, sParam1, epctParam3, PV_COMP_HEAD, PV_COMP_HEAD, 0f, 0, &unk, 0, 0);
 	return num;
 }
 
@@ -1077691,11 +1077691,11 @@ int func_21341(char* sParam0, const char* sParam1, const char* sParam2) // Posit
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(sParam1);
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(sParam2);
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(33, sParam0, 1, sParam1, 0, 0, 0, 0f, 0, sParam2, 0, 0);
+	func_3304(33, sParam0, 1, sParam1, PV_COMP_HEAD, PV_COMP_HEAD, PV_COMP_HEAD, 0f, 0, sParam2, 0, 0);
 	return num;
 }
 
-int func_21342(char* sParam0, const char* sParam1, int iParam2) // Position - 0x5E92DF (6197983)
+int func_21342(char* sParam0, const char* sParam1, ePedComponentType epctParam2) // Position - 0x5E92DF (6197983)
 {
 	int num;
 
@@ -1077703,11 +1077703,11 @@ int func_21342(char* sParam0, const char* sParam1, int iParam2) // Position - 0x
 	HUD::BEGIN_TEXT_COMMAND_THEFEED_POST(sParam0);
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(sParam1);
 
-	if (iParam2 != 0)
-		HUD::ADD_TEXT_COMPONENT_INTEGER(iParam2);
+	if (epctParam2 != PV_COMP_HEAD)
+		HUD::ADD_TEXT_COMPONENT_INTEGER(epctParam2);
 
 	num = HUD::END_TEXT_COMMAND_THEFEED_POST_TICKER(false, true);
-	func_3304(32, sParam0, 1, sParam1, iParam2, 0, 0, 0, 1, 0, 0, 0);
+	func_3304(32, sParam0, 1, sParam1, epctParam2, PV_COMP_HEAD, PV_COMP_HEAD, 0, 1, 0, 0, 0);
 	return num;
 }
 
@@ -1082303,26 +1082303,26 @@ void func_21493(BOOL bParam0) // Position - 0x5EF5E4 (6223332)
 
 void func_21494(BOOL bParam0) // Position - 0x5EF5FE (6223358)
 {
-	int num;
+	ePedComponentType type;
 
 	if (!bParam0)
 	{
-		num.f_18 = Global_1948645.f_18;
-		num.f_29 = Global_1948645.f_29;
-		num.f_30 = Global_1948645.f_30;
-		num.f_35 = func_21495();
-		num.f_27 = Global_1948645.f_27;
-		num = Global_1948645;
-		num.f_1 = Global_1948645.f_1;
-		num.f_2 = Global_1948645.f_2;
-		num.f_3 = Global_1948645.f_3;
-		num.f_4 = Global_1948645.f_4;
-		num.f_5 = Global_1948645.f_5;
-		num.f_6 = Global_1948645.f_6;
-		num.f_32 = Global_1948645.f_32;
+		type.f_18 = Global_1948645.f_18;
+		type.f_29 = Global_1948645.f_29;
+		type.f_30 = Global_1948645.f_30;
+		type.f_35 = func_21495();
+		type.f_27 = Global_1948645.f_27;
+		type = Global_1948645;
+		type.f_1 = Global_1948645.f_1;
+		type.f_2 = Global_1948645.f_2;
+		type.f_3 = Global_1948645.f_3;
+		type.f_4 = Global_1948645.f_4;
+		type.f_5 = Global_1948645.f_5;
+		type.f_6 = Global_1948645.f_6;
+		type.f_32 = Global_1948645.f_32;
 	}
 
-	Global_1948645 = { num };
+	Global_1948645 = { type };
 	return;
 }
 
@@ -1082877,9 +1082877,9 @@ BOOL func_21530() // Position - 0x5F011E (6226206)
 	return 0;
 }
 
-BOOL func_21531(int iParam0) // Position - 0x5F0147 (6226247)
+BOOL func_21531(ePedComponentType epctParam0) // Position - 0x5F0147 (6226247)
 {
-	switch (iParam0)
+	switch (epctParam0)
 	{
 		case 131:
 			if (Global_262145.f_11944)
@@ -1086714,7 +1086714,7 @@ void func_21628() // Position - 0x5F5704 (6248196)
 			STREAMING::REMOVE_IPL(iplName);
 	}
 
-	Global_1978632 = 0;
+	Global_1978632 = false;
 	Global_1978631 = false;
 	return;
 }
@@ -1088351,26 +1088351,26 @@ BOOL func_21670() // Position - 0x5F7CA6 (6257830)
 
 void func_21671() // Position - 0x5F7CCE (6257870)
 {
-	ePedComponentType type;
+	int num;
 	int i;
 
 	if (!IS_BIT_SET(Global_4718592.f_42, 11))
 		return;
 
-	type = func_372(9877, -1);
+	num = func_372(9877, -1);
 
-	if (type == PV_COMP_HEAD)
+	if (num == 0)
 		return;
 
 	for (i = 0; i < 26; i = i + 1)
 	{
-		if (IS_BIT_SET(type, i))
+		if (IS_BIT_SET(num, i))
 		{
 		}
 	
 		AUDIO::SET_RADIO_STATION_AS_FAVOURITE(func_21599(i), true);
 	
-		if (IS_BIT_SET(type, i) && !IS_BIT_SET(iLocal_15610, i))
+		if (IS_BIT_SET(num, i) && !IS_BIT_SET(iLocal_15610, i))
 		{
 			MISC::SET_BIT(&iLocal_15610, i);
 			Global_2712168 = true;
@@ -1088846,24 +1088846,24 @@ BOOL func_21693() // Position - 0x5F8844 (6260804)
 	return false;
 }
 
-ePedComponentType func_21694() // Position - 0x5F88CC (6260940)
+int func_21694() // Position - 0x5F88CC (6260940)
 {
-	ePedComponentType type;
 	int num;
+	int num2;
 
-	type = PV_COMP_HEAD;
+	num = 0;
 
 	if (func_2035())
 	{
-		num = func_21699(*Global_4718592.f_132500);
-		type = func_21697(num, false);
+		num2 = func_21699(*Global_4718592.f_132500);
+		num = func_21697(num2, false);
 	}
 	else if (func_384())
 	{
-		type = func_1579(func_21695(func_2869(*Global_4718592.f_132500), true));
+		num = func_1579(func_21695(func_2869(*Global_4718592.f_132500), true));
 	}
 
-	return type;
+	return num;
 }
 
 BOOL func_21695(int iParam0, BOOL bParam1) // Position - 0x5F891C (6261020)
@@ -1088882,7 +1088882,7 @@ BOOL func_21696(Player plParam0, int iParam1) // Position - 0x5F8942 (6261058)
 	return false;
 }
 
-ePedComponentType func_21697(int iParam0, BOOL bParam1) // Position - 0x5F8964 (6261092)
+int func_21697(int iParam0, BOOL bParam1) // Position - 0x5F8964 (6261092)
 {
 	if (bParam1)
 	{
@@ -1088917,13 +1088917,13 @@ ePedComponentType func_21697(int iParam0, BOOL bParam1) // Position - 0x5F8964 (
 	return func_21698(PLAYER::PLAYER_ID(), iParam0);
 }
 
-ePedComponentType func_21698(Player plParam0, int iParam1) // Position - 0x5F89F9 (6261241)
+int func_21698(Player plParam0, int iParam1) // Position - 0x5F89F9 (6261241)
 {
 	if (plParam0 != -1)
 		if (iParam1 > -1 && iParam1 < 7)
 			return Global_1983166[plParam0 /*149*/].f_73.f_5[iParam1];
 
-	return PV_COMP_HEAD;
+	return 0;
 }
 
 int func_21699(int iParam0) // Position - 0x5F8A2B (6261291)

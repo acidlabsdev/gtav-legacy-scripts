@@ -404,14 +404,14 @@ void main() // Position - 0x0 (0)
 	return;
 }
 
-void func_1(eCharacter echParam0, int iParam1) // Position - 0x321 (801)
+void func_1(ePedComponentType epctParam0, int iParam1) // Position - 0x321 (801)
 {
-	Global_80527 = echParam0;
+	Global_80527 = epctParam0;
 	Global_80527.f_1 = iParam1;
 
 	if (iParam1 == 7)
-		if (echParam0 >= CHAR_MICHAEL && echParam0 < CHAR_MRS_THORNHILL)
-			Global_113991[echParam0 /*10*/].f_3 = 1;
+		if (epctParam0 >= PV_COMP_HEAD && epctParam0 < 63)
+			Global_113991[epctParam0 /*10*/].f_3 = 1;
 
 	MISC::SET_BIT(&Global_80529, 0);
 	return;
@@ -4466,27 +4466,27 @@ eCharacter _GET_CURRENT_PLAYER_CHARACTER() // Position - 0x44AC (17580)
 
 void func_67() // Position - 0x44C5 (17605)
 {
-	eCharacter character;
+	ePedComponentType type;
 
 	if (ENTITY::DOES_ENTITY_EXIST(PLAYER::PLAYER_PED_ID()))
 	{
 		if (_GET_CHARACTER_MODEL(Global_114904.f_2370.f_539.f_4321) != ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()))
 		{
-			character = _GET_PLAYER_CHARACTER_FROM_PED(PLAYER::PLAYER_PED_ID());
+			type = _GET_PLAYER_CHARACTER_FROM_PED(PLAYER::PLAYER_PED_ID());
 		
-			if (func_68(character) && !func_26(14) || Global_113852)
+			if (func_68(type) && !func_26(14) || Global_113852)
 			{
-				if (Global_114904.f_2370.f_539.f_4321 != character && func_68(Global_114904.f_2370.f_539.f_4321))
+				if (Global_114904.f_2370.f_539.f_4321 != type && func_68(Global_114904.f_2370.f_539.f_4321))
 					Global_114904.f_2370.f_539.f_4322 = Global_114904.f_2370.f_539.f_4321;
 			
-				Global_114904.f_2370.f_539.f_4323 = character;
-				Global_114904.f_2370.f_539.f_4321 = character;
+				Global_114904.f_2370.f_539.f_4323 = type;
+				Global_114904.f_2370.f_539.f_4321 = type;
 				return;
 			}
 		}
 		else
 		{
-			if (Global_114904.f_2370.f_539.f_4321 != _CHAR_NULL)
+			if (Global_114904.f_2370.f_539.f_4321 != 145)
 				Global_114904.f_2370.f_539.f_4323 = Global_114904.f_2370.f_539.f_4321;
 		
 			return;
@@ -4497,9 +4497,9 @@ void func_67() // Position - 0x44C5 (17605)
 	return;
 }
 
-BOOL func_68(eCharacter echParam0) // Position - 0x45C2 (17858)
+BOOL func_68(ePedComponentType epctParam0) // Position - 0x45C2 (17858)
 {
-	return echParam0 < CHAR_MULTIPLAYER;
+	return epctParam0 < CHAR_MULTIPLAYER;
 }
 
 eCharacter _GET_PLAYER_CHARACTER_FROM_PED(Ped pedParam0) // Position - 0x45CE (17870)

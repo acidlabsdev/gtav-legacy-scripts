@@ -439,7 +439,7 @@ BOOL func_7(Player plParam0, BOOL bParam1, BOOL bParam2) // Position - 0x51D (13
 			return true;
 
 	if (bParam2)
-		if (Global_2658291[plParam0 /*468*/].f_325.f_8 != -1)
+		if (Global_2658291[plParam0 /*468*/].f_325.f_8 != PV_COMP_INVALID)
 			return true;
 
 	return false;

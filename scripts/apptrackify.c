@@ -124,7 +124,7 @@ BOOL func_1() // Position - 0x144 (324)
 {
 	if (Global_21610.f_1 == 1 || Global_21610.f_1 == 3 || Global_21610.f_1 == 0 || Global_21554 == 1)
 	{
-		Global_21597 = 1;
+		Global_21597 = true;
 		return true;
 	}
 
@@ -153,7 +153,7 @@ BOOL func_4() // Position - 0x1CC (460)
 {
 	if (Global_10086 == 1 || Global_21610.f_1 < 7)
 	{
-		Global_21597 = 1;
+		Global_21597 = true;
 		return true;
 	}
 

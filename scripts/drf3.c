@@ -1489,7 +1489,7 @@ BOOL func_2(int iParam0) // Position - 0x35B (859)
 	return true;
 }
 
-void func_3(var uParam0, int iParam1) // Position - 0x46B (1131)
+void func_3(Any* panParam0, int iParam1) // Position - 0x46B (1131)
 {
 	int i;
 	int num;
@@ -1514,12 +1514,12 @@ void func_3(var uParam0, int iParam1) // Position - 0x46B (1131)
 			if (!func_5(Global_114904.f_18540[i], &unk, &num2))
 			{
 				Global_114904.f_18540[i] = 318;
-				func_4(&uParam0->f_2296[i]);
-				uParam0->f_2300[i /*3*/] = { 0f, 0f, 0f };
-				uParam0->f_2310[i] = 0f;
-				uParam0->f_2314[i] = 0;
-				uParam0->f_2318[i /*3*/] = { 0f, 0f, 0f };
-				uParam0->f_2328[i] = 0;
+				func_4(&panParam0->f_2296[i]);
+				panParam0->f_2300[i /*3*/] = { 0f, 0f, 0f };
+				panParam0->f_2310[i] = 0f;
+				panParam0->f_2314[i] = 0;
+				panParam0->f_2318[i /*3*/] = { 0f, 0f, 0f };
+				panParam0->f_2328[i] = 0;
 				Global_99794[i /*29*/] = { 0f, 0f, 0f };
 				Global_99794[i /*29*/].f_9 = 0f;
 				Global_99794[i /*29*/].f_12 = 0f;
@@ -4360,7 +4360,7 @@ struct<4> func_94(var uParam0, var uParam1, int iParam2, BOOL bParam3) // Positi
 	return unk;
 }
 
-void func_95(var uParam0, int iParam1, BOOL bParam2) // Position - 0x3A2F (14895)
+void func_95(Any* panParam0, int iParam1, BOOL bParam2) // Position - 0x3A2F (14895)
 {
 	if (iParam1 < 0 || iParam1 > 12)
 		return;
@@ -4368,9 +4368,9 @@ void func_95(var uParam0, int iParam1, BOOL bParam2) // Position - 0x3A2F (14895
 	iParam1 = iParam1 + 11;
 
 	if (bParam2)
-		MISC::SET_BIT(&(uParam0->f_1), iParam1);
+		MISC::SET_BIT(&(panParam0->f_1), iParam1);
 	else
-		MISC::CLEAR_BIT(&(uParam0->f_1), iParam1);
+		MISC::CLEAR_BIT(&(panParam0->f_1), iParam1);
 
 	return;
 }
@@ -4487,13 +4487,13 @@ int func_99(var uParam0, int iParam1, int iParam2, int iParam3) // Position - 0x
 	return num;
 }
 
-BOOL func_100(var uParam0, int iParam1) // Position - 0x3CDF (15583)
+BOOL func_100(Any* panParam0, int iParam1) // Position - 0x3CDF (15583)
 {
 	if (iParam1 < 0 || iParam1 > 12)
 		return false;
 
 	iParam1 = iParam1 + 11;
-	return IS_BIT_SET(uParam0->f_1, iParam1);
+	return IS_BIT_SET(panParam0->f_1, iParam1);
 }
 
 BOOL func_101() // Position - 0x3D0A (15626)
@@ -4753,15 +4753,15 @@ struct<4> func_105(int iParam0, BOOL bParam1, BOOL bParam2, var uParam3) // Posi
 	return unk;
 }
 
-void func_106(var uParam0, int iParam1, BOOL bParam2) // Position - 0x41DF (16863)
+void func_106(Any* panParam0, int iParam1, BOOL bParam2) // Position - 0x41DF (16863)
 {
 	if (iParam1 < 0 || iParam1 > 11)
 		return;
 
 	if (bParam2)
-		MISC::SET_BIT(&(uParam0->f_1), iParam1);
+		MISC::SET_BIT(&(panParam0->f_1), iParam1);
 	else
-		MISC::CLEAR_BIT(&(uParam0->f_1), iParam1);
+		MISC::CLEAR_BIT(&(panParam0->f_1), iParam1);
 
 	return;
 }
@@ -4902,12 +4902,12 @@ int func_109(var uParam0, int iParam1) // Position - 0x44C5 (17605)
 	return num;
 }
 
-BOOL func_110(var uParam0, int iParam1) // Position - 0x44F2 (17650)
+BOOL func_110(Any* panParam0, int iParam1) // Position - 0x44F2 (17650)
 {
 	if (iParam1 < 0 || iParam1 > 11)
 		return false;
 
-	return IS_BIT_SET(uParam0->f_1, iParam1);
+	return IS_BIT_SET(panParam0->f_1, iParam1);
 }
 
 void func_111(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0x4517 (17687)
@@ -5089,13 +5089,13 @@ BOOL func_118(int iParam0) // Position - 0x480A (18442)
 	return false;
 }
 
-void func_119(var uParam0, int iParam1) // Position - 0x4906 (18694)
+void func_119(Any* panParam0, int iParam1) // Position - 0x4906 (18694)
 {
 	if (iParam1 < 0 || iParam1 > 12)
 		return;
 
-	*uParam0 = *uParam0 - *uParam0 & 31;
-	*uParam0 = *uParam0 || iParam1;
+	*panParam0 = *panParam0 - *panParam0 & 31;
+	*panParam0 = *panParam0 || iParam1;
 	return;
 }
 
@@ -5243,19 +5243,19 @@ BOOL func_126(var uParam0, var uParam1, var uParam2) // Position - 0x4B5A (19290
 	return true;
 }
 
-void func_127(var uParam0, int iParam1) // Position - 0x4BF3 (19443)
+void func_127(Any* panParam0, int iParam1) // Position - 0x4BF3 (19443)
 {
 	if (iParam1 < 0 || iParam1 > 3)
 		return;
 
-	*uParam0 = *uParam0 - *uParam0 && BUILTIN::SHIFT_LEFT(3, 5);
-	*uParam0 = *uParam0 || BUILTIN::SHIFT_LEFT(iParam1, 5);
+	*panParam0 = *panParam0 - *panParam0 && BUILTIN::SHIFT_LEFT(3, 5);
+	*panParam0 = *panParam0 || BUILTIN::SHIFT_LEFT(iParam1, 5);
 	return;
 }
 
-int func_128(var uParam0) // Position - 0x4C2E (19502)
+int func_128(Any* panParam0) // Position - 0x4C2E (19502)
 {
-	return BUILTIN::SHIFT_RIGHT(*uParam0, 5) & 3;
+	return BUILTIN::SHIFT_RIGHT(*panParam0, 5) & 3;
 }
 
 int func_129(int iParam0) // Position - 0x4C40 (19520)

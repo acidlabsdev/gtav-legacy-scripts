@@ -6390,7 +6390,7 @@ void func_8(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam4
 		}
 	
 		func_16(true, bParam3, bParam2, false);
-		Global_65016 = 1;
+		Global_65016 = true;
 		Global_77345 = true;
 		Global_80278 = true;
 	}
@@ -6398,7 +6398,7 @@ void func_8(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam4
 	{
 		func_18(0);
 		HUD::THEFEED_RESUME();
-		Global_65016 = 0;
+		Global_65016 = false;
 	
 		if (bParam1)
 			GRAPHICS::CASCADE_SHADOWS_INIT_SESSION();
@@ -6432,7 +6432,7 @@ BOOL func_10(Player plParam0, int iParam1) // Position - 0x3E2 (994)
 		return false;
 
 	if (plParam0 == PLAYER::PLAYER_ID())
-		flag = func_11(-1, false) == 8;
+		flag = func_11(-1, false) == CHAR_MIKE_FRANK_CONF;
 	else
 		flag = Global_1845250[plParam0 /*880*/].f_198 == 8;
 
@@ -6443,28 +6443,28 @@ BOOL func_10(Player plParam0, int iParam1) // Position - 0x3E2 (994)
 	return flag;
 }
 
-int func_11(int iParam0, BOOL bParam1) // Position - 0x43B (1083)
+eCharacter func_11(int iParam0, BOOL bParam1) // Position - 0x43B (1083)
 {
+	eCharacter character;
 	int num;
-	int num2;
 
-	num2 = iParam0;
+	num = iParam0;
 
-	if (num2 == -1)
-		num2 = func_12();
+	if (num == -1)
+		num = func_12();
 
-	if (Global_1575070[num2] == 1)
+	if (Global_1575070[num] == true)
 	{
 		bParam1;
-		num = 8;
+		character = CHAR_MIKE_FRANK_CONF;
 	}
 	else
 	{
-		num = Global_1574921[num2];
+		character = Global_1574921[num];
 		bParam1;
 	}
 
-	return num;
+	return character;
 }
 
 int func_12() // Position - 0x47C (1148)

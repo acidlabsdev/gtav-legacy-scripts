@@ -701,7 +701,7 @@ BOOL func_11(Ped pedParam0) // Position - 0xB73 (2931)
 
 BOOL func_12() // Position - 0xBD0 (3024)
 {
-	if (Global_2673271.f_1023.f_5 == -1)
+	if (Global_2673271.f_1023.f_5 == PV_COMP_INVALID)
 		return false;
 
 	return true;
@@ -1598,7 +1598,7 @@ BOOL func_57(int iParam0) // Position - 0x1B15 (6933)
 	switch (iParam0)
 	{
 		case 0:
-			return Global_1982570 == 0;
+			return Global_1982571 == 0;
 	
 		default:
 		

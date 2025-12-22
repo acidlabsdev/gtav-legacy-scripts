@@ -1085,7 +1085,7 @@ BOOL func_14(Player plParam0, int iParam1) // Position - 0x84A (2122)
 		return false;
 
 	if (plParam0 == PLAYER::PLAYER_ID())
-		flag = func_15(-1, false) == 8;
+		flag = func_15(-1, false) == CHAR_MIKE_FRANK_CONF;
 	else
 		flag = Global_1845250[plParam0 /*880*/].f_198 == 8;
 
@@ -1096,28 +1096,28 @@ BOOL func_14(Player plParam0, int iParam1) // Position - 0x84A (2122)
 	return flag;
 }
 
-int func_15(int iParam0, BOOL bParam1) // Position - 0x8A3 (2211)
+eCharacter func_15(int iParam0, BOOL bParam1) // Position - 0x8A3 (2211)
 {
+	eCharacter character;
 	int num;
-	int num2;
 
-	num2 = iParam0;
+	num = iParam0;
 
-	if (num2 == -1)
-		num2 = func_16();
+	if (num == -1)
+		num = func_16();
 
-	if (Global_1575070[num2] == 1)
+	if (Global_1575070[num] == true)
 	{
 		bParam1;
-		num = 8;
+		character = CHAR_MIKE_FRANK_CONF;
 	}
 	else
 	{
-		num = Global_1574921[num2];
+		character = Global_1574921[num];
 		bParam1;
 	}
 
-	return num;
+	return character;
 }
 
 int func_16() // Position - 0x8E4 (2276)
@@ -1724,7 +1724,7 @@ BOOL func_35(Ped pedParam0) // Position - 0x15BC (5564)
 
 BOOL func_36() // Position - 0x1619 (5657)
 {
-	if (Global_2673271.f_1023.f_5 == -1)
+	if (Global_2673271.f_1023.f_5 == PV_COMP_INVALID)
 		return false;
 
 	return true;
@@ -2371,7 +2371,7 @@ void func_59(var uParam0, char* sParam1) // Position - 0x1E4D (7757)
 	return;
 }
 
-void func_60(int iParam0) // Position - 0x20D7 (8407)
+void func_60(ePedComponentType epctParam0) // Position - 0x20D7 (8407)
 {
 	int i;
 
@@ -2380,12 +2380,12 @@ void func_60(int iParam0) // Position - 0x20D7 (8407)
 
 	for (i = 0; i < 3; i = i + 1)
 	{
-		if (Global_2359296[func_61() /*5574*/].f_681.f_4248[i /*3*/] == iParam0)
+		if (Global_2359296[func_61() /*5574*/].f_681.f_4248[i /*3*/] == epctParam0)
 		{
-			if (Global_1574745.f_1[i] == -1)
+			if (Global_1574745.f_1[i] == PV_COMP_INVALID)
 			{
-				Global_1574745.f_1[i] = iParam0;
-				Global_1574745 = 1;
+				Global_1574745.f_1[i] = epctParam0;
+				Global_1574745 = true;
 				return;
 			}
 		}
@@ -2578,7 +2578,7 @@ BOOL func_71(var uParam0) // Position - 0x2423 (9251)
 BOOL func_72(var uParam0) // Position - 0x249A (9370)
 {
 	int i;
-	Player playerIndex;
+	ePedComponentType playerIndex;
 
 	for (i = 0; i < NETWORK::NETWORK_GET_MAX_NUM_PARTICIPANTS(); i = i + 1)
 	{
@@ -2595,10 +2595,10 @@ BOOL func_72(var uParam0) // Position - 0x249A (9370)
 	return 0;
 }
 
-int func_73(Player plParam0) // Position - 0x2514 (9492)
+int func_73(ePedComponentType epctParam0) // Position - 0x2514 (9492)
 {
-	if (plParam0 != _INVALID_PLAYER_INDEX())
-		return Global_1845250[plParam0 /*880*/].f_875;
+	if (epctParam0 != _INVALID_PLAYER_INDEX())
+		return Global_1845250[epctParam0 /*880*/].f_875;
 
 	return -1;
 }
@@ -2608,13 +2608,13 @@ Player _INVALID_PLAYER_INDEX() // Position - 0x2535 (9525)
 	return -1;
 }
 
-BOOL _NETWORK_IS_PLAYER_VALID(Player player, BOOL bIsPlaying, BOOL bUnk) // Position - 0x253E (9534)
+BOOL _NETWORK_IS_PLAYER_VALID(ePedComponentType player, BOOL bIsPlaying, BOOL bUnk) // Position - 0x253E (9534)
 {
-	Player player;
+	ePedComponentType type;
 
-	player = player;
+	type = player;
 
-	if (player != -1)
+	if (type != PV_COMP_INVALID)
 	{
 		if (NETWORK::NETWORK_IS_PLAYER_ACTIVE(player))
 		{
@@ -2623,9 +2623,9 @@ BOOL _NETWORK_IS_PLAYER_VALID(Player player, BOOL bIsPlaying, BOOL bUnk) // Posi
 					return false;
 		
 			if (bUnk)
-				if (player == Global_2673271.f_3)
+				if (type == Global_2673271.f_3)
 					return Global_2673271.f_2;
-				else if (Global_2658291[player /*468*/] != 4)
+				else if (Global_2658291[type /*468*/] != 4)
 					return false;
 		
 			return true;
@@ -2845,27 +2845,27 @@ BOOL func_95() // Position - 0x2910 (10512)
 	return Global_2685150.f_695;
 }
 
-BOOL func_96(Player plParam0) // Position - 0x291F (10527)
+BOOL func_96(ePedComponentType epctParam0) // Position - 0x291F (10527)
 {
-	if (plParam0 != _INVALID_PLAYER_INDEX() && _NETWORK_IS_PLAYER_VALID(plParam0, true, true))
-		if (func_98(plParam0) && !func_97(plParam0))
+	if (epctParam0 != _INVALID_PLAYER_INDEX() && _NETWORK_IS_PLAYER_VALID(epctParam0, true, true))
+		if (func_98(epctParam0) && !func_97(epctParam0))
 			return true;
 
 	return false;
 }
 
-BOOL func_97(Player plParam0) // Position - 0x2958 (10584)
+BOOL func_97(ePedComponentType epctParam0) // Position - 0x2958 (10584)
 {
-	if (plParam0 != _INVALID_PLAYER_INDEX() && _NETWORK_IS_PLAYER_VALID(plParam0, true, true))
-		return IS_BIT_SET(Global_2658291[plParam0 /*468*/].f_325, 4);
+	if (epctParam0 != _INVALID_PLAYER_INDEX() && _NETWORK_IS_PLAYER_VALID(epctParam0, true, true))
+		return IS_BIT_SET(Global_2658291[epctParam0 /*468*/].f_325, 4);
 
 	return false;
 }
 
-BOOL func_98(Player plParam0) // Position - 0x2989 (10633)
+BOOL func_98(ePedComponentType epctParam0) // Position - 0x2989 (10633)
 {
-	if (plParam0 != _INVALID_PLAYER_INDEX() && _NETWORK_IS_PLAYER_VALID(plParam0, true, true))
-		return IS_BIT_SET(Global_2658291[plParam0 /*468*/].f_325, 3);
+	if (epctParam0 != _INVALID_PLAYER_INDEX() && _NETWORK_IS_PLAYER_VALID(epctParam0, true, true))
+		return IS_BIT_SET(Global_2658291[epctParam0 /*468*/].f_325, 3);
 
 	return false;
 }
@@ -2874,29 +2874,29 @@ BOOL func_99(Player plParam0) // Position - 0x29BA (10682)
 {
 	if (plParam0 != _INVALID_PLAYER_INDEX())
 		if (_NETWORK_IS_PLAYER_VALID(plParam0, true, true))
-			if (Global_2658291[plParam0 /*468*/].f_325.f_8 != -1)
+			if (Global_2658291[plParam0 /*468*/].f_325.f_8 != PV_COMP_INVALID)
 				return func_100(Global_2658291[plParam0 /*468*/].f_325.f_8) == 22;
 
 	return false;
 }
 
-int func_100(Hash hParam0) // Position - 0x2A01 (10753)
+int func_100(ePedComponentType epctParam0) // Position - 0x2A01 (10753)
 {
-	switch (hParam0)
+	switch (epctParam0)
 	{
-		case 0:
-		case 1:
-		case 2:
-		case 3:
-		case 4:
-		case 5:
-		case 6:
-		case 7:
-		case 8:
-		case 9:
-		case 10:
-		case 11:
-		case 12:
+		case PV_COMP_HEAD:
+		case PV_COMP_BERD:
+		case PV_COMP_HAIR:
+		case PV_COMP_UPPR:
+		case PV_COMP_LOWR:
+		case PV_COMP_HAND:
+		case PV_COMP_FEET:
+		case PV_COMP_TEEF:
+		case PV_COMP_ACCS:
+		case PV_COMP_TASK:
+		case PV_COMP_DECL:
+		case PV_COMP_JBIB:
+		case PV_COMP_MAX:
 		case 13:
 		case 14:
 		case 15:

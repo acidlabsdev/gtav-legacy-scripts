@@ -137,7 +137,7 @@ void main() // Position - 0x0 (0)
 	func_141();
 	Global_21610.f_1 = 3;
 	Global_21598 = false;
-	Global_21844 = false;
+	Global_21844 = 0;
 	Global_24018 = 0;
 	unk.f_23 = 2;
 	unk.f_56 = 21;
@@ -494,7 +494,7 @@ void main() // Position - 0x0 (0)
 	
 		if (Global_80280)
 			if (iLocal_92 == 0)
-				if (IS_BIT_SET(Global_1982734, 0))
+				if (IS_BIT_SET(Global_1982735, 0))
 					if (func_58(&uLocal_93, 10000, false))
 						if (func_55())
 							iLocal_92 = 1;
@@ -1351,7 +1351,7 @@ void func_24() // Position - 0x13B0 (5040)
 				func_40(Global_21591, "SET_SOFT_KEYS", 3f, 1f, 4f, -1f, -1f, 0, 0, 0, 0, 0);
 			}
 		
-			if (Global_21844 == false)
+			if (Global_21844 == 0)
 			{
 				func_40(Global_21591, "SET_SOFT_KEYS", 1f, 0f, 1f, -1f, -1f, 0, 0, 0, 0, 0);
 				MISC::CLEAR_BIT(&Global_9463, 17);
@@ -1745,7 +1745,7 @@ void func_30(BOOL bParam0) // Position - 0x1E3B (7739)
 	for (i = 0; i < 9; i = i + 1)
 	{
 		Global_10011[i] = 0;
-		Global_10048[i] = false;
+		Global_10048[i] = 0;
 	}
 
 	func_31(10, "CELL_16" /*Settings*/, 0, "appSettings", 24);
@@ -1762,7 +1762,7 @@ void func_30(BOOL bParam0) // Position - 0x1E3B (7739)
 void func_31(int iParam0, char* sParam1, int iParam2, char* sParam3, int iParam4) // Position - 0x1EF3 (7923)
 {
 	func_32(iParam0, sParam1, iParam2, sParam3, iParam4, 1, 1, 0, 0);
-	Global_10048[iParam2] = true;
+	Global_10048[iParam2] = 1;
 	Global_10011[iParam2] = iParam0;
 	GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD(Global_21591, "SET_DATA_SLOT");
 	GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(1);
@@ -1805,7 +1805,7 @@ void func_33() // Position - 0x2019 (8217)
 
 	for (i = 0; i < 9; i = i + 1)
 	{
-		Global_10048[i] = false;
+		Global_10048[i] = 0;
 	}
 
 	return;
@@ -1928,7 +1928,7 @@ void func_41(int iParam0) // Position - 0x21E1 (8673)
 				{
 					if (i == Global_9470[num /*15*/].f_4)
 					{
-						if (Global_10048[i] == false)
+						if (Global_10048[i] == 0)
 						{
 							Global_10011[i] = num;
 						
@@ -1959,7 +1959,7 @@ void func_41(int iParam0) // Position - 0x21E1 (8673)
 								if (num == 14)
 									func_40(Global_21591, "SET_DATA_SLOT", BUILTIN::TO_FLOAT(1), BUILTIN::TO_FLOAT(i), BUILTIN::TO_FLOAT(Global_9470[num /*15*/].f_10), BUILTIN::TO_FLOAT(Global_24046), -1f, &Global_9470[num /*15*/], 0, 0, 0, 0);
 						
-							Global_10048[i] = true;
+							Global_10048[i] = 1;
 						}
 					}
 				}
@@ -1975,7 +1975,7 @@ void func_41(int iParam0) // Position - 0x21E1 (8673)
 				{
 					if (i == Global_9470[num /*15*/].f_4)
 					{
-						if (Global_10048[i] == false)
+						if (Global_10048[i] == 0)
 						{
 							Global_10011[i] = num;
 						
@@ -2117,7 +2117,7 @@ void func_41(int iParam0) // Position - 0x21E1 (8673)
 								func_40(Global_21591, "SET_DATA_SLOT", BUILTIN::TO_FLOAT(1), BUILTIN::TO_FLOAT(i), BUILTIN::TO_FLOAT(Global_9470[num /*15*/].f_10), BUILTIN::TO_FLOAT(0), -1f, &Global_9470[num /*15*/], 0, 0, 0, 0);
 							}
 						
-							Global_10048[i] = true;
+							Global_10048[i] = 1;
 						}
 					}
 				}
@@ -3586,7 +3586,7 @@ int func_74(eCharacter echParam0, const char* sParam1, int iParam2, int iParam3,
 		}
 	}
 
-	if (Global_1978584 != -1 && echParam0 == Global_1978584)
+	if (Global_1978585 != -1 && echParam0 == Global_1978585)
 		num2 = 1;
 
 	func_75(echParam0, sParam1, num2, func_81(PLAYER::PLAYER_ID()));
@@ -3606,18 +3606,18 @@ void func_75(eCharacter echParam0, const char* sParam1, BOOL bParam2, int iParam
 	character.f_3 = 0;
 	character.f_4 = bParam2;
 	character.f_5 = iParam3;
-	character.f_6 = Global_1978567.f_7;
-	character.f_7 = Global_1978567.f_8;
-	character.f_8 = Global_1978567.f_9;
-	character.f_9 = Global_1978567.f_10;
-	character.f_10 = Global_1978567.f_11;
-	character.f_11 = Global_1978567.f_12;
-	character.f_12 = Global_1978567.f_13;
-	character.f_13 = Global_1978567.f_14;
+	character.f_6 = Global_1978568.f_7;
+	character.f_7 = Global_1978568.f_8;
+	character.f_8 = Global_1978568.f_9;
+	character.f_9 = Global_1978568.f_10;
+	character.f_10 = Global_1978568.f_11;
+	character.f_11 = Global_1978568.f_12;
+	character.f_12 = Global_1978568.f_13;
+	character.f_13 = Global_1978568.f_14;
 	STATS::PLAYSTATS_NPC_PHONE(&character);
 
 	if (bParam2)
-		Global_1978584 = -1;
+		Global_1978585 = -1;
 
 	return;
 }

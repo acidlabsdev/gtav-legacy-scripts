@@ -719,7 +719,7 @@ BOOL func_15(int iParam0) // Position - 0x367 (871)
 
 BOOL func_16() // Position - 0x3BE (958)
 {
-	if (Global_2673271.f_1023.f_5 == -1)
+	if (Global_2673271.f_1023.f_5 == PV_COMP_INVALID)
 		return false;
 
 	return true;
@@ -1594,13 +1594,13 @@ BOOL func_52(var uParam0) // Position - 0x158F (5519)
 	return 0;
 }
 
-BOOL _NETWORK_IS_PLAYER_VALID(Player player, BOOL bIsPlaying, BOOL bUnk) // Position - 0x15FB (5627)
+BOOL _NETWORK_IS_PLAYER_VALID(ePedComponentType player, BOOL bIsPlaying, BOOL bUnk) // Position - 0x15FB (5627)
 {
-	Player player;
+	ePedComponentType type;
 
-	player = player;
+	type = player;
 
-	if (player != -1)
+	if (type != PV_COMP_INVALID)
 	{
 		if (NETWORK::NETWORK_IS_PLAYER_ACTIVE(player))
 		{
@@ -1609,9 +1609,9 @@ BOOL _NETWORK_IS_PLAYER_VALID(Player player, BOOL bIsPlaying, BOOL bUnk) // Posi
 					return false;
 		
 			if (bUnk)
-				if (player == Global_2673271.f_3)
+				if (type == Global_2673271.f_3)
 					return Global_2673271.f_2;
-				else if (Global_2658291[player /*468*/] != 4)
+				else if (Global_2658291[type /*468*/] != 4)
 					return false;
 		
 			return true;
@@ -1961,11 +1961,11 @@ Vector3 func_79(float fParam0, var uParam1, var uParam2) // Position - 0x2032 (8
 	return fParam0;
 }
 
-BOOL func_80(Player plParam0) // Position - 0x2071 (8305)
+BOOL func_80(ePedComponentType epctParam0) // Position - 0x2071 (8305)
 {
-	if (plParam0 != _INVALID_PLAYER_INDEX())
-		if (_NETWORK_IS_PLAYER_VALID(plParam0, true, true))
-			if (IS_BIT_SET(Global_1882572[plParam0 /*315*/].f_43.f_27, 3))
+	if (epctParam0 != _INVALID_PLAYER_INDEX())
+		if (_NETWORK_IS_PLAYER_VALID(epctParam0, true, true))
+			if (IS_BIT_SET(Global_1882572[epctParam0 /*315*/].f_43.f_27, 3))
 				return true;
 
 	return false;

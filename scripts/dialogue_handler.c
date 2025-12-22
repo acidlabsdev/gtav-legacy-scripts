@@ -2439,9 +2439,9 @@ int func_51(int iParam0, var uParam1, eCharacter echParam2, const char* sParam3,
 	return func_34(uParam4, uParam5, iParam6, bParam10);
 }
 
-var func_52(var uParam0) // Position - 0x2C3D (11325)
+char* func_52(char* sParam0) // Position - 0x2C3D (11325)
 {
-	return uParam0;
+	return sParam0;
 }
 
 void func_53() // Position - 0x2C47 (11335)

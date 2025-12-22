@@ -1155,12 +1155,12 @@ void main() // Position - 0x0 (0)
 							{
 								func_417(59859, _STAT_GET_PACKED_INT(59859, -1) + 1, -1);
 								_DISPLAY_HELP_TEXT("YOGA_MANS_HELP", -1);
-								Global_1989189 = true;
+								Global_1989189 = PV_COMP_BERD;
 							}
 						}
 						else
 						{
-							Global_1989189 = true;
+							Global_1989189 = PV_COMP_BERD;
 						}
 					}
 					else if (bLocal_316)
@@ -4688,27 +4688,27 @@ eCharacter _GET_CURRENT_PLAYER_CHARACTER() // Position - 0x4F74 (20340)
 
 void func_110() // Position - 0x4F8D (20365)
 {
-	eCharacter character;
+	ePedComponentType type;
 
 	if (ENTITY::DOES_ENTITY_EXIST(PLAYER::PLAYER_PED_ID()))
 	{
 		if (_GET_CHARACTER_MODEL(Global_114904.f_2370.f_539.f_4321) != ENTITY::GET_ENTITY_MODEL(PLAYER::PLAYER_PED_ID()))
 		{
-			character = _GET_PLAYER_CHARACTER_FROM_PED(PLAYER::PLAYER_PED_ID());
+			type = _GET_PLAYER_CHARACTER_FROM_PED(PLAYER::PLAYER_PED_ID());
 		
-			if (func_403(character) && !func_104(14) || Global_113852)
+			if (func_403(type) && !func_104(14) || Global_113852)
 			{
-				if (Global_114904.f_2370.f_539.f_4321 != character && func_403(Global_114904.f_2370.f_539.f_4321))
+				if (Global_114904.f_2370.f_539.f_4321 != type && func_403(Global_114904.f_2370.f_539.f_4321))
 					Global_114904.f_2370.f_539.f_4322 = Global_114904.f_2370.f_539.f_4321;
 			
-				Global_114904.f_2370.f_539.f_4323 = character;
-				Global_114904.f_2370.f_539.f_4321 = character;
+				Global_114904.f_2370.f_539.f_4323 = type;
+				Global_114904.f_2370.f_539.f_4321 = type;
 				return;
 			}
 		}
 		else
 		{
-			if (Global_114904.f_2370.f_539.f_4321 != _CHAR_NULL)
+			if (Global_114904.f_2370.f_539.f_4321 != 145)
 				Global_114904.f_2370.f_539.f_4323 = Global_114904.f_2370.f_539.f_4321;
 		
 			return;
@@ -87165,9 +87165,9 @@ ePedComponentType func_402(Ped pedParam0, int iParam1, ePedComponentType epctPar
 	return -99;
 }
 
-BOOL func_403(eCharacter echParam0) // Position - 0x69155 (430421)
+BOOL func_403(ePedComponentType epctParam0) // Position - 0x69155 (430421)
 {
-	return echParam0 < CHAR_MULTIPLAYER;
+	return epctParam0 < CHAR_MULTIPLAYER;
 }
 
 eCharacter _GET_PLAYER_CHARACTER_FROM_PED(Ped pedParam0) // Position - 0x69161 (430433)
@@ -87659,7 +87659,7 @@ BOOL func_431() // Position - 0x699BC (432572)
 
 BOOL func_432() // Position - 0x69A12 (432658)
 {
-	if (Global_2673271.f_1023.f_5 == -1)
+	if (Global_2673271.f_1023.f_5 == PV_COMP_INVALID)
 		return false;
 
 	return true;

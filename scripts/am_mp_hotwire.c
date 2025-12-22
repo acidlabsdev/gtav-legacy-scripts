@@ -1484,7 +1484,7 @@ int func_42(int iParam0, BOOL bParam1) // Position - 0x1330 (4912)
 	if (num2 == -1)
 		num2 = func_33();
 
-	if (Global_1575070[num2] == 1)
+	if (Global_1575070[num2] == true)
 	{
 		bParam1;
 		num = 8;
@@ -3575,7 +3575,7 @@ void func_119(BOOL bParam0, BOOL bParam1) // Position - 0x4116 (16662)
 
 	for (i = 0; i < 256; i = i + 1)
 	{
-		Global_24529.f_4469[i] = 0;
+		Global_24529.f_4469[i] = PV_COMP_HEAD;
 	}
 
 	for (i = 0; i < 128; i = i + 1)
@@ -3805,7 +3805,7 @@ void func_127(int iParam0, int iParam1) // Position - 0x46A8 (18088)
 	{
 		case 5:
 			if (iParam1 > -1)
-				Global_1677542.f_170[iParam1] = 1;
+				Global_1677542.f_170[iParam1] = true;
 			break;
 	}
 

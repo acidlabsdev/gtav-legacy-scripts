@@ -745,7 +745,7 @@ int func_17(int iParam0) // Position - 0x70A (1802)
 
 BOOL func_18(int iParam0) // Position - 0x744 (1860)
 {
-	ePedComponentType type;
+	int num;
 
 	if (iParam0 >= 0 && iParam0 <= 6 && func_25())
 		return true;
@@ -754,11 +754,11 @@ BOOL func_18(int iParam0) // Position - 0x744 (1860)
 	else if (iParam0 >= 13 && iParam0 <= 21 && func_23())
 		return true;
 
-	type = func_19(2484, -1);
-	return IS_BIT_SET(type, iParam0);
+	num = func_19(2484, -1);
+	return IS_BIT_SET(num, iParam0);
 }
 
-ePedComponentType func_19(int iParam0, int iParam1) // Position - 0x7BB (1979)
+int func_19(int iParam0, int iParam1) // Position - 0x7BB (1979)
 {
 	Hash statHash;
 	int outValue;
@@ -5309,7 +5309,7 @@ void func_198(var uParam0, var uParam1, var uParam2, var uParam3) // Position - 
 	{
 		if (Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_260.f_39 > PV_COMP_HEAD)
 			*uParam3 = Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_260.f_39;
-		else if (Global_2635148.f_1 > 0)
+		else if (Global_2635148.f_1 > PV_COMP_HEAD)
 			*uParam3 = Global_2635148.f_1;
 		else
 			*uParam3 = num;
@@ -5323,7 +5323,7 @@ void func_198(var uParam0, var uParam1, var uParam2, var uParam3) // Position - 
 	{
 		if (Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_260.f_39 > PV_COMP_HEAD)
 			*uParam3 = Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_260.f_39;
-		else if (Global_2635148.f_1 > 0)
+		else if (Global_2635148.f_1 > PV_COMP_HEAD)
 			*uParam3 = Global_2635148.f_1;
 		else
 			*uParam3 = num;
@@ -7538,14 +7538,14 @@ BOOL func_267() // Position - 0x8EA2 (36514)
 
 BOOL func_268() // Position - 0x8F3C (36668)
 {
-	ePedComponentType type;
+	int num;
 
 	if (IS_BIT_SET(Global_2733002.f_917, 7))
 		return true;
 
-	type = func_19(1304, -1);
+	num = func_19(1304, -1);
 
-	if (IS_BIT_SET(type, 6))
+	if (IS_BIT_SET(num, 6))
 	{
 		MISC::SET_BIT(&(Global_2733002.f_917), 7);
 		return true;
@@ -7649,7 +7649,7 @@ BOOL func_275(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0x903D (369
 
 BOOL func_276() // Position - 0x91B3 (37299)
 {
-	ePedComponentType type;
+	int num;
 
 	if (Global_1574612)
 		return true;
@@ -7663,9 +7663,9 @@ BOOL func_276() // Position - 0x91B3 (37299)
 	if (func_243())
 		return true;
 
-	type = func_19(1304, -1);
+	num = func_19(1304, -1);
 
-	if (IS_BIT_SET(type, 7))
+	if (IS_BIT_SET(num, 7))
 	{
 		MISC::SET_BIT(&(Global_2733002.f_917), 23);
 		return true;
@@ -7688,7 +7688,7 @@ BOOL func_277(Player plParam0, int iParam1) // Position - 0x9210 (37392)
 	return func_278(&(Global_1845250[plParam0 /*880*/].f_821), func_279(iParam1));
 }
 
-BOOL func_278(var uParam0, int iParam1) // Position - 0x9250 (37456)
+BOOL func_278(Any* panParam0, int iParam1) // Position - 0x9250 (37456)
 {
 	int num;
 	int num2;
@@ -7697,7 +7697,7 @@ BOOL func_278(var uParam0, int iParam1) // Position - 0x9250 (37456)
 	num = iParam1;
 	num2 = num / 32;
 	num3 = num % 32;
-	return IS_BIT_SET(uParam0->[num2], num3);
+	return IS_BIT_SET(panParam0->[num2], num3);
 }
 
 int func_279(int iParam0) // Position - 0x9273 (37491)
@@ -9552,23 +9552,23 @@ Vector3 func_315() // Position - 0xB31E (45854)
 	return -536.07f, -1218.93f, 17.45f;
 }
 
-Vector3 func_316(ePedComponentType epctParam0) // Position - 0xB335 (45877)
+Vector3 func_316(int iParam0) // Position - 0xB335 (45877)
 {
-	switch (epctParam0)
+	switch (iParam0)
 	{
-		case PV_COMP_HEAD:
+		case 0:
 			return 92.392f, -223.517f, 53.644f;
 	
-		case PV_COMP_BERD:
+		case 1:
 			return -782.382f, -202.338f, 36.276f;
 	
-		case PV_COMP_HAIR:
+		case 2:
 			return -1008.489f, -2449.904f, 12.881f;
 	
-		case PV_COMP_UPPR:
+		case 3:
 			return -160.529f, -1436.598f, 30.342f;
 	
-		case PV_COMP_LOWR:
+		case 4:
 			return 43.541f, -1599.801f, 28.601f;
 	
 		default:
@@ -9578,7 +9578,7 @@ Vector3 func_316(ePedComponentType epctParam0) // Position - 0xB335 (45877)
 	return func_314();
 }
 
-ePedComponentType func_317(BOOL bParam0) // Position - 0xB3C0 (46016)
+int func_317(BOOL bParam0) // Position - 0xB3C0 (46016)
 {
 	if (bParam0)
 		return func_19(14256, -1);
@@ -9586,12 +9586,12 @@ ePedComponentType func_317(BOOL bParam0) // Position - 0xB3C0 (46016)
 	return func_318(PLAYER::PLAYER_ID());
 }
 
-ePedComponentType func_318(Player plParam0) // Position - 0xB3E0 (46048)
+int func_318(Player plParam0) // Position - 0xB3E0 (46048)
 {
 	if (func_15(plParam0))
 		return Global_1983166[plParam0 /*149*/].f_145.f_2;
 
-	return PV_COMP_INVALID;
+	return -1;
 }
 
 BOOL func_319(BOOL bParam0) // Position - 0xB401 (46081)

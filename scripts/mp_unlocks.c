@@ -1345,7 +1345,7 @@ BOOL func_29(Player plParam0, int iParam1) // Position - 0x1F51 (8017)
 	return func_30(&(Global_1845250[plParam0 /*880*/].f_821), func_31(iParam1));
 }
 
-BOOL func_30(var uParam0, int iParam1) // Position - 0x1F91 (8081)
+BOOL func_30(Any* panParam0, int iParam1) // Position - 0x1F91 (8081)
 {
 	int num;
 	int num2;
@@ -1354,7 +1354,7 @@ BOOL func_30(var uParam0, int iParam1) // Position - 0x1F91 (8081)
 	num = iParam1;
 	num2 = num / 32;
 	num3 = num % 32;
-	return IS_BIT_SET(uParam0->[num2], num3);
+	return IS_BIT_SET(panParam0->[num2], num3);
 }
 
 int func_31(int iParam0) // Position - 0x1FB4 (8116)
@@ -2074,7 +2074,7 @@ ePedComponentType func_55() // Position - 0x2BE9 (11241)
 	return num;
 }
 
-int func_56(int iParam0) // Position - 0x2C06 (11270)
+int func_56(ePedComponentType epctParam0) // Position - 0x2C06 (11270)
 {
 	int num;
 	int i;
@@ -2084,7 +2084,7 @@ int func_56(int iParam0) // Position - 0x2C06 (11270)
 	for (i = 0; i < 1500; i = i + 1)
 	{
 		if (IS_BIT_SET(Global_794954.f_4[i /*95*/].f_82, 14))
-			if (Global_794954.f_4[i /*95*/].f_71 < 13 && Global_794954.f_4[i /*95*/].f_76 <= 1000 && Global_794954.f_4[i /*95*/].f_74 == iParam0 && Global_794954.f_4[i /*95*/].f_71 == PV_COMP_HAIR)
+			if (Global_794954.f_4[i /*95*/].f_71 < 13 && Global_794954.f_4[i /*95*/].f_76 <= 1000 && Global_794954.f_4[i /*95*/].f_74 == epctParam0 && Global_794954.f_4[i /*95*/].f_71 == PV_COMP_HAIR)
 				num = num + 1;
 	}
 
@@ -2095,8 +2095,8 @@ ePedComponentType func_57() // Position - 0x2C8D (11405)
 {
 	int num;
 
-	num = func_56(6);
-	num = num + func_56(7);
+	num = func_56(PV_COMP_FEET);
+	num = num + func_56(PV_COMP_TEEF);
 	return num;
 }
 
@@ -2104,8 +2104,8 @@ ePedComponentType func_58() // Position - 0x2CA8 (11432)
 {
 	int num;
 
-	num = func_56(2);
-	num = num + func_56(3);
+	num = func_56(PV_COMP_HAIR);
+	num = num + func_56(PV_COMP_UPPR);
 	return num;
 }
 
@@ -2113,8 +2113,8 @@ ePedComponentType func_59() // Position - 0x2CC3 (11459)
 {
 	int num;
 
-	num = func_56(4);
-	num = num + func_56(5);
+	num = func_56(PV_COMP_LOWR);
+	num = num + func_56(PV_COMP_HAND);
 	return num;
 }
 
@@ -2122,7 +2122,7 @@ ePedComponentType func_60() // Position - 0x2CDE (11486)
 {
 	int num;
 
-	num = func_56(12);
+	num = func_56(PV_COMP_MAX);
 	num = num + func_56(13);
 	return num;
 }
@@ -2132,10 +2132,10 @@ ePedComponentType func_61() // Position - 0x2CFB (11515)
 	int num;
 
 	num = func_56(0);
-	num = num + func_56(1);
-	num = num + func_56(10);
-	num = num + func_56(11);
-	num = num + func_56(2);
+	num = num + func_56(PV_COMP_BERD);
+	num = num + func_56(PV_COMP_DECL);
+	num = num + func_56(PV_COMP_JBIB);
+	num = num + func_56(PV_COMP_HAIR);
 	return num;
 }
 
@@ -2659,7 +2659,7 @@ BOOL func_74() // Position - 0x355E (13662)
 
 	for (i = 0; i < 13; i = i + 1)
 	{
-		Global_794954.f_164009[i] = 0;
+		Global_794954.f_164009[i] = PV_COMP_HEAD;
 	}
 
 	for (i = 0; i < 1500; i = i + 1)

@@ -140,7 +140,7 @@
 	var uLocal_138 = 0;
 	Object obLocal_139 = 0;
 	ePedComponentType epctLocal_140 = PV_COMP_HEAD;
-	int iLocal_141 = 0;
+	ePedComponentType epctLocal_141 = PV_COMP_HEAD;
 	ePedComponentType epctLocal_142 = PV_COMP_HEAD;
 	ePedComponentType epctLocal_143 = PV_COMP_HEAD;
 	ePedComponentType epctLocal_144 = PV_COMP_HEAD;
@@ -364,7 +364,7 @@ void main() // Position - 0x0 (0)
 				func_216(true);
 				iLocal_173.f_1 = 0.5f;
 				iLocal_173 = 1;
-				iLocal_173.f_3 = iLocal_141;
+				iLocal_173.f_3 = epctLocal_141;
 				func_215();
 			}
 			else
@@ -385,7 +385,7 @@ void main() // Position - 0x0 (0)
 				func_216(true);
 				iLocal_173.f_1 = 0.5f;
 				iLocal_173 = 1;
-				iLocal_173.f_3 = iLocal_141;
+				iLocal_173.f_3 = epctLocal_141;
 				func_215();
 			}
 			else
@@ -405,7 +405,7 @@ void main() // Position - 0x0 (0)
 				func_221(Global_1845250[epctLocal_140 /*880*/].f_260.f_392);
 				func_216(true);
 				iLocal_173 = 1;
-				iLocal_173.f_3 = iLocal_141;
+				iLocal_173.f_3 = epctLocal_141;
 				func_215();
 			}
 			else
@@ -671,7 +671,7 @@ void func_7() // Position - 0x809 (2057)
 		}
 		else if (func_22(&uLocal_161, 180000, false))
 		{
-			func_9(iLocal_141);
+			func_9(epctLocal_141);
 			func_8(&uLocal_161, false, false);
 		}
 	}
@@ -693,7 +693,7 @@ void func_8(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x855 (2133)
 	return;
 }
 
-void func_9(int iParam0) // Position - 0x892 (2194)
+void func_9(ePedComponentType epctParam0) // Position - 0x892 (2194)
 {
 	int num;
 	int num2;
@@ -702,32 +702,32 @@ void func_9(int iParam0) // Position - 0x892 (2194)
 	int num5;
 	int num6;
 
-	if (iParam0 == epctLocal_153)
+	if (epctParam0 == epctLocal_153)
 		return;
 
 	if (epctLocal_144 == 126)
 	{
-		num = func_20(func_21(iParam0), -1);
+		num = func_20(func_21(epctParam0), -1);
 		num2 = NETWORK::GET_CLOUD_TIME_AS_INT() - iLocal_150;
-		func_16(func_21(iParam0), num + num2, -1, true);
+		func_16(func_21(epctParam0), num + num2, -1, true);
 	
 		if (iLocal_151 < num + num2)
 			func_14(func_15());
 	}
 	else if (epctLocal_144 == 130)
 	{
-		num3 = func_20(func_13(iParam0), -1);
+		num3 = func_20(func_13(epctParam0), -1);
 		num4 = NETWORK::GET_CLOUD_TIME_AS_INT() - iLocal_150;
-		func_16(func_13(iParam0), num3 + num4, -1, true);
+		func_16(func_13(epctParam0), num3 + num4, -1, true);
 	
 		if (iLocal_151 < num3 + num4)
 			func_14(func_12());
 	}
 	else
 	{
-		num5 = func_20(func_11(iParam0), -1);
+		num5 = func_20(func_11(epctParam0), -1);
 		num6 = NETWORK::GET_CLOUD_TIME_AS_INT() - iLocal_150;
-		func_16(func_11(iParam0), num5 + num6, -1, true);
+		func_16(func_11(epctParam0), num5 + num6, -1, true);
 	
 		if (iLocal_151 < num5 + num6)
 			func_14(func_10());
@@ -1116,7 +1116,7 @@ void func_25() // Position - 0xE5A (3674)
 
 	flag = func_214();
 
-	if (iLocal_173.f_3 != iLocal_141)
+	if (iLocal_173.f_3 != epctLocal_141)
 	{
 		func_221(iLocal_173.f_3);
 	
@@ -1124,18 +1124,18 @@ void func_25() // Position - 0xE5A (3674)
 		{
 			if (epctLocal_144 == 126)
 			{
-				func_26(26808, iLocal_141, -1);
-				Global_1845250[epctLocal_140 /*880*/].f_260.f_395 = iLocal_141;
+				func_26(26808, epctLocal_141, -1);
+				Global_1845250[epctLocal_140 /*880*/].f_260.f_395 = epctLocal_141;
 			}
 			else if (epctLocal_144 == 130)
 			{
-				func_26(41216, iLocal_141, -1);
-				Global_1845250[epctLocal_140 /*880*/].f_260.f_396 = iLocal_141;
+				func_26(41216, epctLocal_141, -1);
+				Global_1845250[epctLocal_140 /*880*/].f_260.f_396 = epctLocal_141;
 			}
 			else
 			{
-				func_26(9355, iLocal_141, -1);
-				Global_1845250[epctLocal_140 /*880*/].f_260.f_392 = iLocal_141;
+				func_26(9355, epctLocal_141, -1);
+				Global_1845250[epctLocal_140 /*880*/].f_260.f_392 = epctLocal_141;
 			}
 		}
 	}
@@ -1172,7 +1172,7 @@ void func_26(int iParam0, ePedComponentType epctParam1, int iParam2) // Position
 	if (iParam2 == -1)
 		iParam2 = func_19();
 
-	if (epctParam1 < 0)
+	if (epctParam1 < PV_COMP_HEAD)
 		epctParam1 = 255;
 
 	STATS::SET_PACKED_STAT_INT_CODE(iParam0, epctParam1, iParam2);
@@ -7442,7 +7442,7 @@ int func_141(var uParam0, int iParam1, Hash hParam2, Hash hParam3, Hash hParam4,
 	{
 		if (!NETSHOPPING::NET_GAMESERVER_IS_SESSION_VALID(func_19()) || NETSHOPPING::NET_GAMESERVER_IS_SESSION_REFRESH_PENDING())
 		{
-			Global_4516903 = 1;
+			Global_4516903 = true;
 			return 0;
 		}
 	
@@ -7450,7 +7450,7 @@ int func_141(var uParam0, int iParam1, Hash hParam2, Hash hParam3, Hash hParam4,
 		{
 			if (hParam3 == joaat("CATEGORY_WEAPON_AMMO") || hParam3 == joaat("CATEGORY_MART"))
 			{
-				Global_4516904 = 1;
+				Global_4516904 = true;
 				return 0;
 			}
 		}
@@ -7497,7 +7497,7 @@ int func_141(var uParam0, int iParam1, Hash hParam2, Hash hParam3, Hash hParam4,
 	{
 		if (iParam7 & 2 != 0)
 		{
-			Global_4516902 = 1;
+			Global_4516902 = true;
 			Global_4516905 = hParam4;
 			Global_4516907 = hParam3;
 			Global_4516908 = 1;
@@ -7517,7 +7517,7 @@ int func_141(var uParam0, int iParam1, Hash hParam2, Hash hParam3, Hash hParam4,
 		if (flag4)
 		{
 			func_147(1, hParam4);
-			Global_4516902 = 0;
+			Global_4516902 = false;
 		}
 	
 		if (iParam7 & 4 != 0)
@@ -7725,43 +7725,43 @@ char* func_152(ePedComponentType epctParam0) // Position - 0x9F91 (40849)
 {
 	switch (epctParam0)
 	{
-		case 0:
+		case PV_COMP_HEAD:
 			return "HIDDEN_RADIO_BIKER_CLASSIC_ROCK";
 	
-		case 1:
+		case PV_COMP_BERD:
 			return "HIDDEN_RADIO_BIKER_MODERN_ROCK";
 	
-		case 2:
+		case PV_COMP_HAIR:
 			return "HIDDEN_RADIO_BIKER_HIP_HOP";
 	
-		case 3:
+		case PV_COMP_UPPR:
 			return "HIDDEN_RADIO_BIKER_PUNK";
 	
-		case 4:
+		case PV_COMP_LOWR:
 			return "HIDDEN_RADIO_ARCADE_POP";
 	
-		case 5:
+		case PV_COMP_HAND:
 			return "HIDDEN_RADIO_ARCADE_DANCE";
 	
-		case 6:
+		case PV_COMP_FEET:
 			return "HIDDEN_RADIO_ARCADE_EDM";
 	
-		case 7:
+		case PV_COMP_TEEF:
 			return "HIDDEN_RADIO_ARCADE_MIRROR_PARK";
 	
-		case 8:
+		case PV_COMP_ACCS:
 			return "HIDDEN_RADIO_ARCADE_WWFM";
 	
-		case 9:
+		case PV_COMP_TASK:
 			return "HIDDEN_RADIO_37_MOTOMAMI";
 	
-		case 10:
+		case PV_COMP_DECL:
 			return "HIDDEN_RADIO_34_DLC_HEI4_KULT";
 	
-		case 11:
+		case PV_COMP_JBIB:
 			return "HIDDEN_RADIO_THE_LAB";
 	
-		case 12:
+		case PV_COMP_MAX:
 			return "HIDDEN_RADIO_FLYLO";
 	
 		case 13:
@@ -7796,43 +7796,43 @@ char* func_153(ePedComponentType epctParam0) // Position - 0xA0A8 (41128)
 {
 	switch (epctParam0)
 	{
-		case 0:
+		case PV_COMP_HEAD:
 			return "HIDDEN_RADIO_BIKER_CLASSIC_ROCK";
 	
-		case 1:
+		case PV_COMP_BERD:
 			return "HIDDEN_RADIO_BIKER_MODERN_ROCK";
 	
-		case 2:
+		case PV_COMP_HAIR:
 			return "HIDDEN_RADIO_BIKER_HIP_HOP";
 	
-		case 3:
+		case PV_COMP_UPPR:
 			return "HIDDEN_RADIO_BIKER_PUNK";
 	
-		case 4:
+		case PV_COMP_LOWR:
 			return "HIDDEN_RADIO_ARCADE_POP";
 	
-		case 5:
+		case PV_COMP_HAND:
 			return "HIDDEN_RADIO_ARCADE_DANCE";
 	
-		case 6:
+		case PV_COMP_FEET:
 			return "HIDDEN_RADIO_ARCADE_EDM";
 	
-		case 7:
+		case PV_COMP_TEEF:
 			return "HIDDEN_RADIO_ARCADE_MIRROR_PARK";
 	
-		case 8:
+		case PV_COMP_ACCS:
 			return "HIDDEN_RADIO_ARCADE_WWFM";
 	
-		case 9:
+		case PV_COMP_TASK:
 			return "HIDDEN_RADIO_37_MOTOMAMI";
 	
-		case 10:
+		case PV_COMP_DECL:
 			return "HIDDEN_RADIO_34_DLC_HEI4_KULT";
 	
-		case 11:
+		case PV_COMP_JBIB:
 			return "HIDDEN_RADIO_THE_LAB";
 	
-		case 12:
+		case PV_COMP_MAX:
 			return "HIDDEN_RADIO_FLYLO";
 	
 		case 13:
@@ -7867,43 +7867,43 @@ char* func_154(ePedComponentType epctParam0) // Position - 0xA1BF (41407)
 {
 	switch (epctParam0)
 	{
-		case 0:
+		case PV_COMP_HEAD:
 			return "HIDDEN_RADIO_BIKER_CLASSIC_ROCK";
 	
-		case 1:
+		case PV_COMP_BERD:
 			return "HIDDEN_RADIO_BIKER_MODERN_ROCK";
 	
-		case 2:
+		case PV_COMP_HAIR:
 			return "HIDDEN_RADIO_BIKER_HIP_HOP";
 	
-		case 3:
+		case PV_COMP_UPPR:
 			return "HIDDEN_RADIO_BIKER_PUNK";
 	
-		case 4:
+		case PV_COMP_LOWR:
 			return "HIDDEN_RADIO_37_MOTOMAMI";
 	
-		case 5:
+		case PV_COMP_HAND:
 			return "HIDDEN_RADIO_34_DLC_HEI4_KULT";
 	
-		case 6:
+		case PV_COMP_FEET:
 			return "HIDDEN_RADIO_THE_LAB";
 	
-		case 7:
+		case PV_COMP_TEEF:
 			return "HIDDEN_RADIO_FLYLO";
 	
-		case 8:
+		case PV_COMP_ACCS:
 			return "HIDDEN_RADIO_IFRUIT";
 	
-		case 9:
+		case PV_COMP_TASK:
 			return "HIDDEN_RADIO_MLR";
 	
-		case 10:
+		case PV_COMP_DECL:
 			return "HIDDEN_RADIO_12_REGGAE";
 	
-		case 11:
+		case PV_COMP_JBIB:
 			return "HIDDEN_RADIO_17_FUNK";
 	
-		case 12:
+		case PV_COMP_MAX:
 			return "HIDDEN_RADIO_06_COUNTRY";
 	
 		case 13:
@@ -9411,75 +9411,75 @@ void func_220(ePedComponentType epctParam0, BOOL bParam1) // Position - 0xBDEF (
 	return;
 }
 
-void func_221(int iParam0) // Position - 0xBE48 (48712)
+void func_221(ePedComponentType epctParam0) // Position - 0xBE48 (48712)
 {
 	if (func_6(epctLocal_144, -1))
 	{
-		if (iParam0 != epctLocal_153 && iParam0 != -1)
+		if (epctParam0 != epctLocal_153 && epctParam0 != PV_COMP_INVALID)
 		{
 			if (epctLocal_140 == PLAYER::PLAYER_ID() && iLocal_150 != 0)
-				func_9(iLocal_141);
+				func_9(epctLocal_141);
 		
-			func_224(epctLocal_144, iParam0);
+			func_224(epctLocal_144, epctParam0);
 		}
 	
-		if (iParam0 != -1)
-			iLocal_141 = iParam0;
+		if (epctParam0 != PV_COMP_INVALID)
+			epctLocal_141 = epctParam0;
 	}
 	else if (epctLocal_144 == 126 || epctLocal_144 == 130)
 	{
-		if (iParam0 != epctLocal_153 && iParam0 != -1)
+		if (epctParam0 != epctLocal_153 && epctParam0 != PV_COMP_INVALID)
 		{
 			if (epctLocal_140 == PLAYER::PLAYER_ID() && iLocal_150 != 0)
-				func_9(iLocal_141);
+				func_9(epctLocal_141);
 		
 			if (epctLocal_144 == 126)
-				func_223(iParam0);
+				func_223(epctParam0);
 			else if (epctLocal_144 == 130)
-				func_222(iParam0);
+				func_222(epctParam0);
 		}
 	
-		if (iParam0 != -1)
-			iLocal_141 = iParam0;
+		if (epctParam0 != PV_COMP_INVALID)
+			epctLocal_141 = epctParam0;
 	}
 
 	return;
 }
 
-void func_222(int iParam0) // Position - 0xBF00 (48896)
+void func_222(ePedComponentType epctParam0) // Position - 0xBF00 (48896)
 {
 	char* radioStation;
 
-	if (iParam0 == 19 && !func_118())
-		iParam0 = 0;
+	if (epctParam0 == 19 && !func_118())
+		epctParam0 = PV_COMP_HEAD;
 
-	radioStation = func_152(iParam0);
+	radioStation = func_152(epctParam0);
 	AUDIO::SET_EMITTER_RADIO_STATION("SE_xm3_dlc_int_03_xm3_radioemitter_office", radioStation, 0);
 	AUDIO::SET_EMITTER_RADIO_STATION("SE_xm3_dlc_int_03_xm3_radioemitter_main_area", radioStation, 0);
 	return;
 }
 
-void func_223(int iParam0) // Position - 0xBF3B (48955)
+void func_223(ePedComponentType epctParam0) // Position - 0xBF3B (48955)
 {
 	char* radioStation;
 
-	if (iParam0 == 19 && !func_118())
-		iParam0 = 0;
+	if (epctParam0 == 19 && !func_118())
+		epctParam0 = PV_COMP_HEAD;
 
-	radioStation = func_153(iParam0);
+	radioStation = func_153(epctParam0);
 	AUDIO::SET_EMITTER_RADIO_STATION("DLC_H3_Arcade_Main_Area_Music_Emitter", radioStation, 0);
 	AUDIO::SET_EMITTER_RADIO_STATION("DLC_H3_Arcade_Planning_Room_Radio_Emitter", radioStation, 0);
 	return;
 }
 
-void func_224(ePedComponentType epctParam0, int iParam1) // Position - 0xBF76 (49014)
+void func_224(ePedComponentType epctParam0, ePedComponentType epctParam1) // Position - 0xBF76 (49014)
 {
 	char* radioStation;
 
-	if (iParam1 == 14 && !func_118())
-		iParam1 = 0;
+	if (epctParam1 == 14 && !func_118())
+		epctParam1 = PV_COMP_HEAD;
 
-	radioStation = func_154(iParam1);
+	radioStation = func_154(epctParam1);
 
 	if (func_5(epctParam0) == 97)
 	{
@@ -10165,7 +10165,7 @@ BOOL func_249(ePedComponentType epctParam0) // Position - 0xCC77 (52343)
 	return false;
 }
 
-int func_250() // Position - 0xCCA8 (52392)
+ePedComponentType func_250() // Position - 0xCCA8 (52392)
 {
 	return func_134();
 }
@@ -10203,7 +10203,7 @@ void func_253(BOOL bParam0) // Position - 0xCD42 (52546)
 		func_194(&iLocal_146);
 
 	if (epctLocal_140 == PLAYER::PLAYER_ID())
-		func_9(iLocal_141);
+		func_9(epctLocal_141);
 
 	if (HUD::IS_HELP_MESSAGE_BEING_DISPLAYED() && _IS_THIS_HELP_MESSAGE_BEING_DISPLAYED("JBOX_NO_MONEY" /*You need $1 in cash to use the jukebox.*/))
 		HUD::CLEAR_HELP(true);

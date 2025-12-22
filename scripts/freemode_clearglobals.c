@@ -373,7 +373,7 @@ void main() // Position - 0x0 (0)
 	fLocal_291 = 0.55f;
 	fLocal_292 = 25f;
 	func_1();
-	Global_1836492 = 1;
+	Global_1836492 = true;
 	return;
 }
 
@@ -418,20 +418,20 @@ void func_2() // Position - 0xEC (236)
 	func_6();
 	func_5();
 	func_4();
-	Global_1963986 = 0;
+	Global_1963986 = false;
 	_STOPWATCH_DESTROY(&Global_1963987);
 	return;
 }
 
-void _STOPWATCH_DESTROY(var uParam0) // Position - 0x17D (381)
+void _STOPWATCH_DESTROY(int iParam0) // Position - 0x17D (381)
 {
-	uParam0->f_1 = 0;
+	iParam0->f_1 = 0;
 	return;
 }
 
 void func_4() // Position - 0x18A (394)
 {
-	Global_1964097 = 0;
+	Global_1964097 = false;
 	Global_1964097.f_1 = 0;
 	Global_1964097.f_3 = 0;
 	return;
@@ -439,7 +439,7 @@ void func_4() // Position - 0x18A (394)
 
 void func_5() // Position - 0x1A5 (421)
 {
-	Global_1964069 = 0;
+	Global_1964069 = false;
 	Global_1964069.f_1 = 0;
 	Global_1964069.f_3 = 0;
 	return;
@@ -644,7 +644,7 @@ void func_9() // Position - 0x5CE (1486)
 void func_10() // Position - 0x66B (1643)
 {
 	var src;
-	var unk5504;
+	int num;
 
 	src.f_17 = 180;
 	src.f_17.f_1 = 3;
@@ -981,14 +981,14 @@ void func_10() // Position - 0x66B (1643)
 	src.f_5497 = 1;
 	src.f_5498 = 1120403456;
 	src.f_5501 = -1;
-	unk5504 = Global_1950198.f_3985;
+	num = Global_1950198.f_3985;
 
 	if (Global_2673270)
 		MISC::COPY_SCRIPT_STRUCT(&Global_1950198, &src, 5504);
 	else
 		Global_1950198 = { src };
 
-	Global_1950198.f_3985 = unk5504;
+	Global_1950198.f_3985 = num;
 	return;
 }
 
@@ -2917,7 +2917,7 @@ void func_36() // Position - 0x44AC (17580)
 	int i;
 	var unk;
 	var unk772;
-	var unk781;
+	int num;
 
 	unk = 21;
 	unk.f_2 = -1;
@@ -2982,7 +2982,7 @@ void func_36() // Position - 0x44AC (17580)
 	unk.f_767 = 1;
 	unk.f_768 = 1;
 	unk772 = 8;
-	unk781 = Global_2733002.f_3988.f_370;
+	num = Global_2733002.f_3988.f_370;
 
 	for (i = 0; i < 8; i = i + 1)
 	{
@@ -2990,7 +2990,7 @@ void func_36() // Position - 0x44AC (17580)
 	}
 
 	Global_2733002.f_3988 = { unk };
-	Global_2733002.f_3988.f_370 = unk781;
+	Global_2733002.f_3988.f_370 = num;
 
 	for (i = 0; i < 8; i = i + 1)
 	{

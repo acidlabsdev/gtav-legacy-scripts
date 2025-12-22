@@ -2046,7 +2046,7 @@ void func_21(Vehicle veParam0, var uParam1, var uParam2, var uParam3, float fPar
 	return;
 }
 
-void func_22(int iParam0, Vehicle veParam1, int iParam2) // Position - 0xAC2 (2754)
+void func_22(int iParam0, Vehicle veParam1, BOOL bParam2) // Position - 0xAC2 (2754)
 {
 	Vehicle vehicle;
 
@@ -2085,7 +2085,7 @@ void func_22(int iParam0, Vehicle veParam1, int iParam2) // Position - 0xAC2 (27
 			
 				Global_79976 = veParam1;
 				Global_79977 = iParam0;
-				Global_79978 = iParam2;
+				Global_79978 = bParam2;
 			}
 		}
 	}
@@ -3771,7 +3771,7 @@ void func_59(int iParam0, BOOL bParam1) // Position - 0x3657 (13911)
 			func_60(iParam0, 3, false);
 			func_60(iParam0, 4, false);
 			func_60(iParam0, 0, true);
-			Global_79070[iParam0] = 1;
+			Global_79070[iParam0] = true;
 		}
 	}
 	else

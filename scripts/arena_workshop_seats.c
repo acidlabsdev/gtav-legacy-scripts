@@ -759,27 +759,27 @@ int func_17(Player plParam0) // Position - 0xE0F (3599)
 
 	if (func_18(plParam0, 0))
 		num = 0;
-	else if (func_18(plParam0, 1))
+	else if (func_18(plParam0, PV_COMP_BERD))
 		num = 1;
-	else if (func_18(plParam0, 2))
+	else if (func_18(plParam0, PV_COMP_HAIR))
 		num = 2;
-	else if (func_18(plParam0, 3))
+	else if (func_18(plParam0, PV_COMP_UPPR))
 		num = 3;
 
 	return num;
 }
 
-BOOL func_18(Player plParam0, int iParam1) // Position - 0xE59 (3673)
+BOOL func_18(Player plParam0, ePedComponentType epctParam1) // Position - 0xE59 (3673)
 {
 	int num;
 
 	if (NETWORK::NETWORK_IS_ACTIVITY_SESSION())
-		return Global_4718592.f_185553.f_6 == iParam1;
+		return Global_4718592.f_185553.f_6 == epctParam1;
 
-	if (plParam0 == _INVALID_PLAYER_INDEX() || iParam1 == -1)
+	if (plParam0 == _INVALID_PLAYER_INDEX() || epctParam1 == PV_COMP_INVALID)
 		return false;
 
-	num = iParam1 + 20;
+	num = epctParam1 + 20;
 	return IS_BIT_SET(Global_1845250[plParam0 /*880*/].f_260.f_364.f_1, num);
 }
 
@@ -841,41 +841,41 @@ BOOL func_22() // Position - 0xFFF (4095)
 	return true;
 }
 
-BOOL func_23(Player plParam0) // Position - 0x1019 (4121)
+BOOL func_23(ePedComponentType epctParam0) // Position - 0x1019 (4121)
 {
 	if (NETWORK::NETWORK_IS_ACTIVITY_SESSION())
 		return IS_BIT_SET(Global_4718592.f_185553.f_14, 4);
 
-	if (plParam0 == _INVALID_PLAYER_INDEX())
+	if (epctParam0 == _INVALID_PLAYER_INDEX())
 		return false;
 
-	return IS_BIT_SET(Global_1845250[plParam0 /*880*/].f_260.f_364.f_1, 1);
+	return IS_BIT_SET(Global_1845250[epctParam0 /*880*/].f_260.f_364.f_1, 1);
 }
 
-BOOL func_24(Player plParam0, int iParam1) // Position - 0x105B (4187)
+BOOL func_24(ePedComponentType epctParam0, int iParam1) // Position - 0x105B (4187)
 {
-	if (plParam0 == _INVALID_PLAYER_INDEX())
+	if (epctParam0 == _INVALID_PLAYER_INDEX())
 		return false;
 
 	switch (iParam1)
 	{
 		case 0:
-			return IS_BIT_SET(Global_1845250[plParam0 /*880*/].f_260.f_321.f_7, 0);
+			return IS_BIT_SET(Global_1845250[epctParam0 /*880*/].f_260.f_321.f_7, 0);
 	
 		case 1:
-			return IS_BIT_SET(Global_1845250[plParam0 /*880*/].f_260.f_321.f_7, 1);
+			return IS_BIT_SET(Global_1845250[epctParam0 /*880*/].f_260.f_321.f_7, 1);
 	
 		case 4:
-			return IS_BIT_SET(Global_1845250[plParam0 /*880*/].f_260.f_321.f_7, 2);
+			return IS_BIT_SET(Global_1845250[epctParam0 /*880*/].f_260.f_321.f_7, 2);
 	
 		case 2:
-			return IS_BIT_SET(Global_1845250[plParam0 /*880*/].f_260.f_321.f_7, 3);
+			return IS_BIT_SET(Global_1845250[epctParam0 /*880*/].f_260.f_321.f_7, 3);
 	
 		case 3:
-			return IS_BIT_SET(Global_1845250[plParam0 /*880*/].f_260.f_321.f_7, 4);
+			return IS_BIT_SET(Global_1845250[epctParam0 /*880*/].f_260.f_321.f_7, 4);
 	
 		case 5:
-			return IS_BIT_SET(Global_1845250[plParam0 /*880*/].f_260.f_321.f_7, 5);
+			return IS_BIT_SET(Global_1845250[epctParam0 /*880*/].f_260.f_321.f_7, 5);
 	}
 
 	return false;
@@ -1687,13 +1687,13 @@ int func_58(Player plParam0) // Position - 0x1F68 (8040)
 	return -1;
 }
 
-BOOL _NETWORK_IS_PLAYER_VALID(Player player, BOOL bIsPlaying, BOOL bUnk) // Position - 0x1F89 (8073)
+BOOL _NETWORK_IS_PLAYER_VALID(ePedComponentType player, BOOL bIsPlaying, BOOL bUnk) // Position - 0x1F89 (8073)
 {
-	Player player;
+	ePedComponentType type;
 
-	player = player;
+	type = player;
 
-	if (player != -1)
+	if (type != PV_COMP_INVALID)
 	{
 		if (NETWORK::NETWORK_IS_PLAYER_ACTIVE(player))
 		{
@@ -1702,9 +1702,9 @@ BOOL _NETWORK_IS_PLAYER_VALID(Player player, BOOL bIsPlaying, BOOL bUnk) // Posi
 					return false;
 		
 			if (bUnk)
-				if (player == Global_2673271.f_3)
+				if (type == Global_2673271.f_3)
 					return Global_2673271.f_2;
-				else if (Global_2658291[player /*468*/] != 4)
+				else if (Global_2658291[type /*468*/] != 4)
 					return false;
 		
 			return true;

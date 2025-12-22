@@ -34370,9 +34370,9 @@ void func_225() // Position - 0x27B5B (162651)
 
 	if (Global_22989)
 	{
-		TEXT_LABEL_COPY(&(Global_1978567.f_1), { Global_22602 }, 4);
-		Global_1978567 = Global_8778;
-		Global_1978567.f_6 = Global_22993;
+		TEXT_LABEL_COPY(&(Global_1978568.f_1), { Global_22602 }, 4);
+		Global_1978568 = Global_8778;
+		Global_1978568.f_6 = Global_22993;
 	}
 
 	return;
@@ -41325,7 +41325,7 @@ BOOL func_398(Vehicle veParam0) // Position - 0x314D4 (201940)
 		if (DECORATOR::DECOR_IS_REGISTERED_AS_TYPE("Player_Vehicle", INT))
 			if (DECORATOR::DECOR_EXIST_ON(veParam0, "Player_Vehicle"))
 				if (DECORATOR::DECOR_GET_INT(veParam0, "Player_Vehicle") == NETWORK::NETWORK_HASH_FROM_PLAYER_HANDLE(PLAYER::PLAYER_ID()))
-					if (func_400() != PV_COMP_INVALID && func_400() < 607)
+					if (func_400() != -1 && func_400() < 607)
 						if (!func_399(veParam0) || ENTITY::GET_ENTITY_MODEL(veParam0) != Global_1583765[func_400() /*143*/].f_66)
 							return true;
 						else if (ENTITY::GET_ENTITY_MODEL(veParam0) == joaat("caddy3"))
@@ -41345,7 +41345,7 @@ BOOL func_399(Vehicle veParam0) // Position - 0x315E2 (202210)
 	return false;
 }
 
-ePedComponentType func_400() // Position - 0x315FB (202235)
+BOOL func_400() // Position - 0x315FB (202235)
 {
 	return Global_2359296[func_401() /*5574*/].f_681.f_2;
 }

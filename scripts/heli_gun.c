@@ -1333,7 +1333,7 @@ void func_1() // Position - 0x211 (529)
 						CAM::DO_SCREEN_FADE_OUT(0);
 						Global_2708818 = false;
 						Global_1845250[PLAYER::PLAYER_ID() /*880*/].f_862 = 0;
-						Global_2708819 = 1;
+						Global_2708819 = true;
 						func_241(0);
 						finalRenderedCamCoord = { _GET_PLAYER_COORDS(PLAYER::PLAYER_ID()) };
 					
@@ -2251,7 +2251,7 @@ BOOL func_22() // Position - 0x2855 (10325)
 
 	if (_NETWORK_IS_PLAYER_VALID(PLAYER::PLAYER_ID(), true, true))
 	{
-		if (Global_2658291[PLAYER::PLAYER_ID() /*468*/].f_276.f_22 != 0)
+		if (Global_2658291[PLAYER::PLAYER_ID() /*468*/].f_276.f_22 != PV_COMP_HEAD)
 		{
 			hash = func_25(PLAYER::PLAYER_ID());
 		

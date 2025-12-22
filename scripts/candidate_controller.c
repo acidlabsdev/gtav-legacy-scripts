@@ -161,7 +161,7 @@ void main() // Position - 0x0 (0)
 	return;
 }
 
-var func_1() // Position - 0x244 (580)
+int func_1() // Position - 0x244 (580)
 {
 	var unk;
 

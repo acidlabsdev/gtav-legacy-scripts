@@ -1602,35 +1602,35 @@ void func_7(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x67E (1662)
 	return;
 }
 
-BOOL func_8(var uParam0, int iParam1, BOOL bParam2) // Position - 0x6BB (1723)
+BOOL func_8(var uParam0, ePedComponentType epctParam1, BOOL bParam2) // Position - 0x6BB (1723)
 {
-	if (iParam1 == -1)
+	if (epctParam1 == -1)
 		return true;
 
 	func_9(uParam0, bParam2, false);
 
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam2)
-		if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *uParam0)) >= iParam1)
+		if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(NETWORK::GET_NETWORK_TIME(), *uParam0)) >= epctParam1)
 			return true;
-	else if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *uParam0)) >= iParam1)
+	else if (MISC::ABSI(NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *uParam0)) >= epctParam1)
 		return true;
 
 	return false;
 }
 
-void func_9(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0x719 (1817)
+void func_9(BOOL bParam0, BOOL bParam1, BOOL bParam2) // Position - 0x719 (1817)
 {
-	if (iParam0->f_1 == 0)
+	if (bParam0->f_1 == 0)
 	{
 		if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 			if (!bParam2)
-				*iParam0 = NETWORK::GET_NETWORK_TIME();
+				*bParam0 = NETWORK::GET_NETWORK_TIME();
 			else
-				*iParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
+				*bParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
 		else
-			*iParam0 = MISC::GET_GAME_TIMER();
+			*bParam0 = MISC::GET_GAME_TIMER();
 	
-		iParam0->f_1 = 1;
+		bParam0->f_1 = 1;
 	}
 
 	return;
@@ -3349,7 +3349,7 @@ int func_80(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x25DB (9691)
 	return NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *uParam0);
 }
 
-BOOL func_81(int iParam0) // Position - 0x2622 (9762)
+BOOL func_81(BOOL bParam0) // Position - 0x2622 (9762)
 {
 	int num;
 	int num2;
@@ -3363,8 +3363,8 @@ BOOL func_81(int iParam0) // Position - 0x2622 (9762)
 		if (num >= Global_262145.f_32243 * 60)
 		{
 			MISC::CLEAR_BIT(&Global_1987935, 0);
-			_STOPWATCH_DESTROY(iParam0);
-			func_9(iParam0, false, false);
+			_STOPWATCH_DESTROY(bParam0);
+			func_9(bParam0, false, false);
 			Global_1987935.f_1 = 0;
 			Global_1987935.f_2 = 0;
 			return true;
@@ -3407,9 +3407,9 @@ int _STAT_GET_PACKED_INT(int iParam0, int iParam1) // Position - 0x26F8 (9976)
 	return STATS::GET_PACKED_STAT_INT_CODE(iParam0, iParam1);
 }
 
-void _STOPWATCH_DESTROY(int iParam0) // Position - 0x2714 (10004)
+void _STOPWATCH_DESTROY(BOOL bParam0) // Position - 0x2714 (10004)
 {
-	iParam0->f_1 = 0;
+	bParam0->f_1 = 0;
 	return;
 }
 
@@ -3875,9 +3875,9 @@ float func_99(float fParam0, float fParam1, float fParam2) // Position - 0x3112 
 	return fParam0;
 }
 
-BOOL _STOPWATCH_IS_INITIALIZED(int iParam0) // Position - 0x3139 (12601)
+BOOL _STOPWATCH_IS_INITIALIZED(BOOL bParam0) // Position - 0x3139 (12601)
 {
-	return iParam0->f_1;
+	return bParam0->f_1;
 }
 
 void func_101(var uParam0) // Position - 0x3145 (12613)
@@ -4951,7 +4951,7 @@ void func_173(var uParam0, int iParam1) // Position - 0x43F7 (17399)
 	return;
 }
 
-BOOL func_174(var uParam0, BOOL bParam1, int iParam2) // Position - 0x441F (17439)
+BOOL func_174(var uParam0, BOOL bParam1, ePedComponentType epctParam2) // Position - 0x441F (17439)
 {
 	ePedComponentType type;
 
@@ -4971,7 +4971,7 @@ BOOL func_174(var uParam0, BOOL bParam1, int iParam2) // Position - 0x441F (1743
 
 	if (!bParam1)
 	{
-		if (func_8(&(uParam0->f_657), iParam2, false))
+		if (func_8(&(uParam0->f_657), epctParam2, false))
 		{
 			_STOPWATCH_DESTROY(&(uParam0->f_657));
 			return true;
@@ -5052,7 +5052,7 @@ void func_180(var uParam0) // Position - 0x45AE (17838)
 {
 	float amplitude;
 
-	if (!_STOPWATCH_IS_INITIALIZED(&(uParam0->f_651)) || func_8(&(uParam0->f_651), 0, false))
+	if (!_STOPWATCH_IS_INITIALIZED(&(uParam0->f_651)) || func_8(&(uParam0->f_651), PV_COMP_HEAD, false))
 		return;
 
 	amplitude = func_96(uParam0->f_673, 0.3f, BUILTIN::TO_FLOAT(func_80(&(uParam0->f_651), false, false)) / BUILTIN::TO_FLOAT(0));
@@ -13979,7 +13979,7 @@ BOOL func_408() // Position - 0x11469 (70761)
 
 BOOL func_409() // Position - 0x1147E (70782)
 {
-	if (Global_2673271.f_1023.f_5 == -1)
+	if (Global_2673271.f_1023.f_5 == PV_COMP_INVALID)
 		return false;
 
 	return true;

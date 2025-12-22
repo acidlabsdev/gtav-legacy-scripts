@@ -241,7 +241,7 @@ BOOL func_1() // Position - 0x449 (1097)
 {
 	if (Global_21610.f_1 == 1 || Global_21610.f_1 == 3 || Global_21610.f_1 == 0 || Global_21554 == 1)
 	{
-		Global_21597 = 1;
+		Global_21597 = true;
 		return true;
 	}
 
@@ -436,7 +436,7 @@ BOOL func_8() // Position - 0x79F (1951)
 {
 	if (Global_10086 == 1 || Global_21610.f_1 < 7)
 	{
-		Global_21597 = 1;
+		Global_21597 = true;
 		return true;
 	}
 
@@ -1303,7 +1303,7 @@ void func_30() // Position - 0x1AEA (6890)
 void func_31() // Position - 0x1B27 (6951)
 {
 	if (func_26())
-		if (Global_21847 == 0)
+		if (Global_21847 == false)
 			MOBILE::CELL_SET_INPUT(2);
 		else
 			MOBILE::CELL_SET_INPUT(1);
@@ -1322,7 +1322,7 @@ void func_32() // Position - 0x1B4A (6986)
 void func_33() // Position - 0x1B87 (7047)
 {
 	if (func_26())
-		if (Global_21847 == 0)
+		if (Global_21847 == false)
 			MOBILE::CELL_SET_INPUT(1);
 		else
 			MOBILE::CELL_SET_INPUT(2);

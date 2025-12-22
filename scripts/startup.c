@@ -1479,23 +1479,23 @@ void func_27() // Position - 0x2D62 (11618)
 
 void func_28() // Position - 0x2D6A (11626)
 {
-	if (Global_114904.f_9092.f_99.f_205[7] != 0)
+	if (Global_114904.f_9092.f_99.f_205[7] != PV_COMP_HEAD)
 		if (!Global_114904.f_9092.f_330[86 /*6*/])
 			Global_114904.f_9092.f_330[86 /*6*/] = true;
 
-	if (Global_114904.f_9092.f_99.f_205[8] != 0)
+	if (Global_114904.f_9092.f_99.f_205[8] != PV_COMP_HEAD)
 		if (!Global_114904.f_9092.f_330[71 /*6*/])
 			Global_114904.f_9092.f_330[71 /*6*/] = true;
 
-	if (Global_114904.f_9092.f_99.f_205[9] != 0)
+	if (Global_114904.f_9092.f_99.f_205[9] != PV_COMP_HEAD)
 		if (!Global_114904.f_9092.f_330[91 /*6*/])
 			Global_114904.f_9092.f_330[91 /*6*/] = true;
 
-	if (Global_114904.f_9092.f_99.f_205[10] != 0)
+	if (Global_114904.f_9092.f_99.f_205[10] != PV_COMP_HEAD)
 		if (!Global_114904.f_9092.f_330[67 /*6*/])
 			Global_114904.f_9092.f_330[67 /*6*/] = true;
 
-	if (Global_114904.f_9092.f_99.f_205[11] != 0)
+	if (Global_114904.f_9092.f_99.f_205[11] != PV_COMP_HEAD)
 		if (!Global_114904.f_9092.f_330[77 /*6*/])
 			Global_114904.f_9092.f_330[77 /*6*/] = true;
 

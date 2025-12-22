@@ -621,9 +621,9 @@ void main() // Position - 0x0 (0)
 					uLocal_462 = { unk7 };
 					uLocal_465 = { unk7.f_3 };
 				
-					if (Global_4196256 == 3 || Global_4196256 == 7 || Global_4196256 == 4)
+					if (Global_4196256 == PV_COMP_UPPR || Global_4196256 == PV_COMP_TEEF || Global_4196256 == PV_COMP_LOWR)
 						uLocal_440.f_2 = uLocal_440.f_2 + 0.039f;
-					else if (Global_4196256 == 2 || Global_4196256 == 6 || Global_4196256 == 8)
+					else if (Global_4196256 == PV_COMP_HAIR || Global_4196256 == PV_COMP_FEET || Global_4196256 == PV_COMP_ACCS)
 						uLocal_440.f_2 = uLocal_440.f_2 + 0.01f;
 				
 					if (func_336(epctLocal_398) == 97)
@@ -1232,7 +1232,7 @@ void func_3(BOOL bParam0) // Position - 0x14D6 (5334)
 		Global_1989121.f_8 = -1;
 	}
 
-	if (bParam0 && Global_1989121.f_1 == 1)
+	if (bParam0 && Global_1989121.f_1 == true)
 	{
 		func_4(PLAYER::PLAYER_PED_ID(), 4, -1);
 		Global_1989121.f_1 = 0;
@@ -34700,7 +34700,7 @@ float func_110(int iParam0, int iParam1) // Position - 0x23BEF (146415)
 
 BOOL func_111() // Position - 0x23C13 (146451)
 {
-	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == 0))
+	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == PV_COMP_HEAD))
 		return true;
 
 	return false;
@@ -73122,7 +73122,7 @@ BOOL func_344() // Position - 0x5E3D3 (386003)
 
 BOOL func_345() // Position - 0x5E3F0 (386032)
 {
-	if (Global_99326 != -1)
+	if (Global_99326 != PV_COMP_INVALID)
 		return IS_BIT_SET(Global_93192[Global_99326 /*34*/].f_15, 20);
 
 	return false;

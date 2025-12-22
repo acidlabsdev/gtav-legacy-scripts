@@ -780,7 +780,7 @@ void func_33() // Position - 0xB92 (2962)
 	func_35();
 	func_34();
 	func_4();
-	Global_46093 = 0;
+	Global_46093 = false;
 	Global_46092 = 0;
 	Global_45847 = 0;
 	MISC::TERMINATE_ALL_SCRIPTS_WITH_THIS_NAME("drunk");

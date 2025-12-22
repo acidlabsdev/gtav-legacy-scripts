@@ -2536,16 +2536,16 @@ BOOL func_81() // Position - 0x2A9E (10910)
 	return func_82(*Global_4718592.f_132500);
 }
 
-BOOL func_82(Hash hParam0) // Position - 0x2AB4 (10932)
+BOOL func_82(ePedComponentType epctParam0) // Position - 0x2AB4 (10932)
 {
 	int i;
 
-	if (hParam0 == 0)
+	if (epctParam0 == 0)
 		return 0;
 
 	for (i = 0; i < 6; i = i + 1)
 	{
-		if (Global_262145.f_31140[i] == hParam0)
+		if (Global_262145.f_31140[i] == epctParam0)
 			return 1;
 	}
 
@@ -5168,17 +5168,17 @@ void func_218(BOOL bParam0) // Position - 0x592D (22829)
 	return;
 }
 
-void func_219(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0x5A26 (23078)
+void func_219(BOOL bParam0, BOOL bParam1, BOOL bParam2) // Position - 0x5A26 (23078)
 {
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 		if (!bParam2)
-			*iParam0 = NETWORK::GET_NETWORK_TIME();
+			*bParam0 = NETWORK::GET_NETWORK_TIME();
 		else
-			*iParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
+			*bParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
 	else
-		*iParam0 = MISC::GET_GAME_TIMER();
+		*bParam0 = MISC::GET_GAME_TIMER();
 
-	iParam0->f_1 = 1;
+	bParam0->f_1 = 1;
 	return;
 }
 
@@ -9587,13 +9587,13 @@ BOOL func_305() // Position - 0xC3ED (50157)
 	return func_306(*Global_4718592.f_132500);
 }
 
-BOOL func_306(Hash hParam0) // Position - 0xC403 (50179)
+BOOL func_306(ePedComponentType epctParam0) // Position - 0xC403 (50179)
 {
 	int i;
 
 	for (i = 0; i < 3; i = i + 1)
 	{
-		if (Global_262145.f_31147[i] == hParam0)
+		if (Global_262145.f_31147[i] == epctParam0)
 			return 1;
 	}
 
@@ -11401,7 +11401,7 @@ BOOL func_333(Vector3 vParam0, var uParam1, var uParam2, Vector3 vParam3, var uP
 	return false;
 }
 
-void func_334(var uParam0, var uParam1, var uParam2, int iParam3, ePedComponentType epctParam4, var uParam5, var uParam6, Any anParam7, int iParam8) // Position - 0xF194 (61844)
+void func_334(var uParam0, var uParam1, var uParam2, int iParam3, ePedComponentType epctParam4, Any anParam5, var uParam6, Any anParam7, int iParam8) // Position - 0xF194 (61844)
 {
 	Vector3 vector;
 	var unk3;
@@ -11417,7 +11417,7 @@ void func_334(var uParam0, var uParam1, var uParam2, int iParam3, ePedComponentT
 	unk8.f_2 = unk8.f_2 - ((0.5f * MISC::ABSF(num.f_2 - unk3.f_2)) + iParam8);
 	unk11 = { uParam0 - (vector * { (unk3.f_1 * -1f) + iParam8, (unk3.f_1 * -1f) + iParam8, (unk3.f_1 * -1f) + iParam8 }) };
 	unk11.f_2 = unk11.f_2 + (0.5f * MISC::ABSF(num.f_2 - unk3.f_2)) + iParam8;
-	*uParam5 = { unk8 };
+	*anParam5 = { unk8 };
 	*uParam6 = { unk11 };
 	*anParam7 = MISC::ABSF(num - unk3);
 	return;
@@ -19159,7 +19159,7 @@ BOOL func_575(Player plParam0, int iParam1) // Position - 0x19CAC (105644)
 	return func_576(&(Global_1845250[plParam0 /*880*/].f_821), func_577(iParam1));
 }
 
-BOOL func_576(var uParam0, int iParam1) // Position - 0x19CEC (105708)
+BOOL func_576(Any* panParam0, int iParam1) // Position - 0x19CEC (105708)
 {
 	int num;
 	int num2;
@@ -19168,7 +19168,7 @@ BOOL func_576(var uParam0, int iParam1) // Position - 0x19CEC (105708)
 	num = iParam1;
 	num2 = num / 32;
 	num3 = num % 32;
-	return IS_BIT_SET(uParam0->[num2], num3);
+	return IS_BIT_SET(panParam0->[num2], num3);
 }
 
 int func_577(int iParam0) // Position - 0x19D0F (105743)

@@ -6797,8 +6797,8 @@ void func_130() // Position - 0x97AF (38831)
 	
 		if (func_138())
 		{
-			if (Global_33922 == 0)
-				Global_33922 = 1;
+			if (Global_33922 == false)
+				Global_33922 = true;
 		
 			if (CAM::IS_GAMEPLAY_HINT_ACTIVE())
 			{
@@ -7130,7 +7130,7 @@ BOOL func_138() // Position - 0x9F24 (40740)
 	return false;
 }
 
-void func_139(Hash hParam0, int iParam1, char* sParam2, int iParam3, int iParam4, int iParam5, float fParam6, float fParam7, int iParam8, int iParam9, int iParam10, int iParam11, int iParam12, int iParam13, int iParam14, int iParam15, int iParam16, int iParam17, int iParam18, int iParam19, int iParam20, int iParam21, int iParam22, int iParam23, int iParam24, int iParam25, int iParam26, int iParam27, int iParam28, int iParam29, int iParam30, int iParam31, int iParam32, int iParam33, int iParam34, int iParam35, int iParam36, int iParam37, int iParam38, int iParam39) // Position - 0xA094 (41108)
+void func_139(ePedComponentType epctParam0, int iParam1, char* sParam2, int iParam3, int iParam4, int iParam5, float fParam6, float fParam7, int iParam8, int iParam9, int iParam10, int iParam11, int iParam12, int iParam13, int iParam14, int iParam15, int iParam16, int iParam17, int iParam18, int iParam19, int iParam20, int iParam21, int iParam22, int iParam23, int iParam24, int iParam25, int iParam26, int iParam27, int iParam28, int iParam29, int iParam30, int iParam31, int iParam32, int iParam33, int iParam34, int iParam35, int iParam36, int iParam37, int iParam38, int iParam39) // Position - 0xA094 (41108)
 {
 	int num;
 	int i;
@@ -7148,7 +7148,7 @@ void func_139(Hash hParam0, int iParam1, char* sParam2, int iParam3, int iParam4
 	{
 		Global_1679103.f_1 = 1;
 		func_140(0, num);
-		Global_1679103.f_1177[num] = hParam0;
+		Global_1679103.f_1177[num] = epctParam0;
 		Global_1679103.f_1177.f_11[num] = iParam1;
 		TEXT_LABEL_ASSIGN_STRING(&Global_1679103.f_1177.f_22[num /*16*/], sParam2, 64);
 		Global_1679103.f_1177.f_194[num] = iParam3;
@@ -7489,7 +7489,7 @@ void func_155() // Position - 0xAA35 (43573)
 {
 	int num;
 
-	Global_33922 = 0;
+	Global_33922 = false;
 	STREAMING::REQUEST_MODEL(func_163());
 
 	if (!STREAMING::HAS_MODEL_LOADED(func_163()))
@@ -8274,7 +8274,7 @@ void func_181() // Position - 0xBE1B (48667)
 	}
 	else
 	{
-		Global_33922 = 0;
+		Global_33922 = false;
 		func_148(0);
 	
 		if (CAM::IS_GAMEPLAY_HINT_ACTIVE() && !bLocal_490)

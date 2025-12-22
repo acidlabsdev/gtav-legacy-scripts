@@ -6860,7 +6860,7 @@ BOOL func_76() // Position - 0xB89F (47263)
 			break;
 	}
 
-	if (Global_1978492)
+	if (Global_1978493)
 		return true;
 
 	return false;
@@ -8800,7 +8800,7 @@ void func_131(BOOL bParam0) // Position - 0xE431 (58417)
 {
 	if (*Global_4718592.f_186042 == 0 && *Global_4718592.f_186043 == 0 && !Global_1945445)
 		if (func_132(PLAYER::PLAYER_ID()) && bParam0)
-			Global_1978565 = true;
+			Global_1978566 = true;
 		else
 			GRAPHICS::CLEAR_TIMECYCLE_MODIFIER();
 

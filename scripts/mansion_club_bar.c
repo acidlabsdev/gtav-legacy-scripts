@@ -47625,16 +47625,16 @@ BOOL func_210() // Position - 0x3401C (213020)
 	return func_211(*Global_4718592.f_132500);
 }
 
-BOOL func_211(Hash hParam0) // Position - 0x34040 (213056)
+BOOL func_211(ePedComponentType epctParam0) // Position - 0x34040 (213056)
 {
 	int i;
 
-	if (hParam0 == 0)
+	if (epctParam0 == 0)
 		return 0;
 
 	for (i = 0; i < 16; i = i + 1)
 	{
-		if (Global_262145.f_4708[i] == hParam0)
+		if (Global_262145.f_4708[i] == epctParam0)
 			return 1;
 	}
 
@@ -47901,7 +47901,7 @@ void func_222(Ped pedParam0, int iParam1, Player plParam2, int iParam3) // Posit
 
 	for (i = PV_COMP_HEAD; i < PV_COMP_MAX; i = i + 1)
 	{
-		Global_80133[i] = -1;
+		Global_80133[i] = PV_COMP_INVALID;
 		Global_80133.f_13[i] = -1;
 	}
 
@@ -47922,7 +47922,7 @@ void func_222(Ped pedParam0, int iParam1, Player plParam2, int iParam3) // Posit
 	{
 		for (i = PV_COMP_HEAD; i < PV_COMP_MAX; i = i + 1)
 		{
-			if (Global_80133[i] != -1)
+			if (Global_80133[i] != PV_COMP_INVALID)
 			{
 				if (PED::GET_PED_DRAWABLE_VARIATION(pedParam0, i) == Global_80133[i] && PED::GET_PED_TEXTURE_VARIATION(pedParam0, i) == Global_80133.f_13[i])
 				{
@@ -85129,7 +85129,7 @@ int func_386(var uParam0, int iParam1, BOOL bParam2, BOOL bParam3) // Position -
 		{
 			if (i != 1 || bParam2)
 			{
-				if (Global_2359296[num /*5574*/].f_681.f_1342[iParam1 /*13*/][i] != -1)
+				if (Global_2359296[num /*5574*/].f_681.f_1342[iParam1 /*13*/][i] != PV_COMP_INVALID)
 				{
 					uParam0->[i] = Global_2359296[num /*5574*/].f_681.f_1342[iParam1 /*13*/][i];
 					uParam0->f_13[i] = Global_2359296[num /*5574*/].f_681.f_1616[iParam1 /*13*/][i];
@@ -85139,7 +85139,7 @@ int func_386(var uParam0, int iParam1, BOOL bParam2, BOOL bParam3) // Position -
 	
 		for (j = 0; j < 9; j = j + 1)
 		{
-			if (Global_2359296[num /*5574*/].f_681.f_1890[iParam1 /*10*/][j] != -1)
+			if (Global_2359296[num /*5574*/].f_681.f_1890[iParam1 /*10*/][j] != PV_COMP_INVALID)
 			{
 				uParam0->f_26[j] = Global_2359296[num /*5574*/].f_681.f_1890[iParam1 /*10*/][j];
 				uParam0->f_36[j] = Global_2359296[num /*5574*/].f_681.f_2101[iParam1 /*10*/][j];
@@ -85722,7 +85722,7 @@ void func_411(BOOL bParam0) // Position - 0x6F2C6 (455366)
 		Global_1989121.f_8 = -1;
 	}
 
-	if (bParam0 && Global_1989121.f_1 == 1)
+	if (bParam0 && Global_1989121.f_1 == true)
 	{
 		func_412(PLAYER::PLAYER_PED_ID(), 4, -1);
 		Global_1989121.f_1 = 0;
@@ -94292,7 +94292,7 @@ BOOL func_574(var uParam0, ePedComponentType epctParam1, int iParam2, BOOL bPara
 						uParam0->f_10 = i;
 				
 					if (func_687(epctParam1, false))
-						Global_1970300 = 1;
+						Global_1970300 = true;
 				
 					return true;
 				}
@@ -94300,7 +94300,7 @@ BOOL func_574(var uParam0, ePedComponentType epctParam1, int iParam2, BOOL bPara
 		}
 	}
 
-	Global_1970300 = 0;
+	Global_1970300 = false;
 	return false;
 }
 
@@ -96159,7 +96159,7 @@ BOOL func_626(var uParam0, ePedComponentType epctParam1, int iParam2, BOOL bPara
 						uParam0->f_10 = i;
 				
 					if (func_687(epctParam1, false))
-						Global_1970300 = 1;
+						Global_1970300 = true;
 				
 					return true;
 				}
@@ -96167,7 +96167,7 @@ BOOL func_626(var uParam0, ePedComponentType epctParam1, int iParam2, BOOL bPara
 		}
 	}
 
-	Global_1970300 = 0;
+	Global_1970300 = false;
 	return false;
 }
 
@@ -96490,7 +96490,7 @@ void func_628(var uParam0, var uParam1, var uParam2, BOOL bParam3, BOOL bParam4,
 	func_411(true);
 	func_624(uParam1);
 	func_625(uParam2, 1);
-	Global_1970300 = 0;
+	Global_1970300 = false;
 	return;
 }
 
@@ -98208,9 +98208,9 @@ BOOL func_678(ePedComponentType epctParam0) // Position - 0x80805 (526341)
 	return false;
 }
 
-void _STOPWATCH_DESTROY(int iParam0) // Position - 0x80836 (526390)
+void _STOPWATCH_DESTROY(BOOL bParam0) // Position - 0x80836 (526390)
 {
-	iParam0->f_1 = 0;
+	bParam0->f_1 = 0;
 	return;
 }
 
@@ -98225,19 +98225,19 @@ int func_680(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x80843 (526
 	return NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *uParam0);
 }
 
-void func_681(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0x8088A (526474)
+void func_681(BOOL bParam0, BOOL bParam1, BOOL bParam2) // Position - 0x8088A (526474)
 {
-	if (iParam0->f_1 == 0)
+	if (bParam0->f_1 == 0)
 	{
 		if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 			if (!bParam2)
-				*iParam0 = NETWORK::GET_NETWORK_TIME();
+				*bParam0 = NETWORK::GET_NETWORK_TIME();
 			else
-				*iParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
+				*bParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
 		else
-			*iParam0 = MISC::GET_GAME_TIMER();
+			*bParam0 = MISC::GET_GAME_TIMER();
 	
-		iParam0->f_1 = 1;
+		bParam0->f_1 = 1;
 	}
 
 	return;
@@ -98456,7 +98456,7 @@ void func_700(var uParam0) // Position - 0x80BD6 (527318)
 	}
 
 	NETWORK::RESERVE_LOCAL_NETWORK_MISSION_PEDS(2);
-	Global_1970300 = 0;
+	Global_1970300 = false;
 	return;
 }
 

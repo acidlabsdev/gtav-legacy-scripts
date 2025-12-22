@@ -5893,7 +5893,7 @@ int func_62(int iParam0) // Position - 0x9886 (39046)
 
 BOOL func_63() // Position - 0x9972 (39282)
 {
-	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == 0))
+	if (SCRIPT::IS_THREAD_ACTIVE(Global_2640098.f_67) && !(Global_2640098.f_66 == PV_COMP_HEAD))
 		return true;
 
 	return false;

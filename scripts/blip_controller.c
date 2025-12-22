@@ -588,7 +588,7 @@ void func_8(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0x985 (2437)
 		MISC::SET_BIT(&(Global_34155[num /*23*/].f_11), 18);
 	
 		if (Global_34152 == true)
-			Global_34153 = 1;
+			Global_34153 = true;
 	
 		Global_34152 = true;
 	}
@@ -718,7 +718,7 @@ void func_13(int iParam0, BOOL bParam1) // Position - 0xC10 (3088)
 		MISC::CLEAR_BIT(&(Global_34155[num /*23*/].f_11), 4);
 
 	if (Global_34152 == true)
-		Global_34153 = 1;
+		Global_34153 = true;
 
 	Global_34152 = true;
 	MISC::SET_BIT(&(Global_34155[num /*23*/].f_11), 18);
@@ -743,7 +743,7 @@ void func_14(int iParam0, BOOL bParam1) // Position - 0xC93 (3219)
 		MISC::CLEAR_BIT(&(Global_34155[num /*23*/].f_11), 5);
 
 	if (Global_34152 == true)
-		Global_34153 = 1;
+		Global_34153 = true;
 
 	Global_34152 = true;
 	MISC::SET_BIT(&(Global_34155[num /*23*/].f_11), 18);
@@ -773,7 +773,7 @@ void func_15(int iParam0, BOOL bParam1, BOOL bParam2) // Position - 0xD16 (3350)
 		MISC::CLEAR_BIT(&(Global_34155[num /*23*/].f_11), 11);
 
 	if (Global_34152 == true)
-		Global_34153 = 1;
+		Global_34153 = true;
 
 	Global_34152 = true;
 	MISC::SET_BIT(&(Global_34155[num /*23*/].f_11), 18);
@@ -1657,7 +1657,7 @@ void func_46(int iParam0, BOOL bParam1) // Position - 0x1C02 (7170)
 		MISC::CLEAR_BIT(&(Global_34155[num /*23*/].f_11), 2);
 
 	if (Global_34152 == true)
-		Global_34153 = 1;
+		Global_34153 = true;
 
 	Global_34152 = true;
 	MISC::SET_BIT(&(Global_34155[num /*23*/].f_11), 18);

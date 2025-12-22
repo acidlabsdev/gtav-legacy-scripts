@@ -152,7 +152,7 @@ void main() // Position - 0x0 (0)
 	Global_34024 = 0;
 	Global_34026 = 0;
 	Global_34027 = 0;
-	Global_34029 = 0;
+	Global_34029 = false;
 	Global_34028 = 0;
 	func_112();
 
@@ -169,13 +169,13 @@ void main() // Position - 0x0 (0)
 	return;
 }
 
-BOOL _NETWORK_IS_PLAYER_VALID(Player player, BOOL bIsPlaying, BOOL bUnk) // Position - 0x127 (295)
+BOOL _NETWORK_IS_PLAYER_VALID(ePedComponentType player, BOOL bIsPlaying, BOOL bUnk) // Position - 0x127 (295)
 {
-	Player player;
+	ePedComponentType type;
 
-	player = player;
+	type = player;
 
-	if (player != -1)
+	if (type != PV_COMP_INVALID)
 	{
 		if (NETWORK::NETWORK_IS_PLAYER_ACTIVE(player))
 		{
@@ -184,9 +184,9 @@ BOOL _NETWORK_IS_PLAYER_VALID(Player player, BOOL bIsPlaying, BOOL bUnk) // Posi
 					return false;
 		
 			if (bUnk)
-				if (player == Global_2673271.f_3)
+				if (type == Global_2673271.f_3)
 					return Global_2673271.f_2;
-				else if (Global_2658291[player /*468*/] != 4)
+				else if (Global_2658291[type /*468*/] != 4)
 					return false;
 		
 			return true;
@@ -305,7 +305,7 @@ void func_5(int iParam0) // Position - 0x339 (825)
 	if (!func_15(14) && !func_14(""))
 	{
 		MISC::SET_BIT(&Global_34026, iParam0);
-		Global_34029 = 1;
+		Global_34029 = true;
 		func_6();
 	}
 
@@ -1028,7 +1028,7 @@ void func_39() // Position - 0xFFF (4095)
 	return;
 }
 
-void func_40(int iParam0, char* sParam1, int iParam2, int iParam3, int iParam4, int iParam5, int iParam6, int iParam7, int iParam8, int iParam9, int iParam10, int iParam11, int iParam12, int iParam13, int iParam14, int iParam15, int iParam16, int iParam17) // Position - 0x117A (4474)
+void func_40(ePedComponentType epctParam0, char* sParam1, int iParam2, int iParam3, ePedComponentType epctParam4, int iParam5, int iParam6, int iParam7, int iParam8, int iParam9, int iParam10, int iParam11, int iParam12, int iParam13, int iParam14, int iParam15, int iParam16, int iParam17) // Position - 0x117A (4474)
 {
 	int num;
 	int i;
@@ -1046,11 +1046,11 @@ void func_40(int iParam0, char* sParam1, int iParam2, int iParam3, int iParam4, 
 	{
 		Global_1679103.f_1 = 1;
 		func_41(7, num);
-		Global_1679103.f_4714[num] = iParam0;
+		Global_1679103.f_4714[num] = epctParam0;
 		TEXT_LABEL_ASSIGN_STRING(&Global_1679103.f_4714.f_11[num /*16*/], sParam1, 64);
 		Global_1679103.f_4714.f_172[num] = iParam2;
 		Global_1679103.f_4714.f_216[num] = iParam3;
-		Global_1679103.f_4714.f_183[num] = iParam4;
+		Global_1679103.f_4714.f_183[num] = epctParam4;
 		Global_1679103.f_4714.f_194[num] = iParam5;
 		Global_1679103.f_4714.f_249[num] = iParam6;
 		Global_1679103.f_4714.f_260[num] = iParam7;
@@ -3297,7 +3297,7 @@ void func_113() // Position - 0x3D51 (15697)
 	Global_34024 = 0;
 	Global_34026 = 0;
 	Global_34027 = 0;
-	Global_34029 = 0;
+	Global_34029 = false;
 	Global_34028 = 0;
 	SCRIPT::TERMINATE_THIS_THREAD();
 	return;

@@ -5584,7 +5584,7 @@ BOOL func_92() // Position - 0x907E (36990)
 
 BOOL func_93() // Position - 0x909B (37019)
 {
-	if (Global_99326 != -1)
+	if (Global_99326 != PV_COMP_INVALID)
 		return IS_BIT_SET(Global_93192[Global_99326 /*34*/].f_15, 20);
 
 	return false;

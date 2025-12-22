@@ -10532,7 +10532,7 @@ BOOL func_127(int iParam0) // Position - 0xF3F5 (62453)
 	return func_128(&(Global_2673271.f_194), iParam0);
 }
 
-BOOL func_128(var uParam0, int iParam1) // Position - 0xF409 (62473)
+BOOL func_128(Any* panParam0, int iParam1) // Position - 0xF409 (62473)
 {
 	int num;
 	int num2;
@@ -10541,7 +10541,7 @@ BOOL func_128(var uParam0, int iParam1) // Position - 0xF409 (62473)
 	num = iParam1;
 	num2 = num / 32;
 	num3 = num % 32;
-	return IS_BIT_SET(uParam0->[num2], num3);
+	return IS_BIT_SET(panParam0->[num2], num3);
 }
 
 int func_129(var uParam0, var uParam1, var uParam2) // Position - 0xF42C (62508)

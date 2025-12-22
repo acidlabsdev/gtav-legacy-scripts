@@ -100,7 +100,7 @@ void main() // Position - 0x0 (0)
 	Global_1583219 = true;
 	Global_1670568 = true;
 	Global_1673797 = -1;
-	Global_1673832 = 1;
+	Global_1673832 = PV_COMP_BERD;
 	Global_1674209 = 500;
 	Global_1674215 = true;
 	Global_1674226 = true;

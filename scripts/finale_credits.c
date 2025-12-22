@@ -2045,7 +2045,7 @@ void func_40(BOOL bParam0, BOOL bParam1) // Position - 0x42AA (17066)
 {
 	int num;
 	int num2;
-	int num3;
+	eCharacter character;
 
 	if (!Global_65012)
 		Global_65012 = bParam1;
@@ -2065,7 +2065,7 @@ void func_40(BOOL bParam0, BOOL bParam1) // Position - 0x42AA (17066)
 	{
 		num = func_41();
 		num2 = Global_93156[num /*5*/];
-		num3 = Global_80551.f_109[num2 /*4*/];
+		character = Global_80551.f_109[num2 /*4*/];
 	
 		if (num == -1)
 		{
@@ -2081,7 +2081,7 @@ void func_40(BOOL bParam0, BOOL bParam1) // Position - 0x42AA (17066)
 	
 		MISC::SET_BIT(&(Global_93156[num /*5*/].f_1), 4);
 		MISC::SET_BIT(&Global_80529, 1);
-		Global_80545 = num3;
+		Global_80545 = character;
 		Global_80546 = MISC::GET_GAME_TIMER();
 	}
 
@@ -2131,7 +2131,7 @@ BOOL func_43(BOOL bParam0) // Position - 0x43EA (17386)
 	return IS_BIT_SET(Global_80529, 0);
 }
 
-void func_44(int iParam0, BOOL bParam1) // Position - 0x4412 (17426)
+void func_44(BOOL bParam0, BOOL bParam1) // Position - 0x4412 (17426)
 {
 	Global_80549 = bParam1;
 
@@ -2150,7 +2150,7 @@ void func_44(int iParam0, BOOL bParam1) // Position - 0x4412 (17426)
 		{
 		}
 	
-		Global_65030 = iParam0;
+		Global_65030 = bParam0;
 		Global_65004 = true;
 		Global_65015 = true;
 	}
@@ -2331,7 +2331,7 @@ void func_54(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam
 		}
 	
 		func_62(true, bParam3, bParam2, false);
-		Global_65016 = 1;
+		Global_65016 = true;
 		Global_77345 = true;
 		Global_80278 = true;
 	}
@@ -2339,7 +2339,7 @@ void func_54(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam
 	{
 		func_63(0);
 		HUD::THEFEED_RESUME();
-		Global_65016 = 0;
+		Global_65016 = false;
 	
 		if (bParam1)
 			GRAPHICS::CASCADE_SHADOWS_INIT_SESSION();
@@ -2394,7 +2394,7 @@ int func_57(int iParam0, BOOL bParam1) // Position - 0x48AA (18602)
 	if (num2 == -1)
 		num2 = func_58();
 
-	if (Global_1575070[num2] == 1)
+	if (Global_1575070[num2] == true)
 	{
 		bParam1;
 		num = 8;
