@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD033 -->
+
 <h1 align="center">
    GTA V Decompiled Scripts
 </h1>
@@ -8,7 +10,7 @@
 
 #### Decompiled .ysc files
 
-[![gv](https://img.shields.io/badge/Game%20Version-Online%201.72%20|%20Build%203725-blue)](https://github.com/szalikdev/v-decompiled-scripts)
+[![gv](https://img.shields.io/badge/Game%20Version-Online%201.73%20|%20Build%203889-blue)](https://github.com/acidlabsdev/gtav-legacy-scripts)
 
 ## Credits
 

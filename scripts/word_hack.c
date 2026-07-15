@@ -11,67 +11,67 @@
 	int iLocal_9 = 0;
 	int iLocal_10 = 0;
 	int iLocal_11 = 0;
-	float fLocal_12 = 0f;
-	var uLocal_13 = 0;
-	var uLocal_14 = 0;
-	int iLocal_15 = 0;
-	char* sLocal_16 = 0;
+	var uLocal_12 = 0;
+	var uLocal_13 = -2;
+	var uLocal_14 = -2;
+	var uLocal_15 = -2;
+	var uLocal_16 = 5;
 	var uLocal_17 = 0;
 	var uLocal_18 = 0;
-	float fLocal_19 = 0f;
+	var uLocal_19 = 0;
 	var uLocal_20 = 0;
 	var uLocal_21 = 0;
-	var uLocal_22 = 0;
-	float fLocal_23 = 0f;
-	float fLocal_24 = 0f;
-	var uLocal_25 = 0;
-	int iLocal_26 = 0;
+	var uLocal_22 = 2;
+	var uLocal_23 = 0;
+	var uLocal_24 = 0;
+	var uLocal_25 = 2;
+	var uLocal_26 = 0;
 	var uLocal_27 = 0;
-	var uLocal_28 = 0;
-	float fLocal_29 = 0f;
-	float fLocal_30 = 0f;
+	var uLocal_28 = 2;
+	var uLocal_29 = 0;
+	var uLocal_30 = 0;
 	float fLocal_31 = 0f;
 	var uLocal_32 = 0;
 	var uLocal_33 = 0;
-	var uLocal_34 = 0;
-	var uLocal_35 = 0;
+	int iLocal_34 = 0;
+	char* sLocal_35 = 0;
 	var uLocal_36 = 0;
-	int iLocal_37 = 0;
-	int iLocal_38 = 0;
-	int iLocal_39 = 0;
-	int iLocal_40 = 0;
+	var uLocal_37 = 0;
+	float fLocal_38 = 0f;
+	var uLocal_39 = 0;
+	var uLocal_40 = 0;
 	var uLocal_41 = 0;
-	var uLocal_42 = 0;
-	var uLocal_43 = 0;
+	float fLocal_42 = 0f;
+	float fLocal_43 = 0f;
 	var uLocal_44 = 0;
-	float fLocal_45 = 0f;
-	float fLocal_46 = 0f;
+	int iLocal_45 = 0;
+	var uLocal_46 = 0;
 	var uLocal_47 = 0;
-	var uLocal_48 = 0;
-	var uLocal_49 = 0;
-	var uLocal_50 = 0;
+	float fLocal_48 = 0f;
+	float fLocal_49 = 0f;
+	float fLocal_50 = 0f;
 	var uLocal_51 = 0;
-	var uLocal_52 = 9;
+	var uLocal_52 = 0;
 	var uLocal_53 = 0;
 	var uLocal_54 = 0;
 	var uLocal_55 = 0;
-	var uLocal_56 = 0;
-	var uLocal_57 = 0;
-	var uLocal_58 = 0;
-	var uLocal_59 = 0;
+	int iLocal_56 = 0;
+	int iLocal_57 = 0;
+	int iLocal_58 = 0;
+	int iLocal_59 = 0;
 	var uLocal_60 = 0;
 	var uLocal_61 = 0;
-	var uLocal_62 = 9;
+	var uLocal_62 = 0;
 	var uLocal_63 = 0;
-	var uLocal_64 = 0;
-	var uLocal_65 = 0;
+	float fLocal_64 = 0f;
+	float fLocal_65 = 0f;
 	var uLocal_66 = 0;
 	var uLocal_67 = 0;
 	var uLocal_68 = 0;
 	var uLocal_69 = 0;
 	var uLocal_70 = 0;
-	var uLocal_71 = 0;
-	var uLocal_72 = 9;
+	var uLocal_71 = 9;
+	var uLocal_72 = 0;
 	var uLocal_73 = 0;
 	var uLocal_74 = 0;
 	var uLocal_75 = 0;
@@ -80,8 +80,8 @@
 	var uLocal_78 = 0;
 	var uLocal_79 = 0;
 	var uLocal_80 = 0;
-	var uLocal_81 = 0;
-	var uLocal_82 = 9;
+	var uLocal_81 = 9;
+	var uLocal_82 = 0;
 	var uLocal_83 = 0;
 	var uLocal_84 = 0;
 	var uLocal_85 = 0;
@@ -90,30 +90,30 @@
 	var uLocal_88 = 0;
 	var uLocal_89 = 0;
 	var uLocal_90 = 0;
-	var uLocal_91 = 0;
+	var uLocal_91 = 9;
 	var uLocal_92 = 0;
 	var uLocal_93 = 0;
 	var uLocal_94 = 0;
-	var uLocal_95 = -1;
+	var uLocal_95 = 0;
 	var uLocal_96 = 0;
 	var uLocal_97 = 0;
 	var uLocal_98 = 0;
 	var uLocal_99 = 0;
 	var uLocal_100 = 0;
-	var uLocal_101 = 0;
+	var uLocal_101 = 9;
 	var uLocal_102 = 0;
 	var uLocal_103 = 0;
-	var uLocal_104 = -1;
-	var uLocal_105 = -1;
+	var uLocal_104 = 0;
+	var uLocal_105 = 0;
 	var uLocal_106 = 0;
 	var uLocal_107 = 0;
 	var uLocal_108 = 0;
-	var uLocal_109 = 255;
+	var uLocal_109 = 0;
 	var uLocal_110 = 0;
 	var uLocal_111 = 0;
 	var uLocal_112 = 0;
 	var uLocal_113 = 0;
-	var uLocal_114 = 0;
+	var uLocal_114 = -1;
 	var uLocal_115 = 0;
 	var uLocal_116 = 0;
 	var uLocal_117 = 0;
@@ -122,12 +122,12 @@
 	var uLocal_120 = 0;
 	var uLocal_121 = 0;
 	var uLocal_122 = 0;
-	var uLocal_123 = 0;
-	var uLocal_124 = 0;
-	var uLocal_125 = 12;
+	var uLocal_123 = -1;
+	var uLocal_124 = -1;
+	var uLocal_125 = 0;
 	var uLocal_126 = 0;
 	var uLocal_127 = 0;
-	var uLocal_128 = 0;
+	var uLocal_128 = 255;
 	var uLocal_129 = 0;
 	var uLocal_130 = 0;
 	var uLocal_131 = 0;
@@ -143,7 +143,7 @@
 	var uLocal_141 = 0;
 	var uLocal_142 = 0;
 	var uLocal_143 = 0;
-	var uLocal_144 = 0;
+	var uLocal_144 = 12;
 	var uLocal_145 = 0;
 	var uLocal_146 = 0;
 	var uLocal_147 = 0;
@@ -822,8 +822,27 @@
 	var uLocal_820 = 0;
 	var uLocal_821 = 0;
 	var uLocal_822 = 0;
-	var uLocal_823 = 1065353216;
-	int iLocal_824 = 0;
+	var uLocal_823 = 0;
+	var uLocal_824 = 0;
+	var uLocal_825 = 0;
+	var uLocal_826 = 0;
+	var uLocal_827 = 0;
+	var uLocal_828 = 0;
+	var uLocal_829 = 0;
+	var uLocal_830 = 0;
+	var uLocal_831 = 0;
+	var uLocal_832 = 0;
+	var uLocal_833 = 0;
+	var uLocal_834 = 0;
+	var uLocal_835 = 0;
+	var uLocal_836 = 0;
+	var uLocal_837 = 0;
+	var uLocal_838 = 0;
+	var uLocal_839 = 0;
+	var uLocal_840 = 0;
+	var uLocal_841 = 0;
+	var uLocal_842 = 1065353216;
+	int iLocal_843 = 0;
 	var uScriptParam_0 = 0;
 	var uScriptParam_1 = 0;
 	var uScriptParam_2 = 0;
@@ -831,7 +850,7 @@
 	var uScriptParam_4 = 0;
 #endregion
 
-void main() // Position - 0x0 (0)
+void main() // Position - 0x0 (0) Hash - 0x5D84F89F ^0x5D84F89F
 {
 	iLocal_2 = 1;
 	iLocal_3 = 134;
@@ -843,34 +862,34 @@ void main() // Position - 0x0 (0)
 	iLocal_9 = 1;
 	iLocal_10 = 12;
 	iLocal_11 = 12;
-	fLocal_12 = 0.001f;
-	iLocal_15 = -1;
-	sLocal_16 = "NULL";
-	fLocal_19 = 0f;
-	fLocal_23 = -0.0375f;
-	fLocal_24 = 0.17f;
-	iLocal_26 = 3;
-	fLocal_29 = 80f;
-	fLocal_30 = 140f;
-	fLocal_31 = 180f;
-	iLocal_37 = 1;
-	iLocal_38 = 65;
-	iLocal_39 = 49;
-	iLocal_40 = 64;
+	fLocal_31 = 0.001f;
+	iLocal_34 = -1;
+	sLocal_35 = "NULL";
+	fLocal_38 = 0f;
+	fLocal_42 = -0.0375f;
+	fLocal_43 = 0.17f;
+	iLocal_45 = 3;
+	fLocal_48 = 80f;
+	fLocal_49 = 140f;
+	fLocal_50 = 180f;
+	iLocal_56 = 1;
+	iLocal_57 = 65;
+	iLocal_58 = 49;
+	iLocal_59 = 64;
 	MISC::NETWORK_SET_SCRIPT_IS_SAFE_FOR_NETWORK_GAME();
 
 	while (true)
 	{
 		BUILTIN::WAIT(0);
-		func_1(&uScriptParam_0, &Global_1988418, &uLocal_49, &uLocal_106);
+		func_1(&uScriptParam_0, &Global_1988981, &uLocal_68, &uLocal_125);
 	}
 
 	return;
 }
 
-void func_1(var uParam0, int* piParam1, int* piParam2, var uParam3) // Position - 0x90 (144)
+void func_1(var uParam0, int* piParam1, int* piParam2, var uParam3) // Position - 0x90 (144) Hash - 0xAA8AB13D ^0xAA8AB13D
 {
-	switch (iLocal_824)
+	switch (iLocal_843)
 	{
 		case 0:
 			func_139(uParam0, piParam1, piParam2, uParam3);
@@ -886,12 +905,12 @@ void func_1(var uParam0, int* piParam1, int* piParam2, var uParam3) // Position 
 	}
 
 	if (func_2(piParam1))
-		iLocal_824 = 2;
+		iLocal_843 = 2;
 
 	return;
 }
 
-BOOL func_2(int* piParam0) // Position - 0xE8 (232)
+BOOL func_2(int* piParam0) // Position - 0xE8 (232) Hash - 0x70730FB6 ^0xD08F3C6F
 {
 	if (ENTITY::DOES_ENTITY_EXIST(PLAYER::PLAYER_PED_ID()) && ENTITY::IS_ENTITY_DEAD(PLAYER::PLAYER_PED_ID(), false))
 		return true;
@@ -902,7 +921,7 @@ BOOL func_2(int* piParam0) // Position - 0xE8 (232)
 	return false;
 }
 
-void func_3(int* piParam0, int* piParam1, var uParam2) // Position - 0x11A (282)
+void func_3(int* piParam0, int* piParam1, var uParam2) // Position - 0x11A (282) Hash - 0x2901DDE1 ^0xFC5899DC
 {
 	func_11(piParam0);
 	func_8(piParam1);
@@ -914,15 +933,15 @@ void func_3(int* piParam0, int* piParam1, var uParam2) // Position - 0x11A (282)
 	return;
 }
 
-void func_4() // Position - 0x147 (327)
+void func_4() // Position - 0x147 (327) Hash - 0x33AC001D ^0x2671C198
 {
-	if (Global_2673271.f_1023.f_10)
-		Global_2673271.f_1023.f_10 = 0;
+	if (Global_2673273.f_1023.f_10)
+		Global_2673273.f_1023.f_10 = 0;
 
 	return;
 }
 
-void func_5(var uParam0) // Position - 0x165 (357)
+void func_5(var uParam0) // Position - 0x165 (357) Hash - 0x12FFD597 ^0x4DCD3131
 {
 	var unk;
 	var unk5;
@@ -937,7 +956,7 @@ void func_5(var uParam0) // Position - 0x165 (357)
 	return;
 }
 
-void func_6(var uParam0) // Position - 0x1A8 (424)
+void func_6(var uParam0) // Position - 0x1A8 (424) Hash - 0xB8E07E80 ^0x1A1ABFFC
 {
 	int i;
 
@@ -970,18 +989,18 @@ void func_6(var uParam0) // Position - 0x1A8 (424)
 	uParam0->f_697 = 0f;
 	uParam0->f_698 = 0f;
 	uParam0->f_699 = 1f;
-	Global_1988495 = 0;
+	Global_1989058 = 0;
 	return;
 }
 
-void func_7(int iParam0, char* sParam1) // Position - 0x292 (658)
+void func_7(int iParam0, char* sParam1) // Position - 0x292 (658) Hash - 0x49B08D86 ^0xA09BF1C8
 {
 	GRAPHICS::_SET_SCALEFORM_MOVIE_NAMED_AS_NO_LONGER_NEEDED(iParam0, sParam1);
 	*iParam0 = 0;
 	return;
 }
 
-void func_8(int* piParam0) // Position - 0x2A6 (678)
+void func_8(int* piParam0) // Position - 0x2A6 (678) Hash - 0x27B5CEAE ^0x51B820B3
 {
 	*piParam0 = 0;
 	piParam0->f_1 = 0;
@@ -1008,7 +1027,7 @@ void func_8(int* piParam0) // Position - 0x2A6 (678)
 	return;
 }
 
-void func_9(var uParam0) // Position - 0x331 (817)
+void func_9(var uParam0) // Position - 0x331 (817) Hash - 0x4D96479A ^0x9A0BB87
 {
 	if (*uParam0 != -1)
 	{
@@ -1020,7 +1039,7 @@ void func_9(var uParam0) // Position - 0x331 (817)
 	return;
 }
 
-void func_10(var uParam0, int iParam1) // Position - 0x352 (850)
+void func_10(var uParam0, int iParam1) // Position - 0x352 (850) Hash - 0xC621CFBE ^0xC621CFBE
 {
 	int i;
 
@@ -1032,7 +1051,7 @@ void func_10(var uParam0, int iParam1) // Position - 0x352 (850)
 	return;
 }
 
-void func_11(int* piParam0) // Position - 0x378 (888)
+void func_11(int* piParam0) // Position - 0x378 (888) Hash - 0x6DFDE16A ^0xA06F01B
 {
 	*piParam0 = 0;
 	piParam0->f_1 = 0;
@@ -1040,7 +1059,7 @@ void func_11(int* piParam0) // Position - 0x378 (888)
 	return;
 }
 
-void func_12(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x393 (915)
+void func_12(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x393 (915) Hash - 0x5EA17708 ^0xF1F3EE9B
 {
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 		if (!bParam2)
@@ -1054,7 +1073,7 @@ void func_12(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x393 (915)
 	return;
 }
 
-void func_13(int* piParam0, int* piParam1, var uParam2) // Position - 0x3D0 (976)
+void func_13(int* piParam0, int* piParam1, var uParam2) // Position - 0x3D0 (976) Hash - 0x92CE6224 ^0x92CE6224
 {
 	func_138(piParam1);
 	func_81(piParam0, piParam1, uParam2);
@@ -1062,17 +1081,17 @@ void func_13(int* piParam0, int* piParam1, var uParam2) // Position - 0x3D0 (976
 	func_14();
 
 	if (IS_BIT_SET(*piParam1, 1))
-		iLocal_824 = 2;
+		iLocal_843 = 2;
 
 	return;
 }
 
-void func_14() // Position - 0x402 (1026)
+void func_14() // Position - 0x402 (1026) Hash - 0xF3B2B67E ^0xF3B2B67E
 {
 	return;
 }
 
-void func_15(int* piParam0, int* piParam1, var uParam2) // Position - 0x40A (1034)
+void func_15(int* piParam0, int* piParam1, var uParam2) // Position - 0x40A (1034) Hash - 0xFD06E0D1 ^0x44FCEA8E
 {
 	switch (piParam1->f_53)
 	{
@@ -1108,7 +1127,7 @@ void func_15(int* piParam0, int* piParam1, var uParam2) // Position - 0x40A (103
 	return;
 }
 
-void func_16(int* piParam0, int* piParam1, var uParam2) // Position - 0x4A0 (1184)
+void func_16(int* piParam0, int* piParam1, var uParam2) // Position - 0x4A0 (1184) Hash - 0x8999B34C ^0x8999B34C
 {
 	func_44();
 	func_42(uParam2);
@@ -1119,7 +1138,7 @@ void func_16(int* piParam0, int* piParam1, var uParam2) // Position - 0x4A0 (118
 	return;
 }
 
-void func_17(int* piParam0, var uParam1) // Position - 0x4D2 (1234)
+void func_17(int* piParam0, var uParam1) // Position - 0x4D2 (1234) Hash - 0x9E39240F ^0x791F635C
 {
 	var unk;
 	int font;
@@ -1151,15 +1170,15 @@ void func_17(int* piParam0, var uParam1) // Position - 0x4D2 (1234)
 	return;
 }
 
-void func_18(var uParam0, var uParam1, const char* sParam2) // Position - 0x5C2 (1474)
+void func_18(var uParam0, var uParam1, const char* sParam2) // Position - 0x5C2 (1474) Hash - 0x68E15A89 ^0xB005E8E2
 {
 	*uParam0 = func_26(*uParam0);
-	uParam1->f_1 = uParam1->f_1 * fLocal_46;
+	uParam1->f_1 = uParam1->f_1 * fLocal_65;
 	func_19(uParam0, uParam1, "STRTNM1" /*~a~*/, sParam2, 0);
 	return;
 }
 
-void func_19(var uParam0, var uParam1, char* sParam2, const char* sParam3, int iParam4) // Position - 0x5ED (1517)
+void func_19(var uParam0, var uParam1, char* sParam2, const char* sParam3, int iParam4) // Position - 0x5ED (1517) Hash - 0x6FD4504E ^0x6D831E49
 {
 	if (!func_25(sParam3))
 	{
@@ -1176,17 +1195,17 @@ void func_19(var uParam0, var uParam1, char* sParam2, const char* sParam3, int i
 	return;
 }
 
-float func_20(float fParam0) // Position - 0x633 (1587)
+float func_20(float fParam0) // Position - 0x633 (1587) Hash - 0xC9D82232 ^0xC9D82232
 {
 	return fParam0;
 }
 
-float func_21(float fParam0) // Position - 0x63D (1597)
+float func_21(float fParam0) // Position - 0x63D (1597) Hash - 0xC9D82232 ^0xC9D82232
 {
 	return fParam0;
 }
 
-void func_22(var uParam0, BOOL bParam1) // Position - 0x647 (1607)
+void func_22(var uParam0, BOOL bParam1) // Position - 0x647 (1607) Hash - 0xFC1BF87 ^0xEC0E30A6
 {
 	HUD::SET_TEXT_FONT(*uParam0);
 
@@ -1221,7 +1240,7 @@ void func_22(var uParam0, BOOL bParam1) // Position - 0x647 (1607)
 	return;
 }
 
-BOOL func_23() // Position - 0x6E0 (1760)
+BOOL func_23() // Position - 0x6E0 (1760) Hash - 0x1369AC4A ^0x62A5FC7B
 {
 	if (func_24())
 		return true;
@@ -1238,12 +1257,12 @@ BOOL func_23() // Position - 0x6E0 (1760)
 	return true;
 }
 
-BOOL func_24() // Position - 0x71F (1823)
+BOOL func_24() // Position - 0x71F (1823) Hash - 0x47FF56D2 ^0x47FF56D2
 {
 	return Global_1574604;
 }
 
-BOOL func_25(const char* sParam0) // Position - 0x72B (1835)
+BOOL func_25(const char* sParam0) // Position - 0x72B (1835) Hash - 0x57BADB7A ^0x35A16F13
 {
 	if (MISC::IS_STRING_NULL(sParam0))
 		return true;
@@ -1253,14 +1272,14 @@ BOOL func_25(const char* sParam0) // Position - 0x72B (1835)
 	return false;
 }
 
-float func_26(float fParam0) // Position - 0x763 (1891)
+float func_26(float fParam0) // Position - 0x763 (1891) Hash - 0xDDA0FB2D ^0xDDA0FB2D
 {
 	fParam0 = ((fParam0 * 1280f) - ((1280f - 720f) / 2f)) / 720f;
-	fParam0 = 0.5f - ((0.5f - fParam0) / fLocal_45);
+	fParam0 = 0.5f - ((0.5f - fParam0) / fLocal_64);
 	return fParam0;
 }
 
-void func_27(int iParam0, char* sParam1) // Position - 0x79E (1950)
+void func_27(int iParam0, char* sParam1) // Position - 0x79E (1950) Hash - 0xAA0CFFF2 ^0xAA0CFFF2
 {
 	switch (iParam0)
 	{
@@ -1396,7 +1415,7 @@ void func_27(int iParam0, char* sParam1) // Position - 0x79E (1950)
 	return;
 }
 
-void func_28(char* sParam0, char* sParam1, float fParam2, float fParam3, float fParam4, float fParam5, float fParam6, int iParam7, var uParam8, var uParam9, var uParam10) // Position - 0x9A7 (2471)
+void func_28(char* sParam0, char* sParam1, float fParam2, float fParam3, float fParam4, float fParam5, float fParam6, int iParam7, var uParam8, var uParam9, var uParam10) // Position - 0x9A7 (2471) Hash - 0x871C2E24 ^0x73B0C769
 {
 	if (MISC::IS_STRING_NULL_OR_EMPTY(sParam1))
 		return;
@@ -1405,12 +1424,12 @@ void func_28(char* sParam0, char* sParam1, float fParam2, float fParam3, float f
 		return;
 
 	fParam2 = func_26(fParam2);
-	fParam4 = fParam4 * fLocal_46;
+	fParam4 = fParam4 * fLocal_65;
 	GRAPHICS::DRAW_SPRITE_ARX(sParam0, sParam1, fParam2, fParam3, fParam4, fParam5, fParam6, iParam7, iParam7.f_1, iParam7.f_2, iParam7.f_3, 0, 1);
 	return;
 }
 
-struct<11> func_29(int iParam0) // Position - 0x9F8 (2552)
+struct<11> func_29(int iParam0) // Position - 0x9F8 (2552) Hash - 0xEB754CA6 ^0xE8C70A84
 {
 	int num;
 
@@ -1530,7 +1549,7 @@ struct<11> func_29(int iParam0) // Position - 0x9F8 (2552)
 	return num;
 }
 
-float func_30(int iParam0) // Position - 0xC39 (3129)
+float func_30(int iParam0) // Position - 0xC39 (3129) Hash - 0x5BFF0AC2 ^0x5BFF0AC2
 {
 	float num;
 	float num2;
@@ -1544,7 +1563,7 @@ float func_30(int iParam0) // Position - 0xC39 (3129)
 	return ((0.5f + 0.005f) - (num3 / 2f)) + num4;
 }
 
-void func_31(int* piParam0, var uParam1) // Position - 0xC82 (3202)
+void func_31(int* piParam0, var uParam1) // Position - 0xC82 (3202) Hash - 0xBADED87B ^0x778EFF19
 {
 	int num;
 	int font;
@@ -1580,7 +1599,7 @@ void func_31(int* piParam0, var uParam1) // Position - 0xC82 (3202)
 	return;
 }
 
-BOOL func_32(int* piParam0, int iParam1) // Position - 0xD9A (3482)
+BOOL func_32(int* piParam0, int iParam1) // Position - 0xD9A (3482) Hash - 0x277710AE ^0xDA68A538
 {
 	if (piParam0->f_53 == 4)
 		return false;
@@ -1594,7 +1613,7 @@ BOOL func_32(int* piParam0, int iParam1) // Position - 0xD9A (3482)
 	return false;
 }
 
-char* func_33(int* piParam0, int iParam1) // Position - 0xDCB (3531)
+char* func_33(int* piParam0, int iParam1) // Position - 0xDCB (3531) Hash - 0x838A68EF ^0x4EBEBE8
 {
 	switch (piParam0->f_53)
 	{
@@ -1618,7 +1637,7 @@ char* func_33(int* piParam0, int iParam1) // Position - 0xDCB (3531)
 	return "WM_Letter_Tile";
 }
 
-int func_34(int* piParam0, int iParam1) // Position - 0xE37 (3639)
+int func_34(int* piParam0, int iParam1) // Position - 0xE37 (3639) Hash - 0x138395F1 ^0x6C7D1E98
 {
 	switch (piParam0->f_53)
 	{
@@ -1642,7 +1661,7 @@ int func_34(int* piParam0, int iParam1) // Position - 0xE37 (3639)
 	return 4;
 }
 
-void func_35(int* piParam0, var uParam1) // Position - 0xE99 (3737)
+void func_35(int* piParam0, var uParam1) // Position - 0xE99 (3737) Hash - 0xB5F0AD26 ^0x86283259
 {
 	var unk;
 
@@ -1661,15 +1680,15 @@ void func_35(int* piParam0, var uParam1) // Position - 0xE99 (3737)
 	return;
 }
 
-void func_36(var uParam0, var uParam1, int iParam2, int iParam3) // Position - 0xEED (3821)
+void func_36(var uParam0, var uParam1, int iParam2, int iParam3) // Position - 0xEED (3821) Hash - 0x631CA0CC ^0x822B7DFA
 {
 	*uParam0 = func_26(*uParam0);
-	uParam1->f_1 = uParam1->f_1 * fLocal_46;
+	uParam1->f_1 = uParam1->f_1 * fLocal_65;
 	func_37(uParam0, uParam1, iParam2, iParam3, 0, false, false);
 	return;
 }
 
-void func_37(var uParam0, var uParam1, int iParam2, int iParam3, char* sParam4, BOOL bParam5, BOOL bParam6) // Position - 0xF19 (3865)
+void func_37(var uParam0, var uParam1, int iParam2, int iParam3, char* sParam4, BOOL bParam5, BOOL bParam6) // Position - 0xF19 (3865) Hash - 0xA114A1E2 ^0xA7E2A4CE
 {
 	char* text;
 
@@ -1692,7 +1711,7 @@ void func_37(var uParam0, var uParam1, int iParam2, int iParam3, char* sParam4, 
 	return;
 }
 
-void func_38(int* piParam0, var uParam1) // Position - 0xF72 (3954)
+void func_38(int* piParam0, var uParam1) // Position - 0xF72 (3954) Hash - 0xFB2F2C11 ^0x7D6E6920
 {
 	var unk;
 	var unk12;
@@ -1719,15 +1738,15 @@ void func_38(int* piParam0, var uParam1) // Position - 0xF72 (3954)
 	return;
 }
 
-void func_39(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, var uParam5, int iParam6) // Position - 0x1043 (4163)
+void func_39(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, var uParam5, int iParam6) // Position - 0x1043 (4163) Hash - 0x776DC654 ^0x5C3EF42
 {
 	*uParam0 = func_26(*uParam0);
-	uParam1->f_1 = uParam1->f_1 * fLocal_46;
+	uParam1->f_1 = uParam1->f_1 * fLocal_65;
 	func_40(uParam0, uParam1, &uParam2, iParam6);
 	return;
 }
 
-void func_40(var uParam0, var uParam1, const char* sParam2, int iParam3) // Position - 0x106C (4204)
+void func_40(var uParam0, var uParam1, const char* sParam2, int iParam3) // Position - 0x106C (4204) Hash - 0x8F4F1DE3 ^0x407D0550
 {
 	const char* str;
 
@@ -1746,14 +1765,14 @@ void func_40(var uParam0, var uParam1, const char* sParam2, int iParam3) // Posi
 	return;
 }
 
-void func_41(float fParam0, float fParam1, const char* sParam2, int iParam3) // Position - 0x10AC (4268)
+void func_41(float fParam0, float fParam1, const char* sParam2, int iParam3) // Position - 0x10AC (4268) Hash - 0x3EDB9751 ^0x36A963FC
 {
 	HUD::BEGIN_TEXT_COMMAND_DISPLAY_TEXT(sParam2);
 	HUD::END_TEXT_COMMAND_DISPLAY_TEXT(fParam0, fParam1, iParam3);
 	return;
 }
 
-void func_42(var uParam0) // Position - 0x10C4 (4292)
+void func_42(var uParam0) // Position - 0x10C4 (4292) Hash - 0x6917B410 ^0x14F2A757
 {
 	GRAPHICS::SET_SCRIPT_GFX_DRAW_ORDER(1);
 	func_43(uParam0, 255, 255, 255, 255);
@@ -1763,7 +1782,7 @@ void func_42(var uParam0) // Position - 0x10C4 (4292)
 	return;
 }
 
-void func_43(var uParam0, int iParam1, int iParam2, int iParam3, int iParam4) // Position - 0x1115 (4373)
+void func_43(var uParam0, int iParam1, int iParam2, int iParam3, int iParam4) // Position - 0x1115 (4373) Hash - 0xA7EE70C5 ^0xE1BB264E
 {
 	*uParam0 = iParam1;
 	uParam0->f_1 = iParam2;
@@ -1772,38 +1791,38 @@ void func_43(var uParam0, int iParam1, int iParam2, int iParam3, int iParam4) //
 	return;
 }
 
-void func_44() // Position - 0x1134 (4404)
+void func_44() // Position - 0x1134 (4404) Hash - 0x5C5F8C0C ^0x5C5F8C0C
 {
 	func_47();
 	func_45();
 	return;
 }
 
-void func_45() // Position - 0x1145 (4421)
+void func_45() // Position - 0x1145 (4421) Hash - 0xC764BB3E ^0xC764BB3E
 {
-	fLocal_45 = func_47();
-	fLocal_46 = func_46();
+	fLocal_64 = func_47();
+	fLocal_65 = func_46();
 	return;
 }
 
-float func_46() // Position - 0x1159 (4441)
+float func_46() // Position - 0x1159 (4441) Hash - 0x3107F92 ^0x3107F92
 {
-	return 1.778f / fLocal_45;
+	return 1.778f / fLocal_64;
 }
 
-float func_47() // Position - 0x1169 (4457)
+float func_47() // Position - 0x1169 (4457) Hash - 0x94C6F61B ^0xB72E66BF
 {
-	GRAPHICS::GET_ACTUAL_SCREEN_RESOLUTION(&uLocal_47, &uLocal_48);
-	fLocal_45 = GRAPHICS::GET_ASPECT_RATIO(false);
+	GRAPHICS::GET_ACTUAL_SCREEN_RESOLUTION(&uLocal_66, &uLocal_67);
+	fLocal_64 = GRAPHICS::GET_ASPECT_RATIO(false);
 
 	if (MISC::IS_PC_VERSION())
-		if (fLocal_45 >= 4f)
-			fLocal_45 = fLocal_45 / 3f;
+		if (fLocal_64 >= 4f)
+			fLocal_64 = fLocal_64 / 3f;
 
-	return fLocal_45;
+	return fLocal_64;
 }
 
-void func_48(int* piParam0, int* piParam1, var uParam2) // Position - 0x1196 (4502)
+void func_48(int* piParam0, int* piParam1, var uParam2) // Position - 0x1196 (4502) Hash - 0x6CFE9D15 ^0x6CFE9D15
 {
 	func_44();
 	func_42(uParam2);
@@ -1816,7 +1835,7 @@ void func_48(int* piParam0, int* piParam1, var uParam2) // Position - 0x1196 (45
 	return;
 }
 
-void func_49(var uParam0) // Position - 0x11D6 (4566)
+void func_49(var uParam0) // Position - 0x11D6 (4566) Hash - 0x23F91B37 ^0xA87105E0
 {
 	int font;
 	var unk11;
@@ -1831,20 +1850,20 @@ void func_49(var uParam0) // Position - 0x11D6 (4566)
 	return;
 }
 
-float func_50(const char* sParam0, float fParam1, float fParam2) // Position - 0x1287 (4743)
+float func_50(const char* sParam0, float fParam1, float fParam2) // Position - 0x1287 (4743) Hash - 0xF66489 ^0xC5127112
 {
 	HUD::SET_TEXT_FONT(0);
 	HUD::SET_TEXT_SCALE(fParam1, fParam2);
 	return func_51(sParam0);
 }
 
-float func_51(const char* sParam0) // Position - 0x12A2 (4770)
+float func_51(const char* sParam0) // Position - 0x12A2 (4770) Hash - 0x8E5AA519 ^0xD17CA0B4
 {
 	HUD::BEGIN_TEXT_COMMAND_GET_SCREEN_WIDTH_OF_DISPLAY_TEXT(sParam0);
 	return HUD::END_TEXT_COMMAND_GET_SCREEN_WIDTH_OF_DISPLAY_TEXT(true);
 }
 
-void func_52(int* piParam0, var uParam1) // Position - 0x12B5 (4789)
+void func_52(int* piParam0, var uParam1) // Position - 0x12B5 (4789) Hash - 0xE79E3B49 ^0x9518CFDE
 {
 	var unk;
 	float num;
@@ -1888,7 +1907,7 @@ void func_52(int* piParam0, var uParam1) // Position - 0x12B5 (4789)
 	return;
 }
 
-int func_53(int* piParam0) // Position - 0x14F2 (5362)
+int func_53(int* piParam0) // Position - 0x14F2 (5362) Hash - 0x4D7B870E ^0x1F245D7E
 {
 	int i;
 	int num;
@@ -1902,7 +1921,7 @@ int func_53(int* piParam0) // Position - 0x14F2 (5362)
 	return num;
 }
 
-char* func_54(int* piParam0, int iParam1, BOOL bParam2) // Position - 0x1525 (5413)
+char* func_54(int* piParam0, int iParam1, BOOL bParam2) // Position - 0x1525 (5413) Hash - 0x9D23F9E1 ^0x521DD02D
 {
 	if (bParam2)
 		return "WM_Empty_Node";
@@ -1931,7 +1950,7 @@ char* func_54(int* piParam0, int iParam1, BOOL bParam2) // Position - 0x1525 (54
 	return "WM_Empty_Node";
 }
 
-char* func_55(int* piParam0, int iParam1) // Position - 0x15B3 (5555)
+char* func_55(int* piParam0, int iParam1) // Position - 0x15B3 (5555) Hash - 0xE1545016 ^0x602AD7DD
 {
 	switch (piParam0->f_53)
 	{
@@ -1960,7 +1979,7 @@ char* func_55(int* piParam0, int iParam1) // Position - 0x15B3 (5555)
 	return "WM_Node_Line";
 }
 
-char* func_56(int iParam0) // Position - 0x1667 (5735)
+char* func_56(int iParam0) // Position - 0x1667 (5735) Hash - 0xE6862179 ^0xD5C08CC9
 {
 	switch (iParam0)
 	{
@@ -1983,12 +2002,12 @@ char* func_56(int iParam0) // Position - 0x1667 (5735)
 	return "";
 }
 
-BOOL func_57(int* piParam0, int iParam1) // Position - 0x16C9 (5833)
+BOOL func_57(int* piParam0, int iParam1) // Position - 0x16C9 (5833) Hash - 0x9B11672F ^0x5F5965EF
 {
 	return piParam0->f_13[iParam1] == -1;
 }
 
-struct<4> func_58(int* piParam0, int iParam1) // Position - 0x16DB (5851)
+struct<4> func_58(int* piParam0, int iParam1) // Position - 0x16DB (5851) Hash - 0x645AA13C ^0xDA5C5A39
 {
 	int num;
 
@@ -2038,7 +2057,7 @@ struct<4> func_58(int* piParam0, int iParam1) // Position - 0x16DB (5851)
 	return num;
 }
 
-void func_59(int* piParam0, int* piParam1, var uParam2) // Position - 0x17A2 (6050)
+void func_59(int* piParam0, int* piParam1, var uParam2) // Position - 0x17A2 (6050) Hash - 0x6CFE9D15 ^0x6CFE9D15
 {
 	func_44();
 	func_42(uParam2);
@@ -2051,7 +2070,7 @@ void func_59(int* piParam0, int* piParam1, var uParam2) // Position - 0x17A2 (60
 	return;
 }
 
-void func_60(var uParam0) // Position - 0x17E2 (6114)
+void func_60(var uParam0) // Position - 0x17E2 (6114) Hash - 0x6ABE3718 ^0x5A760BF5
 {
 	int font;
 	var unk11;
@@ -2066,7 +2085,7 @@ void func_60(var uParam0) // Position - 0x17E2 (6114)
 	return;
 }
 
-void func_61(int* piParam0, int* piParam1, var uParam2) // Position - 0x1893 (6291)
+void func_61(int* piParam0, int* piParam1, var uParam2) // Position - 0x1893 (6291) Hash - 0x6B92301C ^0x6B92301C
 {
 	func_44();
 	func_42(uParam2);
@@ -2081,7 +2100,7 @@ void func_61(int* piParam0, int* piParam1, var uParam2) // Position - 0x1893 (62
 	return;
 }
 
-void func_62(int* piParam0, var uParam1) // Position - 0x18DF (6367)
+void func_62(int* piParam0, var uParam1) // Position - 0x18DF (6367) Hash - 0xFBE0D85E ^0x492F1C1F
 {
 	const char* controlInstructionalButtonsString;
 	const char* controlInstructionalButtonsString2;
@@ -2122,18 +2141,18 @@ void func_62(int* piParam0, var uParam1) // Position - 0x18DF (6367)
 	}
 
 	unk = { func_72() };
-	func_64(&(uParam1->f_17), &unk, &(uParam1->f_18), func_71(&(uParam1->f_18)));
+	func_64(&(uParam1->f_17), &unk, &(uParam1->f_18), func_71(&(uParam1->f_18)), false);
 	func_63(1);
 	return;
 }
 
-void func_63(int iParam0) // Position - 0x19FE (6654)
+void func_63(int iParam0) // Position - 0x19FF (6655) Hash - 0xE47D2A15 ^0xE47D2A15
 {
-	Global_1679103.f_1163 = iParam0;
+	Global_1679116.f_1163 = iParam0;
 	return;
 }
 
-void func_64(var uParam0, var uParam1, var uParam2, BOOL bParam3) // Position - 0x1A0F (6671)
+void func_64(var uParam0, var uParam1, var uParam2, BOOL bParam3, BOOL bParam4) // Position - 0x1A10 (6672) Hash - 0x7FF8FD67 ^0x4AF2719D
 {
 	int i;
 	eControlType control;
@@ -2162,13 +2181,16 @@ void func_64(var uParam0, var uParam1, var uParam2, BOOL bParam3) // Position - 
 		func_70(uParam2);
 	}
 
-	if (Global_1576384 < 2)
+	if (Global_1576389 < 2)
 		func_69(1);
 
 	if (*uParam2 == 0)
 	{
 		if (!GRAPHICS::HAS_SCALEFORM_MOVIE_LOADED(*uParam0))
-			*uParam0 = GRAPHICS::REQUEST_SCALEFORM_MOVIE("instructional_buttons");
+			if (bParam4)
+				*uParam0 = GRAPHICS::REQUEST_SCALEFORM_MOVIE("GENERIC_INSTRUCTIONAL_BUTTONS");
+			else
+				*uParam0 = GRAPHICS::REQUEST_SCALEFORM_MOVIE("instructional_buttons");
 	
 		if (GRAPHICS::HAS_SCALEFORM_MOVIE_LOADED(*uParam0))
 		{
@@ -2322,7 +2344,7 @@ void func_64(var uParam0, var uParam1, var uParam2, BOOL bParam3) // Position - 
 	return;
 }
 
-void func_65() // Position - 0x1DB6 (7606)
+void func_65() // Position - 0x1DCA (7626) Hash - 0xBA92F148 ^0xFCB5C23
 {
 	HUD::HIDE_HUD_COMPONENT_THIS_FRAME(HUD_AREA_NAME);
 	HUD::HIDE_HUD_COMPONENT_THIS_FRAME(HUD_VEHICLE_NAME);
@@ -2331,44 +2353,44 @@ void func_65() // Position - 0x1DB6 (7606)
 	return;
 }
 
-void func_66(int iParam0, var uParam1) // Position - 0x1DD4 (7636)
+void func_66(int iParam0, var uParam1) // Position - 0x1DE8 (7656) Hash - 0xC10B3243 ^0x6B89859A
 {
 	GRAPHICS::DRAW_SCALEFORM_MOVIE_FULLSCREEN(iParam0, uParam1->f_4, uParam1->f_5, uParam1->f_6, uParam1->f_7, 0);
 	return;
 }
 
-void func_67(const char* sParam0) // Position - 0x1DF3 (7667)
+void func_67(const char* sParam0) // Position - 0x1E07 (7687) Hash - 0x8E2F5FE2 ^0x29D9D432
 {
 	GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(sParam0);
 	GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 	return;
 }
 
-void func_68(const char* sParam0) // Position - 0x1E05 (7685)
+void func_68(const char* sParam0) // Position - 0x1E19 (7705) Hash - 0x690E6520 ^0x509C71F3
 {
 	GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_PLAYER_NAME_STRING(sParam0);
 	return;
 }
 
-void func_69(int iParam0) // Position - 0x1E13 (7699)
+void func_69(int iParam0) // Position - 0x1E27 (7719) Hash - 0xE49C42EC ^0xE49C42EC
 {
-	Global_1576384 = iParam0;
+	Global_1576389 = iParam0;
 	return;
 }
 
-void func_70(var uParam0) // Position - 0x1E21 (7713)
+void func_70(var uParam0) // Position - 0x1E35 (7733) Hash - 0x617D6E16 ^0x617D6E16
 {
-	Global_1988495 = 0;
+	Global_1989058 = 0;
 	uParam0->f_692 = 0;
 	return;
 }
 
-BOOL func_71(var uParam0) // Position - 0x1E34 (7732)
+BOOL func_71(var uParam0) // Position - 0x1E48 (7752) Hash - 0xD07D83B6 ^0xD07D83B6
 {
-	return Global_1988495 || uParam0->f_692;
+	return Global_1989058 || uParam0->f_692;
 }
 
-struct<9> func_72() // Position - 0x1E4B (7755)
+struct<9> func_72() // Position - 0x1E5F (7775) Hash - 0xB2D33A0B ^0xC243FD27
 {
 	float num;
 
@@ -2384,7 +2406,7 @@ struct<9> func_72() // Position - 0x1E4B (7755)
 	return num;
 }
 
-void func_73(const char* sParam0, char* sParam1, var uParam2, char* sParam3) // Position - 0x1E8F (7823)
+void func_73(const char* sParam0, char* sParam1, var uParam2, char* sParam3) // Position - 0x1EA3 (7843) Hash - 0x1C6DE86C ^0x8D13F6FB
 {
 	int num;
 
@@ -2399,7 +2421,7 @@ void func_73(const char* sParam0, char* sParam1, var uParam2, char* sParam3) // 
 	return;
 }
 
-void func_74() // Position - 0x1EDF (7903)
+void func_74() // Position - 0x1EF3 (7923) Hash - 0xB6303163 ^0x86C1BE1F
 {
 	if (!_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED("WH_HELP" /*Arrange the letters to guess the password. Press ~INPUT_FRONTEND_LEFT~ or ~INPUT_FRONTEND_RIGHT~ to select a letter. Press ~INPUT_FRONTEND_ACCEPT~ to place the selected letter in the answer box.*/))
 		func_75("WH_HELP" /*Arrange the letters to guess the password. Press ~INPUT_FRONTEND_LEFT~ or ~INPUT_FRONTEND_RIGHT~ to select a letter. Press ~INPUT_FRONTEND_ACCEPT~ to place the selected letter in the answer box.*/);
@@ -2407,20 +2429,20 @@ void func_74() // Position - 0x1EDF (7903)
 	return;
 }
 
-void func_75(char* sParam0) // Position - 0x1EFB (7931)
+void func_75(char* sParam0) // Position - 0x1F0F (7951) Hash - 0x99A98712 ^0xE46BE9F0
 {
 	HUD::BEGIN_TEXT_COMMAND_DISPLAY_HELP(sParam0);
 	HUD::END_TEXT_COMMAND_DISPLAY_HELP(0, true, true, -1);
 	return;
 }
 
-BOOL _IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(char* message) // Position - 0x1F11 (7953)
+BOOL _IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(char* message) // Position - 0x1F25 (7973) Hash - 0xCD6A3595 ^0xB0E86AA0
 {
 	HUD::BEGIN_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(message);
 	return HUD::END_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(0);
 }
 
-void func_77(var uParam0) // Position - 0x1F24 (7972)
+void func_77(var uParam0) // Position - 0x1F38 (7992) Hash - 0x23F91B37 ^0xB135278A
 {
 	int font;
 	var unk11;
@@ -2435,7 +2457,7 @@ void func_77(var uParam0) // Position - 0x1F24 (7972)
 	return;
 }
 
-void func_78(int* piParam0, int* piParam1, var uParam2) // Position - 0x1FD5 (8149)
+void func_78(int* piParam0, int* piParam1, var uParam2) // Position - 0x1FE9 (8169) Hash - 0x6B92301C ^0x6B92301C
 {
 	func_44();
 	func_42(uParam2);
@@ -2450,20 +2472,20 @@ void func_78(int* piParam0, int* piParam1, var uParam2) // Position - 0x1FD5 (81
 	return;
 }
 
-void func_79(var uParam0) // Position - 0x2021 (8225)
+void func_79(var uParam0) // Position - 0x2035 (8245) Hash - 0x4D08356 ^0x7A318B8
 {
 	func_28("MPWordHack_Sprites", "WM_Popup", 0.505f, 0.49f, 0.3861f, 0.2988f, 0f, *uParam0);
 	return;
 }
 
-void func_80(int* piParam0, int* piParam1, var uParam2) // Position - 0x204D (8269)
+void func_80(int* piParam0, int* piParam1, var uParam2) // Position - 0x2061 (8289) Hash - 0x3F691B0A ^0x3F691B0A
 {
 	func_44();
 	func_42(uParam2);
 	return;
 }
 
-void func_81(int* piParam0, int* piParam1, var uParam2) // Position - 0x205F (8287)
+void func_81(int* piParam0, int* piParam1, var uParam2) // Position - 0x2073 (8307) Hash - 0xA99A42AF ^0x6F596EF6
 {
 	switch (piParam1->f_53)
 	{
@@ -2503,13 +2525,13 @@ void func_81(int* piParam0, int* piParam1, var uParam2) // Position - 0x205F (82
 	return;
 }
 
-void func_82(int* piParam0) // Position - 0x20F4 (8436)
+void func_82(int* piParam0) // Position - 0x2108 (8456) Hash - 0x70E4913D ^0xC5178769
 {
 	MISC::SET_BIT(piParam0, 1);
 	return;
 }
 
-void func_83(int* piParam0) // Position - 0x2103 (8451)
+void func_83(int* piParam0) // Position - 0x2117 (8471) Hash - 0x530E72D2 ^0xD751953A
 {
 	if (func_105(piParam0->f_54))
 	{
@@ -2528,14 +2550,14 @@ void func_83(int* piParam0) // Position - 0x2103 (8451)
 	return;
 }
 
-void func_84() // Position - 0x2140 (8512)
+void func_84() // Position - 0x2154 (8532) Hash - 0x8A99A49E ^0x8A99A49E
 {
 	func_99();
 	func_85(true, true, true, true);
 	return;
 }
 
-void func_85(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3) // Position - 0x2154 (8532)
+void func_85(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3) // Position - 0x2168 (8552) Hash - 0x720167DE ^0x43C6540C
 {
 	if (bParam0)
 	{
@@ -2569,25 +2591,25 @@ void func_85(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3) // Position
 	return;
 }
 
-void func_86() // Position - 0x21B0 (8624)
+void func_86() // Position - 0x21C4 (8644) Hash - 0x9A142650 ^0x461C197C
 {
-	Global_24390.f_134 = 1;
+	Global_24430.f_134 = 1;
 	return;
 }
 
-void func_87() // Position - 0x21BE (8638)
+void func_87() // Position - 0x21D2 (8658) Hash - 0x6BEE258E ^0x6BEE258E
 {
-	Global_2733002.f_3725 = 0;
+	Global_2733190.f_3725 = 0;
 	return;
 }
 
-void func_88() // Position - 0x21CE (8654)
+void func_88() // Position - 0x21E2 (8674) Hash - 0x9A142650 ^0xE9E53C81
 {
-	Global_24390.f_6 = 1;
+	Global_24430.f_6 = 1;
 	return;
 }
 
-void func_89(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam4) // Position - 0x21DC (8668)
+void func_89(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam4) // Position - 0x21F0 (8688) Hash - 0x3B0F584A ^0xBAEFB4A9
 {
 	if (bParam0)
 	{
@@ -2665,99 +2687,99 @@ void func_89(BOOL bParam0, BOOL bParam1, BOOL bParam2, BOOL bParam3, BOOL bParam
 	return;
 }
 
-void func_90(int iParam0) // Position - 0x23A5 (9125)
+void func_90(int iParam0) // Position - 0x23B9 (9145) Hash - 0x7E11E9C ^0x544BF257
 {
 	if (func_96())
 		return;
 
-	if (!(Global_21610.f_1 == 1))
+	if (!(Global_21649.f_1 == 1))
 	{
 		if (func_95(0))
 			func_91(iParam0);
 	
-		MISC::SET_BIT(&Global_9464, 2);
+		MISC::SET_BIT(&Global_9503, 2);
 	}
 
 	return;
 }
 
-void func_91(int iParam0) // Position - 0x23D8 (9176)
+void func_91(int iParam0) // Position - 0x23EC (9196) Hash - 0x41545805 ^0x4C1E3604
 {
 	if (func_96())
 		return;
 
-	if (Global_21842)
+	if (Global_21882)
 		if (func_94())
 			func_93(true, true);
 		else
 			func_93(false, false);
 
-	if (Global_21610.f_1 == 10 || Global_21610.f_1 == 9)
-		MISC::SET_BIT(&Global_9464, 16);
+	if (Global_21649.f_1 == 10 || Global_21649.f_1 == 9)
+		MISC::SET_BIT(&Global_9503, 16);
 
 	if (AUDIO::IS_MOBILE_PHONE_CALL_ONGOING())
 		AUDIO::STOP_SCRIPTED_CONVERSATION(false);
 
-	Global_22983 = 5;
+	Global_23023 = 5;
 
 	if (iParam0 == 1)
-		MISC::SET_BIT(&Global_9463, 30);
+		MISC::SET_BIT(&Global_9502, 30);
 	else
-		MISC::CLEAR_BIT(&Global_9463, 30);
+		MISC::CLEAR_BIT(&Global_9502, 30);
 
 	if (!func_92())
-		Global_21610.f_1 = 3;
+		Global_21649.f_1 = 3;
 
 	return;
 }
 
-BOOL func_92() // Position - 0x2462 (9314)
+BOOL func_92() // Position - 0x2476 (9334) Hash - 0x9E8CD233 ^0x622D4672
 {
-	if (Global_21610.f_1 == 1 || Global_21610.f_1 == 0)
+	if (Global_21649.f_1 == 1 || Global_21649.f_1 == 0)
 		return true;
 
 	return false;
 }
 
-void func_93(BOOL bParam0, BOOL bParam1) // Position - 0x2489 (9353)
+void func_93(BOOL bParam0, BOOL bParam1) // Position - 0x249D (9373) Hash - 0xF40FC178 ^0xA6F60F17
 {
 	if (bParam0)
 	{
 		if (func_95(0))
 		{
-			Global_21842 = true;
+			Global_21882 = true;
 		
 			if (bParam1)
-				MOBILE::GET_MOBILE_PHONE_POSITION(&Global_21547);
+				MOBILE::GET_MOBILE_PHONE_POSITION(&Global_21586);
 		
-			Global_21538 = { Global_21556[Global_21555 /*3*/] };
-			MOBILE::SET_MOBILE_PHONE_POSITION(Global_21538);
+			Global_21577 = { Global_21595[Global_21594 /*3*/] };
+			MOBILE::SET_MOBILE_PHONE_POSITION(Global_21577);
 		}
 	}
-	else if (Global_21842 == true)
+	else if (Global_21882 == true)
 	{
-		Global_21842 = false;
-		Global_21538 = { Global_21563[Global_21555 /*3*/] };
+		Global_21882 = false;
+		Global_21577 = { Global_21602[Global_21594 /*3*/] };
 	
 		if (bParam1)
-			MOBILE::SET_MOBILE_PHONE_POSITION(Global_21547);
+			MOBILE::SET_MOBILE_PHONE_POSITION(Global_21586);
 		else
-			MOBILE::SET_MOBILE_PHONE_POSITION(Global_21538);
+			MOBILE::SET_MOBILE_PHONE_POSITION(Global_21577);
 	}
 
 	return;
 }
 
-BOOL func_94() // Position - 0x24FD (9469)
+BOOL func_94() // Position - 0x2511 (9489) Hash - 0x8DF3D75D ^0x8DF3D75D
 {
-	return IS_BIT_SET(Global_1964145, 5);
+	return IS_BIT_SET(Global_1964670, 5);
 }
 
-BOOL func_95(int iParam0) // Position - 0x250B (9483)
+BOOL func_95(int iParam0) // Position - 0x251F (9503) Hash - 0xE8921B44 ^0x4F063755
 {
 	if (iParam0 == 1)
-		if (Global_21610.f_1 > 3)
-			if (IS_BIT_SET(Global_9463, 14))
+		if (Global_21649.f_1 > 3)
+			if (IS_BIT_SET(Global_9502, 14))
 				return true;
 			else
 				return false;
@@ -2767,49 +2789,49 @@ BOOL func_95(int iParam0) // Position - 0x250B (9483)
 	if (SCRIPT::GET_NUMBER_OF_THREADS_RUNNING_THE_SCRIPT_WITH_THIS_HASH(joaat("cellphone_flashhand")) > 0)
 		return true;
 
-	if (Global_21610.f_1 > 3)
+	if (Global_21649.f_1 > 3)
 		return true;
 
 	return false;
 }
 
-BOOL func_96() // Position - 0x2562 (9570)
+BOOL func_96() // Position - 0x2576 (9590) Hash - 0xC41437CB ^0xC41437CB
 {
-	return IS_BIT_SET(Global_1964145, 19);
+	return IS_BIT_SET(Global_1964670, 19);
 }
 
-void func_97(int iParam0, int iParam1) // Position - 0x2571 (9585)
+void func_97(int iParam0, int iParam1) // Position - 0x2585 (9605) Hash - 0xD7EC669C ^0xC01D15BF
 {
-	MISC::SET_BIT(&(Global_1677542.f_1047), iParam0);
+	MISC::SET_BIT(&(Global_1677555.f_1047), iParam0);
 
 	switch (iParam0)
 	{
 		case 5:
 			if (iParam1 > -1)
-				Global_1677542.f_170[iParam1] = true;
+				Global_1677555.f_170[iParam1] = true;
 			break;
 	}
 
 	return;
 }
 
-void func_98() // Position - 0x25A7 (9639)
+void func_98() // Position - 0x25BB (9659) Hash - 0x62DDA6FB ^0xDB8789E6
 {
-	Global_1574756 = true;
-	TEXT_LABEL_ASSIGN_STRING(&(Global_1574756.f_1), SCRIPT::GET_THIS_SCRIPT_NAME(), 32);
-	Global_1574756.f_9 = MISC::GET_HASH_KEY(&(Global_1574756.f_1));
+	Global_1574757 = true;
+	TEXT_LABEL_ASSIGN_STRING(&(Global_1574757.f_1), SCRIPT::GET_THIS_SCRIPT_NAME(), 32);
+	Global_1574757.f_9 = MISC::GET_HASH_KEY(&(Global_1574757.f_1));
 	return;
 }
 
-void func_99() // Position - 0x25D0 (9680)
+void func_99() // Position - 0x25E4 (9700) Hash - 0xD39EBC16 ^0xE54D0827
 {
-	if (!Global_2673271.f_1023.f_10)
-		Global_2673271.f_1023.f_10 = 1;
+	if (!Global_2673273.f_1023.f_10)
+		Global_2673273.f_1023.f_10 = 1;
 
 	return;
 }
 
-void func_100(var uParam0) // Position - 0x25EF (9711)
+void func_100(var uParam0) // Position - 0x2603 (9731) Hash - 0xAABFC247 ^0xB3059176
 {
 	if (*uParam0 == 0)
 		*uParam0 = NETWORK::GET_NETWORK_TIME_ACCURATE();
@@ -2817,24 +2839,24 @@ void func_100(var uParam0) // Position - 0x25EF (9711)
 	return;
 }
 
-void func_101(var uParam0) // Position - 0x2605 (9733)
+void func_101(var uParam0) // Position - 0x2619 (9753) Hash - 0x4918B04C ^0x4918B04C
 {
 	*uParam0 = 0;
 	return;
 }
 
-void func_102(int* piParam0, int iParam1) // Position - 0x2611 (9745)
+void func_102(int* piParam0, int iParam1) // Position - 0x2625 (9765) Hash - 0x4F8BE4B5 ^0x85C43400
 {
 	piParam0->f_53 = iParam1;
 	return;
 }
 
-BOOL func_103(int iParam0, int iParam1) // Position - 0x261F (9759)
+BOOL func_103(int iParam0, int iParam1) // Position - 0x2633 (9779) Hash - 0xE5688940 ^0xE5688940
 {
 	return func_104(iParam0) > iParam1;
 }
 
-int func_104(int iParam0) // Position - 0x2630 (9776)
+int func_104(int iParam0) // Position - 0x2644 (9796) Hash - 0x659AF284 ^0xAB8A3081
 {
 	if (!func_105(iParam0))
 		return 0;
@@ -2842,12 +2864,12 @@ int func_104(int iParam0) // Position - 0x2630 (9776)
 	return NETWORK::GET_NETWORK_TIME_ACCURATE() - iParam0;
 }
 
-BOOL func_105(int iParam0) // Position - 0x264D (9805)
+BOOL func_105(int iParam0) // Position - 0x2661 (9825) Hash - 0x5681CDD4 ^0x5681CDD4
 {
 	return iParam0 != 0;
 }
 
-void func_106(int* piParam0, int* piParam1) // Position - 0x2659 (9817)
+void func_106(int* piParam0, int* piParam1) // Position - 0x266D (9837) Hash - 0x6851A486 ^0xFE46028C
 {
 	if (func_105(piParam1->f_54))
 	{
@@ -2869,7 +2891,7 @@ void func_106(int* piParam0, int* piParam1) // Position - 0x2659 (9817)
 	return;
 }
 
-void func_107(int* piParam0, int* piParam1) // Position - 0x26B5 (9909)
+void func_107(int* piParam0, int* piParam1) // Position - 0x26C9 (9929) Hash - 0x6F3B27DF ^0x93E21A5A
 {
 	if (func_105(piParam1->f_54))
 	{
@@ -2891,7 +2913,7 @@ void func_107(int* piParam0, int* piParam1) // Position - 0x26B5 (9909)
 	return;
 }
 
-void func_108(int* piParam0, int* piParam1) // Position - 0x2711 (10001)
+void func_108(int* piParam0, int* piParam1) // Position - 0x2725 (10021) Hash - 0x6AFF9BB4 ^0xD451CA72
 {
 	func_113(piParam0, piParam1);
 
@@ -2919,7 +2941,7 @@ void func_108(int* piParam0, int* piParam1) // Position - 0x2711 (10001)
 	return;
 }
 
-int func_109(int* piParam0) // Position - 0x2789 (10121)
+int func_109(int* piParam0) // Position - 0x279D (10141) Hash - 0xEB014A77 ^0x29FE8A96
 {
 	int num;
 	var unk;
@@ -2948,7 +2970,7 @@ int func_109(int* piParam0) // Position - 0x2789 (10121)
 	return 1;
 }
 
-BOOL func_110(int* piParam0, int iParam1) // Position - 0x27EB (10219)
+BOOL func_110(int* piParam0, int iParam1) // Position - 0x27FF (10239) Hash - 0xAB2F7661 ^0x170FBD87
 {
 	if (iParam1 >= piParam0->f_2)
 		return false;
@@ -2959,7 +2981,7 @@ BOOL func_110(int* piParam0, int iParam1) // Position - 0x27EB (10219)
 	return true;
 }
 
-BOOL func_111(int* piParam0) // Position - 0x2812 (10258)
+BOOL func_111(int* piParam0) // Position - 0x2826 (10278) Hash - 0x91C8EBBE ^0x733ECD27
 {
 	int num;
 	var unk;
@@ -2988,7 +3010,7 @@ BOOL func_111(int* piParam0) // Position - 0x2812 (10258)
 	return true;
 }
 
-void func_112(int* piParam0) // Position - 0x2883 (10371)
+void func_112(int* piParam0) // Position - 0x2897 (10391) Hash - 0x30C67B44 ^0x315A43D2
 {
 	int i;
 
@@ -3008,7 +3030,7 @@ void func_112(int* piParam0) // Position - 0x2883 (10371)
 	return;
 }
 
-void func_113(int* piParam0, int* piParam1) // Position - 0x28C8 (10440)
+void func_113(int* piParam0, int* piParam1) // Position - 0x28DC (10460) Hash - 0xDE569D1B ^0x2B8EEE63
 {
 	if (_STOPWATCH_IS_INITIALIZED(&(piParam0->f_2)))
 		piParam1->f_46 = piParam0->f_1 - func_114(&(piParam0->f_2), false, false);
@@ -3023,7 +3045,7 @@ void func_113(int* piParam0, int* piParam1) // Position - 0x28C8 (10440)
 	return;
 }
 
-int func_114(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x291C (10524)
+int func_114(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x2930 (10544) Hash - 0x8C4F01CE ^0x8BA629C3
 {
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 		if (!bParam2)
@@ -3034,12 +3056,12 @@ int func_114(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x291C (1052
 	return NETWORK::GET_TIME_DIFFERENCE(MISC::GET_GAME_TIMER(), *uParam0);
 }
 
-BOOL _STOPWATCH_IS_INITIALIZED(var uParam0) // Position - 0x2963 (10595)
+BOOL _STOPWATCH_IS_INITIALIZED(var uParam0) // Position - 0x2977 (10615) Hash - 0xD73B9827 ^0x2D8CE86B
 {
 	return uParam0->f_1;
 }
 
-void func_116(int* piParam0, int* piParam1) // Position - 0x296F (10607)
+void func_116(int* piParam0, int* piParam1) // Position - 0x2983 (10627) Hash - 0xB92262A3 ^0xB92262A3
 {
 	func_113(piParam0, piParam1);
 	func_120(piParam0, piParam1);
@@ -3048,7 +3070,7 @@ void func_116(int* piParam0, int* piParam1) // Position - 0x296F (10607)
 	return;
 }
 
-void func_117(int* piParam0) // Position - 0x2991 (10641)
+void func_117(int* piParam0) // Position - 0x29A5 (10661) Hash - 0x378D909C ^0x6FA9B813
 {
 	BOOL flag;
 	int i;
@@ -3074,14 +3096,14 @@ void func_117(int* piParam0) // Position - 0x2991 (10641)
 	return;
 }
 
-void func_118(int* piParam0) // Position - 0x29F8 (10744)
+void func_118(int* piParam0) // Position - 0x2A0C (10764) Hash - 0x3F365506 ^0x566E0885
 {
 	func_102(piParam0, 5);
 	MISC::CLEAR_BIT(piParam0, 2);
 	return;
 }
 
-void func_119(int* piParam0) // Position - 0x2A0E (10766)
+void func_119(int* piParam0) // Position - 0x2A22 (10786) Hash - 0x3BE80EAD ^0x576B19A2
 {
 	int i;
 
@@ -3111,7 +3133,7 @@ void func_119(int* piParam0) // Position - 0x2A0E (10766)
 	return;
 }
 
-void func_120(int* piParam0, int* piParam1) // Position - 0x2A92 (10898)
+void func_120(int* piParam0, int* piParam1) // Position - 0x2AA6 (10918) Hash - 0x3A9296D4 ^0xF0948802
 {
 	if (HUD::IS_PAUSE_MENU_ACTIVE())
 		return;
@@ -3189,7 +3211,7 @@ void func_120(int* piParam0, int* piParam1) // Position - 0x2A92 (10898)
 	return;
 }
 
-BOOL func_121(BOOL bParam0, BOOL bParam1) // Position - 0x2C43 (11331)
+BOOL func_121(BOOL bParam0, BOOL bParam1) // Position - 0x2C57 (11351) Hash - 0xD1CC211F ^0xEE5A645
 {
 	if (HUD::IS_PAUSE_MENU_ACTIVE())
 		return false;
@@ -3219,7 +3241,7 @@ BOOL func_121(BOOL bParam0, BOOL bParam1) // Position - 0x2C43 (11331)
 	return false;
 }
 
-BOOL func_122(int* piParam0) // Position - 0x2CCA (11466)
+BOOL func_122(int* piParam0) // Position - 0x2CDE (11486) Hash - 0x2BC50102 ^0xA3CA3AA3
 {
 	if (piParam0->f_51 <= 0)
 		return false;
@@ -3230,7 +3252,7 @@ BOOL func_122(int* piParam0) // Position - 0x2CCA (11466)
 	return true;
 }
 
-BOOL func_123(int* piParam0) // Position - 0x2CF0 (11504)
+BOOL func_123(int* piParam0) // Position - 0x2D04 (11524) Hash - 0xA69591E ^0x10ADA271
 {
 	if (piParam0->f_51 >= piParam0->f_1 - 1)
 		return false;
@@ -3241,7 +3263,7 @@ BOOL func_123(int* piParam0) // Position - 0x2CF0 (11504)
 	return true;
 }
 
-void func_124(int* piParam0) // Position - 0x2D1C (11548)
+void func_124(int* piParam0) // Position - 0x2D30 (11568) Hash - 0x1ABF165D ^0xEDD11B1D
 {
 	if (func_105(piParam0->f_54))
 	{
@@ -3260,7 +3282,7 @@ void func_124(int* piParam0) // Position - 0x2D1C (11548)
 	return;
 }
 
-void func_125(int* piParam0, int* piParam1, var uParam2) // Position - 0x2D59 (11609)
+void func_125(int* piParam0, int* piParam1, var uParam2) // Position - 0x2D6D (11629) Hash - 0x328B38D3 ^0xF944EC70
 {
 	if (func_136())
 	{
@@ -3276,7 +3298,7 @@ void func_125(int* piParam0, int* piParam1, var uParam2) // Position - 0x2D59 (1
 	return;
 }
 
-int func_126(var uParam0, char* sParam1, char* sParam2, BOOL bParam3) // Position - 0x2DB0 (11696)
+int func_126(var uParam0, char* sParam1, char* sParam2, BOOL bParam3) // Position - 0x2DC4 (11716) Hash - 0x43FCA935 ^0xCC6F46CC
 {
 	if (*uParam0 == -1)
 	{
@@ -3288,41 +3310,53 @@ int func_126(var uParam0, char* sParam1, char* sParam2, BOOL bParam3) // Positio
 	return 0;
 }
 
-void func_127(int* piParam0) // Position - 0x2DD8 (11736)
+void func_127(int* piParam0) // Position - 0x2DEC (11756) Hash - 0x49584173 ^0x49584173
 {
 	func_129(piParam0);
 	func_128(piParam0);
 	return;
 }
 
-void func_128(int* piParam0) // Position - 0x2DEC (11756)
+void func_128(int* piParam0) // Position - 0x2E00 (11776) Hash - 0xF294C657 ^0x1DA52625
 {
-	int num;
-	var unk;
 	int i;
-	int num2;
+	int j;
+	int num;
+	float randomFloatInRange;
+	float num2;
+
+	piParam0->f_2 = piParam0->f_1;
+	func_10(&(piParam0->f_23), -2147483647);
 
 	for (i = 0; i <= piParam0->f_1 - 1; i = i + 1)
 	{
-		piParam0->f_23[piParam0->f_2] = piParam0->f_3[i];
-		piParam0->f_2 = piParam0->f_2 + 1;
-	}
-
-	num2 = piParam0->f_2;
-
-	while (num2 != 0)
-	{
-		num = BUILTIN::FLOOR(MISC::GET_RANDOM_FLOAT_IN_RANGE(0, 1065353216) * (float)num2);
-		num2 = num2 - 1;
-		unk = piParam0->f_23[num2];
-		piParam0->f_23[num2] = piParam0->f_23[num];
-		piParam0->f_23[num] = unk;
+		num2 = -1f;
+		num = i;
+	
+		for (j = 0; j <= piParam0->f_1 - 1; j = j + 1)
+		{
+			if (j == i || piParam0->f_23[j] != -2147483647)
+			{
+			}
+			else
+			{
+				randomFloatInRange = MISC::GET_RANDOM_FLOAT_IN_RANGE(0, 1065353216);
+			
+				if (randomFloatInRange > num2)
+				{
+					num2 = randomFloatInRange;
+					num = j;
+				}
+			}
+		}
+	
+		piParam0->f_23[num] = piParam0->f_3[i];
 	}
 
 	return;
 }
 
-void func_129(int* piParam0) // Position - 0x2E74 (11892)
+void func_129(int* piParam0) // Position - 0x2E9D (11933) Hash - 0x5B8B30D8 ^0xD1B8C775
 {
 	switch (piParam0->f_44)
 	{
@@ -3346,7 +3380,7 @@ void func_129(int* piParam0) // Position - 0x2E74 (11892)
 	return;
 }
 
-void func_130(int* piParam0) // Position - 0x2EC1 (11969)
+void func_130(int* piParam0) // Position - 0x2EEA (12010) Hash - 0xF4C88161 ^0x736D4ED6
 {
 	int randomIntInRange;
 
@@ -3430,7 +3464,7 @@ void func_130(int* piParam0) // Position - 0x2EC1 (11969)
 	return;
 }
 
-void func_131(int* piParam0) // Position - 0x30C6 (12486)
+void func_131(int* piParam0) // Position - 0x30EF (12527) Hash - 0x6ED2449E ^0x6D34CCAF
 {
 	int randomIntInRange;
 
@@ -3498,7 +3532,7 @@ void func_131(int* piParam0) // Position - 0x30C6 (12486)
 	return;
 }
 
-void func_132(int* piParam0) // Position - 0x3254 (12884)
+void func_132(int* piParam0) // Position - 0x327D (12925) Hash - 0xE9B5CAA0 ^0xBBE95CB9
 {
 	int randomIntInRange;
 
@@ -3552,7 +3586,7 @@ void func_132(int* piParam0) // Position - 0x3254 (12884)
 	return;
 }
 
-void func_133(int* piParam0) // Position - 0x3375 (13173)
+void func_133(int* piParam0) // Position - 0x339E (13214) Hash - 0xFBAA4422 ^0x33D4ED9E
 {
 	int randomIntInRange;
 
@@ -3705,13 +3739,75 @@ void func_133(int* piParam0) // Position - 0x3375 (13173)
 					break;
 			}
 			break;
+	
+		case 4:
+			randomIntInRange = MISC::GET_RANDOM_INT_IN_RANGE(0, 3);
+		
+			switch (randomIntInRange)
+			{
+				case 0:
+					piParam0->f_3[0] = 12;
+					piParam0->f_3[1] = 14;
+					piParam0->f_3[2] = 19;
+					piParam0->f_3[3] = 14;
+					piParam0->f_3[4] = 17;
+					break;
+			
+				case 1:
+					piParam0->f_3[0] = 17;
+					piParam0->f_3[1] = 0;
+					piParam0->f_3[2] = 15;
+					piParam0->f_3[3] = 8;
+					piParam0->f_3[4] = 3;
+					break;
+			
+				case 2:
+					piParam0->f_3[0] = 13;
+					piParam0->f_3[1] = 8;
+					piParam0->f_3[2] = 19;
+					piParam0->f_3[3] = 17;
+					piParam0->f_3[4] = 14;
+					break;
+			}
+			break;
+	
+		case 5:
+			randomIntInRange = MISC::GET_RANDOM_INT_IN_RANGE(0, 3);
+		
+			switch (randomIntInRange)
+			{
+				case 0:
+					piParam0->f_3[0] = 22;
+					piParam0->f_3[1] = 0;
+					piParam0->f_3[2] = 19;
+					piParam0->f_3[3] = 2;
+					piParam0->f_3[4] = 7;
+					break;
+			
+				case 1:
+					piParam0->f_3[0] = 2;
+					piParam0->f_3[1] = 14;
+					piParam0->f_3[2] = 21;
+					piParam0->f_3[3] = 4;
+					piParam0->f_3[4] = 17;
+					break;
+			
+				case 2:
+					piParam0->f_3[0] = 0;
+					piParam0->f_3[1] = 11;
+					piParam0->f_3[2] = 4;
+					piParam0->f_3[3] = 17;
+					piParam0->f_3[4] = 19;
+					break;
+			}
+			break;
 	}
 
 	piParam0->f_1 = 5;
 	return;
 }
 
-void func_134(var uParam0) // Position - 0x36F8 (14072)
+void func_134(var uParam0) // Position - 0x388C (14476) Hash - 0x19F51874 ^0x84200A6D
 {
 	uParam0->f_6.f_1 = 1f;
 	uParam0->f_6.f_2 = 1f;
@@ -3724,7 +3820,7 @@ void func_134(var uParam0) // Position - 0x36F8 (14072)
 	return;
 }
 
-void func_135(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x373B (14139)
+void func_135(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x38CF (14543) Hash - 0xCFF63EEF ^0x95F7829B
 {
 	if (uParam0->f_1 == 0)
 	{
@@ -3742,7 +3838,7 @@ void func_135(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0x373B (141
 	return;
 }
 
-BOOL func_136() // Position - 0x3780 (14208)
+BOOL func_136() // Position - 0x3914 (14612) Hash - 0xA5BAF47 ^0xA932521
 {
 	if (!func_137("MPWordHack_Background", "MPWordHack_Sprites"))
 		return false;
@@ -3750,7 +3846,7 @@ BOOL func_136() // Position - 0x3780 (14208)
 	return true;
 }
 
-BOOL func_137(char* sParam0, char* sParam1) // Position - 0x379C (14236)
+BOOL func_137(char* sParam0, char* sParam1) // Position - 0x3930 (14640) Hash - 0x51692947 ^0xBE30AA9C
 {
 	int num;
 	int num2;
@@ -3785,23 +3881,23 @@ BOOL func_137(char* sParam0, char* sParam1) // Position - 0x379C (14236)
 	return false;
 }
 
-void func_138(int* piParam0) // Position - 0x3801 (14337)
+void func_138(int* piParam0) // Position - 0x3995 (14741) Hash - 0xE3EC13E0 ^0x1E0D3E0A
 {
 	MISC::CLEAR_BIT(piParam0, 0);
 	return;
 }
 
-void func_139(var uParam0, int* piParam1, int* piParam2, var uParam3) // Position - 0x3810 (14352)
+void func_139(var uParam0, int* piParam1, int* piParam2, var uParam3) // Position - 0x39A4 (14756) Hash - 0x3CB14214 ^0x3CB14214
 {
 	func_11(piParam1);
 	func_8(piParam2);
 	func_5(uParam3);
 	func_140(uParam0, piParam1, piParam2);
-	iLocal_824 = 1;
+	iLocal_843 = 1;
 	return;
 }
 
-void func_140(var uParam0, int* piParam1, int* piParam2) // Position - 0x3838 (14392)
+void func_140(var uParam0, int* piParam1, int* piParam2) // Position - 0x39CC (14796) Hash - 0x7FFA7A1B ^0xE89DAC90
 {
 	piParam2->f_43 = uParam0->f_3;
 	piParam2->f_44 = uParam0->f_4;

@@ -1,4 +1,4 @@
-void main() // Position - 0x0 (0)
+void main() // Position - 0x0 (0) Hash - 0xCD24592F ^0xE692A8FF
 {
 	MISC::NETWORK_SET_SCRIPT_IS_SAFE_FOR_NETWORK_GAME();
 
@@ -11,20 +11,20 @@ void main() // Position - 0x0 (0)
 	return;
 }
 
-void func_1() // Position - 0x1C (28)
+void func_1() // Position - 0x1C (28) Hash - 0x291DD63C ^0xB9F42253
 {
 	int i;
 	int hudIndex;
 
 	i = 0;
 
-	for (i = 0; i < Global_113553; i = i + 1)
+	for (i = 0; i < Global_113610; i = i + 1)
 	{
-		if (Global_113553[i /*28*/].f_21 != 0)
+		if (Global_113610[i /*28*/].f_21 != 0)
 		{
 			hudIndex = i;
 		
-			if (MISC::GET_GAME_TIMER() > Global_113553[i /*28*/].f_21 && Global_113553[i /*28*/].f_21 != -1)
+			if (MISC::GET_GAME_TIMER() > Global_113610[i /*28*/].f_21 && Global_113610[i /*28*/].f_21 != -1)
 			{
 				if (func_3(i))
 					HUD::CLEAR_FLOATING_HELP(hudIndex, false);
@@ -33,30 +33,30 @@ void func_1() // Position - 0x1C (28)
 			}
 			else if (func_3(i))
 			{
-				if (Global_113553[i /*28*/].f_21 != -1)
+				if (Global_113610[i /*28*/].f_21 != -1)
 				{
-					if (!IS_BIT_SET(Global_113553[i /*28*/].f_27, 0))
+					if (!IS_BIT_SET(Global_113610[i /*28*/].f_27, 0))
 					{
-						Global_113553[i /*28*/].f_21 = Global_113553[i /*28*/].f_21 + BUILTIN::ROUND(MISC::GET_FRAME_TIME() * 1000f);
+						Global_113610[i /*28*/].f_21 = Global_113610[i /*28*/].f_21 + BUILTIN::ROUND(MISC::GET_FRAME_TIME() * 1000f);
 					
 						if (HUD::IS_FLOATING_HELP_TEXT_ON_SCREEN(hudIndex))
-							MISC::SET_BIT(&(Global_113553[i /*28*/].f_27), 0);
+							MISC::SET_BIT(&(Global_113610[i /*28*/].f_27), 0);
 					}
 				}
 			
-				if (Global_113553[i /*28*/].f_24.f_2 != 9999f)
-					if (Global_113553[i /*28*/].f_23 != 0)
-						if (!ENTITY::IS_ENTITY_DEAD(Global_113553[i /*28*/].f_23, false))
-							if (!IS_BIT_SET(Global_113553[i /*28*/].f_27, 3))
-								HUD::SET_FLOATING_HELP_TEXT_WORLD_POSITION(hudIndex, ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(Global_113553[i /*28*/].f_23, Global_113553[i /*28*/].f_24));
+				if (Global_113610[i /*28*/].f_24.f_2 != 9999f)
+					if (Global_113610[i /*28*/].f_23 != 0)
+						if (!ENTITY::IS_ENTITY_DEAD(Global_113610[i /*28*/].f_23, false))
+							if (!IS_BIT_SET(Global_113610[i /*28*/].f_27, 3))
+								HUD::SET_FLOATING_HELP_TEXT_WORLD_POSITION(hudIndex, ENTITY::GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS(Global_113610[i /*28*/].f_23, Global_113610[i /*28*/].f_24));
 							else
-								HUD::SET_FLOATING_HELP_TEXT_TO_ENTITY(hudIndex, Global_113553[i /*28*/].f_23, Global_113553[i /*28*/].f_24, Global_113553[i /*28*/].f_24.f_1);
-					else if (Global_113553[i /*28*/].f_24 != 0f || Global_113553[i /*28*/].f_24.f_1 != 0f || Global_113553[i /*28*/].f_24.f_2 != 0f)
-						HUD::SET_FLOATING_HELP_TEXT_WORLD_POSITION(hudIndex, Global_113553[i /*28*/].f_24);
+								HUD::SET_FLOATING_HELP_TEXT_TO_ENTITY(hudIndex, Global_113610[i /*28*/].f_23, Global_113610[i /*28*/].f_24, Global_113610[i /*28*/].f_24.f_1);
+					else if (Global_113610[i /*28*/].f_24 != 0f || Global_113610[i /*28*/].f_24.f_1 != 0f || Global_113610[i /*28*/].f_24.f_2 != 0f)
+						HUD::SET_FLOATING_HELP_TEXT_WORLD_POSITION(hudIndex, Global_113610[i /*28*/].f_24);
 				else
-					HUD::SET_FLOATING_HELP_TEXT_SCREEN_POSITION(hudIndex, Global_113553[i /*28*/].f_24, Global_113553[i /*28*/].f_24.f_1);
+					HUD::SET_FLOATING_HELP_TEXT_SCREEN_POSITION(hudIndex, Global_113610[i /*28*/].f_24, Global_113610[i /*28*/].f_24.f_1);
 			}
-			else if (MISC::GET_GAME_TIMER() - Global_113553[i /*28*/].f_22 > 1000)
+			else if (MISC::GET_GAME_TIMER() - Global_113610[i /*28*/].f_22 > 1000)
 			{
 				func_2(i);
 			}
@@ -66,60 +66,60 @@ void func_1() // Position - 0x1C (28)
 	return;
 }
 
-void func_2(int iParam0) // Position - 0x204 (516)
+void func_2(int iParam0) // Position - 0x204 (516) Hash - 0xFF642A5F ^0xC2119F9C
 {
-	Global_113553[iParam0 /*28*/].f_21 = 0;
-	TEXT_LABEL_ASSIGN_STRING(&Global_113553[iParam0 /*28*/], "", 16);
-	TEXT_LABEL_ASSIGN_STRING(&(Global_113553[iParam0 /*28*/].f_4), "", 64);
-	Global_113553[iParam0 /*28*/].f_23 = 0;
-	Global_113553[iParam0 /*28*/].f_24 = { 0f, 0f, 0f };
-	Global_113553[iParam0 /*28*/].f_27 = 0;
-	Global_113553[iParam0 /*28*/].f_20 = 0;
-	Global_113553[iParam0 /*28*/].f_22 = 0;
+	Global_113610[iParam0 /*28*/].f_21 = 0;
+	TEXT_LABEL_ASSIGN_STRING(&Global_113610[iParam0 /*28*/], "", 16);
+	TEXT_LABEL_ASSIGN_STRING(&(Global_113610[iParam0 /*28*/].f_4), "", 64);
+	Global_113610[iParam0 /*28*/].f_23 = 0;
+	Global_113610[iParam0 /*28*/].f_24 = { 0f, 0f, 0f };
+	Global_113610[iParam0 /*28*/].f_27 = 0;
+	Global_113610[iParam0 /*28*/].f_20 = 0;
+	Global_113610[iParam0 /*28*/].f_22 = 0;
 	return;
 }
 
-BOOL func_3(int iParam0) // Position - 0x26C (620)
+BOOL func_3(int iParam0) // Position - 0x26C (620) Hash - 0x38C8B0DC ^0xE5A2A1CD
 {
 	int num;
 
 	num = iParam0;
 
-	if (!MISC::ARE_STRINGS_EQUAL(&Global_113553[iParam0 /*28*/], "") && !MISC::IS_STRING_NULL(&Global_113553[iParam0 /*28*/]))
-		if (IS_BIT_SET(Global_113553[iParam0 /*28*/].f_27, 1))
-			if (IS_BIT_SET(Global_113553[iParam0 /*28*/].f_27, 2))
-				return func_7(num, &Global_113553[iParam0 /*28*/], &(Global_113553[iParam0 /*28*/].f_4), Global_113553[iParam0 /*28*/].f_20);
+	if (!MISC::ARE_STRINGS_EQUAL(&Global_113610[iParam0 /*28*/], "") && !MISC::IS_STRING_NULL(&Global_113610[iParam0 /*28*/]))
+		if (IS_BIT_SET(Global_113610[iParam0 /*28*/].f_27, 1))
+			if (IS_BIT_SET(Global_113610[iParam0 /*28*/].f_27, 2))
+				return func_7(num, &Global_113610[iParam0 /*28*/], &(Global_113610[iParam0 /*28*/].f_4), Global_113610[iParam0 /*28*/].f_20);
 			else
-				return func_6(num, &Global_113553[iParam0 /*28*/], &(Global_113553[iParam0 /*28*/].f_4));
-		else if (IS_BIT_SET(Global_113553[iParam0 /*28*/].f_27, 2))
-			return func_5(num, &Global_113553[iParam0 /*28*/], Global_113553[iParam0 /*28*/].f_20);
+				return func_6(num, &Global_113610[iParam0 /*28*/], &(Global_113610[iParam0 /*28*/].f_4));
+		else if (IS_BIT_SET(Global_113610[iParam0 /*28*/].f_27, 2))
+			return func_5(num, &Global_113610[iParam0 /*28*/], Global_113610[iParam0 /*28*/].f_20);
 		else
-			return func_4(num, &Global_113553[iParam0 /*28*/]);
+			return func_4(num, &Global_113610[iParam0 /*28*/]);
 
 	return false;
 }
 
-BOOL func_4(int iParam0, char* sParam1) // Position - 0x33F (831)
+BOOL func_4(int iParam0, char* sParam1) // Position - 0x33F (831) Hash - 0x871151AA ^0x66944043
 {
 	HUD::BEGIN_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(sParam1);
 	return HUD::END_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(1 + iParam0);
 }
 
-BOOL func_5(int iParam0, char* sParam1, int iParam2) // Position - 0x355 (853)
+BOOL func_5(int iParam0, char* sParam1, int iParam2) // Position - 0x355 (853) Hash - 0x3630DF7D ^0x486BE87F
 {
 	HUD::BEGIN_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(sParam1);
 	HUD::ADD_TEXT_COMPONENT_INTEGER(iParam2);
 	return HUD::END_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(1 + iParam0);
 }
 
-BOOL func_6(int iParam0, char* sParam1, char* sParam2) // Position - 0x371 (881)
+BOOL func_6(int iParam0, char* sParam1, char* sParam2) // Position - 0x371 (881) Hash - 0x3630DF7D ^0xBE0A9680
 {
 	HUD::BEGIN_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(sParam1);
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(sParam2);
 	return HUD::END_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(1 + iParam0);
 }
 
-BOOL func_7(int iParam0, char* sParam1, char* sParam2, int iParam3) // Position - 0x38D (909)
+BOOL func_7(int iParam0, char* sParam1, char* sParam2, int iParam3) // Position - 0x38D (909) Hash - 0x65335BD6 ^0xC7184D16
 {
 	HUD::BEGIN_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED(sParam1);
 	HUD::ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(sParam2);

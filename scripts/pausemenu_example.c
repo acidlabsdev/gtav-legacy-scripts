@@ -5,7 +5,7 @@
 	var uScriptParam_3 = 0;
 #endregion
 
-void main() // Position - 0x0 (0)
+void main() // Position - 0x0 (0) Hash - 0x8502F814 ^0x58AE6176
 {
 	switch (iScriptParam_0)
 	{
@@ -52,7 +52,7 @@ void main() // Position - 0x0 (0)
 	return;
 }
 
-void func_1(int iParam0) // Position - 0xBA (186)
+void func_1(int iParam0) // Position - 0xBA (186) Hash - 0xE8DD3BA3 ^0x2F9C5E3F
 {
 	if (GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("DISPLAY_DATA_SLOT"))
 	{
@@ -63,7 +63,7 @@ void func_1(int iParam0) // Position - 0xBA (186)
 	return;
 }
 
-void func_2(int iParam0, int iParam1, int iParam2, int iParam3, BOOL bParam4, char* sParam5, int iParam6, int iParam7) // Position - 0xD6 (214)
+void func_2(int iParam0, int iParam1, int iParam2, int iParam3, BOOL bParam4, char* sParam5, int iParam6, int iParam7) // Position - 0xD6 (214) Hash - 0xC240CA32 ^0x4F47D589
 {
 	if (GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("SET_DATA_SLOT"))
 	{
@@ -90,7 +90,7 @@ void func_2(int iParam0, int iParam1, int iParam2, int iParam3, BOOL bParam4, ch
 	return;
 }
 
-void func_3(char* sParam0) // Position - 0x136 (310)
+void func_3(char* sParam0) // Position - 0x136 (310) Hash - 0x8E2F5FE2 ^0x29D9D432
 {
 	GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(sParam0);
 	GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();

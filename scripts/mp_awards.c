@@ -11,62 +11,62 @@
 	int iLocal_9 = 0;
 	int iLocal_10 = 0;
 	int iLocal_11 = 0;
-	float fLocal_12 = 0f;
-	var uLocal_13 = 0;
-	var uLocal_14 = 0;
-	int iLocal_15 = 0;
-	char* sLocal_16 = 0;
+	var uLocal_12 = 0;
+	var uLocal_13 = -2;
+	var uLocal_14 = -2;
+	var uLocal_15 = -2;
+	var uLocal_16 = 5;
 	var uLocal_17 = 0;
 	var uLocal_18 = 0;
 	var uLocal_19 = 0;
 	var uLocal_20 = 0;
-	float fLocal_21 = 0f;
-	float fLocal_22 = 0f;
-	float fLocal_23 = 0f;
+	var uLocal_21 = 0;
+	var uLocal_22 = 2;
+	var uLocal_23 = 0;
 	var uLocal_24 = 0;
-	var uLocal_25 = 0;
-	float fLocal_26 = 0f;
+	var uLocal_25 = 2;
+	var uLocal_26 = 0;
 	var uLocal_27 = 0;
-	var uLocal_28 = 0;
+	var uLocal_28 = 2;
 	var uLocal_29 = 0;
-	float fLocal_30 = 0f;
+	var uLocal_30 = 0;
 	float fLocal_31 = 0f;
 	var uLocal_32 = 0;
 	var uLocal_33 = 0;
 	int iLocal_34 = 0;
-	var uLocal_35 = 0;
+	char* sLocal_35 = 0;
 	var uLocal_36 = 0;
 	var uLocal_37 = 0;
-	int iLocal_38 = 0;
-	int iLocal_39 = 0;
-	int iLocal_40 = 0;
-	int iLocal_41 = 0;
-	var uLocal_42 = 0;
+	var uLocal_38 = 0;
+	var uLocal_39 = 0;
+	float fLocal_40 = 0f;
+	float fLocal_41 = 0f;
+	float fLocal_42 = 0f;
 	var uLocal_43 = 0;
 	var uLocal_44 = 0;
-	var uLocal_45 = 0;
+	float fLocal_45 = 0f;
 	var uLocal_46 = 0;
 	var uLocal_47 = 0;
 	var uLocal_48 = 0;
-	var uLocal_49 = 0;
-	var uLocal_50 = 0;
+	float fLocal_49 = 0f;
+	float fLocal_50 = 0f;
 	var uLocal_51 = 0;
 	var uLocal_52 = 0;
-	var uLocal_53 = 0;
+	int iLocal_53 = 0;
 	var uLocal_54 = 0;
 	var uLocal_55 = 0;
 	var uLocal_56 = 0;
-	var uLocal_57 = 0;
-	var uLocal_58 = 0;
-	var uLocal_59 = 0;
-	var uLocal_60 = 0;
-	float fLocal_61 = 0f;
+	int iLocal_57 = 0;
+	int iLocal_58 = 0;
+	int iLocal_59 = 0;
+	int iLocal_60 = 0;
+	var uLocal_61 = 0;
 	var uLocal_62 = 0;
 	var uLocal_63 = 0;
 	var uLocal_64 = 0;
 	var uLocal_65 = 0;
 	var uLocal_66 = 0;
-	var uLocal_67 = 17;
+	var uLocal_67 = 0;
 	var uLocal_68 = 0;
 	var uLocal_69 = 0;
 	var uLocal_70 = 0;
@@ -79,13 +79,13 @@
 	var uLocal_77 = 0;
 	var uLocal_78 = 0;
 	var uLocal_79 = 0;
-	var uLocal_80 = 0;
+	float fLocal_80 = 0f;
 	var uLocal_81 = 0;
 	var uLocal_82 = 0;
 	var uLocal_83 = 0;
 	var uLocal_84 = 0;
-	var uLocal_85 = 17;
-	var uLocal_86 = 0;
+	var uLocal_85 = 0;
+	var uLocal_86 = 17;
 	var uLocal_87 = 0;
 	var uLocal_88 = 0;
 	var uLocal_89 = 0;
@@ -103,15 +103,15 @@
 	var uLocal_101 = 0;
 	var uLocal_102 = 0;
 	var uLocal_103 = 0;
-	var uLocal_104 = 0;
+	var uLocal_104 = 17;
 	var uLocal_105 = 0;
 	var uLocal_106 = 0;
 	var uLocal_107 = 0;
 	var uLocal_108 = 0;
-	int iLocal_109 = 0;
-	int iLocal_110 = 0;
+	var uLocal_109 = 0;
+	var uLocal_110 = 0;
 	var uLocal_111 = 0;
-	var uLocal_112 = 12;
+	var uLocal_112 = 0;
 	var uLocal_113 = 0;
 	var uLocal_114 = 0;
 	var uLocal_115 = 0;
@@ -124,13 +124,13 @@
 	var uLocal_122 = 0;
 	var uLocal_123 = 0;
 	var uLocal_124 = 0;
-	var uLocal_125 = 12;
+	var uLocal_125 = 0;
 	var uLocal_126 = 0;
 	var uLocal_127 = 0;
-	var uLocal_128 = 0;
-	var uLocal_129 = 0;
+	int iLocal_128 = 0;
+	int iLocal_129 = 0;
 	var uLocal_130 = 0;
-	var uLocal_131 = 0;
+	var uLocal_131 = 12;
 	var uLocal_132 = 0;
 	var uLocal_133 = 0;
 	var uLocal_134 = 0;
@@ -143,7 +143,7 @@
 	var uLocal_141 = 0;
 	var uLocal_142 = 0;
 	var uLocal_143 = 0;
-	var uLocal_144 = 0;
+	var uLocal_144 = 12;
 	var uLocal_145 = 0;
 	var uLocal_146 = 0;
 	var uLocal_147 = 0;
@@ -221,7 +221,7 @@
 	var uLocal_219 = 0;
 	var uLocal_220 = 0;
 	var uLocal_221 = 0;
-	var uLocal_222 = 12;
+	var uLocal_222 = 0;
 	var uLocal_223 = 0;
 	var uLocal_224 = 0;
 	var uLocal_225 = 0;
@@ -240,7 +240,7 @@
 	var uLocal_238 = 0;
 	var uLocal_239 = 0;
 	var uLocal_240 = 0;
-	var uLocal_241 = 0;
+	var uLocal_241 = 12;
 	var uLocal_242 = 0;
 	var uLocal_243 = 0;
 	var uLocal_244 = 0;
@@ -318,7 +318,7 @@
 	var uLocal_316 = 0;
 	var uLocal_317 = 0;
 	var uLocal_318 = 0;
-	var uLocal_319 = 12;
+	var uLocal_319 = 0;
 	var uLocal_320 = 0;
 	var uLocal_321 = 0;
 	var uLocal_322 = 0;
@@ -331,26 +331,26 @@
 	var uLocal_329 = 0;
 	var uLocal_330 = 0;
 	var uLocal_331 = 0;
-	var uLocal_332 = 12;
+	var uLocal_332 = 0;
 	var uLocal_333 = 0;
 	var uLocal_334 = 0;
 	var uLocal_335 = 0;
 	var uLocal_336 = 0;
 	var uLocal_337 = 0;
-	var uLocal_338 = 0;
+	var uLocal_338 = 12;
 	var uLocal_339 = 0;
 	var uLocal_340 = 0;
 	var uLocal_341 = 0;
 	var uLocal_342 = 0;
 	var uLocal_343 = 0;
 	var uLocal_344 = 0;
-	var uLocal_345 = 12;
+	var uLocal_345 = 0;
 	var uLocal_346 = 0;
 	var uLocal_347 = 0;
 	var uLocal_348 = 0;
 	var uLocal_349 = 0;
 	var uLocal_350 = 0;
-	var uLocal_351 = 0;
+	var uLocal_351 = 12;
 	var uLocal_352 = 0;
 	var uLocal_353 = 0;
 	var uLocal_354 = 0;
@@ -363,7 +363,7 @@
 	var uLocal_361 = 0;
 	var uLocal_362 = 0;
 	var uLocal_363 = 0;
-	var uLocal_364 = 0;
+	var uLocal_364 = 12;
 	var uLocal_365 = 0;
 	var uLocal_366 = 0;
 	var uLocal_367 = 0;
@@ -441,7 +441,7 @@
 	var uLocal_439 = 0;
 	var uLocal_440 = 0;
 	var uLocal_441 = 0;
-	var uLocal_442 = 12;
+	var uLocal_442 = 0;
 	var uLocal_443 = 0;
 	var uLocal_444 = 0;
 	var uLocal_445 = 0;
@@ -460,7 +460,7 @@
 	var uLocal_458 = 0;
 	var uLocal_459 = 0;
 	var uLocal_460 = 0;
-	var uLocal_461 = 0;
+	var uLocal_461 = 12;
 	var uLocal_462 = 0;
 	var uLocal_463 = 0;
 	var uLocal_464 = 0;
@@ -538,7 +538,7 @@
 	var uLocal_536 = 0;
 	var uLocal_537 = 0;
 	var uLocal_538 = 0;
-	var uLocal_539 = 12;
+	var uLocal_539 = 0;
 	var uLocal_540 = 0;
 	var uLocal_541 = 0;
 	var uLocal_542 = 0;
@@ -551,13 +551,13 @@
 	var uLocal_549 = 0;
 	var uLocal_550 = 0;
 	var uLocal_551 = 0;
-	var uLocal_552 = 12;
+	var uLocal_552 = 0;
 	var uLocal_553 = 0;
 	var uLocal_554 = 0;
 	var uLocal_555 = 0;
 	var uLocal_556 = 0;
 	var uLocal_557 = 0;
-	var uLocal_558 = 0;
+	var uLocal_558 = 12;
 	var uLocal_559 = 0;
 	var uLocal_560 = 0;
 	var uLocal_561 = 0;
@@ -570,7 +570,7 @@
 	var uLocal_568 = 0;
 	var uLocal_569 = 0;
 	var uLocal_570 = 0;
-	var uLocal_571 = 0;
+	var uLocal_571 = 12;
 	var uLocal_572 = 0;
 	var uLocal_573 = 0;
 	var uLocal_574 = 0;
@@ -583,7 +583,7 @@
 	var uLocal_581 = 0;
 	var uLocal_582 = 0;
 	var uLocal_583 = 0;
-	var uLocal_584 = 12;
+	var uLocal_584 = 0;
 	var uLocal_585 = 0;
 	var uLocal_586 = 0;
 	var uLocal_587 = 0;
@@ -596,13 +596,13 @@
 	var uLocal_594 = 0;
 	var uLocal_595 = 0;
 	var uLocal_596 = 0;
-	var uLocal_597 = 12;
+	var uLocal_597 = 0;
 	var uLocal_598 = 0;
 	var uLocal_599 = 0;
 	var uLocal_600 = 0;
 	var uLocal_601 = 0;
 	var uLocal_602 = 0;
-	var uLocal_603 = 0;
+	var uLocal_603 = 12;
 	var uLocal_604 = 0;
 	var uLocal_605 = 0;
 	var uLocal_606 = 0;
@@ -612,10 +612,10 @@
 	var uLocal_610 = 0;
 	var uLocal_611 = 0;
 	var uLocal_612 = 0;
-	var uLocal_613 = 25;
+	var uLocal_613 = 0;
 	var uLocal_614 = 0;
 	var uLocal_615 = 0;
-	var uLocal_616 = 0;
+	var uLocal_616 = 12;
 	var uLocal_617 = 0;
 	var uLocal_618 = 0;
 	var uLocal_619 = 0;
@@ -631,14 +631,14 @@
 	var uLocal_629 = 0;
 	var uLocal_630 = 0;
 	var uLocal_631 = 0;
-	var uLocal_632 = 0;
+	var uLocal_632 = 25;
 	var uLocal_633 = 0;
 	var uLocal_634 = 0;
 	var uLocal_635 = 0;
 	var uLocal_636 = 0;
 	var uLocal_637 = 0;
 	var uLocal_638 = 0;
-	var uLocal_639 = 25;
+	var uLocal_639 = 0;
 	var uLocal_640 = 0;
 	var uLocal_641 = 0;
 	var uLocal_642 = 0;
@@ -657,7 +657,7 @@
 	var uLocal_655 = 0;
 	var uLocal_656 = 0;
 	var uLocal_657 = 0;
-	var uLocal_658 = 0;
+	var uLocal_658 = 25;
 	var uLocal_659 = 0;
 	var uLocal_660 = 0;
 	var uLocal_661 = 0;
@@ -1039,7 +1039,7 @@
 	var uLocal_1037 = 0;
 	var uLocal_1038 = 0;
 	var uLocal_1039 = 0;
-	var uLocal_1040 = 25;
+	var uLocal_1040 = 0;
 	var uLocal_1041 = 0;
 	var uLocal_1042 = 0;
 	var uLocal_1043 = 0;
@@ -1058,14 +1058,14 @@
 	var uLocal_1056 = 0;
 	var uLocal_1057 = 0;
 	var uLocal_1058 = 0;
-	var uLocal_1059 = 0;
+	var uLocal_1059 = 25;
 	var uLocal_1060 = 0;
 	var uLocal_1061 = 0;
 	var uLocal_1062 = 0;
 	var uLocal_1063 = 0;
 	var uLocal_1064 = 0;
 	var uLocal_1065 = 0;
-	var uLocal_1066 = 25;
+	var uLocal_1066 = 0;
 	var uLocal_1067 = 0;
 	var uLocal_1068 = 0;
 	var uLocal_1069 = 0;
@@ -1084,14 +1084,14 @@
 	var uLocal_1082 = 0;
 	var uLocal_1083 = 0;
 	var uLocal_1084 = 0;
-	var uLocal_1085 = 0;
+	var uLocal_1085 = 25;
 	var uLocal_1086 = 0;
 	var uLocal_1087 = 0;
 	var uLocal_1088 = 0;
 	var uLocal_1089 = 0;
 	var uLocal_1090 = 0;
 	var uLocal_1091 = 0;
-	var uLocal_1092 = 25;
+	var uLocal_1092 = 0;
 	var uLocal_1093 = 0;
 	var uLocal_1094 = 0;
 	var uLocal_1095 = 0;
@@ -1110,14 +1110,14 @@
 	var uLocal_1108 = 0;
 	var uLocal_1109 = 0;
 	var uLocal_1110 = 0;
-	var uLocal_1111 = 0;
+	var uLocal_1111 = 25;
 	var uLocal_1112 = 0;
 	var uLocal_1113 = 0;
 	var uLocal_1114 = 0;
 	var uLocal_1115 = 0;
 	var uLocal_1116 = 0;
 	var uLocal_1117 = 0;
-	var uLocal_1118 = 25;
+	var uLocal_1118 = 0;
 	var uLocal_1119 = 0;
 	var uLocal_1120 = 0;
 	var uLocal_1121 = 0;
@@ -1136,14 +1136,14 @@
 	var uLocal_1134 = 0;
 	var uLocal_1135 = 0;
 	var uLocal_1136 = 0;
-	var uLocal_1137 = 0;
+	var uLocal_1137 = 25;
 	var uLocal_1138 = 0;
 	var uLocal_1139 = 0;
 	var uLocal_1140 = 0;
 	var uLocal_1141 = 0;
 	var uLocal_1142 = 0;
 	var uLocal_1143 = 0;
-	var uLocal_1144 = 25;
+	var uLocal_1144 = 0;
 	var uLocal_1145 = 0;
 	var uLocal_1146 = 0;
 	var uLocal_1147 = 0;
@@ -1162,14 +1162,14 @@
 	var uLocal_1160 = 0;
 	var uLocal_1161 = 0;
 	var uLocal_1162 = 0;
-	var uLocal_1163 = 0;
+	var uLocal_1163 = 25;
 	var uLocal_1164 = 0;
 	var uLocal_1165 = 0;
 	var uLocal_1166 = 0;
 	var uLocal_1167 = 0;
 	var uLocal_1168 = 0;
 	var uLocal_1169 = 0;
-	var uLocal_1170 = 25;
+	var uLocal_1170 = 0;
 	var uLocal_1171 = 0;
 	var uLocal_1172 = 0;
 	var uLocal_1173 = 0;
@@ -1188,7 +1188,7 @@
 	var uLocal_1186 = 0;
 	var uLocal_1187 = 0;
 	var uLocal_1188 = 0;
-	var uLocal_1189 = 0;
+	var uLocal_1189 = 25;
 	var uLocal_1190 = 0;
 	var uLocal_1191 = 0;
 	var uLocal_1192 = 0;
@@ -1204,13 +1204,32 @@
 	var uLocal_1202 = 0;
 	var uLocal_1203 = 0;
 	var uLocal_1204 = 0;
+	var uLocal_1205 = 0;
+	var uLocal_1206 = 0;
+	var uLocal_1207 = 0;
+	var uLocal_1208 = 0;
+	var uLocal_1209 = 0;
+	var uLocal_1210 = 0;
+	var uLocal_1211 = 0;
+	var uLocal_1212 = 0;
+	var uLocal_1213 = 0;
+	var uLocal_1214 = 0;
+	var uLocal_1215 = 0;
+	var uLocal_1216 = 0;
+	var uLocal_1217 = 0;
+	var uLocal_1218 = 0;
+	var uLocal_1219 = 0;
+	var uLocal_1220 = 0;
+	var uLocal_1221 = 0;
+	var uLocal_1222 = 0;
+	var uLocal_1223 = 0;
 	int iScriptParam_0 = 0;
 	var uScriptParam_1 = 0;
 	var uScriptParam_2 = 0;
 	var uScriptParam_3 = 0;
 #endregion
 
-void main() // Position - 0x0 (0)
+void main() // Position - 0x0 (0) Hash - 0x5D84F89F ^0x5D84F89F
 {
 	int num;
 	int num2;
@@ -1228,21 +1247,21 @@ void main() // Position - 0x0 (0)
 	iLocal_9 = 1;
 	iLocal_10 = 12;
 	iLocal_11 = 12;
-	fLocal_12 = 0.001f;
-	iLocal_15 = -1;
-	sLocal_16 = "NULL";
-	fLocal_21 = 80f;
-	fLocal_22 = 140f;
-	fLocal_23 = 180f;
-	fLocal_26 = 0f;
-	fLocal_30 = -0.0375f;
-	fLocal_31 = 0.17f;
-	iLocal_34 = 3;
-	iLocal_38 = 1;
-	iLocal_39 = 65;
-	iLocal_40 = 49;
-	iLocal_41 = 64;
-	fLocal_61 = (0.05f + 0.275f) - 0.01f;
+	fLocal_31 = 0.001f;
+	iLocal_34 = -1;
+	sLocal_35 = "NULL";
+	fLocal_40 = 80f;
+	fLocal_41 = 140f;
+	fLocal_42 = 180f;
+	fLocal_45 = 0f;
+	fLocal_49 = -0.0375f;
+	fLocal_50 = 0.17f;
+	iLocal_53 = 3;
+	iLocal_57 = 1;
+	iLocal_58 = 65;
+	iLocal_59 = 49;
+	iLocal_60 = 64;
+	fLocal_80 = (0.05f + 0.275f) - 0.01f;
 
 	if (PLAYER::HAS_FORCE_CLEANUP_OCCURRED(4))
 	{
@@ -1260,11 +1279,11 @@ void main() // Position - 0x0 (0)
 		HUD::PAUSE_MENU_DEACTIVATE_CONTEXT(joaat("SupressSelectPM"));
 		HUD::PAUSE_MENU_SET_BUSY_SPINNER(false, -1, 0);
 		Global_1574599 = 0;
-		STATS::PLAYSTATS_AWARD_NAV(uLocal_111.f_471, uLocal_111.f_472, uLocal_111.f_499, uLocal_111.f_500);
-		uLocal_111.f_471 = 0;
-		uLocal_111.f_472 = 0;
-		uLocal_111.f_499 = 0;
-		uLocal_111.f_500 = 0;
+		STATS::PLAYSTATS_AWARD_NAV(uLocal_130.f_471, uLocal_130.f_472, uLocal_130.f_499, uLocal_130.f_500);
+		uLocal_130.f_471 = 0;
+		uLocal_130.f_472 = 0;
+		uLocal_130.f_499 = 0;
+		uLocal_130.f_500 = 0;
 		SCRIPT::TERMINATE_THIS_THREAD();
 	}
 
@@ -1273,18 +1292,18 @@ void main() // Position - 0x0 (0)
 	Global_1574599 = 1;
 	num = 0;
 	num2 = 1;
-	Global_1677527.f_1 = 0;
-	Global_1677527.f_3 = 0;
-	Global_1677527.f_5 = 0;
-	Global_1677527.f_7 = 0;
-	Global_1677527.f_6 = 0;
-	func_157(&uLocal_612);
-	func_156(0, &uLocal_612);
-	func_155(&uLocal_612);
-	func_153(&uLocal_111);
-	func_152(-1, &uLocal_111);
-	func_151(&uLocal_111);
-	func_150(&uLocal_111);
+	Global_1677540.f_1 = 0;
+	Global_1677540.f_3 = 0;
+	Global_1677540.f_5 = 0;
+	Global_1677540.f_7 = 0;
+	Global_1677540.f_6 = 0;
+	func_157(&uLocal_631);
+	func_156(0, &uLocal_631);
+	func_155(&uLocal_631);
+	func_153(&uLocal_130);
+	func_152(-1, &uLocal_130);
+	func_151(&uLocal_130);
+	func_150(&uLocal_130);
 	func_146();
 	HUD::PAUSE_MENU_ACTIVATE_CONTEXT(874957556);
 	GRAPHICS::SET_SCRIPT_GFX_DRAW_ORDER(1);
@@ -1303,7 +1322,7 @@ void main() // Position - 0x0 (0)
 						if (HUD::IS_FRONTEND_READY_FOR_CONTROL())
 						{
 							HUD::TAKE_CONTROL_OF_FRONTEND();
-							Global_1677527.f_7 = 0;
+							Global_1677540.f_7 = 0;
 							GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("MENU_SHIFT_DEPTH");
 							GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(1);
 							GRAPHICS::END_SCALEFORM_MOVIE_METHOD();
@@ -1317,7 +1336,7 @@ void main() // Position - 0x0 (0)
 					}
 				}
 			
-				if (uLocal_111.f_469 == 0 && uLocal_111.f_470 == 0)
+				if (uLocal_130.f_469 == 0 && uLocal_130.f_470 == 0)
 				{
 					if (PAD::IS_CONTROL_JUST_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_ACCEPT))
 					{
@@ -1328,8 +1347,8 @@ void main() // Position - 0x0 (0)
 							HUD::PAUSE_MENU_ACTIVATE_CONTEXT(joaat("NAVIGATING_CONTENT"));
 							HUD::PAUSE_MENU_DEACTIVATE_CONTEXT(817402210);
 							HUD::PAUSE_MENU_REDRAW_INSTRUCTIONAL_BUTTONS(0);
-							func_156(Global_1677527.f_6, &uLocal_612);
-							func_155(&uLocal_612);
+							func_156(Global_1677540.f_6, &uLocal_631);
+							func_155(&uLocal_631);
 							GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("MENU_SHIFT_DEPTH");
 							GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(1);
 							GRAPHICS::END_SCALEFORM_MOVIE_METHOD();
@@ -1337,7 +1356,7 @@ void main() // Position - 0x0 (0)
 						}
 						else
 						{
-							switch (Global_1677527.f_7)
+							switch (Global_1677540.f_7)
 							{
 								case 0:
 									GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("MENU_SHIFT_DEPTH");
@@ -1347,12 +1366,12 @@ void main() // Position - 0x0 (0)
 									HUD::PAUSE_MENU_ACTIVATE_CONTEXT(817402210);
 									HUD::PAUSE_MENU_DEACTIVATE_CONTEXT(874957556);
 									HUD::PAUSE_MENU_REDRAW_INSTRUCTIONAL_BUTTONS(0);
-									Global_1677527.f_7 = 1;
-									func_144(&uLocal_111, &Global_1677527);
-									func_152(func_143(&(Global_1677527.f_1), &(Global_1677527.f_3), Global_1677527.f_5, 188), &uLocal_111);
-									func_151(&uLocal_111);
-									func_150(&uLocal_111);
-									func_128(&uLocal_111, &Global_1677527);
+									Global_1677540.f_7 = 1;
+									func_144(&uLocal_130, &Global_1677540);
+									func_152(func_143(&(Global_1677540.f_1), &(Global_1677540.f_3), Global_1677540.f_5, 188), &uLocal_130);
+									func_151(&uLocal_130);
+									func_150(&uLocal_130);
+									func_128(&uLocal_130, &Global_1677540);
 									break;
 							}
 						}
@@ -1369,7 +1388,7 @@ void main() // Position - 0x0 (0)
 					}
 					else
 					{
-						switch (Global_1677527.f_7)
+						switch (Global_1677540.f_7)
 						{
 							case 0:
 								AUDIO::PLAY_SOUND_FRONTEND(-1, "BACK", "HUD_FRONTEND_DEFAULT_SOUNDSET", true);
@@ -1379,10 +1398,10 @@ void main() // Position - 0x0 (0)
 								HUD::PAUSE_MENU_DEACTIVATE_CONTEXT(817402210);
 								HUD::PAUSE_MENU_DEACTIVATE_CONTEXT(874957556);
 								HUD::PAUSE_MENU_REDRAW_INSTRUCTIONAL_BUTTONS(0);
-								Global_1677527.f_1 = 0;
-								Global_1677527.f_3 = 0;
-								func_156(-1, &uLocal_612);
-								func_155(&uLocal_612);
+								Global_1677540.f_1 = 0;
+								Global_1677540.f_3 = 0;
+								func_156(-1, &uLocal_631);
+								func_155(&uLocal_631);
 								func_145();
 								num2 = 0;
 								break;
@@ -1396,11 +1415,11 @@ void main() // Position - 0x0 (0)
 								HUD::PAUSE_MENU_DEACTIVATE_CONTEXT(817402210);
 								HUD::PAUSE_MENU_ACTIVATE_CONTEXT(874957556);
 								HUD::PAUSE_MENU_REDRAW_INSTRUCTIONAL_BUTTONS(0);
-								func_152(-1, &uLocal_111);
-								func_151(&uLocal_111);
-								func_150(&uLocal_111);
+								func_152(-1, &uLocal_130);
+								func_151(&uLocal_130);
+								func_150(&uLocal_130);
 								func_145();
-								Global_1677527.f_7 = 0;
+								Global_1677540.f_7 = 0;
 								break;
 						}
 					}
@@ -1419,10 +1438,10 @@ void main() // Position - 0x0 (0)
 				if (!HUD::HAS_ADDITIONAL_TEXT_LOADED(8))
 					HUD::REQUEST_ADDITIONAL_TEXT("MPAWD", 8);
 			
-				func_15(&Global_1677527);
+				func_15(&Global_1677540);
 			
 				if (num2 == 1)
-					func_2(&uLocal_111, &Global_1677527, &uLocal_1203);
+					func_2(&uLocal_130, &Global_1677540, &uLocal_1222);
 			}
 			break;
 	
@@ -1443,11 +1462,11 @@ void main() // Position - 0x0 (0)
 	HUD::RELEASE_CONTROL_OF_FRONTEND();
 	Global_1574599 = 0;
 	HUD::PAUSE_MENU_SET_BUSY_SPINNER(false, -1, 0);
-	STATS::PLAYSTATS_AWARD_NAV(uLocal_111.f_471, uLocal_111.f_472, uLocal_111.f_499, uLocal_111.f_500);
-	uLocal_111.f_471 = 0;
-	uLocal_111.f_472 = 0;
-	uLocal_111.f_499 = 0;
-	uLocal_111.f_500 = 0;
+	STATS::PLAYSTATS_AWARD_NAV(uLocal_130.f_471, uLocal_130.f_472, uLocal_130.f_499, uLocal_130.f_500);
+	uLocal_130.f_471 = 0;
+	uLocal_130.f_472 = 0;
+	uLocal_130.f_499 = 0;
+	uLocal_130.f_500 = 0;
 
 	while (true)
 	{
@@ -1457,7 +1476,7 @@ void main() // Position - 0x0 (0)
 	return;
 }
 
-void func_1() // Position - 0x4FE (1278)
+void func_1() // Position - 0x4FE (1278) Hash - 0xFB381A57 ^0xC4219376
 {
 	GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("SET_DATA_SLOT_EMPTY");
 	GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(1);
@@ -1465,7 +1484,7 @@ void func_1() // Position - 0x4FE (1278)
 	return;
 }
 
-void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
+void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303) Hash - 0x9D08C3F8 ^0xF031B11C
 {
 	BOOL flag;
 	int num;
@@ -1483,28 +1502,28 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 	if (!_STOPWATCH_IS_INITIALIZED(uParam2) || _STOPWATCH_IS_INITIALIZED(uParam2) && func_13(uParam2, 250, false))
 		flag = true;
 
-	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_DOWN) || func_12(187, &(Global_1677542.f_1064), 1) && flag)
+	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_DOWN) || func_12(187, &(Global_1677555.f_1064), 1) && flag)
 	{
 		_STOPWATCH_DESTROY(uParam2);
 		func_10(uParam2, false, false);
 		MISC::SET_BIT(&(uParam0->f_464), 0);
 	}
 
-	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_UP) || func_12(188, &(Global_1677542.f_1064), 1) && flag)
+	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_UP) || func_12(188, &(Global_1677555.f_1064), 1) && flag)
 	{
 		_STOPWATCH_DESTROY(uParam2);
 		func_10(uParam2, false, false);
 		MISC::SET_BIT(&(uParam0->f_464), 1);
 	}
 
-	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_LEFT) || PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_CURSOR_SCROLL_UP) || func_12(189, &(Global_1677542.f_1064), 1) && flag)
+	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_LEFT) || PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_CURSOR_SCROLL_UP) || func_12(189, &(Global_1677555.f_1064), 1) && flag)
 	{
 		_STOPWATCH_DESTROY(uParam2);
 		func_10(uParam2, false, false);
 		MISC::SET_BIT(&(uParam0->f_464), 2);
 	}
 
-	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_RIGHT) || PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_CURSOR_SCROLL_DOWN) || func_12(190, &(Global_1677542.f_1064), 1) && flag)
+	if (PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_FRONTEND_RIGHT) || PAD::IS_CONTROL_PRESSED(FRONTEND_CONTROL, INPUT_CURSOR_SCROLL_DOWN) || func_12(190, &(Global_1677555.f_1064), 1) && flag)
 	{
 		_STOPWATCH_DESTROY(uParam2);
 		func_10(uParam2, false, false);
@@ -1527,7 +1546,7 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 				if (func_9() == 0 || func_8() == 0)
 				{
 				}
-				else if (uParam1->f_6 > 22)
+				else if (uParam1->f_6 > 23)
 				{
 					uParam1->f_6 = 0;
 				}
@@ -1536,12 +1555,12 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 				{
 					case CHAR_MIKE_TREV_CONF:
 						if (uParam1->f_6 < 0)
-							uParam1->f_6 = 22;
+							uParam1->f_6 = 23;
 						break;
 				}
 			
-				func_156(uParam1->f_6, &uLocal_612);
-				func_155(&uLocal_612);
+				func_156(uParam1->f_6, &uLocal_631);
+				func_155(&uLocal_631);
 				uParam0->f_469 = 1;
 				func_5(&(uParam0->f_465), false, false);
 				break;
@@ -1582,13 +1601,13 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 				switch (func_6(*uParam1, false))
 				{
 					case CHAR_MIKE_TREV_CONF:
-						if (uParam1->f_6 > 22)
+						if (uParam1->f_6 > 23)
 							uParam1->f_6 = 0;
 						break;
 				}
 			
-				func_156(uParam1->f_6, &uLocal_612);
-				func_155(&uLocal_612);
+				func_156(uParam1->f_6, &uLocal_631);
+				func_155(&uLocal_631);
 				uParam0->f_469 = 1;
 				func_5(&(uParam0->f_465), false, false);
 				break;
@@ -1619,7 +1638,7 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 			
 				if (uParam1->f_1 < 0)
 				{
-					if (iLocal_109 >= 1)
+					if (iLocal_128 >= 1)
 					{
 						func_153(uParam0);
 						func_1();
@@ -1632,14 +1651,14 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 					}
 					else
 					{
-						uParam1->f_5 = iLocal_109;
+						uParam1->f_5 = iLocal_128;
 						uParam1->f_1 = 3;
 						num = uParam1->f_1 + (uParam1->f_3 * 4);
 					
-						if (num >= iLocal_110)
+						if (num >= iLocal_129)
 						{
-							uParam1->f_1 = (iLocal_110 - 1) % 4;
-							uParam1->f_3 = (iLocal_110 - 1) / 4;
+							uParam1->f_1 = (iLocal_129 - 1) % 4;
+							uParam1->f_3 = (iLocal_129 - 1) / 4;
 						}
 					}
 				}
@@ -1663,9 +1682,9 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 				uParam1->f_1 = uParam1->f_1 + 1;
 				num2 = uParam1->f_1 + (uParam1->f_3 * 4);
 			
-				if (uParam1->f_1 >= 4 || uParam1->f_5 == iLocal_109 && num2 >= iLocal_110)
+				if (uParam1->f_1 >= 4 || uParam1->f_5 == iLocal_128 && num2 >= iLocal_129)
 				{
-					if (iLocal_109 >= 1)
+					if (iLocal_128 >= 1)
 					{
 						func_153(uParam0);
 						func_1();
@@ -1674,7 +1693,7 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 					uParam1->f_1 = 0;
 					uParam1->f_5 = uParam1->f_5 + 1;
 				
-					if (uParam1->f_5 > iLocal_109)
+					if (uParam1->f_5 > iLocal_128)
 						uParam1->f_5 = 0;
 				}
 			
@@ -1700,8 +1719,8 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 				
 					if (HUD::PAUSE_MENU_GET_MOUSE_CLICK_EVENT(&num3, &unk, &unk2))
 					{
-						Global_1677527.f_1 = num3 % 4;
-						Global_1677527.f_3 = num3 / 4;
+						Global_1677540.f_1 = num3 % 4;
+						Global_1677540.f_3 = num3 / 4;
 					}
 				}
 				break;
@@ -1779,13 +1798,13 @@ void func_2(var uParam0, var uParam1, var uParam2) // Position - 0x517 (1303)
 	return;
 }
 
-void func_3(BOOL bParam0) // Position - 0xB5E (2910)
+void func_3(BOOL bParam0) // Position - 0xB5E (2910) Hash - 0xE0A64B89 ^0xA7F8BA7
 {
 	HUD::PAUSE_MENU_SET_BUSY_SPINNER(bParam0, 6, 0);
 	return;
 }
 
-BOOL func_4(var uParam0, int iParam1, BOOL bParam2) // Position - 0xB6E (2926)
+BOOL func_4(var uParam0, int iParam1, BOOL bParam2) // Position - 0xB6E (2926) Hash - 0x3E6EF13 ^0xCFBD4104
 {
 	if (iParam1 == -1)
 		return true;
@@ -1809,7 +1828,7 @@ BOOL func_4(var uParam0, int iParam1, BOOL bParam2) // Position - 0xB6E (2926)
 	return false;
 }
 
-void func_5(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0xBD8 (3032)
+void func_5(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0xBD8 (3032) Hash - 0x5EA17708 ^0xF1F3EE9B
 {
 	if (NETWORK::NETWORK_IS_GAME_IN_PROGRESS() && !bParam1)
 		if (!bParam2)
@@ -1823,7 +1842,7 @@ void func_5(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0xBD8 (3032)
 	return;
 }
 
-eCharacter func_6(int iParam0, BOOL bParam1) // Position - 0xC15 (3093)
+eCharacter func_6(int iParam0, BOOL bParam1) // Position - 0xC15 (3093) Hash - 0x1DCD393E ^0x1DCD393E
 {
 	eCharacter character;
 	int num;
@@ -1833,36 +1852,36 @@ eCharacter func_6(int iParam0, BOOL bParam1) // Position - 0xC15 (3093)
 	if (num == -1)
 		num = func_7();
 
-	if (Global_1575070[num] == true)
+	if (Global_1575075[num] == true)
 	{
 		bParam1;
 		character = CHAR_MIKE_FRANK_CONF;
 	}
 	else
 	{
-		character = Global_1574921[num];
+		character = Global_1574922[num];
 		bParam1;
 	}
 
 	return character;
 }
 
-int func_7() // Position - 0xC56 (3158)
+int func_7() // Position - 0xC56 (3158) Hash - 0x47FF56D2 ^0x47FF56D2
 {
-	return Global_1574927;
+	return Global_1574928;
 }
 
-int func_8() // Position - 0xC62 (3170)
+int func_8() // Position - 0xC62 (3170) Hash - 0x21D64237 ^0x21D64237
 {
-	return Global_33776;
+	return Global_33816;
 }
 
-int func_9() // Position - 0xC6D (3181)
+int func_9() // Position - 0xC6D (3181) Hash - 0x21D64237 ^0x21D64237
 {
-	return Global_33775;
+	return Global_33815;
 }
 
-void func_10(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0xC78 (3192)
+void func_10(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0xC78 (3192) Hash - 0xCFF63EEF ^0x95F7829B
 {
 	if (uParam0->f_1 == 0)
 	{
@@ -1880,13 +1899,13 @@ void func_10(var uParam0, BOOL bParam1, BOOL bParam2) // Position - 0xC78 (3192)
 	return;
 }
 
-void _STOPWATCH_DESTROY(var uParam0) // Position - 0xCBD (3261)
+void _STOPWATCH_DESTROY(var uParam0) // Position - 0xCBD (3261) Hash - 0xBA5A1D5A ^0x33644ECA
 {
 	uParam0->f_1 = 0;
 	return;
 }
 
-BOOL func_12(int iParam0, var uParam1, int iParam2) // Position - 0xCCA (3274)
+BOOL func_12(int iParam0, var uParam1, int iParam2) // Position - 0xCCA (3274) Hash - 0x588FA52C ^0x8FF06169
 {
 	int num;
 	int num2;
@@ -1968,7 +1987,7 @@ BOOL func_12(int iParam0, var uParam1, int iParam2) // Position - 0xCCA (3274)
 	return false;
 }
 
-BOOL func_13(var uParam0, int iParam1, BOOL bParam2) // Position - 0xE2D (3629)
+BOOL func_13(var uParam0, int iParam1, BOOL bParam2) // Position - 0xE2D (3629) Hash - 0x3E6EF13 ^0xCFBD4104
 {
 	if (iParam1 == -1)
 		return 1;
@@ -1984,16 +2003,16 @@ BOOL func_13(var uParam0, int iParam1, BOOL bParam2) // Position - 0xE2D (3629)
 	return 0;
 }
 
-BOOL _STOPWATCH_IS_INITIALIZED(var uParam0) // Position - 0xE8B (3723)
+BOOL _STOPWATCH_IS_INITIALIZED(var uParam0) // Position - 0xE8B (3723) Hash - 0xD73B9827 ^0x2D8CE86B
 {
 	return uParam0->f_1;
 }
 
-void func_15(var uParam0) // Position - 0xE97 (3735)
+void func_15(var uParam0) // Position - 0xE97 (3735) Hash - 0x5CB22580 ^0x8C9A0ABD
 {
 	BOOL flag;
 	BOOL flag2;
-	ePedComponentType type;
+	Hash hash;
 	int num;
 	int num2;
 
@@ -2005,7 +2024,7 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 	if (GRAPHICS::HAS_STREAMED_TEXTURE_DICT_LOADED("MPTshirtAwardLTS"))
 		flag2 = true;
 
-	type == PV_COMP_BERD;
+	hash == 1;
 
 	if (HUD::HAS_ADDITIONAL_TEXT_LOADED(8))
 	{
@@ -2018,18 +2037,18 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 				case 0:
 					if (!Global_262145.f_9173)
 					{
-						iLocal_109 = 35;
-						iLocal_110 = 9;
+						iLocal_128 = 37;
+						iLocal_129 = 4;
 					}
 					else
 					{
-						iLocal_109 = 35;
-						iLocal_110 = 3;
+						iLocal_128 = 36;
+						iLocal_129 = 11;
 					}
 				
 					num = 0;
 				
-					if (!Global_262145.f_29307)
+					if (!Global_262145.f_29308)
 						num = num + 1;
 				
 					if (Global_262145.f_24374)
@@ -2041,9 +2060,6 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					if (Global_262145.f_24373)
 						num = num + 1;
 				
-					if (!*Global_262145.f_33431)
-						num = num + 1;
-				
 					if (!*Global_262145.f_33432)
 						num = num + 1;
 				
@@ -2051,25 +2067,25 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 						num = num + 1;
 				
 					if (!*Global_262145.f_33434)
-						num = num + 6;
+						num = num + 1;
 				
 					if (!*Global_262145.f_33435)
+						num = num + 6;
+				
+					if (!*Global_262145.f_33436)
 						num = num + 2;
 				
 					if (!func_127())
 						num = num + 1;
 				
-					if (!Global_262145.f_30389)
-						iLocal_110 = iLocal_110 - 5;
+					if (!Global_262145.f_30390)
+						iLocal_129 = iLocal_129 - 5;
 				
-					if (Global_262145.f_30446[0] == 0f)
-						iLocal_110 = iLocal_110 - 1;
+					if (Global_262145.f_30447[0] == 0f)
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (Global_262145.f_30446[6] == 0f)
-						iLocal_110 = iLocal_110 - 1;
-				
-					if (!*Global_262145.f_35054)
-						num = num + 1;
+					if (Global_262145.f_30447[6] == 0f)
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_35055)
 						num = num + 1;
@@ -2092,147 +2108,150 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					if (!*Global_262145.f_35061)
 						num = num + 1;
 				
-					if (!*Global_262145.f_35280)
+					if (!*Global_262145.f_35062)
 						num = num + 1;
 				
 					if (!*Global_262145.f_35281)
 						num = num + 1;
 				
-					if (!*Global_262145.f_35584)
-						num = num + 1;
-				
-					if (!*Global_262145.f_35583)
+					if (!*Global_262145.f_35282)
 						num = num + 1;
 				
 					if (!*Global_262145.f_35585)
+						num = num + 1;
+				
+					if (!*Global_262145.f_35584)
+						num = num + 1;
+				
+					if (!*Global_262145.f_35586)
 						num = num + 4;
 				
-					if (!*Global_262145.f_35581)
+					if (!*Global_262145.f_35582)
 						num = num + 2;
 				
-					if (!*Global_262145.f_36112)
+					if (!*Global_262145.f_36113)
 						num = num + 11;
 				
-					if (!*Global_262145.f_36880)
-						num = num + 2;
-				
 					if (!*Global_262145.f_36881)
-						num = num + 3;
-				
-					if (!*Global_262145.f_37222)
 						num = num + 2;
 				
-					if (!*Global_262145.f_37223)
-						num = num + 1;
-				
-					if (!*Global_262145.f_37224)
-						num = num + 1;
+					if (!*Global_262145.f_36882)
+						num = num + 3;
 				
 					if (!*Global_262145.f_37225)
 						num = num + 2;
 				
-					iLocal_110 = iLocal_110 - num;
+					if (!*Global_262145.f_37226)
+						num = num + 1;
 				
-					if (iLocal_110 < 1)
+					if (!*Global_262145.f_37227)
+						num = num + 1;
+				
+					if (!*Global_262145.f_37228)
+						num = num + 2;
+				
+					iLocal_129 = iLocal_129 - num;
+				
+					if (iLocal_129 < 1)
 					{
-						iLocal_109 = iLocal_109 - 1;
-						iLocal_110 = iLocal_110 + 12;
+						iLocal_128 = iLocal_128 - 1;
+						iLocal_129 = iLocal_129 + 12;
 					}
 					break;
 			
 				case 1:
-					iLocal_109 = 2;
-					iLocal_110 = 7;
-					iLocal_109 = 2;
-					iLocal_110 = 9;
+					iLocal_128 = 2;
+					iLocal_129 = 7;
+					iLocal_128 = 2;
+					iLocal_129 = 9;
 					break;
 			
 				case 2:
-					iLocal_109 = 2;
-					iLocal_110 = 4;
+					iLocal_128 = 2;
+					iLocal_129 = 4;
 					break;
 			
 				case 3:
-					iLocal_109 = 0;
-					iLocal_110 = 8;
+					iLocal_128 = 0;
+					iLocal_129 = 8;
 					break;
 			
 				case 4:
-					iLocal_109 = 0;
-					iLocal_110 = 12;
+					iLocal_128 = 0;
+					iLocal_129 = 12;
 					break;
 			
 				case 5:
-					iLocal_109 = 1;
-					iLocal_110 = 11;
-					iLocal_109 = 2;
-					iLocal_110 = 2;
+					iLocal_128 = 1;
+					iLocal_129 = 11;
+					iLocal_128 = 2;
+					iLocal_129 = 2;
 					break;
 			
 				case 6:
 					if (func_126() || func_125() || MISC::IS_PC_VERSION())
 					{
-						iLocal_109 = 1;
-						iLocal_110 = 8;
+						iLocal_128 = 1;
+						iLocal_129 = 8;
 					}
 					else
 					{
-						iLocal_109 = 1;
-						iLocal_110 = 7;
+						iLocal_128 = 1;
+						iLocal_129 = 7;
 					}
 					break;
 			
 				case 8:
-					iLocal_109 = 0;
-					iLocal_110 = 8;
+					iLocal_128 = 0;
+					iLocal_129 = 8;
 				
-					if (Global_262145.f_23925 == false)
-						iLocal_110 = iLocal_110 - 1;
+					if (Global_262145.f_23925 == 0)
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (Global_262145.f_23926 == false)
-						iLocal_110 = iLocal_110 - 1;
+					if (Global_262145.f_23926 == 0)
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (Global_262145.f_23927 == false)
-						iLocal_110 = iLocal_110 - 1;
+					if (Global_262145.f_23927 == 0)
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (Global_262145.f_23928 == false)
-						iLocal_110 = iLocal_110 - 1;
+					if (Global_262145.f_23928 == 0)
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (Global_262145.f_23925 == false || Global_262145.f_23927 == false || Global_262145.f_23926 == false || Global_262145.f_23928 == false)
-						iLocal_110 = iLocal_110 - 1;
+					if (Global_262145.f_23925 == 0 || Global_262145.f_23927 == 0 || Global_262145.f_23926 == 0 || Global_262145.f_23928 == 0)
+						iLocal_129 = iLocal_129 - 1;
 					break;
 			
 				case 7:
-					iLocal_109 = 0;
-					iLocal_110 = 11;
+					iLocal_128 = 0;
+					iLocal_129 = 11;
 					break;
 			
 				case 9:
-					iLocal_109 = 3;
-					iLocal_110 = 4;
+					iLocal_128 = 3;
+					iLocal_129 = 4;
 					break;
 			
 				case 10:
-					iLocal_109 = 0;
-					iLocal_110 = 11;
+					iLocal_128 = 0;
+					iLocal_129 = 11;
 					break;
 			
 				case 11:
-					iLocal_109 = 2;
-					iLocal_110 = 12;
+					iLocal_128 = 2;
+					iLocal_129 = 12;
 					break;
 			
 				case 12:
-					iLocal_109 = 0;
-					iLocal_110 = 6;
+					iLocal_128 = 0;
+					iLocal_129 = 6;
 					break;
 			
 				case 13:
-					iLocal_109 = 2;
-					iLocal_110 = 2;
+					iLocal_128 = 2;
+					iLocal_129 = 2;
 					num = 0;
 				
-					if (!Global_262145.f_29307)
+					if (!Global_262145.f_29308)
 						num = num + 1;
 				
 					if (Global_262145.f_24374)
@@ -2250,174 +2269,179 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					if (Global_262145.f_24373)
 						num = num + 1;
 				
-					iLocal_110 = iLocal_110 - num;
+					iLocal_129 = iLocal_129 - num;
 				
-					if (iLocal_110 < 1)
+					if (iLocal_129 < 1)
 					{
-						iLocal_109 = iLocal_109 - 1;
-						iLocal_110 = iLocal_110 + 12;
+						iLocal_128 = iLocal_128 - 1;
+						iLocal_129 = iLocal_129 + 12;
 					}
 					break;
 			
 				case 14:
-					iLocal_109 = 1;
-					iLocal_110 = 12;
+					iLocal_128 = 1;
+					iLocal_129 = 12;
 				
-					if (!Global_262145.f_30389)
-						iLocal_110 = iLocal_110 - 5;
+					if (!Global_262145.f_30390)
+						iLocal_129 = iLocal_129 - 5;
 				
-					if (Global_262145.f_30446[0] == 0f)
-						iLocal_110 = iLocal_110 - 1;
+					if (Global_262145.f_30447[0] == 0f)
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (Global_262145.f_30446[6] == 0f)
-						iLocal_110 = iLocal_110 - 1;
+					if (Global_262145.f_30447[6] == 0f)
+						iLocal_129 = iLocal_129 - 1;
 					break;
 			
 				case 15:
-					iLocal_109 = 1;
-					iLocal_110 = 7;
+					iLocal_128 = 1;
+					iLocal_129 = 7;
 					break;
 			
 				case 16:
-					iLocal_109 = 1;
-					iLocal_110 = 12;
-				
-					if (!*Global_262145.f_33431)
-						iLocal_110 = iLocal_110 - 1;
+					iLocal_128 = 1;
+					iLocal_129 = 12;
 				
 					if (!*Global_262145.f_33432)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_33433)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_33434)
-						iLocal_110 = iLocal_110 - 6;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_33435)
-						iLocal_110 = iLocal_110 - 2;
+						iLocal_129 = iLocal_129 - 6;
+				
+					if (!*Global_262145.f_33436)
+						iLocal_129 = iLocal_129 - 2;
 				
 					if (!func_127())
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (iLocal_110 < 1)
+					if (iLocal_129 < 1)
 					{
-						iLocal_109 = iLocal_109 - 1;
-						iLocal_110 = iLocal_110 + 12;
+						iLocal_128 = iLocal_128 - 1;
+						iLocal_129 = iLocal_129 + 12;
 					}
 					break;
 			
 				case 17:
-					iLocal_109 = 1;
-					iLocal_110 = 8;
-				
-					if (!*Global_262145.f_35054)
-						iLocal_110 = iLocal_110 - 1;
+					iLocal_128 = 1;
+					iLocal_129 = 8;
 				
 					if (!*Global_262145.f_35055)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_35056)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_35057)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_35058)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_35059)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_35060)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_35061)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (!*Global_262145.f_35280)
-						iLocal_110 = iLocal_110 - 1;
+					if (!*Global_262145.f_35062)
+						iLocal_129 = iLocal_129 - 1;
 				
 					if (!*Global_262145.f_35281)
-						iLocal_110 = iLocal_110 - 1;
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (iLocal_110 < 1)
+					if (!*Global_262145.f_35282)
+						iLocal_129 = iLocal_129 - 1;
+				
+					if (iLocal_129 < 1)
 					{
-						iLocal_109 = iLocal_109 - 1;
-						iLocal_110 = iLocal_110 + 12;
+						iLocal_128 = iLocal_128 - 1;
+						iLocal_129 = iLocal_129 + 12;
 					}
 					break;
 			
 				case 18:
-					iLocal_109 = 1;
-					iLocal_110 = 6;
-				
-					if (!*Global_262145.f_35584)
-						iLocal_110 = iLocal_110 - 1;
-				
-					if (!*Global_262145.f_35583)
-						iLocal_110 = iLocal_110 - 1;
+					iLocal_128 = 1;
+					iLocal_129 = 6;
 				
 					if (!*Global_262145.f_35585)
-						iLocal_110 = iLocal_110 - 4;
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (!*Global_262145.f_35581)
-						iLocal_110 = iLocal_110 - 2;
+					if (!*Global_262145.f_35584)
+						iLocal_129 = iLocal_129 - 1;
 				
-					if (iLocal_110 < 1)
+					if (!*Global_262145.f_35586)
+						iLocal_129 = iLocal_129 - 4;
+				
+					if (!*Global_262145.f_35582)
+						iLocal_129 = iLocal_129 - 2;
+				
+					if (iLocal_129 < 1)
 					{
-						iLocal_109 = iLocal_109 - 1;
-						iLocal_110 = iLocal_110 + 12;
+						iLocal_128 = iLocal_128 - 1;
+						iLocal_129 = iLocal_129 + 12;
 					}
 					break;
 			
 				case 19:
-					iLocal_109 = 1;
-					iLocal_110 = 8;
+					iLocal_128 = 1;
+					iLocal_129 = 8;
 				
-					if (!*Global_262145.f_36112)
+					if (!*Global_262145.f_36113)
 					{
-						iLocal_109 = 0;
-						iLocal_110 = 9;
+						iLocal_128 = 0;
+						iLocal_129 = 9;
 					}
 					break;
 			
 				case 20:
-					iLocal_109 = 1;
-					iLocal_110 = 9;
+					iLocal_128 = 1;
+					iLocal_129 = 9;
 				
-					if (!*Global_262145.f_36880 && !*Global_262145.f_36881)
+					if (!*Global_262145.f_36881 && !*Global_262145.f_36882)
 					{
-						iLocal_109 = 1;
-						iLocal_110 = 4;
+						iLocal_128 = 1;
+						iLocal_129 = 4;
 					}
-					else if (*Global_262145.f_36880 && !*Global_262145.f_36881)
+					else if (*Global_262145.f_36881 && !*Global_262145.f_36882)
 					{
-						iLocal_109 = 1;
-						iLocal_110 = 6;
+						iLocal_128 = 1;
+						iLocal_129 = 6;
 					}
 					break;
 			
 				case 21:
-					iLocal_109 = 1;
-					iLocal_110 = 12;
-				
-					if (!*Global_262145.f_37222)
-						iLocal_110 = iLocal_110 - 2;
-				
-					if (!*Global_262145.f_37223)
-						iLocal_110 = iLocal_110 - 1;
-				
-					if (!*Global_262145.f_37224)
-						iLocal_110 = iLocal_110 - 1;
+					iLocal_128 = 1;
+					iLocal_129 = 12;
 				
 					if (!*Global_262145.f_37225)
-						iLocal_110 = iLocal_110 - 2;
+						iLocal_129 = iLocal_129 - 2;
+				
+					if (!*Global_262145.f_37226)
+						iLocal_129 = iLocal_129 - 1;
+				
+					if (!*Global_262145.f_37227)
+						iLocal_129 = iLocal_129 - 1;
+				
+					if (!*Global_262145.f_37228)
+						iLocal_129 = iLocal_129 - 2;
 					break;
 			
 				case 22:
-					iLocal_109 = 4;
-					iLocal_110 = 1;
+					iLocal_128 = 1;
+					iLocal_129 = 7;
+					break;
+			
+				case 23:
+					iLocal_128 = 4;
+					iLocal_129 = 1;
 					break;
 			}
 		
@@ -2427,392 +2451,407 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_118(9, 8, num2, &uLocal_111);
-							func_118(1, 8, num2, &uLocal_111);
-							func_118(4, 8, num2, &uLocal_111);
-							func_118(5, 8, num2, &uLocal_111);
-							func_118(2, 8, num2, &uLocal_111);
-							func_118(8, 8, num2, &uLocal_111);
-							func_118(7, 8, num2, &uLocal_111);
-							func_118(3, 8, num2, &uLocal_111);
-							func_118(6, 8, num2, &uLocal_111);
-							func_118(10, 8, num2, &uLocal_111);
-							func_118(19, 8, num2, &uLocal_111);
-							func_118(24, 8, num2, &uLocal_111);
+							func_118(9, 8, num2, &uLocal_130);
+							func_118(1, 8, num2, &uLocal_130);
+							func_118(4, 8, num2, &uLocal_130);
+							func_118(5, 8, num2, &uLocal_130);
+							func_118(2, 8, num2, &uLocal_130);
+							func_118(8, 8, num2, &uLocal_130);
+							func_118(7, 8, num2, &uLocal_130);
+							func_118(3, 8, num2, &uLocal_130);
+							func_118(6, 8, num2, &uLocal_130);
+							func_118(10, 8, num2, &uLocal_130);
+							func_118(19, 8, num2, &uLocal_130);
+							func_118(24, 8, num2, &uLocal_130);
 							break;
 					
 						case 1:
-							func_118(40, 8, num2, &uLocal_111);
-							func_118(41, 8, num2, &uLocal_111);
-							func_118(42, 8, num2, &uLocal_111);
-							func_118(21, 8, num2, &uLocal_111);
-							func_118(58, 8, num2, &uLocal_111);
-							func_118(57, 8, num2, &uLocal_111);
-							func_118(37, 8, num2, &uLocal_111);
-							func_104(20, 8, num2, &uLocal_111);
-							func_118(51, 8, num2, &uLocal_111);
-							func_118(52, 8, num2, &uLocal_111);
-							func_118(54, 8, num2, &uLocal_111);
-							func_104(14, 8, num2, &uLocal_111);
+							func_118(40, 8, num2, &uLocal_130);
+							func_118(41, 8, num2, &uLocal_130);
+							func_118(42, 8, num2, &uLocal_130);
+							func_118(21, 8, num2, &uLocal_130);
+							func_118(58, 8, num2, &uLocal_130);
+							func_118(57, 8, num2, &uLocal_130);
+							func_118(37, 8, num2, &uLocal_130);
+							func_104(20, 8, num2, &uLocal_130);
+							func_118(51, 8, num2, &uLocal_130);
+							func_118(52, 8, num2, &uLocal_130);
+							func_118(54, 8, num2, &uLocal_130);
+							func_104(14, 8, num2, &uLocal_130);
 							break;
 					
 						case 2:
-							func_104(15, 8, num2, &uLocal_111);
-							func_104(16, 8, num2, &uLocal_111);
-							func_118(29, 8, num2, &uLocal_111);
-							func_118(28, 8, num2, &uLocal_111);
-							func_118(47, 8, num2, &uLocal_111);
-							func_104(6, 8, num2, &uLocal_111);
-							func_104(7, 8, num2, &uLocal_111);
-							func_118(30, 8, num2, &uLocal_111);
-							func_104(2, 8, num2, &uLocal_111);
-							func_118(36, 8, num2, &uLocal_111);
-							func_118(49, 8, num2, &uLocal_111);
-							func_118(15, 8, num2, &uLocal_111);
+							func_104(15, 8, num2, &uLocal_130);
+							func_104(16, 8, num2, &uLocal_130);
+							func_118(29, 8, num2, &uLocal_130);
+							func_118(28, 8, num2, &uLocal_130);
+							func_118(47, 8, num2, &uLocal_130);
+							func_104(6, 8, num2, &uLocal_130);
+							func_104(7, 8, num2, &uLocal_130);
+							func_118(30, 8, num2, &uLocal_130);
+							func_104(2, 8, num2, &uLocal_130);
+							func_118(36, 8, num2, &uLocal_130);
+							func_118(49, 8, num2, &uLocal_130);
+							func_118(15, 8, num2, &uLocal_130);
 							break;
 					
 						case 3:
-							func_118(60, 8, num2, &uLocal_111);
-							func_118(19, 8, num2, &uLocal_111);
-							func_118(53, 8, num2, &uLocal_111);
-							func_118(12, 8, num2, &uLocal_111);
-							func_118(11, 8, num2, &uLocal_111);
-							func_118(14, 8, num2, &uLocal_111);
+							func_118(60, 8, num2, &uLocal_130);
+							func_118(19, 8, num2, &uLocal_130);
+							func_118(53, 8, num2, &uLocal_130);
+							func_118(12, 8, num2, &uLocal_130);
+							func_118(11, 8, num2, &uLocal_130);
+							func_118(14, 8, num2, &uLocal_130);
 							break;
 					
 						case 4:
-							func_118(10, 8, num2, &uLocal_111);
-							func_118(17, 8, num2, &uLocal_111);
-							func_118(61, 8, num2, &uLocal_111);
-							func_118(0, 8, num2, &uLocal_111);
-							func_118(16, 8, num2, &uLocal_111);
-							func_104(13, 8, num2, &uLocal_111);
-							func_118(20, 8, num2, &uLocal_111);
-							func_118(62, 8, num2, &uLocal_111);
-							func_118(63, 8, num2, &uLocal_111);
-							func_104(23, 8, num2, &uLocal_111);
+							func_118(10, 8, num2, &uLocal_130);
+							func_118(17, 8, num2, &uLocal_130);
+							func_118(61, 8, num2, &uLocal_130);
+							func_118(0, 8, num2, &uLocal_130);
+							func_118(16, 8, num2, &uLocal_130);
+							func_104(13, 8, num2, &uLocal_130);
+							func_118(20, 8, num2, &uLocal_130);
+							func_118(62, 8, num2, &uLocal_130);
+							func_118(63, 8, num2, &uLocal_130);
+							func_104(23, 8, num2, &uLocal_130);
 							break;
 					
 						case 5:
-							func_118(9, 8, num2, &uLocal_111);
-							func_118(56, 8, num2, &uLocal_111);
-							func_118(55, 8, num2, &uLocal_111);
-							func_118(45, 8, num2, &uLocal_111);
-							func_118(43, 8, num2, &uLocal_111);
-							func_118(46, 8, num2, &uLocal_111);
-							func_118(44, 8, num2, &uLocal_111);
-							func_104(22, 8, num2, &uLocal_111);
-							func_104(17, 8, num2, &uLocal_111);
-							func_104(18, 8, num2, &uLocal_111);
-							func_118(59, 8, num2, &uLocal_111);
-							func_118(1, 8, num2, &uLocal_111);
+							func_118(9, 8, num2, &uLocal_130);
+							func_118(56, 8, num2, &uLocal_130);
+							func_118(55, 8, num2, &uLocal_130);
+							func_118(45, 8, num2, &uLocal_130);
+							func_118(43, 8, num2, &uLocal_130);
+							func_118(46, 8, num2, &uLocal_130);
+							func_118(44, 8, num2, &uLocal_130);
+							func_104(22, 8, num2, &uLocal_130);
+							func_104(17, 8, num2, &uLocal_130);
+							func_104(18, 8, num2, &uLocal_130);
+							func_118(59, 8, num2, &uLocal_130);
+							func_118(1, 8, num2, &uLocal_130);
 							break;
 					
 						case 6:
-							func_118(165, 8, num2, &uLocal_111);
-							func_88(12, 8, num2, &uLocal_111);
-							func_88(13, 8, num2, &uLocal_111);
-							func_88(14, 8, num2, &uLocal_111);
-							func_88(15, 8, num2, &uLocal_111);
-							func_88(16, 8, num2, &uLocal_111);
-							func_118(166, 8, num2, &uLocal_111);
-							func_88(17, 8, num2, &uLocal_111);
-							func_88(18, 8, num2, &uLocal_111);
-							func_88(19, 8, num2, &uLocal_111);
-							func_118(170, 8, num2, &uLocal_111);
-							func_104(227, 8, num2, &uLocal_111);
+							func_118(170, 8, num2, &uLocal_130);
+							func_88(12, 8, num2, &uLocal_130);
+							func_88(13, 8, num2, &uLocal_130);
+							func_88(14, 8, num2, &uLocal_130);
+							func_88(15, 8, num2, &uLocal_130);
+							func_88(16, 8, num2, &uLocal_130);
+							func_118(171, 8, num2, &uLocal_130);
+							func_88(17, 8, num2, &uLocal_130);
+							func_88(18, 8, num2, &uLocal_130);
+							func_88(19, 8, num2, &uLocal_130);
+							func_118(175, 8, num2, &uLocal_130);
+							func_104(241, 8, num2, &uLocal_130);
 							break;
 					
 						case 7:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_88(1, 8, num2, &uLocal_111);
-								func_88(2, 8, num2, &uLocal_111);
-								func_88(6, 8, num2, &uLocal_111);
-								func_88(3, 8, num2, &uLocal_111);
-								func_88(7, 8, num2, &uLocal_111);
-								func_88(8, 8, num2, &uLocal_111);
-								func_88(4, 8, num2, &uLocal_111);
-								func_88(9, 8, num2, &uLocal_111);
-								func_88(10, 8, num2, &uLocal_111);
-								func_88(5, 8, num2, &uLocal_111);
-								func_88(11, 8, num2, &uLocal_111);
+								func_88(1, 8, num2, &uLocal_130);
+								func_88(2, 8, num2, &uLocal_130);
+								func_88(6, 8, num2, &uLocal_130);
+								func_88(3, 8, num2, &uLocal_130);
+								func_88(7, 8, num2, &uLocal_130);
+								func_88(8, 8, num2, &uLocal_130);
+								func_88(4, 8, num2, &uLocal_130);
+								func_88(9, 8, num2, &uLocal_130);
+								func_88(10, 8, num2, &uLocal_130);
+								func_88(5, 8, num2, &uLocal_130);
+								func_88(11, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 8:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(188, 8, num2, &uLocal_111);
-								func_104(232, 8, num2, &uLocal_111);
-								func_104(233, 8, num2, &uLocal_111);
+								func_118(193, 8, num2, &uLocal_130);
+								func_104(246, 8, num2, &uLocal_130);
+								func_104(247, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23925 == true)
-									func_118(184, 8, num2, &uLocal_111);
+								if (Global_262145.f_23925 == 1)
+									func_118(189, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23927 == true)
-									func_118(185, 8, num2, &uLocal_111);
+								if (Global_262145.f_23927 == 1)
+									func_118(190, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23926 == true)
-									func_118(186, 8, num2, &uLocal_111);
+								if (Global_262145.f_23926 == 1)
+									func_118(191, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23928 == true)
-									func_118(187, 8, num2, &uLocal_111);
+								if (Global_262145.f_23928 == 1)
+									func_118(192, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23925 == true && Global_262145.f_23927 == true && Global_262145.f_23926 == true && Global_262145.f_23928 == true)
-									func_104(234, 8, num2, &uLocal_111);
+								if (Global_262145.f_23925 == 1 && Global_262145.f_23927 == 1 && Global_262145.f_23926 == 1 && Global_262145.f_23928 == 1)
+									func_104(248, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 9:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(86, 8, num2, &uLocal_111);
-								func_118(85, 8, num2, &uLocal_111);
-								func_118(84, 8, num2, &uLocal_111);
-								func_118(83, 8, num2, &uLocal_111);
-								func_118(82, 8, num2, &uLocal_111);
-								func_118(81, 8, num2, &uLocal_111);
-								func_118(80, 8, num2, &uLocal_111);
-								func_118(79, 8, num2, &uLocal_111);
-								func_118(78, 8, num2, &uLocal_111);
-								func_118(77, 8, num2, &uLocal_111);
-								func_118(76, 8, num2, &uLocal_111);
-								func_118(75, 8, num2, &uLocal_111);
+								func_118(86, 8, num2, &uLocal_130);
+								func_118(85, 8, num2, &uLocal_130);
+								func_118(84, 8, num2, &uLocal_130);
+								func_118(83, 8, num2, &uLocal_130);
+								func_118(82, 8, num2, &uLocal_130);
+								func_118(81, 8, num2, &uLocal_130);
+								func_118(80, 8, num2, &uLocal_130);
+								func_118(79, 8, num2, &uLocal_130);
+								func_118(78, 8, num2, &uLocal_130);
+								func_118(77, 8, num2, &uLocal_130);
+								func_118(76, 8, num2, &uLocal_130);
+								func_118(75, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 10:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(53, 8, num2, &uLocal_111);
-								func_104(54, 8, num2, &uLocal_111);
-								func_104(55, 8, num2, &uLocal_111);
-								func_104(56, 8, num2, &uLocal_111);
-								func_104(57, 8, num2, &uLocal_111);
-								func_104(58, 8, num2, &uLocal_111);
-								func_104(59, 8, num2, &uLocal_111);
-								func_104(62, 8, num2, &uLocal_111);
-								func_104(60, 8, num2, &uLocal_111);
-								func_104(61, 8, num2, &uLocal_111);
-								func_118(87, 8, num2, &uLocal_111);
+								func_104(53, 8, num2, &uLocal_130);
+								func_104(54, 8, num2, &uLocal_130);
+								func_104(55, 8, num2, &uLocal_130);
+								func_104(56, 8, num2, &uLocal_130);
+								func_104(57, 8, num2, &uLocal_130);
+								func_104(58, 8, num2, &uLocal_130);
+								func_104(59, 8, num2, &uLocal_130);
+								func_104(62, 8, num2, &uLocal_130);
+								func_104(60, 8, num2, &uLocal_130);
+								func_104(61, 8, num2, &uLocal_130);
+								func_118(87, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 11:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(63, 8, num2, &uLocal_111);
-								func_118(88, 8, num2, &uLocal_111);
-								func_104(64, 8, num2, &uLocal_111);
-								func_104(65, 8, num2, &uLocal_111);
-								func_104(66, 8, num2, &uLocal_111);
-								func_104(67, 8, num2, &uLocal_111);
-								func_104(68, 8, num2, &uLocal_111);
-								func_104(69, 8, num2, &uLocal_111);
-								func_104(70, 8, num2, &uLocal_111);
-								func_104(71, 8, num2, &uLocal_111);
-								func_104(72, 8, num2, &uLocal_111);
-								func_104(73, 8, num2, &uLocal_111);
+								func_104(63, 8, num2, &uLocal_130);
+								func_118(88, 8, num2, &uLocal_130);
+								func_104(64, 8, num2, &uLocal_130);
+								func_104(65, 8, num2, &uLocal_130);
+								func_104(66, 8, num2, &uLocal_130);
+								func_104(67, 8, num2, &uLocal_130);
+								func_104(68, 8, num2, &uLocal_130);
+								func_104(69, 8, num2, &uLocal_130);
+								func_104(70, 8, num2, &uLocal_130);
+								func_104(71, 8, num2, &uLocal_130);
+								func_104(72, 8, num2, &uLocal_130);
+								func_104(73, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 12:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								if (Global_262145.f_28865)
+								if (Global_262145.f_28866)
 								{
-									func_104(89, 8, num2, &uLocal_111);
-									func_104(90, 8, num2, &uLocal_111);
-									func_104(92, 8, num2, &uLocal_111);
-									func_104(91, 8, num2, &uLocal_111);
-									func_104(94, 8, num2, &uLocal_111);
-									func_104(93, 8, num2, &uLocal_111);
+									func_104(89, 8, num2, &uLocal_130);
+									func_104(90, 8, num2, &uLocal_130);
+									func_104(92, 8, num2, &uLocal_130);
+									func_104(91, 8, num2, &uLocal_130);
+									func_104(94, 8, num2, &uLocal_130);
+									func_104(93, 8, num2, &uLocal_130);
 								}
 							}
 							break;
 					
 						case 13:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(95, 8, num2, &uLocal_111);
-								func_104(96, 8, num2, &uLocal_111);
-								func_118(106, 8, num2, &uLocal_111);
-								func_104(97, 8, num2, &uLocal_111);
-								func_104(98, 8, num2, &uLocal_111);
-								func_104(99, 8, num2, &uLocal_111);
-								func_104(100, 8, num2, &uLocal_111);
-								func_104(101, 8, num2, &uLocal_111);
-								func_104(102, 8, num2, &uLocal_111);
-								func_104(103, 8, num2, &uLocal_111);
-								func_104(104, 8, num2, &uLocal_111);
-								func_104(105, 8, num2, &uLocal_111);
+								func_104(95, 8, num2, &uLocal_130);
+								func_104(96, 8, num2, &uLocal_130);
+								func_118(106, 8, num2, &uLocal_130);
+								func_104(97, 8, num2, &uLocal_130);
+								func_104(98, 8, num2, &uLocal_130);
+								func_104(99, 8, num2, &uLocal_130);
+								func_104(100, 8, num2, &uLocal_130);
+								func_104(101, 8, num2, &uLocal_130);
+								func_104(102, 8, num2, &uLocal_130);
+								func_104(103, 8, num2, &uLocal_130);
+								func_104(104, 8, num2, &uLocal_130);
+								func_104(105, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 14:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(113, 8, num2, &uLocal_111);
-								func_118(107, 8, num2, &uLocal_111);
-								func_118(108, 8, num2, &uLocal_111);
-								func_118(109, 8, num2, &uLocal_111);
-								func_118(110, 8, num2, &uLocal_111);
-								func_118(111, 8, num2, &uLocal_111);
-								func_118(112, 8, num2, &uLocal_111);
-								func_118(113, 8, num2, &uLocal_111);
-								func_104(114, 8, num2, &uLocal_111);
-								func_118(114, 8, num2, &uLocal_111);
-								func_104(117, 8, num2, &uLocal_111);
-								func_104(116, 8, num2, &uLocal_111);
+								func_104(113, 8, num2, &uLocal_130);
+								func_118(107, 8, num2, &uLocal_130);
+								func_118(108, 8, num2, &uLocal_130);
+								func_118(109, 8, num2, &uLocal_130);
+								func_118(110, 8, num2, &uLocal_130);
+								func_118(111, 8, num2, &uLocal_130);
+								func_118(112, 8, num2, &uLocal_130);
+								func_118(113, 8, num2, &uLocal_130);
+								func_104(114, 8, num2, &uLocal_130);
+								func_118(114, 8, num2, &uLocal_130);
+								func_104(117, 8, num2, &uLocal_130);
+								func_104(116, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 15:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(127, 8, num2, &uLocal_111);
-								func_104(128, 8, num2, &uLocal_111);
-								func_104(129, 8, num2, &uLocal_111);
-								func_104(130, 8, num2, &uLocal_111);
-								func_104(131, 8, num2, &uLocal_111);
-								func_104(132, 8, num2, &uLocal_111);
-								func_104(133, 8, num2, &uLocal_111);
-								func_104(134, 8, num2, &uLocal_111);
-								func_104(140, 8, num2, &uLocal_111);
-								func_104(135, 8, num2, &uLocal_111);
-								func_104(141, 8, num2, &uLocal_111);
-								func_104(136, 8, num2, &uLocal_111);
+								func_104(127, 8, num2, &uLocal_130);
+								func_104(128, 8, num2, &uLocal_130);
+								func_104(129, 8, num2, &uLocal_130);
+								func_104(130, 8, num2, &uLocal_130);
+								func_104(131, 8, num2, &uLocal_130);
+								func_104(132, 8, num2, &uLocal_130);
+								func_104(133, 8, num2, &uLocal_130);
+								func_104(134, 8, num2, &uLocal_130);
+								func_104(140, 8, num2, &uLocal_130);
+								func_104(135, 8, num2, &uLocal_130);
+								func_104(141, 8, num2, &uLocal_130);
+								func_104(136, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 16:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(143, 8, num2, &uLocal_111);
-								func_104(144, 8, num2, &uLocal_111);
-								func_104(145, 8, num2, &uLocal_111);
-								func_104(146, 8, num2, &uLocal_111);
-								func_118(120, 8, num2, &uLocal_111);
-								func_104(147, 8, num2, &uLocal_111);
-								func_104(148, 8, num2, &uLocal_111);
-								func_118(121, 8, num2, &uLocal_111);
-								func_104(149, 8, num2, &uLocal_111);
-								func_104(150, 8, num2, &uLocal_111);
-								func_118(122, 8, num2, &uLocal_111);
-								func_104(151, 8, num2, &uLocal_111);
+								func_104(143, 8, num2, &uLocal_130);
+								func_104(144, 8, num2, &uLocal_130);
+								func_104(145, 8, num2, &uLocal_130);
+								func_104(146, 8, num2, &uLocal_130);
+								func_118(120, 8, num2, &uLocal_130);
+								func_104(147, 8, num2, &uLocal_130);
+								func_104(148, 8, num2, &uLocal_130);
+								func_118(121, 8, num2, &uLocal_130);
+								func_104(149, 8, num2, &uLocal_130);
+								func_104(150, 8, num2, &uLocal_130);
+								func_118(122, 8, num2, &uLocal_130);
+								func_104(151, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 17:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(159, 8, num2, &uLocal_111);
-								func_104(160, 8, num2, &uLocal_111);
-								func_104(162, 8, num2, &uLocal_111);
-								func_104(164, 8, num2, &uLocal_111);
-								func_104(165, 8, num2, &uLocal_111);
-								func_118(128, 8, num2, &uLocal_111);
-								func_118(129, 8, num2, &uLocal_111);
-								func_118(130, 8, num2, &uLocal_111);
-								func_118(131, 8, num2, &uLocal_111);
-								func_118(132, 8, num2, &uLocal_111);
+								func_104(159, 8, num2, &uLocal_130);
+								func_104(160, 8, num2, &uLocal_130);
+								func_104(162, 8, num2, &uLocal_130);
+								func_104(164, 8, num2, &uLocal_130);
+								func_104(165, 8, num2, &uLocal_130);
+								func_118(128, 8, num2, &uLocal_130);
+								func_118(129, 8, num2, &uLocal_130);
+								func_118(130, 8, num2, &uLocal_130);
+								func_118(131, 8, num2, &uLocal_130);
+								func_118(132, 8, num2, &uLocal_130);
+							
+								if (*Global_262145.f_35282)
+									func_104(163, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35281)
-									func_104(163, 8, num2, &uLocal_111);
-							
-								if (*Global_262145.f_35280)
-									func_104(161, 8, num2, &uLocal_111);
+									func_104(161, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 18:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(174, 8, num2, &uLocal_111);
-								func_104(175, 8, num2, &uLocal_111);
-								func_104(176, 8, num2, &uLocal_111);
-								func_104(177, 8, num2, &uLocal_111);
-								func_104(178, 8, num2, &uLocal_111);
-								func_104(179, 8, num2, &uLocal_111);
-								func_118(133, 8, num2, &uLocal_111);
-								func_118(134, 8, num2, &uLocal_111);
-								func_118(135, 8, num2, &uLocal_111);
-								func_118(136, 8, num2, &uLocal_111);
-							
-								if (*Global_262145.f_35583)
-									func_118(137, 8, num2, &uLocal_111);
+								func_104(174, 8, num2, &uLocal_130);
+								func_104(175, 8, num2, &uLocal_130);
+								func_104(176, 8, num2, &uLocal_130);
+								func_104(177, 8, num2, &uLocal_130);
+								func_104(178, 8, num2, &uLocal_130);
+								func_104(179, 8, num2, &uLocal_130);
+								func_118(133, 8, num2, &uLocal_130);
+								func_118(134, 8, num2, &uLocal_130);
+								func_118(135, 8, num2, &uLocal_130);
+								func_118(136, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35584)
-									func_118(138, 8, num2, &uLocal_111);
+									func_118(137, 8, num2, &uLocal_130);
+							
+								if (*Global_262145.f_35585)
+									func_118(138, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 19:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(183, 8, num2, &uLocal_111);
-								func_104(184, 8, num2, &uLocal_111);
-								func_104(185, 8, num2, &uLocal_111);
-								func_104(186, 8, num2, &uLocal_111);
-								func_104(187, 8, num2, &uLocal_111);
-								func_118(142, 8, num2, &uLocal_111);
-								func_118(143, 8, num2, &uLocal_111);
-								func_118(144, 8, num2, &uLocal_111);
-								func_118(145, 8, num2, &uLocal_111);
+								func_104(183, 8, num2, &uLocal_130);
+								func_104(184, 8, num2, &uLocal_130);
+								func_104(185, 8, num2, &uLocal_130);
+								func_104(186, 8, num2, &uLocal_130);
+								func_104(187, 8, num2, &uLocal_130);
+								func_118(142, 8, num2, &uLocal_130);
+								func_118(143, 8, num2, &uLocal_130);
+								func_118(144, 8, num2, &uLocal_130);
+								func_118(145, 8, num2, &uLocal_130);
 							
-								if (*Global_262145.f_36112)
+								if (*Global_262145.f_36113)
 								{
-									func_104(188, 8, num2, &uLocal_111);
-									func_104(189, 8, num2, &uLocal_111);
-									func_104(190, 8, num2, &uLocal_111);
+									func_104(188, 8, num2, &uLocal_130);
+									func_104(189, 8, num2, &uLocal_130);
+									func_104(190, 8, num2, &uLocal_130);
 								}
 							}
 							break;
 					
 						case 20:
-							func_104(196, 8, num2, &uLocal_111);
-							func_118(150, 8, num2, &uLocal_111);
-							func_104(197, 8, num2, &uLocal_111);
-							func_104(198, 8, num2, &uLocal_111);
-							func_104(199, 8, num2, &uLocal_111);
-							func_104(200, 8, num2, &uLocal_111);
-							func_104(201, 8, num2, &uLocal_111);
-							func_104(202, 8, num2, &uLocal_111);
-							func_104(203, 8, num2, &uLocal_111);
-							func_118(151, 8, num2, &uLocal_111);
-							func_118(152, 8, num2, &uLocal_111);
-							func_104(204, 8, num2, &uLocal_111);
+							func_104(196, 8, num2, &uLocal_130);
+							func_118(150, 8, num2, &uLocal_130);
+							func_104(197, 8, num2, &uLocal_130);
+							func_104(198, 8, num2, &uLocal_130);
+							func_104(199, 8, num2, &uLocal_130);
+							func_104(200, 8, num2, &uLocal_130);
+							func_104(201, 8, num2, &uLocal_130);
+							func_104(202, 8, num2, &uLocal_130);
+							func_104(203, 8, num2, &uLocal_130);
+							func_118(151, 8, num2, &uLocal_130);
+							func_118(152, 8, num2, &uLocal_130);
+							func_104(204, 8, num2, &uLocal_130);
 							break;
 					
 						case 21:
-							func_104(209, 8, num2, &uLocal_111);
-							func_104(210, 8, num2, &uLocal_111);
-							func_104(211, 8, num2, &uLocal_111);
-							func_104(212, 8, num2, &uLocal_111);
-							func_104(213, 8, num2, &uLocal_111);
-							func_104(214, 8, num2, &uLocal_111);
-							func_104(215, 8, num2, &uLocal_111);
-							func_104(216, 8, num2, &uLocal_111);
-							func_104(217, 8, num2, &uLocal_111);
-							func_104(218, 8, num2, &uLocal_111);
-							func_104(219, 8, num2, &uLocal_111);
-							func_104(220, 8, num2, &uLocal_111);
+							func_104(209, 8, num2, &uLocal_130);
+							func_104(210, 8, num2, &uLocal_130);
+							func_104(211, 8, num2, &uLocal_130);
+							func_104(212, 8, num2, &uLocal_130);
+							func_104(213, 8, num2, &uLocal_130);
+							func_104(214, 8, num2, &uLocal_130);
+							func_104(215, 8, num2, &uLocal_130);
+							func_104(216, 8, num2, &uLocal_130);
+							func_104(217, 8, num2, &uLocal_130);
+							func_104(218, 8, num2, &uLocal_130);
+							func_104(219, 8, num2, &uLocal_130);
+							func_104(220, 8, num2, &uLocal_130);
 							break;
 					
 						case 22:
-							func_82(4, 8, num2, &uLocal_111);
-							func_82(2, 8, num2, &uLocal_111);
-							func_82(7, 8, num2, &uLocal_111);
-							func_82(0, 8, num2, &uLocal_111);
-							func_82(6, 8, num2, &uLocal_111);
-							func_82(8, 8, num2, &uLocal_111);
-							func_82(5, 8, num2, &uLocal_111);
-							func_82(1, 8, num2, &uLocal_111);
-							func_82(54, 8, num2, &uLocal_111);
-							func_82(57, 8, num2, &uLocal_111);
-							func_82(58, 8, num2, &uLocal_111);
-							func_82(59, 8, num2, &uLocal_111);
+							func_104(226, 8, num2, &uLocal_130);
+							func_118(165, 8, num2, &uLocal_130);
+							func_104(227, 8, num2, &uLocal_130);
+							func_104(228, 8, num2, &uLocal_130);
+							func_104(229, 8, num2, &uLocal_130);
+							func_104(230, 8, num2, &uLocal_130);
+							func_104(231, 8, num2, &uLocal_130);
+							func_104(232, 8, num2, &uLocal_130);
+							func_104(233, 8, num2, &uLocal_130);
+							func_104(234, 8, num2, &uLocal_130);
+							func_104(235, 8, num2, &uLocal_130);
+							func_118(166, 8, num2, &uLocal_130);
+							break;
+					
+						case 23:
+							func_82(4, 8, num2, &uLocal_130);
+							func_82(2, 8, num2, &uLocal_130);
+							func_82(7, 8, num2, &uLocal_130);
+							func_82(0, 8, num2, &uLocal_130);
+							func_82(6, 8, num2, &uLocal_130);
+							func_82(8, 8, num2, &uLocal_130);
+							func_82(5, 8, num2, &uLocal_130);
+							func_82(1, 8, num2, &uLocal_130);
+							func_82(54, 8, num2, &uLocal_130);
+							func_82(57, 8, num2, &uLocal_130);
+							func_82(58, 8, num2, &uLocal_130);
+							func_82(59, 8, num2, &uLocal_130);
 							break;
 					}
 					break;
@@ -2821,342 +2860,352 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_118(17, 8, num2, &uLocal_111);
-							func_118(12, 8, num2, &uLocal_111);
-							func_118(40, 8, num2, &uLocal_111);
-							func_118(31, 8, num2, &uLocal_111);
-							func_118(37, 8, num2, &uLocal_111);
-							func_118(34, 8, num2, &uLocal_111);
-							func_118(33, 8, num2, &uLocal_111);
-							func_118(32, 8, num2, &uLocal_111);
-							func_118(41, 8, num2, &uLocal_111);
-							func_118(35, 8, num2, &uLocal_111);
-							func_118(63, 8, num2, &uLocal_111);
-							func_70(1, 8, num2, &uLocal_111);
+							func_118(17, 8, num2, &uLocal_130);
+							func_118(12, 8, num2, &uLocal_130);
+							func_118(40, 8, num2, &uLocal_130);
+							func_118(31, 8, num2, &uLocal_130);
+							func_118(37, 8, num2, &uLocal_130);
+							func_118(34, 8, num2, &uLocal_130);
+							func_118(33, 8, num2, &uLocal_130);
+							func_118(32, 8, num2, &uLocal_130);
+							func_118(41, 8, num2, &uLocal_130);
+							func_118(35, 8, num2, &uLocal_130);
+							func_118(63, 8, num2, &uLocal_130);
+							func_70(1, 8, num2, &uLocal_130);
 							break;
 					
 						case 1:
-							func_118(39, 8, num2, &uLocal_111);
-							func_104(11, 8, num2, &uLocal_111);
-							func_118(38, 8, num2, &uLocal_111);
-							func_104(10, 8, num2, &uLocal_111);
-							func_118(48, 8, num2, &uLocal_111);
-							func_118(22, 8, num2, &uLocal_111);
-							func_118(23, 8, num2, &uLocal_111);
-							func_118(31, 8, num2, &uLocal_111);
-							func_118(35, 8, num2, &uLocal_111);
-							func_104(4, 8, num2, &uLocal_111);
-							func_104(5, 8, num2, &uLocal_111);
-							func_118(32, 8, num2, &uLocal_111);
+							func_118(39, 8, num2, &uLocal_130);
+							func_104(11, 8, num2, &uLocal_130);
+							func_118(38, 8, num2, &uLocal_130);
+							func_104(10, 8, num2, &uLocal_130);
+							func_118(48, 8, num2, &uLocal_130);
+							func_118(22, 8, num2, &uLocal_130);
+							func_118(23, 8, num2, &uLocal_130);
+							func_118(31, 8, num2, &uLocal_130);
+							func_118(35, 8, num2, &uLocal_130);
+							func_104(4, 8, num2, &uLocal_130);
+							func_104(5, 8, num2, &uLocal_130);
+							func_118(32, 8, num2, &uLocal_130);
 							break;
 					
 						case 2:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(12, 8, num2, &uLocal_111);
-								func_118(27, 8, num2, &uLocal_111);
-								func_104(0, 8, num2, &uLocal_111);
-								func_104(21, 8, num2, &uLocal_111);
-								func_70(1, 8, num2, &uLocal_111);
-								func_70(0, 8, num2, &uLocal_111);
-								func_70(3, 8, num2, &uLocal_111);
-								func_70(2, 8, num2, &uLocal_111);
-								func_118(172, 8, num2, &uLocal_111);
-								func_118(173, 8, num2, &uLocal_111);
-								func_118(179, 8, num2, &uLocal_111);
-								func_104(231, 8, num2, &uLocal_111);
+								func_104(12, 8, num2, &uLocal_130);
+								func_118(27, 8, num2, &uLocal_130);
+								func_104(0, 8, num2, &uLocal_130);
+								func_104(21, 8, num2, &uLocal_130);
+								func_70(1, 8, num2, &uLocal_130);
+								func_70(0, 8, num2, &uLocal_130);
+								func_70(3, 8, num2, &uLocal_130);
+								func_70(2, 8, num2, &uLocal_130);
+								func_118(177, 8, num2, &uLocal_130);
+								func_118(178, 8, num2, &uLocal_130);
+								func_118(184, 8, num2, &uLocal_130);
+								func_104(245, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 5:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(5, 8, num2, &uLocal_111);
-								func_118(4, 8, num2, &uLocal_111);
-								func_118(25, 8, num2, &uLocal_111);
-								func_118(2, 8, num2, &uLocal_111);
-								func_118(26, 8, num2, &uLocal_111);
-								func_118(7, 8, num2, &uLocal_111);
-								func_118(3, 8, num2, &uLocal_111);
-								func_118(6, 8, num2, &uLocal_111);
-								func_118(8, 8, num2, &uLocal_111);
-								func_118(24, 8, num2, &uLocal_111);
-								func_118(174, 8, num2, &uLocal_111);
-								func_118(176, 8, num2, &uLocal_111);
+								func_118(5, 8, num2, &uLocal_130);
+								func_118(4, 8, num2, &uLocal_130);
+								func_118(25, 8, num2, &uLocal_130);
+								func_118(2, 8, num2, &uLocal_130);
+								func_118(26, 8, num2, &uLocal_130);
+								func_118(7, 8, num2, &uLocal_130);
+								func_118(3, 8, num2, &uLocal_130);
+								func_118(6, 8, num2, &uLocal_130);
+								func_118(8, 8, num2, &uLocal_130);
+								func_118(24, 8, num2, &uLocal_130);
+								func_118(179, 8, num2, &uLocal_130);
+								func_118(181, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 6:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(168, 8, num2, &uLocal_111);
-								func_118(167, 8, num2, &uLocal_111);
-								func_104(229, 8, num2, &uLocal_111);
-								func_104(226, 8, num2, &uLocal_111);
-								func_104(230, 8, num2, &uLocal_111);
-								func_118(177, 8, num2, &uLocal_111);
-								func_88(21, 8, num2, &uLocal_111);
+								func_118(173, 8, num2, &uLocal_130);
+								func_118(172, 8, num2, &uLocal_130);
+								func_104(243, 8, num2, &uLocal_130);
+								func_104(240, 8, num2, &uLocal_130);
+								func_104(244, 8, num2, &uLocal_130);
+								func_118(182, 8, num2, &uLocal_130);
+								func_88(21, 8, num2, &uLocal_130);
 							
 								if (func_126() || func_125() || MISC::IS_PC_VERSION())
-									func_88(20, 8, num2, &uLocal_111);
+									func_88(20, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 9:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(74, 8, num2, &uLocal_111);
-								func_118(73, 8, num2, &uLocal_111);
-								func_118(72, 8, num2, &uLocal_111);
-								func_104(52, 8, num2, &uLocal_111);
-								func_104(51, 8, num2, &uLocal_111);
-								func_118(71, 8, num2, &uLocal_111);
-								func_118(70, 8, num2, &uLocal_111);
-								func_104(50, 8, num2, &uLocal_111);
-								func_104(30, 8, num2, &uLocal_111);
-								func_104(31, 8, num2, &uLocal_111);
-								func_104(32, 8, num2, &uLocal_111);
-								func_104(33, 8, num2, &uLocal_111);
+								func_118(74, 8, num2, &uLocal_130);
+								func_118(73, 8, num2, &uLocal_130);
+								func_118(72, 8, num2, &uLocal_130);
+								func_104(52, 8, num2, &uLocal_130);
+								func_104(51, 8, num2, &uLocal_130);
+								func_118(71, 8, num2, &uLocal_130);
+								func_118(70, 8, num2, &uLocal_130);
+								func_104(50, 8, num2, &uLocal_130);
+								func_104(30, 8, num2, &uLocal_130);
+								func_104(31, 8, num2, &uLocal_130);
+								func_104(32, 8, num2, &uLocal_130);
+								func_104(33, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 11:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(74, 8, num2, &uLocal_111);
-								func_104(75, 8, num2, &uLocal_111);
-								func_118(89, 8, num2, &uLocal_111);
-								func_118(90, 8, num2, &uLocal_111);
-								func_118(91, 8, num2, &uLocal_111);
-								func_104(76, 8, num2, &uLocal_111);
-								func_104(77, 8, num2, &uLocal_111);
-								func_104(78, 8, num2, &uLocal_111);
-								func_118(92, 8, num2, &uLocal_111);
-								func_118(93, 8, num2, &uLocal_111);
-								func_104(79, 8, num2, &uLocal_111);
-								func_104(80, 8, num2, &uLocal_111);
+								func_104(74, 8, num2, &uLocal_130);
+								func_104(75, 8, num2, &uLocal_130);
+								func_118(89, 8, num2, &uLocal_130);
+								func_118(90, 8, num2, &uLocal_130);
+								func_118(91, 8, num2, &uLocal_130);
+								func_104(76, 8, num2, &uLocal_130);
+								func_104(77, 8, num2, &uLocal_130);
+								func_104(78, 8, num2, &uLocal_130);
+								func_118(92, 8, num2, &uLocal_130);
+								func_118(93, 8, num2, &uLocal_130);
+								func_104(79, 8, num2, &uLocal_130);
+								func_104(80, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 13:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(105, 8, num2, &uLocal_111);
-								func_104(106, 8, num2, &uLocal_111);
-								func_104(107, 8, num2, &uLocal_111);
-								func_104(108, 8, num2, &uLocal_111);
-								func_118(101, 8, num2, &uLocal_111);
-								func_104(111, 8, num2, &uLocal_111);
-								func_118(99, 8, num2, &uLocal_111);
-								func_104(112, 8, num2, &uLocal_111);
+								func_118(105, 8, num2, &uLocal_130);
+								func_104(106, 8, num2, &uLocal_130);
+								func_104(107, 8, num2, &uLocal_130);
+								func_104(108, 8, num2, &uLocal_130);
+								func_118(101, 8, num2, &uLocal_130);
+								func_104(111, 8, num2, &uLocal_130);
+								func_118(99, 8, num2, &uLocal_130);
+								func_104(112, 8, num2, &uLocal_130);
 							
 								if (!Global_262145.f_24373)
-									func_118(104, 8, num2, &uLocal_111);
+									func_118(104, 8, num2, &uLocal_130);
 							
 								if (!Global_262145.f_24375)
 								{
-									func_118(103, 8, num2, &uLocal_111);
-									func_104(109, 8, num2, &uLocal_111);
+									func_118(103, 8, num2, &uLocal_130);
+									func_104(109, 8, num2, &uLocal_130);
 								}
 							
 								if (!Global_262145.f_24374)
-									func_118(102, 8, num2, &uLocal_111);
+									func_118(102, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 14:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								if (Global_262145.f_30446[0] != 0f)
-									func_104(115, 8, num2, &uLocal_111);
+								if (Global_262145.f_30447[0] != 0f)
+									func_104(115, 8, num2, &uLocal_130);
 							
-								func_104(118, 8, num2, &uLocal_111);
-								func_104(119, 8, num2, &uLocal_111);
-								func_104(120, 8, num2, &uLocal_111);
+								func_104(118, 8, num2, &uLocal_130);
+								func_104(119, 8, num2, &uLocal_130);
+								func_104(120, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_30446[6] != 0f)
-									func_104(121, 8, num2, &uLocal_111);
+								if (Global_262145.f_30447[6] != 0f)
+									func_104(121, 8, num2, &uLocal_130);
 							
-								func_104(122, 8, num2, &uLocal_111);
-								func_118(115, 8, num2, &uLocal_111);
+								func_104(122, 8, num2, &uLocal_130);
+								func_118(115, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_30389)
+								if (Global_262145.f_30390)
 								{
-									func_118(116, 8, num2, &uLocal_111);
-									func_104(123, 8, num2, &uLocal_111);
-									func_104(124, 8, num2, &uLocal_111);
-									func_104(125, 8, num2, &uLocal_111);
-									func_104(126, 8, num2, &uLocal_111);
+									func_118(116, 8, num2, &uLocal_130);
+									func_104(123, 8, num2, &uLocal_130);
+									func_104(124, 8, num2, &uLocal_130);
+									func_104(125, 8, num2, &uLocal_130);
+									func_104(126, 8, num2, &uLocal_130);
 								}
 							}
 							break;
 					
 						case 15:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(142, 8, num2, &uLocal_111);
-								func_118(117, 8, num2, &uLocal_111);
-								func_118(118, 8, num2, &uLocal_111);
-								func_104(137, 8, num2, &uLocal_111);
-								func_104(138, 8, num2, &uLocal_111);
-								func_104(139, 8, num2, &uLocal_111);
-								func_118(119, 8, num2, &uLocal_111);
+								func_104(142, 8, num2, &uLocal_130);
+								func_118(117, 8, num2, &uLocal_130);
+								func_118(118, 8, num2, &uLocal_130);
+								func_104(137, 8, num2, &uLocal_130);
+								func_104(138, 8, num2, &uLocal_130);
+								func_104(139, 8, num2, &uLocal_130);
+								func_118(119, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 16:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								if (*Global_262145.f_33431)
-									func_118(123, 8, num2, &uLocal_111);
-							
 								if (*Global_262145.f_33432)
-									func_118(124, 8, num2, &uLocal_111);
+									func_118(123, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_33433)
-									func_118(125, 8, num2, &uLocal_111);
+									func_118(124, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_33434)
-								{
-									func_104(152, 8, num2, &uLocal_111);
-									func_104(153, 8, num2, &uLocal_111);
-									func_104(154, 8, num2, &uLocal_111);
-									func_104(155, 8, num2, &uLocal_111);
-								}
-							
-								if (func_127())
-									func_118(126, 8, num2, &uLocal_111);
-							
-								if (*Global_262145.f_33434)
-								{
-									func_104(156, 8, num2, &uLocal_111);
-									func_104(157, 8, num2, &uLocal_111);
-								}
+									func_118(125, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_33435)
 								{
-									func_118(127, 8, num2, &uLocal_111);
-									func_104(158, 8, num2, &uLocal_111);
+									func_104(152, 8, num2, &uLocal_130);
+									func_104(153, 8, num2, &uLocal_130);
+									func_104(154, 8, num2, &uLocal_130);
+									func_104(155, 8, num2, &uLocal_130);
+								}
+							
+								if (func_127())
+									func_118(126, 8, num2, &uLocal_130);
+							
+								if (*Global_262145.f_33435)
+								{
+									func_104(156, 8, num2, &uLocal_130);
+									func_104(157, 8, num2, &uLocal_130);
+								}
+							
+								if (*Global_262145.f_33436)
+								{
+									func_118(127, 8, num2, &uLocal_130);
+									func_104(158, 8, num2, &uLocal_130);
 								}
 							}
 							break;
 					
 						case 17:
-							if (*Global_262145.f_35054)
-								func_104(166, 8, num2, &uLocal_111);
-						
 							if (*Global_262145.f_35055)
-								func_104(167, 8, num2, &uLocal_111);
+								func_104(166, 8, num2, &uLocal_130);
 						
 							if (*Global_262145.f_35056)
-								func_104(168, 8, num2, &uLocal_111);
+								func_104(167, 8, num2, &uLocal_130);
 						
 							if (*Global_262145.f_35057)
-								func_104(169, 8, num2, &uLocal_111);
+								func_104(168, 8, num2, &uLocal_130);
 						
 							if (*Global_262145.f_35058)
-								func_104(170, 8, num2, &uLocal_111);
+								func_104(169, 8, num2, &uLocal_130);
 						
 							if (*Global_262145.f_35059)
-								func_104(171, 8, num2, &uLocal_111);
+								func_104(170, 8, num2, &uLocal_130);
 						
 							if (*Global_262145.f_35060)
-								func_104(172, 8, num2, &uLocal_111);
+								func_104(171, 8, num2, &uLocal_130);
 						
 							if (*Global_262145.f_35061)
-								func_104(173, 8, num2, &uLocal_111);
+								func_104(172, 8, num2, &uLocal_130);
+						
+							if (*Global_262145.f_35062)
+								func_104(173, 8, num2, &uLocal_130);
 							break;
 					
 						case 18:
-							if (*Global_262145.f_35585)
+							if (*Global_262145.f_35586)
 							{
-								func_104(180, 8, num2, &uLocal_111);
-								func_104(181, 8, num2, &uLocal_111);
-								func_118(139, 8, num2, &uLocal_111);
-								func_118(140, 8, num2, &uLocal_111);
+								func_104(180, 8, num2, &uLocal_130);
+								func_104(181, 8, num2, &uLocal_130);
+								func_118(139, 8, num2, &uLocal_130);
+								func_118(140, 8, num2, &uLocal_130);
 							}
 						
-							if (*Global_262145.f_35581)
+							if (*Global_262145.f_35582)
 							{
-								func_118(141, 8, num2, &uLocal_111);
-								func_104(182, 8, num2, &uLocal_111);
+								func_118(141, 8, num2, &uLocal_130);
+								func_104(182, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 19:
-							if (*Global_262145.f_36112)
+							if (*Global_262145.f_36113)
 							{
-								func_118(146, 8, num2, &uLocal_111);
-								func_104(191, 8, num2, &uLocal_111);
-								func_104(192, 8, num2, &uLocal_111);
-								func_104(193, 8, num2, &uLocal_111);
-								func_118(147, 8, num2, &uLocal_111);
-								func_104(194, 8, num2, &uLocal_111);
-								func_104(195, 8, num2, &uLocal_111);
-								func_118(149, 8, num2, &uLocal_111);
+								func_118(146, 8, num2, &uLocal_130);
+								func_104(191, 8, num2, &uLocal_130);
+								func_104(192, 8, num2, &uLocal_130);
+								func_104(193, 8, num2, &uLocal_130);
+								func_118(147, 8, num2, &uLocal_130);
+								func_104(194, 8, num2, &uLocal_130);
+								func_104(195, 8, num2, &uLocal_130);
+								func_118(149, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 20:
-							func_104(205, 8, num2, &uLocal_111);
-							func_118(153, 8, num2, &uLocal_111);
-							func_118(154, 8, num2, &uLocal_111);
-							func_104(206, 8, num2, &uLocal_111);
-						
-							if (*Global_262145.f_36880)
-							{
-								func_118(155, 8, num2, &uLocal_111);
-								func_104(207, 8, num2, &uLocal_111);
-							}
+							func_104(205, 8, num2, &uLocal_130);
+							func_118(153, 8, num2, &uLocal_130);
+							func_118(154, 8, num2, &uLocal_130);
+							func_104(206, 8, num2, &uLocal_130);
 						
 							if (*Global_262145.f_36881)
 							{
-								func_118(156, 8, num2, &uLocal_111);
-								func_104(208, 8, num2, &uLocal_111);
-								func_118(157, 8, num2, &uLocal_111);
+								func_118(155, 8, num2, &uLocal_130);
+								func_104(207, 8, num2, &uLocal_130);
+							}
+						
+							if (*Global_262145.f_36882)
+							{
+								func_118(156, 8, num2, &uLocal_130);
+								func_104(208, 8, num2, &uLocal_130);
+								func_118(157, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 21:
-							func_104(221, 8, num2, &uLocal_111);
-							func_118(158, 8, num2, &uLocal_111);
-							func_104(222, 8, num2, &uLocal_111);
-							func_104(223, 8, num2, &uLocal_111);
-							func_118(159, 8, num2, &uLocal_111);
-							func_118(160, 8, num2, &uLocal_111);
-						
-							if (*Global_262145.f_37222)
-							{
-								func_118(161, 8, num2, &uLocal_111);
-								func_104(224, 8, num2, &uLocal_111);
-							}
-						
-							if (*Global_262145.f_37223)
-								func_118(162, 8, num2, &uLocal_111);
-						
-							if (*Global_262145.f_37224)
-								func_118(163, 8, num2, &uLocal_111);
+							func_104(221, 8, num2, &uLocal_130);
+							func_118(158, 8, num2, &uLocal_130);
+							func_104(222, 8, num2, &uLocal_130);
+							func_104(223, 8, num2, &uLocal_130);
+							func_118(159, 8, num2, &uLocal_130);
+							func_118(160, 8, num2, &uLocal_130);
 						
 							if (*Global_262145.f_37225)
 							{
-								func_118(164, 8, num2, &uLocal_111);
-								func_104(225, 8, num2, &uLocal_111);
+								func_118(161, 8, num2, &uLocal_130);
+								func_104(224, 8, num2, &uLocal_130);
+							}
+						
+							if (*Global_262145.f_37226)
+								func_118(162, 8, num2, &uLocal_130);
+						
+							if (*Global_262145.f_37227)
+								func_118(163, 8, num2, &uLocal_130);
+						
+							if (*Global_262145.f_37228)
+							{
+								func_118(164, 8, num2, &uLocal_130);
+								func_104(225, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 22:
-							func_82(60, 8, num2, &uLocal_111);
-							func_82(12, 8, num2, &uLocal_111);
-							func_82(56, 8, num2, &uLocal_111);
-							func_82(55, 8, num2, &uLocal_111);
-							func_82(25, 8, num2, &uLocal_111);
-							func_82(34, 8, num2, &uLocal_111);
-							func_82(45, 8, num2, &uLocal_111);
-							func_82(48, 8, num2, &uLocal_111);
-							func_82(49, 8, num2, &uLocal_111);
-							func_82(65, 8, num2, &uLocal_111);
-							func_82(46, 8, num2, &uLocal_111);
-							func_82(9, 8, num2, &uLocal_111);
+							func_118(167, 8, num2, &uLocal_130);
+							func_104(236, 8, num2, &uLocal_130);
+							func_118(168, 8, num2, &uLocal_130);
+							func_118(169, 8, num2, &uLocal_130);
+							func_104(237, 8, num2, &uLocal_130);
+							func_104(238, 8, num2, &uLocal_130);
+							func_104(239, 8, num2, &uLocal_130);
+							break;
+					
+						case 23:
+							func_82(60, 8, num2, &uLocal_130);
+							func_82(12, 8, num2, &uLocal_130);
+							func_82(56, 8, num2, &uLocal_130);
+							func_82(55, 8, num2, &uLocal_130);
+							func_82(25, 8, num2, &uLocal_130);
+							func_82(34, 8, num2, &uLocal_130);
+							func_82(45, 8, num2, &uLocal_130);
+							func_82(48, 8, num2, &uLocal_130);
+							func_82(49, 8, num2, &uLocal_130);
+							func_82(65, 8, num2, &uLocal_130);
+							func_82(46, 8, num2, &uLocal_130);
+							func_82(9, 8, num2, &uLocal_130);
 							break;
 					}
 					break;
@@ -3165,122 +3214,122 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_118(48, 8, num2, &uLocal_111);
-							func_118(14, 8, num2, &uLocal_111);
-							func_118(25, 8, num2, &uLocal_111);
-							func_118(26, 8, num2, &uLocal_111);
-							func_118(15, 8, num2, &uLocal_111);
-							func_118(22, 8, num2, &uLocal_111);
-							func_118(27, 8, num2, &uLocal_111);
-							func_118(21, 8, num2, &uLocal_111);
-							func_118(11, 8, num2, &uLocal_111);
-							func_118(62, 8, num2, &uLocal_111);
-							func_118(23, 8, num2, &uLocal_111);
-							func_118(0, 8, num2, &uLocal_111);
+							func_118(48, 8, num2, &uLocal_130);
+							func_118(14, 8, num2, &uLocal_130);
+							func_118(25, 8, num2, &uLocal_130);
+							func_118(26, 8, num2, &uLocal_130);
+							func_118(15, 8, num2, &uLocal_130);
+							func_118(22, 8, num2, &uLocal_130);
+							func_118(27, 8, num2, &uLocal_130);
+							func_118(21, 8, num2, &uLocal_130);
+							func_118(11, 8, num2, &uLocal_130);
+							func_118(62, 8, num2, &uLocal_130);
+							func_118(23, 8, num2, &uLocal_130);
+							func_118(0, 8, num2, &uLocal_130);
 							break;
 					
 						case 1:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(34, 8, num2, &uLocal_111);
-								func_104(3, 8, num2, &uLocal_111);
-								func_118(33, 8, num2, &uLocal_111);
-								func_104(8, 8, num2, &uLocal_111);
-								func_118(180, 8, num2, &uLocal_111);
-								func_118(181, 8, num2, &uLocal_111);
-								func_118(182, 8, num2, &uLocal_111);
-								func_118(171, 8, num2, &uLocal_111);
-								func_118(175, 8, num2, &uLocal_111);
+								func_118(34, 8, num2, &uLocal_130);
+								func_104(3, 8, num2, &uLocal_130);
+								func_118(33, 8, num2, &uLocal_130);
+								func_104(8, 8, num2, &uLocal_130);
+								func_118(185, 8, num2, &uLocal_130);
+								func_118(186, 8, num2, &uLocal_130);
+								func_118(187, 8, num2, &uLocal_130);
+								func_118(176, 8, num2, &uLocal_130);
+								func_118(180, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 2:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(183, 8, num2, &uLocal_111);
-								func_118(67, 8, num2, &uLocal_111);
-								func_104(25, 8, num2, &uLocal_111);
-								func_104(26, 8, num2, &uLocal_111);
+								func_118(188, 8, num2, &uLocal_130);
+								func_118(67, 8, num2, &uLocal_130);
+								func_104(25, 8, num2, &uLocal_130);
+								func_104(26, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 5:
-							if (!uLocal_111.f_1[0])
-								func_118(178, 8, num2, &uLocal_111);
+							if (!uLocal_130.f_1[0])
+								func_118(183, 8, num2, &uLocal_130);
 							break;
 					
 						case 9:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(34, 8, num2, &uLocal_111);
-								func_104(35, 8, num2, &uLocal_111);
-								func_104(36, 8, num2, &uLocal_111);
-								func_104(37, 8, num2, &uLocal_111);
-								func_104(38, 8, num2, &uLocal_111);
-								func_104(39, 8, num2, &uLocal_111);
-								func_104(40, 8, num2, &uLocal_111);
-								func_104(41, 8, num2, &uLocal_111);
-								func_104(42, 8, num2, &uLocal_111);
-								func_104(43, 8, num2, &uLocal_111);
-								func_104(44, 8, num2, &uLocal_111);
-								func_104(45, 8, num2, &uLocal_111);
+								func_104(34, 8, num2, &uLocal_130);
+								func_104(35, 8, num2, &uLocal_130);
+								func_104(36, 8, num2, &uLocal_130);
+								func_104(37, 8, num2, &uLocal_130);
+								func_104(38, 8, num2, &uLocal_130);
+								func_104(39, 8, num2, &uLocal_130);
+								func_104(40, 8, num2, &uLocal_130);
+								func_104(41, 8, num2, &uLocal_130);
+								func_104(42, 8, num2, &uLocal_130);
+								func_104(43, 8, num2, &uLocal_130);
+								func_104(44, 8, num2, &uLocal_130);
+								func_104(45, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 11:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(81, 8, num2, &uLocal_111);
-								func_118(94, 8, num2, &uLocal_111);
-								func_118(95, 8, num2, &uLocal_111);
-								func_104(82, 8, num2, &uLocal_111);
-								func_104(83, 8, num2, &uLocal_111);
-								func_118(96, 8, num2, &uLocal_111);
-								func_104(84, 8, num2, &uLocal_111);
-								func_104(85, 8, num2, &uLocal_111);
-								func_118(97, 8, num2, &uLocal_111);
-								func_104(86, 8, num2, &uLocal_111);
-								func_104(87, 8, num2, &uLocal_111);
-								func_104(88, 8, num2, &uLocal_111);
+								func_104(81, 8, num2, &uLocal_130);
+								func_118(94, 8, num2, &uLocal_130);
+								func_118(95, 8, num2, &uLocal_130);
+								func_104(82, 8, num2, &uLocal_130);
+								func_104(83, 8, num2, &uLocal_130);
+								func_118(96, 8, num2, &uLocal_130);
+								func_104(84, 8, num2, &uLocal_130);
+								func_104(85, 8, num2, &uLocal_130);
+								func_118(97, 8, num2, &uLocal_130);
+								func_104(86, 8, num2, &uLocal_130);
+								func_104(87, 8, num2, &uLocal_130);
+								func_104(88, 8, num2, &uLocal_130);
 							}
 							break;
 					
 						case 13:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
 								if (!Global_262145.f_24374)
-									func_104(110, 8, num2, &uLocal_111);
+									func_104(110, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_29307)
-									func_118(100, 8, num2, &uLocal_111);
+								if (Global_262145.f_29308)
+									func_118(100, 8, num2, &uLocal_130);
 							}
 							break;
 					
-						case 22:
-							if (!uLocal_111.f_1[0])
+						case 23:
+							if (!uLocal_130.f_1[0])
 							{
-								func_82(10, 8, num2, &uLocal_111);
-								func_82(11, 8, num2, &uLocal_111);
-								func_82(87, 8, num2, &uLocal_111);
-								func_82(89, 8, num2, &uLocal_111);
-								type = PV_COMP_HEAD;
+								func_82(10, 8, num2, &uLocal_130);
+								func_82(11, 8, num2, &uLocal_130);
+								func_82(87, 8, num2, &uLocal_130);
+								func_82(89, 8, num2, &uLocal_130);
+								hash = 0;
 							
 								if (_STAT_GET_PACKED_BOOL(3608, -1))
-									type = PV_COMP_BERD;
+									hash = 1;
 							
-								func_65("CLO_LTS_T_0", "CLO_LTS_TD_0", "Elitas_Tshirt", "MPTshirtAwardLTS", PV_COMP_BERD, type, -1, 1, &uLocal_111, 235, 189);
-								func_62(0, &uLocal_111);
-								func_62(1, &uLocal_111);
-								func_62(2, &uLocal_111);
-								type = PV_COMP_HEAD;
+								func_65("CLO_LTS_T_0", "CLO_LTS_TD_0", "Elitas_Tshirt", "MPTshirtAwardLTS", 1, hash, -1, 1, &uLocal_130, 249, 194);
+								func_62(0, &uLocal_130);
+								func_62(1, &uLocal_130);
+								func_62(2, &uLocal_130);
+								hash = 0;
 							
 								if (func_53(4))
-									type = PV_COMP_BERD;
+									hash = 1;
 							
-								func_65("CLO_HST_A_4", "CLO_HST_AD_5", "CantTouchThis", "MPTShirtAwards2", PV_COMP_BERD, type, -1, 1, &uLocal_111, 235, 189);
-								func_62(5, &uLocal_111);
-								func_62(7, &uLocal_111);
-								func_62(6, &uLocal_111);
+								func_65("CLO_HST_A_4", "CLO_HST_AD_5", "CantTouchThis", "MPTShirtAwards2", 1, hash, -1, 1, &uLocal_130, 249, 194);
+								func_62(5, &uLocal_130);
+								func_62(7, &uLocal_130);
+								func_62(6, &uLocal_130);
 							}
 							break;
 					}
@@ -3290,52 +3339,52 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_118(16, 8, num2, &uLocal_111);
-							func_118(45, 8, num2, &uLocal_111);
-							func_118(43, 8, num2, &uLocal_111);
-							func_118(46, 8, num2, &uLocal_111);
-							func_118(44, 8, num2, &uLocal_111);
-							func_118(30, 8, num2, &uLocal_111);
-							func_104(2, 8, num2, &uLocal_111);
-							func_118(39, 8, num2, &uLocal_111);
-							func_118(38, 8, num2, &uLocal_111);
-							func_104(3, 8, num2, &uLocal_111);
-							func_118(42, 8, num2, &uLocal_111);
-							func_118(36, 8, num2, &uLocal_111);
+							func_118(16, 8, num2, &uLocal_130);
+							func_118(45, 8, num2, &uLocal_130);
+							func_118(43, 8, num2, &uLocal_130);
+							func_118(46, 8, num2, &uLocal_130);
+							func_118(44, 8, num2, &uLocal_130);
+							func_118(30, 8, num2, &uLocal_130);
+							func_104(2, 8, num2, &uLocal_130);
+							func_118(39, 8, num2, &uLocal_130);
+							func_118(38, 8, num2, &uLocal_130);
+							func_104(3, 8, num2, &uLocal_130);
+							func_118(42, 8, num2, &uLocal_130);
+							func_118(36, 8, num2, &uLocal_130);
 							break;
 					
 						case 1:
-							!uLocal_111.f_1[0];
+							!uLocal_130.f_1[0];
 							break;
 					
 						case 9:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(46, 8, num2, &uLocal_111);
-								func_104(47, 8, num2, &uLocal_111);
-								func_104(48, 8, num2, &uLocal_111);
-								func_104(49, 8, num2, &uLocal_111);
+								func_104(46, 8, num2, &uLocal_130);
+								func_104(47, 8, num2, &uLocal_130);
+								func_104(48, 8, num2, &uLocal_130);
+								func_104(49, 8, num2, &uLocal_130);
 							}
 							break;
 					
-						case 22:
-							func_62(8, &uLocal_111);
-							type = PV_COMP_HEAD;
+						case 23:
+							func_62(8, &uLocal_130);
+							hash = 0;
 						
 							if (func_53(9))
-								type = PV_COMP_BERD;
+								hash = 1;
 						
-							func_65("CLO_HST_A_9", "CLO_HST_AD_9", "Showroom", "MPTShirtAwards2", PV_COMP_BERD, type, -1, 1, &uLocal_111, 235, 189);
-							func_65("CHR_HST_A_0", "CHR_HST_AD_0", "SportMod", "MPAwardMods", func_52(171, 5, 0), func_50(171, -1), -1, 1, &uLocal_111, 235, 189);
-							func_65("CHR_HST_A_1", "CHR_HST_AD_1", "LowriderMod", "MPAwardMods", func_52(172, 5, 0), func_50(172, -1), -1, 1, &uLocal_111, 235, 189);
-							func_65("CHR_HST_A_2", "CHR_HST_AD_2", "OffroadMod", "MPAwardMods", func_52(174, 5, 0), func_50(174, -1), -1, 1, &uLocal_111, 235, 189);
-							func_65("CHR_HST_A_3", "CHR_HST_AD_3", "HighendMod", "MPAwardMods", func_52(165, 5, 0), func_50(165, -1), -1, 1, &uLocal_111, 235, 189);
-							func_65("CHR_HST_A_4", "CHR_HST_AD_4", "TunerMod", "MPAwardMods", func_52(166, 5, 0), func_50(166, -1), -1, 1, &uLocal_111, 235, 189);
-							func_65("CHR_HST_A_5", "CHR_HST_AD_5", "BikeMod", "MPAwardMods", func_52(176, 5, 0), func_50(176, -1), -1, 1, &uLocal_111, 235, 189);
-							func_65("CHR_HST_A_6", "CHR_HST_AD_6", "SUVMod", "MPAwardMods", func_52(180, 5, 0), func_50(180, -1), -1, 1, &uLocal_111, 235, 189);
-							func_65("CHR_HST_A_7", "CHR_HST_AD_7", "MuscleMod", "MPAwardMods", func_52(181, 5, 0), func_50(181, -1), -1, 1, &uLocal_111, 235, 189);
-							func_62(34, &uLocal_111);
-							func_65("CLO_S1M_DEC_25", "CLO_S1M_D_24_25" /*Complete all the Lowriders Lamar missions.*/, "BennyTshirt01", "MPTShirtAwards4", PV_COMP_ACCS, type, -1, 1, &uLocal_111, 235, 189);
+							func_65("CLO_HST_A_9", "CLO_HST_AD_9", "Showroom", "MPTShirtAwards2", 1, hash, -1, 1, &uLocal_130, 249, 194);
+							func_65("CHR_HST_A_0", "CHR_HST_AD_0", "SportMod", "MPAwardMods", func_52(176, 5, 0), func_50(176, -1), -1, 1, &uLocal_130, 249, 194);
+							func_65("CHR_HST_A_1", "CHR_HST_AD_1", "LowriderMod", "MPAwardMods", func_52(177, 5, 0), func_50(177, -1), -1, 1, &uLocal_130, 249, 194);
+							func_65("CHR_HST_A_2", "CHR_HST_AD_2", "OffroadMod", "MPAwardMods", func_52(179, 5, 0), func_50(179, -1), -1, 1, &uLocal_130, 249, 194);
+							func_65("CHR_HST_A_3", "CHR_HST_AD_3", "HighendMod", "MPAwardMods", func_52(170, 5, 0), func_50(170, -1), -1, 1, &uLocal_130, 249, 194);
+							func_65("CHR_HST_A_4", "CHR_HST_AD_4", "TunerMod", "MPAwardMods", func_52(171, 5, 0), func_50(171, -1), -1, 1, &uLocal_130, 249, 194);
+							func_65("CHR_HST_A_5", "CHR_HST_AD_5", "BikeMod", "MPAwardMods", func_52(181, 5, 0), func_50(181, -1), -1, 1, &uLocal_130, 249, 194);
+							func_65("CHR_HST_A_6", "CHR_HST_AD_6", "SUVMod", "MPAwardMods", func_52(185, 5, 0), func_50(185, -1), -1, 1, &uLocal_130, 249, 194);
+							func_65("CHR_HST_A_7", "CHR_HST_AD_7", "MuscleMod", "MPAwardMods", func_52(186, 5, 0), func_50(186, -1), -1, 1, &uLocal_130, 249, 194);
+							func_62(34, &uLocal_130);
+							func_65("CLO_S1M_DEC_25", "CLO_S1M_D_24_25" /*Complete all the Lowriders Lamar missions.*/, "BennyTshirt01", "MPTShirtAwards4", 8, hash, -1, 1, &uLocal_130, 249, 194);
 							break;
 					}
 					break;
@@ -3344,36 +3393,36 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_104(15, 8, num2, &uLocal_111);
-							func_104(4, 8, num2, &uLocal_111);
-							func_104(5, 8, num2, &uLocal_111);
-							func_104(7, 8, num2, &uLocal_111);
-							func_104(6, 8, num2, &uLocal_111);
-							func_118(29, 8, num2, &uLocal_111);
-							func_118(28, 8, num2, &uLocal_111);
-							func_118(20, 8, num2, &uLocal_111);
-							func_104(0, 8, num2, &uLocal_111);
-							func_104(8, 8, num2, &uLocal_111);
-							func_118(61, 8, num2, &uLocal_111);
-							func_70(3, 8, num2, &uLocal_111);
+							func_104(15, 8, num2, &uLocal_130);
+							func_104(4, 8, num2, &uLocal_130);
+							func_104(5, 8, num2, &uLocal_130);
+							func_104(7, 8, num2, &uLocal_130);
+							func_104(6, 8, num2, &uLocal_130);
+							func_118(29, 8, num2, &uLocal_130);
+							func_118(28, 8, num2, &uLocal_130);
+							func_118(20, 8, num2, &uLocal_130);
+							func_104(0, 8, num2, &uLocal_130);
+							func_104(8, 8, num2, &uLocal_130);
+							func_118(61, 8, num2, &uLocal_130);
+							func_70(3, 8, num2, &uLocal_130);
 							break;
 					
-						case 22:
-							if (!uLocal_111.f_1[0])
+						case 23:
+							if (!uLocal_130.f_1[0])
 							{
 								if (func_49(2934, -1) == 1)
 								{
-									type = PV_COMP_ACCS;
+									hash = 8;
 								}
 								else
 								{
-									type = func_42(0);
+									hash = func_42(0);
 								
-									if (type > PV_COMP_HEAD)
-										type = type - 1;
+									if (hash > 0)
+										hash = hash - 1;
 								}
 							
-								func_65("CLO_S1M_DEC_24", "CLO_S1M_D_24_25" /*Complete all the Lowriders Lamar missions.*/, "BennyTshirt02", "MPTShirtAwards4", PV_COMP_ACCS, type, -1, 1, &uLocal_111, 235, 189);
+								func_65("CLO_S1M_DEC_24", "CLO_S1M_D_24_25" /*Complete all the Lowriders Lamar missions.*/, "BennyTshirt02", "MPTShirtAwards4", 8, hash, -1, 1, &uLocal_130, 249, 194);
 							}
 							break;
 					}
@@ -3383,18 +3432,18 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_104(22, 8, num2, &uLocal_111);
-							func_104(17, 8, num2, &uLocal_111);
-							func_104(18, 8, num2, &uLocal_111);
-							func_70(2, 8, num2, &uLocal_111);
-							func_70(0, 8, num2, &uLocal_111);
-							func_104(16, 8, num2, &uLocal_111);
-							func_104(12, 8, num2, &uLocal_111);
-							func_104(13, 8, num2, &uLocal_111);
-							func_118(55, 8, num2, &uLocal_111);
-							func_118(56, 8, num2, &uLocal_111);
-							func_118(53, 8, num2, &uLocal_111);
-							func_104(20, 8, num2, &uLocal_111);
+							func_104(22, 8, num2, &uLocal_130);
+							func_104(17, 8, num2, &uLocal_130);
+							func_104(18, 8, num2, &uLocal_130);
+							func_70(2, 8, num2, &uLocal_130);
+							func_70(0, 8, num2, &uLocal_130);
+							func_104(16, 8, num2, &uLocal_130);
+							func_104(12, 8, num2, &uLocal_130);
+							func_104(13, 8, num2, &uLocal_130);
+							func_118(55, 8, num2, &uLocal_130);
+							func_118(56, 8, num2, &uLocal_130);
+							func_118(53, 8, num2, &uLocal_130);
+							func_104(20, 8, num2, &uLocal_130);
 							break;
 					}
 					break;
@@ -3403,18 +3452,18 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_104(10, 8, num2, &uLocal_111);
-							func_104(21, 8, num2, &uLocal_111);
-							func_118(60, 8, num2, &uLocal_111);
-							func_104(11, 8, num2, &uLocal_111);
-							func_118(51, 8, num2, &uLocal_111);
-							func_118(52, 8, num2, &uLocal_111);
-							func_118(59, 8, num2, &uLocal_111);
-							func_118(58, 8, num2, &uLocal_111);
-							func_104(14, 8, num2, &uLocal_111);
-							func_118(54, 8, num2, &uLocal_111);
-							func_118(57, 8, num2, &uLocal_111);
-							func_118(47, 8, num2, &uLocal_111);
+							func_104(10, 8, num2, &uLocal_130);
+							func_104(21, 8, num2, &uLocal_130);
+							func_118(60, 8, num2, &uLocal_130);
+							func_104(11, 8, num2, &uLocal_130);
+							func_118(51, 8, num2, &uLocal_130);
+							func_118(52, 8, num2, &uLocal_130);
+							func_118(59, 8, num2, &uLocal_130);
+							func_118(58, 8, num2, &uLocal_130);
+							func_104(14, 8, num2, &uLocal_130);
+							func_118(54, 8, num2, &uLocal_130);
+							func_118(57, 8, num2, &uLocal_130);
+							func_118(47, 8, num2, &uLocal_130);
 							break;
 					}
 					break;
@@ -3423,20 +3472,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(23, 8, num2, &uLocal_111);
-								func_118(49, 8, num2, &uLocal_111);
-								func_118(171, 8, num2, &uLocal_111);
-								func_118(172, 8, num2, &uLocal_111);
-								func_118(173, 8, num2, &uLocal_111);
-								func_118(174, 8, num2, &uLocal_111);
-								func_118(175, 8, num2, &uLocal_111);
-								func_118(165, 8, num2, &uLocal_111);
-								func_118(166, 8, num2, &uLocal_111);
-								func_118(167, 8, num2, &uLocal_111);
-								func_118(168, 8, num2, &uLocal_111);
-								func_104(227, 8, num2, &uLocal_111);
+								func_104(23, 8, num2, &uLocal_130);
+								func_118(49, 8, num2, &uLocal_130);
+								func_118(176, 8, num2, &uLocal_130);
+								func_118(177, 8, num2, &uLocal_130);
+								func_118(178, 8, num2, &uLocal_130);
+								func_118(179, 8, num2, &uLocal_130);
+								func_118(180, 8, num2, &uLocal_130);
+								func_118(170, 8, num2, &uLocal_130);
+								func_118(171, 8, num2, &uLocal_130);
+								func_118(172, 8, num2, &uLocal_130);
+								func_118(173, 8, num2, &uLocal_130);
+								func_104(241, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3446,20 +3495,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(170, 8, num2, &uLocal_111);
-								func_104(226, 8, num2, &uLocal_111);
-								func_118(176, 8, num2, &uLocal_111);
-								func_104(230, 8, num2, &uLocal_111);
-								func_118(177, 8, num2, &uLocal_111);
-								func_118(178, 8, num2, &uLocal_111);
-								func_118(179, 8, num2, &uLocal_111);
-								func_118(180, 8, num2, &uLocal_111);
-								func_118(181, 8, num2, &uLocal_111);
-								func_118(182, 8, num2, &uLocal_111);
-								func_104(231, 8, num2, &uLocal_111);
-								func_118(183, 8, num2, &uLocal_111);
+								func_118(175, 8, num2, &uLocal_130);
+								func_104(240, 8, num2, &uLocal_130);
+								func_118(181, 8, num2, &uLocal_130);
+								func_104(244, 8, num2, &uLocal_130);
+								func_118(182, 8, num2, &uLocal_130);
+								func_118(183, 8, num2, &uLocal_130);
+								func_118(184, 8, num2, &uLocal_130);
+								func_118(185, 8, num2, &uLocal_130);
+								func_118(186, 8, num2, &uLocal_130);
+								func_118(187, 8, num2, &uLocal_130);
+								func_104(245, 8, num2, &uLocal_130);
+								func_118(188, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3469,23 +3518,23 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(229, 8, num2, &uLocal_111);
-								func_88(12, 8, num2, &uLocal_111);
-								func_88(13, 8, num2, &uLocal_111);
-								func_88(14, 8, num2, &uLocal_111);
-								func_88(15, 8, num2, &uLocal_111);
-								func_88(16, 8, num2, &uLocal_111);
-								func_88(17, 8, num2, &uLocal_111);
-								func_88(18, 8, num2, &uLocal_111);
-								func_88(19, 8, num2, &uLocal_111);
+								func_104(243, 8, num2, &uLocal_130);
+								func_88(12, 8, num2, &uLocal_130);
+								func_88(13, 8, num2, &uLocal_130);
+								func_88(14, 8, num2, &uLocal_130);
+								func_88(15, 8, num2, &uLocal_130);
+								func_88(16, 8, num2, &uLocal_130);
+								func_88(17, 8, num2, &uLocal_130);
+								func_88(18, 8, num2, &uLocal_130);
+								func_88(19, 8, num2, &uLocal_130);
 							
 								if (!Global_262145.f_9173)
 								{
-									func_118(67, 8, num2, &uLocal_111);
-									func_104(25, 8, num2, &uLocal_111);
-									func_104(26, 8, num2, &uLocal_111);
+									func_118(67, 8, num2, &uLocal_130);
+									func_104(25, 8, num2, &uLocal_130);
+									func_104(26, 8, num2, &uLocal_130);
 								}
 							}
 							break;
@@ -3496,23 +3545,23 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_88(21, 8, num2, &uLocal_111);
+								func_88(21, 8, num2, &uLocal_130);
 							
 								if (func_126() || func_125() || MISC::IS_PC_VERSION())
-									func_88(20, 8, num2, &uLocal_111);
+									func_88(20, 8, num2, &uLocal_130);
 							
-								func_88(1, 8, num2, &uLocal_111);
-								func_88(2, 8, num2, &uLocal_111);
-								func_88(6, 8, num2, &uLocal_111);
-								func_88(3, 8, num2, &uLocal_111);
-								func_88(7, 8, num2, &uLocal_111);
-								func_88(8, 8, num2, &uLocal_111);
-								func_88(4, 8, num2, &uLocal_111);
-								func_88(9, 8, num2, &uLocal_111);
-								func_88(10, 8, num2, &uLocal_111);
-								func_88(5, 8, num2, &uLocal_111);
+								func_88(1, 8, num2, &uLocal_130);
+								func_88(2, 8, num2, &uLocal_130);
+								func_88(6, 8, num2, &uLocal_130);
+								func_88(3, 8, num2, &uLocal_130);
+								func_88(7, 8, num2, &uLocal_130);
+								func_88(8, 8, num2, &uLocal_130);
+								func_88(4, 8, num2, &uLocal_130);
+								func_88(9, 8, num2, &uLocal_130);
+								func_88(10, 8, num2, &uLocal_130);
+								func_88(5, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3522,31 +3571,31 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_88(11, 8, num2, &uLocal_111);
-								func_118(188, 8, num2, &uLocal_111);
-								func_104(232, 8, num2, &uLocal_111);
-								func_104(233, 8, num2, &uLocal_111);
+								func_88(11, 8, num2, &uLocal_130);
+								func_118(193, 8, num2, &uLocal_130);
+								func_104(246, 8, num2, &uLocal_130);
+								func_104(247, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23925 == true)
-									func_118(184, 8, num2, &uLocal_111);
+								if (Global_262145.f_23925 == 1)
+									func_118(189, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23927 == true)
-									func_118(185, 8, num2, &uLocal_111);
+								if (Global_262145.f_23927 == 1)
+									func_118(190, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23926 == true)
-									func_118(186, 8, num2, &uLocal_111);
+								if (Global_262145.f_23926 == 1)
+									func_118(191, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23928 == true)
-									func_118(187, 8, num2, &uLocal_111);
+								if (Global_262145.f_23928 == 1)
+									func_118(192, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_23925 == true && Global_262145.f_23927 == true && Global_262145.f_23926 == true && Global_262145.f_23928 == true)
-									func_104(234, 8, num2, &uLocal_111);
+								if (Global_262145.f_23925 == 1 && Global_262145.f_23927 == 1 && Global_262145.f_23926 == 1 && Global_262145.f_23928 == 1)
+									func_104(248, 8, num2, &uLocal_130);
 							
-								func_118(86, 8, num2, &uLocal_111);
-								func_118(85, 8, num2, &uLocal_111);
-								func_118(84, 8, num2, &uLocal_111);
+								func_118(86, 8, num2, &uLocal_130);
+								func_118(85, 8, num2, &uLocal_130);
+								func_118(84, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3556,20 +3605,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(83, 8, num2, &uLocal_111);
-								func_118(82, 8, num2, &uLocal_111);
-								func_118(81, 8, num2, &uLocal_111);
-								func_118(80, 8, num2, &uLocal_111);
-								func_118(79, 8, num2, &uLocal_111);
-								func_118(78, 8, num2, &uLocal_111);
-								func_118(77, 8, num2, &uLocal_111);
-								func_118(76, 8, num2, &uLocal_111);
-								func_118(75, 8, num2, &uLocal_111);
-								func_118(74, 8, num2, &uLocal_111);
-								func_118(73, 8, num2, &uLocal_111);
-								func_118(72, 8, num2, &uLocal_111);
+								func_118(83, 8, num2, &uLocal_130);
+								func_118(82, 8, num2, &uLocal_130);
+								func_118(81, 8, num2, &uLocal_130);
+								func_118(80, 8, num2, &uLocal_130);
+								func_118(79, 8, num2, &uLocal_130);
+								func_118(78, 8, num2, &uLocal_130);
+								func_118(77, 8, num2, &uLocal_130);
+								func_118(76, 8, num2, &uLocal_130);
+								func_118(75, 8, num2, &uLocal_130);
+								func_118(74, 8, num2, &uLocal_130);
+								func_118(73, 8, num2, &uLocal_130);
+								func_118(72, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3579,20 +3628,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(52, 8, num2, &uLocal_111);
-								func_104(51, 8, num2, &uLocal_111);
-								func_118(71, 8, num2, &uLocal_111);
-								func_118(70, 8, num2, &uLocal_111);
-								func_104(50, 8, num2, &uLocal_111);
-								func_104(30, 8, num2, &uLocal_111);
-								func_104(31, 8, num2, &uLocal_111);
-								func_104(32, 8, num2, &uLocal_111);
-								func_104(33, 8, num2, &uLocal_111);
-								func_104(34, 8, num2, &uLocal_111);
-								func_104(35, 8, num2, &uLocal_111);
-								func_104(36, 8, num2, &uLocal_111);
+								func_104(52, 8, num2, &uLocal_130);
+								func_104(51, 8, num2, &uLocal_130);
+								func_118(71, 8, num2, &uLocal_130);
+								func_118(70, 8, num2, &uLocal_130);
+								func_104(50, 8, num2, &uLocal_130);
+								func_104(30, 8, num2, &uLocal_130);
+								func_104(31, 8, num2, &uLocal_130);
+								func_104(32, 8, num2, &uLocal_130);
+								func_104(33, 8, num2, &uLocal_130);
+								func_104(34, 8, num2, &uLocal_130);
+								func_104(35, 8, num2, &uLocal_130);
+								func_104(36, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3602,20 +3651,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(37, 8, num2, &uLocal_111);
-								func_104(38, 8, num2, &uLocal_111);
-								func_104(39, 8, num2, &uLocal_111);
-								func_104(40, 8, num2, &uLocal_111);
-								func_104(41, 8, num2, &uLocal_111);
-								func_104(42, 8, num2, &uLocal_111);
-								func_104(43, 8, num2, &uLocal_111);
-								func_104(44, 8, num2, &uLocal_111);
-								func_104(45, 8, num2, &uLocal_111);
-								func_104(46, 8, num2, &uLocal_111);
-								func_104(47, 8, num2, &uLocal_111);
-								func_104(48, 8, num2, &uLocal_111);
+								func_104(37, 8, num2, &uLocal_130);
+								func_104(38, 8, num2, &uLocal_130);
+								func_104(39, 8, num2, &uLocal_130);
+								func_104(40, 8, num2, &uLocal_130);
+								func_104(41, 8, num2, &uLocal_130);
+								func_104(42, 8, num2, &uLocal_130);
+								func_104(43, 8, num2, &uLocal_130);
+								func_104(44, 8, num2, &uLocal_130);
+								func_104(45, 8, num2, &uLocal_130);
+								func_104(46, 8, num2, &uLocal_130);
+								func_104(47, 8, num2, &uLocal_130);
+								func_104(48, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3625,20 +3674,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
-								func_104(49, 8, num2, &uLocal_111);
+							if (!uLocal_130.f_1[0])
+								func_104(49, 8, num2, &uLocal_130);
 						
-							func_104(53, 8, num2, &uLocal_111);
-							func_104(54, 8, num2, &uLocal_111);
-							func_104(55, 8, num2, &uLocal_111);
-							func_104(56, 8, num2, &uLocal_111);
-							func_104(57, 8, num2, &uLocal_111);
-							func_104(58, 8, num2, &uLocal_111);
-							func_104(59, 8, num2, &uLocal_111);
-							func_104(62, 8, num2, &uLocal_111);
-							func_104(60, 8, num2, &uLocal_111);
-							func_104(61, 8, num2, &uLocal_111);
-							func_118(87, 8, num2, &uLocal_111);
+							func_104(53, 8, num2, &uLocal_130);
+							func_104(54, 8, num2, &uLocal_130);
+							func_104(55, 8, num2, &uLocal_130);
+							func_104(56, 8, num2, &uLocal_130);
+							func_104(57, 8, num2, &uLocal_130);
+							func_104(58, 8, num2, &uLocal_130);
+							func_104(59, 8, num2, &uLocal_130);
+							func_104(62, 8, num2, &uLocal_130);
+							func_104(60, 8, num2, &uLocal_130);
+							func_104(61, 8, num2, &uLocal_130);
+							func_118(87, 8, num2, &uLocal_130);
 							break;
 					}
 					break;
@@ -3647,18 +3696,18 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_118(88, 8, num2, &uLocal_111);
-							func_118(89, 8, num2, &uLocal_111);
-							func_118(90, 8, num2, &uLocal_111);
-							func_118(91, 8, num2, &uLocal_111);
-							func_118(92, 8, num2, &uLocal_111);
-							func_118(93, 8, num2, &uLocal_111);
-							func_118(94, 8, num2, &uLocal_111);
-							func_118(95, 8, num2, &uLocal_111);
-							func_118(96, 8, num2, &uLocal_111);
-							func_118(97, 8, num2, &uLocal_111);
-							func_104(63, 8, num2, &uLocal_111);
-							func_104(64, 8, num2, &uLocal_111);
+							func_118(88, 8, num2, &uLocal_130);
+							func_118(89, 8, num2, &uLocal_130);
+							func_118(90, 8, num2, &uLocal_130);
+							func_118(91, 8, num2, &uLocal_130);
+							func_118(92, 8, num2, &uLocal_130);
+							func_118(93, 8, num2, &uLocal_130);
+							func_118(94, 8, num2, &uLocal_130);
+							func_118(95, 8, num2, &uLocal_130);
+							func_118(96, 8, num2, &uLocal_130);
+							func_118(97, 8, num2, &uLocal_130);
+							func_104(63, 8, num2, &uLocal_130);
+							func_104(64, 8, num2, &uLocal_130);
 							break;
 					}
 					break;
@@ -3667,18 +3716,18 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_104(65, 8, num2, &uLocal_111);
-							func_104(66, 8, num2, &uLocal_111);
-							func_104(67, 8, num2, &uLocal_111);
-							func_104(68, 8, num2, &uLocal_111);
-							func_104(69, 8, num2, &uLocal_111);
-							func_104(70, 8, num2, &uLocal_111);
-							func_104(71, 8, num2, &uLocal_111);
-							func_104(72, 8, num2, &uLocal_111);
-							func_104(73, 8, num2, &uLocal_111);
-							func_104(74, 8, num2, &uLocal_111);
-							func_104(75, 8, num2, &uLocal_111);
-							func_104(76, 8, num2, &uLocal_111);
+							func_104(65, 8, num2, &uLocal_130);
+							func_104(66, 8, num2, &uLocal_130);
+							func_104(67, 8, num2, &uLocal_130);
+							func_104(68, 8, num2, &uLocal_130);
+							func_104(69, 8, num2, &uLocal_130);
+							func_104(70, 8, num2, &uLocal_130);
+							func_104(71, 8, num2, &uLocal_130);
+							func_104(72, 8, num2, &uLocal_130);
+							func_104(73, 8, num2, &uLocal_130);
+							func_104(74, 8, num2, &uLocal_130);
+							func_104(75, 8, num2, &uLocal_130);
+							func_104(76, 8, num2, &uLocal_130);
 							break;
 					}
 					break;
@@ -3687,18 +3736,18 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							func_104(77, 8, num2, &uLocal_111);
-							func_104(78, 8, num2, &uLocal_111);
-							func_104(79, 8, num2, &uLocal_111);
-							func_104(80, 8, num2, &uLocal_111);
-							func_104(81, 8, num2, &uLocal_111);
-							func_104(82, 8, num2, &uLocal_111);
-							func_104(83, 8, num2, &uLocal_111);
-							func_104(84, 8, num2, &uLocal_111);
-							func_104(85, 8, num2, &uLocal_111);
-							func_104(86, 8, num2, &uLocal_111);
-							func_104(87, 8, num2, &uLocal_111);
-							func_104(88, 8, num2, &uLocal_111);
+							func_104(77, 8, num2, &uLocal_130);
+							func_104(78, 8, num2, &uLocal_130);
+							func_104(79, 8, num2, &uLocal_130);
+							func_104(80, 8, num2, &uLocal_130);
+							func_104(81, 8, num2, &uLocal_130);
+							func_104(82, 8, num2, &uLocal_130);
+							func_104(83, 8, num2, &uLocal_130);
+							func_104(84, 8, num2, &uLocal_130);
+							func_104(85, 8, num2, &uLocal_130);
+							func_104(86, 8, num2, &uLocal_130);
+							func_104(87, 8, num2, &uLocal_130);
+							func_104(88, 8, num2, &uLocal_130);
 							break;
 					}
 					break;
@@ -3707,24 +3756,24 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								if (Global_262145.f_28865)
+								if (Global_262145.f_28866)
 								{
-									func_104(89, 8, num2, &uLocal_111);
-									func_104(90, 8, num2, &uLocal_111);
-									func_104(92, 8, num2, &uLocal_111);
-									func_104(91, 8, num2, &uLocal_111);
-									func_104(94, 8, num2, &uLocal_111);
-									func_104(93, 8, num2, &uLocal_111);
+									func_104(89, 8, num2, &uLocal_130);
+									func_104(90, 8, num2, &uLocal_130);
+									func_104(92, 8, num2, &uLocal_130);
+									func_104(91, 8, num2, &uLocal_130);
+									func_104(94, 8, num2, &uLocal_130);
+									func_104(93, 8, num2, &uLocal_130);
 								}
 							
-								func_104(95, 8, num2, &uLocal_111);
-								func_104(96, 8, num2, &uLocal_111);
-								func_118(106, 8, num2, &uLocal_111);
-								func_104(97, 8, num2, &uLocal_111);
-								func_104(98, 8, num2, &uLocal_111);
-								func_104(99, 8, num2, &uLocal_111);
+								func_104(95, 8, num2, &uLocal_130);
+								func_104(96, 8, num2, &uLocal_130);
+								func_118(106, 8, num2, &uLocal_130);
+								func_104(97, 8, num2, &uLocal_130);
+								func_104(98, 8, num2, &uLocal_130);
+								func_104(99, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3734,20 +3783,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(100, 8, num2, &uLocal_111);
-								func_104(101, 8, num2, &uLocal_111);
-								func_104(102, 8, num2, &uLocal_111);
-								func_104(103, 8, num2, &uLocal_111);
-								func_104(104, 8, num2, &uLocal_111);
-								func_104(105, 8, num2, &uLocal_111);
-								func_118(105, 8, num2, &uLocal_111);
-								func_104(106, 8, num2, &uLocal_111);
-								func_104(107, 8, num2, &uLocal_111);
-								func_104(108, 8, num2, &uLocal_111);
-								func_118(101, 8, num2, &uLocal_111);
-								func_104(111, 8, num2, &uLocal_111);
+								func_104(100, 8, num2, &uLocal_130);
+								func_104(101, 8, num2, &uLocal_130);
+								func_104(102, 8, num2, &uLocal_130);
+								func_104(103, 8, num2, &uLocal_130);
+								func_104(104, 8, num2, &uLocal_130);
+								func_104(105, 8, num2, &uLocal_130);
+								func_118(105, 8, num2, &uLocal_130);
+								func_104(106, 8, num2, &uLocal_130);
+								func_104(107, 8, num2, &uLocal_130);
+								func_104(108, 8, num2, &uLocal_130);
+								func_118(101, 8, num2, &uLocal_130);
+								func_104(111, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3757,33 +3806,33 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(99, 8, num2, &uLocal_111);
-								func_104(112, 8, num2, &uLocal_111);
+								func_118(99, 8, num2, &uLocal_130);
+								func_104(112, 8, num2, &uLocal_130);
 							
 								if (!Global_262145.f_24373)
-									func_118(104, 8, num2, &uLocal_111);
+									func_118(104, 8, num2, &uLocal_130);
 							
 								if (!Global_262145.f_24375)
 								{
-									func_104(109, 8, num2, &uLocal_111);
-									func_118(103, 8, num2, &uLocal_111);
+									func_104(109, 8, num2, &uLocal_130);
+									func_118(103, 8, num2, &uLocal_130);
 								}
 							
 								if (!Global_262145.f_24374)
 								{
-									func_104(110, 8, num2, &uLocal_111);
-									func_118(102, 8, num2, &uLocal_111);
+									func_104(110, 8, num2, &uLocal_130);
+									func_118(102, 8, num2, &uLocal_130);
 								}
 							
-								if (Global_262145.f_29307)
-									func_118(100, 8, num2, &uLocal_111);
+								if (Global_262145.f_29308)
+									func_118(100, 8, num2, &uLocal_130);
 							
-								func_104(113, 8, num2, &uLocal_111);
-								func_118(107, 8, num2, &uLocal_111);
-								func_118(108, 8, num2, &uLocal_111);
-								func_118(109, 8, num2, &uLocal_111);
+								func_104(113, 8, num2, &uLocal_130);
+								func_118(107, 8, num2, &uLocal_130);
+								func_118(108, 8, num2, &uLocal_130);
+								func_118(109, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3793,20 +3842,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(110, 8, num2, &uLocal_111);
-								func_118(111, 8, num2, &uLocal_111);
-								func_118(112, 8, num2, &uLocal_111);
-								func_118(113, 8, num2, &uLocal_111);
-								func_104(114, 8, num2, &uLocal_111);
-								func_118(114, 8, num2, &uLocal_111);
-								func_104(116, 8, num2, &uLocal_111);
-								func_104(117, 8, num2, &uLocal_111);
-								func_104(118, 8, num2, &uLocal_111);
-								func_104(119, 8, num2, &uLocal_111);
-								func_104(120, 8, num2, &uLocal_111);
-								func_104(122, 8, num2, &uLocal_111);
+								func_118(110, 8, num2, &uLocal_130);
+								func_118(111, 8, num2, &uLocal_130);
+								func_118(112, 8, num2, &uLocal_130);
+								func_118(113, 8, num2, &uLocal_130);
+								func_104(114, 8, num2, &uLocal_130);
+								func_118(114, 8, num2, &uLocal_130);
+								func_104(116, 8, num2, &uLocal_130);
+								func_104(117, 8, num2, &uLocal_130);
+								func_104(118, 8, num2, &uLocal_130);
+								func_104(119, 8, num2, &uLocal_130);
+								func_104(120, 8, num2, &uLocal_130);
+								func_104(122, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3816,30 +3865,30 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								if (Global_262145.f_30446[0] != 0f)
-									func_104(115, 8, num2, &uLocal_111);
+								if (Global_262145.f_30447[0] != 0f)
+									func_104(115, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_30446[6] != 0f)
-									func_104(121, 8, num2, &uLocal_111);
+								if (Global_262145.f_30447[6] != 0f)
+									func_104(121, 8, num2, &uLocal_130);
 							
-								func_118(115, 8, num2, &uLocal_111);
+								func_118(115, 8, num2, &uLocal_130);
 							
-								if (Global_262145.f_30389)
+								if (Global_262145.f_30390)
 								{
-									func_118(116, 8, num2, &uLocal_111);
-									func_104(123, 8, num2, &uLocal_111);
-									func_104(124, 8, num2, &uLocal_111);
-									func_104(125, 8, num2, &uLocal_111);
-									func_104(126, 8, num2, &uLocal_111);
+									func_118(116, 8, num2, &uLocal_130);
+									func_104(123, 8, num2, &uLocal_130);
+									func_104(124, 8, num2, &uLocal_130);
+									func_104(125, 8, num2, &uLocal_130);
+									func_104(126, 8, num2, &uLocal_130);
 								}
 							
-								func_104(127, 8, num2, &uLocal_111);
-								func_104(128, 8, num2, &uLocal_111);
-								func_104(129, 8, num2, &uLocal_111);
-								func_104(130, 8, num2, &uLocal_111);
-								func_104(131, 8, num2, &uLocal_111);
+								func_104(127, 8, num2, &uLocal_130);
+								func_104(128, 8, num2, &uLocal_130);
+								func_104(129, 8, num2, &uLocal_130);
+								func_104(130, 8, num2, &uLocal_130);
+								func_104(131, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3849,20 +3898,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(132, 8, num2, &uLocal_111);
-								func_104(133, 8, num2, &uLocal_111);
-								func_104(134, 8, num2, &uLocal_111);
-								func_104(140, 8, num2, &uLocal_111);
-								func_104(135, 8, num2, &uLocal_111);
-								func_104(141, 8, num2, &uLocal_111);
-								func_104(136, 8, num2, &uLocal_111);
-								func_104(142, 8, num2, &uLocal_111);
-								func_118(117, 8, num2, &uLocal_111);
-								func_118(118, 8, num2, &uLocal_111);
-								func_104(137, 8, num2, &uLocal_111);
-								func_104(138, 8, num2, &uLocal_111);
+								func_104(132, 8, num2, &uLocal_130);
+								func_104(133, 8, num2, &uLocal_130);
+								func_104(134, 8, num2, &uLocal_130);
+								func_104(140, 8, num2, &uLocal_130);
+								func_104(135, 8, num2, &uLocal_130);
+								func_104(141, 8, num2, &uLocal_130);
+								func_104(136, 8, num2, &uLocal_130);
+								func_104(142, 8, num2, &uLocal_130);
+								func_118(117, 8, num2, &uLocal_130);
+								func_118(118, 8, num2, &uLocal_130);
+								func_104(137, 8, num2, &uLocal_130);
+								func_104(138, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3872,20 +3921,20 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(139, 8, num2, &uLocal_111);
-								func_118(119, 8, num2, &uLocal_111);
-								func_104(143, 8, num2, &uLocal_111);
-								func_104(144, 8, num2, &uLocal_111);
-								func_104(145, 8, num2, &uLocal_111);
-								func_104(146, 8, num2, &uLocal_111);
-								func_118(120, 8, num2, &uLocal_111);
-								func_104(147, 8, num2, &uLocal_111);
-								func_104(148, 8, num2, &uLocal_111);
-								func_118(121, 8, num2, &uLocal_111);
-								func_104(149, 8, num2, &uLocal_111);
-								func_104(150, 8, num2, &uLocal_111);
+								func_104(139, 8, num2, &uLocal_130);
+								func_118(119, 8, num2, &uLocal_130);
+								func_104(143, 8, num2, &uLocal_130);
+								func_104(144, 8, num2, &uLocal_130);
+								func_104(145, 8, num2, &uLocal_130);
+								func_104(146, 8, num2, &uLocal_130);
+								func_118(120, 8, num2, &uLocal_130);
+								func_104(147, 8, num2, &uLocal_130);
+								func_104(148, 8, num2, &uLocal_130);
+								func_118(121, 8, num2, &uLocal_130);
+								func_104(149, 8, num2, &uLocal_130);
+								func_104(150, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3895,35 +3944,35 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(122, 8, num2, &uLocal_111);
-								func_104(151, 8, num2, &uLocal_111);
-							
-								if (*Global_262145.f_33431)
-									func_118(123, 8, num2, &uLocal_111);
+								func_118(122, 8, num2, &uLocal_130);
+								func_104(151, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_33432)
-									func_118(124, 8, num2, &uLocal_111);
+									func_118(123, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_33433)
-									func_118(125, 8, num2, &uLocal_111);
+									func_118(124, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_33434)
+									func_118(125, 8, num2, &uLocal_130);
+							
+								if (*Global_262145.f_33435)
 								{
-									func_104(152, 8, num2, &uLocal_111);
-									func_104(153, 8, num2, &uLocal_111);
-									func_104(154, 8, num2, &uLocal_111);
-									func_104(155, 8, num2, &uLocal_111);
+									func_104(152, 8, num2, &uLocal_130);
+									func_104(153, 8, num2, &uLocal_130);
+									func_104(154, 8, num2, &uLocal_130);
+									func_104(155, 8, num2, &uLocal_130);
 								}
 							
 								if (func_127())
-									func_118(126, 8, num2, &uLocal_111);
+									func_118(126, 8, num2, &uLocal_130);
 							
-								if (*Global_262145.f_33434)
+								if (*Global_262145.f_33435)
 								{
-									func_104(156, 8, num2, &uLocal_111);
-									func_104(157, 8, num2, &uLocal_111);
+									func_104(156, 8, num2, &uLocal_130);
+									func_104(157, 8, num2, &uLocal_130);
 								}
 							}
 							break;
@@ -3934,28 +3983,28 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								if (*Global_262145.f_33435)
+								if (*Global_262145.f_33436)
 								{
-									func_118(127, 8, num2, &uLocal_111);
-									func_104(158, 8, num2, &uLocal_111);
+									func_118(127, 8, num2, &uLocal_130);
+									func_104(158, 8, num2, &uLocal_130);
 								}
 							
-								func_104(159, 8, num2, &uLocal_111);
-								func_104(160, 8, num2, &uLocal_111);
-								func_104(162, 8, num2, &uLocal_111);
-								func_104(164, 8, num2, &uLocal_111);
-								func_104(165, 8, num2, &uLocal_111);
-								func_118(128, 8, num2, &uLocal_111);
-								func_118(129, 8, num2, &uLocal_111);
-								func_118(130, 8, num2, &uLocal_111);
-							
-								if (*Global_262145.f_35054)
-									func_104(166, 8, num2, &uLocal_111);
+								func_104(159, 8, num2, &uLocal_130);
+								func_104(160, 8, num2, &uLocal_130);
+								func_104(162, 8, num2, &uLocal_130);
+								func_104(164, 8, num2, &uLocal_130);
+								func_104(165, 8, num2, &uLocal_130);
+								func_118(128, 8, num2, &uLocal_130);
+								func_118(129, 8, num2, &uLocal_130);
+								func_118(130, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35055)
-									func_104(167, 8, num2, &uLocal_111);
+									func_104(166, 8, num2, &uLocal_130);
+							
+								if (*Global_262145.f_35056)
+									func_104(167, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -3965,37 +4014,37 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_118(131, 8, num2, &uLocal_111);
-								func_118(132, 8, num2, &uLocal_111);
+								func_118(131, 8, num2, &uLocal_130);
+								func_118(132, 8, num2, &uLocal_130);
+							
+								if (*Global_262145.f_35282)
+									func_104(163, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35281)
-									func_104(163, 8, num2, &uLocal_111);
-							
-								if (*Global_262145.f_35280)
-									func_104(161, 8, num2, &uLocal_111);
-							
-								if (*Global_262145.f_35056)
-									func_104(168, 8, num2, &uLocal_111);
+									func_104(161, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35057)
-									func_104(169, 8, num2, &uLocal_111);
+									func_104(168, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35058)
-									func_104(170, 8, num2, &uLocal_111);
+									func_104(169, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35059)
-									func_104(171, 8, num2, &uLocal_111);
+									func_104(170, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35060)
-									func_104(172, 8, num2, &uLocal_111);
+									func_104(171, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35061)
-									func_104(173, 8, num2, &uLocal_111);
+									func_104(172, 8, num2, &uLocal_130);
 							
-								func_104(174, 8, num2, &uLocal_111);
-								func_104(175, 8, num2, &uLocal_111);
+								if (*Global_262145.f_35062)
+									func_104(173, 8, num2, &uLocal_130);
+							
+								func_104(174, 8, num2, &uLocal_130);
+								func_104(175, 8, num2, &uLocal_130);
 							}
 							break;
 					}
@@ -4008,27 +4057,27 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								func_104(176, 8, num2, &uLocal_111);
-								func_104(177, 8, num2, &uLocal_111);
-								func_104(178, 8, num2, &uLocal_111);
-								func_104(179, 8, num2, &uLocal_111);
-								func_118(133, 8, num2, &uLocal_111);
-								func_118(134, 8, num2, &uLocal_111);
-								func_118(135, 8, num2, &uLocal_111);
-								func_118(136, 8, num2, &uLocal_111);
-							
-								if (*Global_262145.f_35583)
-									func_118(137, 8, num2, &uLocal_111);
+								func_104(176, 8, num2, &uLocal_130);
+								func_104(177, 8, num2, &uLocal_130);
+								func_104(178, 8, num2, &uLocal_130);
+								func_104(179, 8, num2, &uLocal_130);
+								func_118(133, 8, num2, &uLocal_130);
+								func_118(134, 8, num2, &uLocal_130);
+								func_118(135, 8, num2, &uLocal_130);
+								func_118(136, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35584)
-									func_118(138, 8, num2, &uLocal_111);
+									func_118(137, 8, num2, &uLocal_130);
 							
 								if (*Global_262145.f_35585)
+									func_118(138, 8, num2, &uLocal_130);
+							
+								if (*Global_262145.f_35586)
 								{
-									func_104(180, 8, num2, &uLocal_111);
-									func_104(181, 8, num2, &uLocal_111);
+									func_104(180, 8, num2, &uLocal_130);
+									func_104(181, 8, num2, &uLocal_130);
 								}
 							}
 							break;
@@ -4039,169 +4088,196 @@ void func_15(var uParam0) // Position - 0xE97 (3735)
 					switch (uParam0->f_6)
 					{
 						case 0:
-							if (!uLocal_111.f_1[0])
+							if (!uLocal_130.f_1[0])
 							{
-								if (*Global_262145.f_35585)
+								if (*Global_262145.f_35586)
 								{
-									func_118(139, 8, num2, &uLocal_111);
-									func_118(140, 8, num2, &uLocal_111);
+									func_118(139, 8, num2, &uLocal_130);
+									func_118(140, 8, num2, &uLocal_130);
 								}
 							
-								if (*Global_262145.f_35581)
+								if (*Global_262145.f_35582)
 								{
-									func_118(141, 8, num2, &uLocal_111);
-									func_104(182, 8, num2, &uLocal_111);
+									func_118(141, 8, num2, &uLocal_130);
+									func_104(182, 8, num2, &uLocal_130);
 								}
 							
-								func_104(183, 8, num2, &uLocal_111);
-								func_104(184, 8, num2, &uLocal_111);
-								func_104(185, 8, num2, &uLocal_111);
-								func_104(186, 8, num2, &uLocal_111);
-								func_104(187, 8, num2, &uLocal_111);
-								func_118(142, 8, num2, &uLocal_111);
-								func_118(143, 8, num2, &uLocal_111);
-								func_118(144, 8, num2, &uLocal_111);
+								func_104(183, 8, num2, &uLocal_130);
+								func_104(184, 8, num2, &uLocal_130);
+								func_104(185, 8, num2, &uLocal_130);
+								func_104(186, 8, num2, &uLocal_130);
+								func_104(187, 8, num2, &uLocal_130);
+								func_118(142, 8, num2, &uLocal_130);
+								func_118(143, 8, num2, &uLocal_130);
+								func_118(144, 8, num2, &uLocal_130);
 							}
 							break;
 					}
 					break;
 			
 				case 31:
-					func_118(145, 8, num2, &uLocal_111);
+					func_118(145, 8, num2, &uLocal_130);
 				
-					if (*Global_262145.f_36112)
+					if (*Global_262145.f_36113)
 					{
-						func_104(188, 8, num2, &uLocal_111);
-						func_104(189, 8, num2, &uLocal_111);
-						func_104(190, 8, num2, &uLocal_111);
-						func_118(146, 8, num2, &uLocal_111);
-						func_104(191, 8, num2, &uLocal_111);
-						func_104(192, 8, num2, &uLocal_111);
-						func_104(193, 8, num2, &uLocal_111);
-						func_118(147, 8, num2, &uLocal_111);
-						func_104(194, 8, num2, &uLocal_111);
-						func_104(195, 8, num2, &uLocal_111);
-						func_118(149, 8, num2, &uLocal_111);
+						func_104(188, 8, num2, &uLocal_130);
+						func_104(189, 8, num2, &uLocal_130);
+						func_104(190, 8, num2, &uLocal_130);
+						func_118(146, 8, num2, &uLocal_130);
+						func_104(191, 8, num2, &uLocal_130);
+						func_104(192, 8, num2, &uLocal_130);
+						func_104(193, 8, num2, &uLocal_130);
+						func_118(147, 8, num2, &uLocal_130);
+						func_104(194, 8, num2, &uLocal_130);
+						func_104(195, 8, num2, &uLocal_130);
+						func_118(149, 8, num2, &uLocal_130);
 					}
 					break;
 			
 				case 32:
-					func_104(196, 8, num2, &uLocal_111);
-					func_118(150, 8, num2, &uLocal_111);
-					func_104(197, 8, num2, &uLocal_111);
-					func_104(198, 8, num2, &uLocal_111);
-					func_104(199, 8, num2, &uLocal_111);
-					func_104(200, 8, num2, &uLocal_111);
-					func_104(201, 8, num2, &uLocal_111);
-					func_104(202, 8, num2, &uLocal_111);
-					func_104(203, 8, num2, &uLocal_111);
-					func_118(151, 8, num2, &uLocal_111);
-					func_118(152, 8, num2, &uLocal_111);
-					func_104(204, 8, num2, &uLocal_111);
+					func_104(196, 8, num2, &uLocal_130);
+					func_118(150, 8, num2, &uLocal_130);
+					func_104(197, 8, num2, &uLocal_130);
+					func_104(198, 8, num2, &uLocal_130);
+					func_104(199, 8, num2, &uLocal_130);
+					func_104(200, 8, num2, &uLocal_130);
+					func_104(201, 8, num2, &uLocal_130);
+					func_104(202, 8, num2, &uLocal_130);
+					func_104(203, 8, num2, &uLocal_130);
+					func_118(151, 8, num2, &uLocal_130);
+					func_118(152, 8, num2, &uLocal_130);
+					func_104(204, 8, num2, &uLocal_130);
 					break;
 			
 				case 33:
-					func_104(205, 8, num2, &uLocal_111);
-					func_118(153, 8, num2, &uLocal_111);
-					func_118(154, 8, num2, &uLocal_111);
-					func_104(206, 8, num2, &uLocal_111);
-				
-					if (*Global_262145.f_36880)
-					{
-						func_118(155, 8, num2, &uLocal_111);
-						func_104(207, 8, num2, &uLocal_111);
-					}
+					func_104(205, 8, num2, &uLocal_130);
+					func_118(153, 8, num2, &uLocal_130);
+					func_118(154, 8, num2, &uLocal_130);
+					func_104(206, 8, num2, &uLocal_130);
 				
 					if (*Global_262145.f_36881)
 					{
-						func_118(156, 8, num2, &uLocal_111);
-						func_104(208, 8, num2, &uLocal_111);
-						func_118(157, 8, num2, &uLocal_111);
+						func_118(155, 8, num2, &uLocal_130);
+						func_104(207, 8, num2, &uLocal_130);
 					}
 				
-					func_104(209, 8, num2, &uLocal_111);
-					func_104(210, 8, num2, &uLocal_111);
-					func_104(211, 8, num2, &uLocal_111);
+					if (*Global_262145.f_36882)
+					{
+						func_118(156, 8, num2, &uLocal_130);
+						func_104(208, 8, num2, &uLocal_130);
+						func_118(157, 8, num2, &uLocal_130);
+					}
+				
+					func_104(209, 8, num2, &uLocal_130);
+					func_104(210, 8, num2, &uLocal_130);
+					func_104(211, 8, num2, &uLocal_130);
 					break;
 			
 				case 34:
-					func_104(212, 8, num2, &uLocal_111);
-					func_104(213, 8, num2, &uLocal_111);
-					func_104(214, 8, num2, &uLocal_111);
-					func_104(215, 8, num2, &uLocal_111);
-					func_104(216, 8, num2, &uLocal_111);
-					func_104(217, 8, num2, &uLocal_111);
-					func_104(218, 8, num2, &uLocal_111);
-					func_104(219, 8, num2, &uLocal_111);
-					func_104(220, 8, num2, &uLocal_111);
-					func_104(221, 8, num2, &uLocal_111);
-					func_118(158, 8, num2, &uLocal_111);
-					func_104(222, 8, num2, &uLocal_111);
+					func_104(212, 8, num2, &uLocal_130);
+					func_104(213, 8, num2, &uLocal_130);
+					func_104(214, 8, num2, &uLocal_130);
+					func_104(215, 8, num2, &uLocal_130);
+					func_104(216, 8, num2, &uLocal_130);
+					func_104(217, 8, num2, &uLocal_130);
+					func_104(218, 8, num2, &uLocal_130);
+					func_104(219, 8, num2, &uLocal_130);
+					func_104(220, 8, num2, &uLocal_130);
+					func_104(221, 8, num2, &uLocal_130);
+					func_118(158, 8, num2, &uLocal_130);
+					func_104(222, 8, num2, &uLocal_130);
 					break;
 			
 				case 35:
-					func_104(223, 8, num2, &uLocal_111);
-					func_118(159, 8, num2, &uLocal_111);
-					func_118(160, 8, num2, &uLocal_111);
-				
-					if (*Global_262145.f_37222)
-					{
-						func_118(161, 8, num2, &uLocal_111);
-						func_104(224, 8, num2, &uLocal_111);
-					}
-				
-					if (*Global_262145.f_37223)
-						func_118(162, 8, num2, &uLocal_111);
-				
-					if (*Global_262145.f_37224)
-						func_118(163, 8, num2, &uLocal_111);
+					func_104(223, 8, num2, &uLocal_130);
+					func_118(159, 8, num2, &uLocal_130);
+					func_118(160, 8, num2, &uLocal_130);
 				
 					if (*Global_262145.f_37225)
 					{
-						func_118(164, 8, num2, &uLocal_111);
-						func_104(225, 8, num2, &uLocal_111);
+						func_118(161, 8, num2, &uLocal_130);
+						func_104(224, 8, num2, &uLocal_130);
 					}
+				
+					if (*Global_262145.f_37226)
+						func_118(162, 8, num2, &uLocal_130);
+				
+					if (*Global_262145.f_37227)
+						func_118(163, 8, num2, &uLocal_130);
+				
+					if (*Global_262145.f_37228)
+					{
+						func_118(164, 8, num2, &uLocal_130);
+						func_104(225, 8, num2, &uLocal_130);
+					}
+				
+					func_104(226, 8, num2, &uLocal_130);
+					func_118(165, 8, num2, &uLocal_130);
+					func_104(227, 8, num2, &uLocal_130);
+					break;
+			
+				case 36:
+					func_104(228, 8, num2, &uLocal_130);
+					func_104(229, 8, num2, &uLocal_130);
+					func_104(230, 8, num2, &uLocal_130);
+					func_104(231, 8, num2, &uLocal_130);
+					func_104(232, 8, num2, &uLocal_130);
+					func_104(233, 8, num2, &uLocal_130);
+					func_104(234, 8, num2, &uLocal_130);
+					func_104(235, 8, num2, &uLocal_130);
+					func_118(166, 8, num2, &uLocal_130);
+					func_118(167, 8, num2, &uLocal_130);
+					func_104(236, 8, num2, &uLocal_130);
+					func_118(168, 8, num2, &uLocal_130);
+					break;
+			
+				case 37:
+					func_118(169, 8, num2, &uLocal_130);
+					func_104(237, 8, num2, &uLocal_130);
+					func_104(238, 8, num2, &uLocal_130);
+					func_104(239, 8, num2, &uLocal_130);
 					break;
 			}
 		
-			func_29(&uLocal_111, func_41(&uLocal_111));
-			func_28(1, &uLocal_612);
-			func_27(1, &uLocal_612);
-			func_26(1, &uLocal_612);
-			func_25(0, "HUD_AWDLIST1" /*All Awards*/, &uLocal_612);
-			func_25(1, "HUD_AWDLIST12" /*Victory*/, &uLocal_612);
-			func_25(2, "HUD_AWDLIST3b" /*General*/, &uLocal_612);
-			func_25(3, "HUD_AWDLIST6" /*Crimes*/, &uLocal_612);
-			func_25(4, "HUD_AWDLIST9" /*Vehicle*/, &uLocal_612);
-			func_25(5, "HUD_AWDLIST10" /*Combat*/, &uLocal_612);
-			func_25(6, "HUD_AWDLIST13", &uLocal_612);
-			func_25(7, "HUD_AWD_GANGOP" /*The Doomsday Heist*/, &uLocal_612);
-			func_25(8, "HUD_AWD_NIGHTCLUB" /*After Hours*/, &uLocal_612);
-			func_25(9, "PM_ARENA" /*Arena War*/, &uLocal_612);
-			func_25(10, "AWDGBC_VC" /*The Diamond Casino & Resort*/, &uLocal_612);
-			func_25(11, "FMMC_CH_DN" /*The Diamond Casino Heist*/, &uLocal_612);
+			func_29(&uLocal_130, func_41(&uLocal_130));
+			func_28(1, &uLocal_631);
+			func_27(1, &uLocal_631);
+			func_26(1, &uLocal_631);
+			func_25(0, "HUD_AWDLIST1" /*All Awards*/, &uLocal_631);
+			func_25(1, "HUD_AWDLIST12" /*Victory*/, &uLocal_631);
+			func_25(2, "HUD_AWDLIST3b" /*General*/, &uLocal_631);
+			func_25(3, "HUD_AWDLIST6" /*Crimes*/, &uLocal_631);
+			func_25(4, "HUD_AWDLIST9" /*Vehicle*/, &uLocal_631);
+			func_25(5, "HUD_AWDLIST10" /*Combat*/, &uLocal_631);
+			func_25(6, "HUD_AWDLIST13", &uLocal_631);
+			func_25(7, "HUD_AWD_GANGOP" /*The Doomsday Heist*/, &uLocal_631);
+			func_25(8, "HUD_AWD_NIGHTCLUB" /*After Hours*/, &uLocal_631);
+			func_25(9, "PM_ARENA" /*Arena War*/, &uLocal_631);
+			func_25(10, "AWDGBC_VC" /*The Diamond Casino & Resort*/, &uLocal_631);
+			func_25(11, "FMMC_CH_DN" /*The Diamond Casino Heist*/, &uLocal_631);
 		
-			if (Global_262145.f_28865)
-				func_25(12, "SUM20AWARDPAGE" /*Los Santos Summer Special*/, &uLocal_612);
+			if (Global_262145.f_28866)
+				func_25(12, "SUM20AWARDPAGE" /*Los Santos Summer Special*/, &uLocal_631);
 		
-			func_25(13, "HEISTISLAWDPAGE" /*The Cayo Perico Heist*/, &uLocal_612);
-			func_25(14, "TUNEAWDPAGE" /*Los Santos Tuners*/, &uLocal_612);
-			func_25(15, "FIXAWDPAGE" /*The Contract*/, &uLocal_612);
-			func_25(16, "DLC222AWDPAGE" /*Los Santos Drug Wars*/, &uLocal_612);
-			func_25(17, "DLC223AWDPAGE" /*The Chop Shop*/, &uLocal_612);
-			func_25(18, "DLC124AWDPAGE" /*Bottom Dollar Bounties*/, &uLocal_612);
-			func_25(19, "DLC224AWDPAGE" /*Agents of Sabotage*/, &uLocal_612);
-			func_25(20, "DLC125AWDPAGE" /*Money Fronts*/, &uLocal_612);
-			func_25(21, "DLC225AWDPAGE", &uLocal_612);
-			func_25(22, "HUD_AWDLIST6b" /*Rewards*/, &uLocal_612);
-			func_16(&uLocal_612, func_24(&uLocal_612));
+			func_25(13, "HEISTISLAWDPAGE" /*The Cayo Perico Heist*/, &uLocal_631);
+			func_25(14, "TUNEAWDPAGE" /*Los Santos Tuners*/, &uLocal_631);
+			func_25(15, "FIXAWDPAGE" /*The Contract*/, &uLocal_631);
+			func_25(16, "DLC222AWDPAGE" /*Los Santos Drug Wars*/, &uLocal_631);
+			func_25(17, "DLC223AWDPAGE" /*The Chop Shop*/, &uLocal_631);
+			func_25(18, "DLC124AWDPAGE" /*Bottom Dollar Bounties*/, &uLocal_631);
+			func_25(19, "DLC224AWDPAGE" /*Agents of Sabotage*/, &uLocal_631);
+			func_25(20, "DLC125AWDPAGE" /*Money Fronts*/, &uLocal_631);
+			func_25(21, "DLC225AWDPAGE", &uLocal_631);
+			func_25(22, "DLC126AWDPAGE", &uLocal_631);
+			func_25(23, "HUD_AWDLIST6b" /*Rewards*/, &uLocal_631);
+			func_16(&uLocal_631, func_24(&uLocal_631));
 		}
 	}
 
 	return;
 }
 
-void func_16(var uParam0, int iParam1) // Position - 0x4D58 (19800)
+void func_16(var uParam0, int iParam1) // Position - 0x4F3B (20283) Hash - 0x23261401 ^0x23261401
 {
 	int i;
 	int value;
@@ -4262,7 +4338,7 @@ void func_16(var uParam0, int iParam1) // Position - 0x4D58 (19800)
 	return;
 }
 
-void func_17(var uParam0, int iParam1) // Position - 0x4E78 (20088)
+void func_17(var uParam0, int iParam1) // Position - 0x505B (20571) Hash - 0x95D8A620 ^0x7D84019E
 {
 	if (iParam1 == 1)
 	{
@@ -4286,18 +4362,18 @@ void func_17(var uParam0, int iParam1) // Position - 0x4E78 (20088)
 	return;
 }
 
-void func_18(var uParam0) // Position - 0x4ECB (20171)
+void func_18(var uParam0) // Position - 0x50AE (20654) Hash - 0xB7743C40 ^0xB7743C40
 {
 	uParam0->f_590 = 0;
 	return;
 }
 
-int func_19(var uParam0) // Position - 0x4ED9 (20185)
+int func_19(var uParam0) // Position - 0x50BC (20668) Hash - 0x9BB76AD4 ^0x9BB76AD4
 {
 	return uParam0->f_590;
 }
 
-void func_20(int iParam0) // Position - 0x4EE6 (20198)
+void func_20(int iParam0) // Position - 0x50C9 (20681) Hash - 0x9A867C6D ^0x2F3A2D20
 {
 	if (GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("DISPLAY_DATA_SLOT"))
 	{
@@ -4308,56 +4384,56 @@ void func_20(int iParam0) // Position - 0x4EE6 (20198)
 	return;
 }
 
-void func_21(const char* sParam0) // Position - 0x4F03 (20227)
+void func_21(const char* sParam0) // Position - 0x50E6 (20710) Hash - 0x690E6520 ^0x509C71F3
 {
 	GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_PLAYER_NAME_STRING(sParam0);
 	return;
 }
 
-void func_22(char* sParam0) // Position - 0x4F11 (20241)
+void func_22(char* sParam0) // Position - 0x50F4 (20724) Hash - 0x8E2F5FE2 ^0x29D9D432
 {
 	GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(sParam0);
 	GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 	return;
 }
 
-void func_23(var uParam0) // Position - 0x4F23 (20259)
+void func_23(var uParam0) // Position - 0x5106 (20742) Hash - 0xB7743C40 ^0xB7743C40
 {
 	uParam0->f_589 = 0;
 	return;
 }
 
-int func_24(var uParam0) // Position - 0x4F31 (20273)
+int func_24(var uParam0) // Position - 0x5114 (20756) Hash - 0x9BB76AD4 ^0x9BB76AD4
 {
 	return uParam0->f_589;
 }
 
-void func_25(int iParam0, char* sParam1, var uParam2) // Position - 0x4F3E (20286)
+void func_25(int iParam0, char* sParam1, var uParam2) // Position - 0x5121 (20769) Hash - 0x7F209A56 ^0x37C16EAB
 {
 	TEXT_LABEL_ASSIGN_STRING(&uParam2->f_27[iParam0 /*16*/], sParam1, 64);
 	uParam2->f_1[iParam0] = 1;
 	return;
 }
 
-void func_26(int iParam0, var uParam1) // Position - 0x4F5B (20315)
+void func_26(int iParam0, var uParam1) // Position - 0x513E (20798) Hash - 0x5AAB1292 ^0x5AAB1292
 {
 	uParam1->f_586 = iParam0;
 	return;
 }
 
-void func_27(int iParam0, var uParam1) // Position - 0x4F6A (20330)
+void func_27(int iParam0, var uParam1) // Position - 0x514D (20813) Hash - 0x5AAB1292 ^0x5AAB1292
 {
 	uParam1->f_584 = iParam0;
 	return;
 }
 
-void func_28(int iParam0, var uParam1) // Position - 0x4F79 (20345)
+void func_28(int iParam0, var uParam1) // Position - 0x515C (20828) Hash - 0x5AAB1292 ^0x5AAB1292
 {
 	uParam1->f_585 = iParam0;
 	return;
 }
 
-void func_29(var uParam0, int iParam1) // Position - 0x4F88 (20360)
+void func_29(var uParam0, int iParam1) // Position - 0x516B (20843) Hash - 0x66848661 ^0x66848661
 {
 	int i;
 	int value;
@@ -4463,7 +4539,7 @@ void func_29(var uParam0, int iParam1) // Position - 0x4F88 (20360)
 	return;
 }
 
-void func_30(var uParam0, int iParam1) // Position - 0x5171 (20849)
+void func_30(var uParam0, int iParam1) // Position - 0x5354 (21332) Hash - 0x525DF8A1 ^0xD9F50F05
 {
 	if (iParam1 == 1)
 	{
@@ -4484,18 +4560,18 @@ void func_30(var uParam0, int iParam1) // Position - 0x5171 (20849)
 	return;
 }
 
-void func_31(var uParam0) // Position - 0x51BB (20923)
+void func_31(var uParam0) // Position - 0x539E (21406) Hash - 0xB7743C40 ^0xB7743C40
 {
 	uParam0->f_462 = 0;
 	return;
 }
 
-int func_32(var uParam0) // Position - 0x51C9 (20937)
+int func_32(var uParam0) // Position - 0x53AC (21420) Hash - 0x9BB76AD4 ^0x9BB76AD4
 {
 	return uParam0->f_462;
 }
 
-void func_33(var uParam0, int iParam1) // Position - 0x51D6 (20950)
+void func_33(var uParam0, int iParam1) // Position - 0x53B9 (21433) Hash - 0x56C5C12A ^0x64A421CF
 {
 	if (iParam1 == 1)
 	{
@@ -4530,7 +4606,7 @@ void func_33(var uParam0, int iParam1) // Position - 0x51D6 (20950)
 	return;
 }
 
-void func_34(const char* sParam0, int iParam1) // Position - 0x5282 (21122)
+void func_34(const char* sParam0, int iParam1) // Position - 0x5465 (21605) Hash - 0x6196CDAF ^0x684CCAE
 {
 	GRAPHICS::BEGIN_TEXT_COMMAND_SCALEFORM_STRING(sParam0);
 	HUD::ADD_TEXT_COMPONENT_INTEGER(iParam1);
@@ -4538,18 +4614,18 @@ void func_34(const char* sParam0, int iParam1) // Position - 0x5282 (21122)
 	return;
 }
 
-void func_35(var uParam0) // Position - 0x529A (21146)
+void func_35(var uParam0) // Position - 0x547D (21629) Hash - 0xB7743C40 ^0xB7743C40
 {
 	uParam0->f_463 = 0;
 	return;
 }
 
-int func_36(var uParam0) // Position - 0x52A8 (21160)
+int func_36(var uParam0) // Position - 0x548B (21643) Hash - 0x9BB76AD4 ^0x9BB76AD4
 {
 	return uParam0->f_463;
 }
 
-BOOL func_37(const char* sParam0) // Position - 0x52B5 (21173)
+BOOL func_37(const char* sParam0) // Position - 0x5498 (21656) Hash - 0x248A4E2A ^0x1005B04A
 {
 	if (MISC::IS_STRING_NULL(sParam0))
 		return true;
@@ -4559,7 +4635,7 @@ BOOL func_37(const char* sParam0) // Position - 0x52B5 (21173)
 	return false;
 }
 
-char* func_38(int iParam0) // Position - 0x52EF (21231)
+char* func_38(int iParam0) // Position - 0x54D2 (21714) Hash - 0xCCAD7FDD ^0xD3B0ECD0
 {
 	switch (iParam0)
 	{
@@ -4579,7 +4655,7 @@ char* func_38(int iParam0) // Position - 0x52EF (21231)
 	return "";
 }
 
-BOOL func_39(var uParam0) // Position - 0x5342 (21314)
+BOOL func_39(var uParam0) // Position - 0x5525 (21797) Hash - 0x7C63AA24 ^0xEACEB229
 {
 	int i;
 
@@ -4600,71 +4676,71 @@ BOOL func_39(var uParam0) // Position - 0x5342 (21314)
 	return true;
 }
 
-void func_40(var uParam0) // Position - 0x539E (21406)
+void func_40(var uParam0) // Position - 0x5581 (21889) Hash - 0xB7743C40 ^0xB7743C40
 {
 	uParam0->f_460 = 0;
 	return;
 }
 
-int func_41(var uParam0) // Position - 0x53AC (21420)
+int func_41(var uParam0) // Position - 0x558F (21903) Hash - 0x9BB76AD4 ^0x9BB76AD4
 {
 	return uParam0->f_460;
 }
 
-ePedComponentType func_42(int iParam0) // Position - 0x53B9 (21433)
+Hash func_42(int iParam0) // Position - 0x559C (21916) Hash - 0xF57393DD ^0xF57393DD
 {
-	ePedComponentType type;
+	Hash hash;
 
-	if (Global_1945114[iParam0 /*8*/] == PV_COMP_INVALID)
+	if (Global_1945508[iParam0 /*8*/] == -1)
 	{
-		type = func_49(func_48(iParam0), -1);
+		hash = func_49(func_48(iParam0), -1);
 	
-		if (type == -1)
+		if (hash == -1)
 		{
 			func_43(iParam0, 0);
-			type = 0;
+			hash = 0;
 		}
 	
-		Global_1945114[iParam0 /*8*/] = type;
+		Global_1945508[iParam0 /*8*/] = hash;
 	}
 
-	return Global_1945114[iParam0 /*8*/];
+	return Global_1945508[iParam0 /*8*/];
 }
 
-void func_43(int iParam0, ePedComponentType epctParam1) // Position - 0x53FC (21500)
+void func_43(int iParam0, Hash hParam1) // Position - 0x55DF (21983) Hash - 0xB2B490B ^0xB2B490B
 {
-	Global_1945114[iParam0 /*8*/] = epctParam1;
-	func_44(func_48(iParam0), epctParam1, -1);
+	Global_1945508[iParam0 /*8*/] = hParam1;
+	func_44(func_48(iParam0), hParam1, -1);
 	return;
 }
 
-void func_44(int iParam0, ePedComponentType epctParam1, int iParam2) // Position - 0x541B (21531)
+void func_44(int iParam0, Hash hParam1, int iParam2) // Position - 0x55FE (22014) Hash - 0xCCFC956D ^0xCCFC956D
 {
-	func_45(iParam0, epctParam1, iParam2, true);
+	func_45(iParam0, hParam1, iParam2, true);
 	return;
 }
 
-void func_45(int iParam0, ePedComponentType epctParam1, int iParam2, BOOL bParam3) // Position - 0x542E (21550)
+void func_45(int iParam0, Hash hParam1, int iParam2, BOOL bParam3) // Position - 0x5611 (22033) Hash - 0x99A9B13C ^0x8E06869E
 {
 	Hash statName;
 
-	if (iParam0 != 16715)
+	if (iParam0 != 16764)
 	{
 		statName = func_46(iParam0, iParam2);
 	
 		if (statName != 0)
-			STATS::STAT_SET_INT(statName, epctParam1, bParam3);
+			STATS::STAT_SET_INT(statName, hParam1, bParam3);
 	}
 
 	return;
 }
 
-Hash func_46(int iParam0, int iParam1) // Position - 0x545C (21596)
+Hash func_46(int iParam0, int iParam1) // Position - 0x563F (22079) Hash - 0x505A9F99 ^0x8B00E935
 {
 	return STATS::_GET_STAT_HASH_FOR_CHARACTER_STAT(0, iParam0, func_47(iParam1));
 }
 
-int func_47(int iParam0) // Position - 0x5471 (21617)
+int func_47(int iParam0) // Position - 0x5654 (22100) Hash - 0x1A3F3220 ^0x1A3F3220
 {
 	int num;
 	int num2;
@@ -4677,39 +4753,39 @@ int func_47(int iParam0) // Position - 0x5471 (21617)
 	
 		if (num2 > -1)
 		{
-			Global_2741298 = 0;
+			Global_2741491 = 0;
 			num = num2;
 		}
 		else
 		{
 			num = 0;
-			Global_2741298 = 1;
+			Global_2741491 = 1;
 		}
 	}
 
 	return num;
 }
 
-int func_48(int iParam0) // Position - 0x54A5 (21669)
+int func_48(int iParam0) // Position - 0x5688 (22152) Hash - 0x334ABCD8 ^0x488FE82D
 {
 	switch (iParam0)
 	{
 		case 0:
-			return 14767;
+			return 14816;
 	
 		default:
 		
 	}
 
-	return 14767;
+	return 14816;
 }
 
-int func_49(int iParam0, int iParam1) // Position - 0x54C3 (21699)
+int func_49(int iParam0, int iParam1) // Position - 0x56A6 (22182) Hash - 0x744E461C ^0xAEA35C6C
 {
 	Hash statHash;
 	int outValue;
 
-	if (iParam0 != 16715)
+	if (iParam0 != 16764)
 	{
 		statHash = func_46(iParam0, iParam1);
 	
@@ -4720,25 +4796,25 @@ int func_49(int iParam0, int iParam1) // Position - 0x54C3 (21699)
 	return 0;
 }
 
-ePedComponentType func_50(int iParam0, int iParam1) // Position - 0x54F2 (21746)
+int func_50(int iParam0, int iParam1) // Position - 0x56D5 (22229) Hash - 0x5137F6D6 ^0x4CA951A0
 {
 	Hash statHash;
-	ePedComponentType outValue;
+	int outValue;
 
 	statHash = func_51(iParam0, iParam1);
 
 	if (STATS::STAT_GET_INT(statHash, &outValue, -1))
 		return outValue;
 
-	return PV_COMP_HEAD;
+	return 0;
 }
 
-Hash func_51(int iParam0, int iParam1) // Position - 0x5516 (21782)
+Hash func_51(int iParam0, int iParam1) // Position - 0x56F9 (22265) Hash - 0x44FC0648 ^0x78F4F029
 {
 	return STATS::_GET_STAT_HASH_FOR_CHARACTER_STAT(8, iParam0, func_47(iParam1));
 }
 
-ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0x552C (21804)
+int func_52(int iParam0, int iParam1, int iParam2) // Position - 0x570F (22287) Hash - 0x80259D9F ^0x80259D9F
 {
 	iParam2 == 0;
 
@@ -4748,16 +4824,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -4774,16 +4850,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -4800,16 +4876,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -4826,16 +4902,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -4852,13 +4928,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 30;
@@ -4878,16 +4954,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -4904,22 +4980,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 3:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 4:
-					return PV_COMP_LOWR;
+					return 4;
 			
 				case 5:
-					return PV_COMP_HAND;
+					return 5;
 			
 				default:
 					break;
@@ -4930,22 +5006,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 3:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 4:
-					return PV_COMP_LOWR;
+					return 4;
 			
 				case 5:
-					return PV_COMP_HAND;
+					return 5;
 			
 				default:
 					break;
@@ -4956,22 +5032,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 4:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 5:
-					return PV_COMP_LOWR;
+					return 4;
 			
 				default:
 					break;
@@ -4982,22 +5058,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 4:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 5:
-					return PV_COMP_LOWR;
+					return 4;
 			
 				default:
 					break;
@@ -5008,13 +5084,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -5034,13 +5110,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -5060,16 +5136,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5086,16 +5162,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5112,16 +5188,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5138,16 +5214,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5164,16 +5240,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5190,13 +5266,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -5216,13 +5292,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -5242,16 +5318,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5268,13 +5344,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -5294,13 +5370,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -5320,16 +5396,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5346,16 +5422,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5372,16 +5448,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5398,13 +5474,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -5424,13 +5500,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -5450,16 +5526,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5476,16 +5552,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5502,16 +5578,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5528,16 +5604,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5554,13 +5630,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -5580,13 +5656,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -5606,16 +5682,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5632,16 +5708,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5658,16 +5734,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5684,16 +5760,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5710,16 +5786,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5736,16 +5812,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5762,16 +5838,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5788,16 +5864,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5814,16 +5890,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5840,16 +5916,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5866,16 +5942,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5892,16 +5968,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -5918,16 +5994,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5944,16 +6020,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5970,16 +6046,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -5996,13 +6072,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -6022,13 +6098,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 100;
@@ -6048,16 +6124,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -6074,16 +6150,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -6100,10 +6176,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 1000;
@@ -6126,22 +6202,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 3:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 4:
-					return PV_COMP_TEEF;
+					return 7;
 			
 				case 5:
-					return PV_COMP_DECL;
+					return 10;
 			
 				default:
 					break;
@@ -6152,16 +6228,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -6178,16 +6254,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -6204,13 +6280,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 250;
@@ -6230,16 +6306,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -6256,16 +6332,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -6282,16 +6358,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -6308,308 +6384,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
 			
 				case 5:
 					return 50;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 171:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 25;
-			
-				case 5:
-					return 50;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 172:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_DECL;
-			
-				case 3:
-					return 25;
-			
-				case 4:
-					return 50;
-			
-				case 5:
-					return 100;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 173:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_DECL;
-			
-				case 3:
-					return 25;
-			
-				case 4:
-					return 50;
-			
-				case 5:
-					return 100;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 174:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_DECL;
-			
-				case 3:
-					return 25;
-			
-				case 4:
-					return 50;
-			
-				case 5:
-					return 100;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 175:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 15;
-			
-				case 5:
-					return 25;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 165:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 25;
-			
-				case 5:
-					return 50;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 166:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 25;
-			
-				case 5:
-					return 50;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 167:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 15;
-			
-				case 5:
-					return 25;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 168:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 15;
-			
-				case 5:
-					return 25;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 169:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 15;
-			
-				case 5:
-					return 25;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 170:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 15;
-			
-				case 5:
-					return 25;
 			
 				default:
 					break;
@@ -6620,13 +6410,39 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 25;
+			
+				case 5:
+					return 50;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 177:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 10;
 			
 				case 3:
 					return 25;
@@ -6642,43 +6458,17 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			}
 			break;
 	
-		case 177:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 15;
-			
-				case 5:
-					return 25;
-			
-				default:
-					break;
-			}
-			break;
-	
 		case 178:
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -6698,22 +6488,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 10;
 			
 				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
 					return 25;
 			
-				case 5:
+				case 4:
 					return 50;
+			
+				case 5:
+					return 100;
 			
 				default:
 					break;
@@ -6724,22 +6514,178 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
+			
+				case 4:
+					return 15;
+			
+				case 5:
+					return 25;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 170:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
 			
 				case 4:
 					return 25;
 			
 				case 5:
 					return 50;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 171:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 25;
+			
+				case 5:
+					return 50;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 172:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 15;
+			
+				case 5:
+					return 25;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 173:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 15;
+			
+				case 5:
+					return 25;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 174:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 15;
+			
+				case 5:
+					return 25;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 175:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 15;
+			
+				case 5:
+					return 25;
 			
 				default:
 					break;
@@ -6750,22 +6696,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 10;
 			
 				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
 					return 25;
 			
-				case 5:
+				case 4:
 					return 50;
+			
+				case 5:
+					return 100;
 			
 				default:
 					break;
@@ -6776,16 +6722,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -6802,39 +6748,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
-			
-				case 3:
-					return PV_COMP_DECL;
-			
-				case 4:
-					return 15;
-			
-				case 5:
-					return 25;
-			
-				default:
-					break;
-			}
-			break;
-	
-		case 67:
-			switch (iParam1)
-			{
-				case 0:
-					return PV_COMP_HEAD;
-			
-				case 1:
-					return PV_COMP_HEAD;
-			
-				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -6854,22 +6774,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_24934;
+					return 5;
 			
 				case 3:
-					return Global_262145.f_24935;
+					return 10;
 			
 				case 4:
-					return Global_262145.f_24936;
+					return 25;
 			
 				case 5:
-					return Global_262145.f_24937;
+					return 50;
 			
 				default:
 					break;
@@ -6880,22 +6800,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_24934;
+					return 5;
 			
 				case 3:
-					return Global_262145.f_24935;
+					return 10;
 			
 				case 4:
-					return Global_262145.f_24936;
+					return 25;
 			
 				case 5:
-					return Global_262145.f_24937;
+					return 50;
 			
 				default:
 					break;
@@ -6906,22 +6826,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_24934;
+					return 5;
 			
 				case 3:
-					return Global_262145.f_24935;
+					return 10;
 			
 				case 4:
-					return Global_262145.f_24936;
+					return 25;
 			
 				case 5:
-					return Global_262145.f_24937;
+					return 50;
 			
 				default:
 					break;
@@ -6932,10 +6852,88 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 15;
+			
+				case 5:
+					return 25;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 188:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 15;
+			
+				case 5:
+					return 25;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 67:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 10;
+			
+				case 3:
+					return 25;
+			
+				case 4:
+					return 50;
+			
+				case 5:
+					return 100;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 189:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
 			
 				case 2:
 					return Global_262145.f_24934;
@@ -6954,17 +6952,95 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			}
 			break;
 	
-		case 188:
+		case 190:
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return Global_262145.f_24934;
+			
+				case 3:
+					return Global_262145.f_24935;
+			
+				case 4:
+					return Global_262145.f_24936;
+			
+				case 5:
+					return Global_262145.f_24937;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 191:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return Global_262145.f_24934;
+			
+				case 3:
+					return Global_262145.f_24935;
+			
+				case 4:
+					return Global_262145.f_24936;
+			
+				case 5:
+					return Global_262145.f_24937;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 192:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return Global_262145.f_24934;
+			
+				case 3:
+					return Global_262145.f_24935;
+			
+				case 4:
+					return Global_262145.f_24936;
+			
+				case 5:
+					return Global_262145.f_24937;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 193:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
 			
 				case 3:
 					return 25;
@@ -6984,22 +7060,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 4:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 5:
-					return PV_COMP_DECL;
+					return 10;
 			
 				default:
 					break;
@@ -7010,22 +7086,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 4:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 5:
-					return PV_COMP_DECL;
+					return 10;
 			
 				default:
 					break;
@@ -7036,16 +7112,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7062,16 +7138,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7088,16 +7164,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7114,22 +7190,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 4:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 5:
-					return PV_COMP_DECL;
+					return 10;
 			
 				default:
 					break;
@@ -7140,22 +7216,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 4:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 5:
-					return PV_COMP_DECL;
+					return 10;
 			
 				default:
 					break;
@@ -7166,22 +7242,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 4:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 5:
-					return PV_COMP_DECL;
+					return 10;
 			
 				default:
 					break;
@@ -7192,16 +7268,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7218,16 +7294,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7244,16 +7320,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7270,13 +7346,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -7296,13 +7372,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 20;
@@ -7322,10 +7398,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 100000;
@@ -7348,13 +7424,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -7374,10 +7450,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 1000;
@@ -7400,13 +7476,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -7426,16 +7502,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7452,16 +7528,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -7478,16 +7554,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -7504,10 +7580,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 25000;
@@ -7530,13 +7606,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 20;
@@ -7556,22 +7632,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_28295;
-			
-				case 3:
 					return Global_262145.f_28296;
 			
-				case 4:
+				case 3:
 					return Global_262145.f_28297;
 			
-				case 5:
+				case 4:
 					return Global_262145.f_28298;
+			
+				case 5:
+					return Global_262145.f_28299;
 			
 				default:
 					break;
@@ -7582,22 +7658,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_28460;
-			
-				case 3:
 					return Global_262145.f_28461;
 			
-				case 4:
+				case 3:
 					return Global_262145.f_28462;
 			
-				case 5:
+				case 4:
 					return Global_262145.f_28463;
+			
+				case 5:
+					return Global_262145.f_28464;
 			
 				default:
 					break;
@@ -7608,22 +7684,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_28488;
-			
-				case 3:
 					return Global_262145.f_28489;
 			
-				case 4:
+				case 3:
 					return Global_262145.f_28490;
 			
-				case 5:
+				case 4:
 					return Global_262145.f_28491;
+			
+				case 5:
+					return Global_262145.f_28492;
 			
 				default:
 					break;
@@ -7634,22 +7710,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_28492;
-			
-				case 3:
 					return Global_262145.f_28493;
 			
-				case 4:
+				case 3:
 					return Global_262145.f_28494;
 			
-				case 5:
+				case 4:
 					return Global_262145.f_28495;
+			
+				case 5:
+					return Global_262145.f_28496;
 			
 				default:
 					break;
@@ -7660,22 +7736,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_28226;
-			
-				case 3:
 					return Global_262145.f_28227;
 			
-				case 4:
+				case 3:
 					return Global_262145.f_28228;
 			
-				case 5:
+				case 4:
 					return Global_262145.f_28229;
+			
+				case 5:
+					return Global_262145.f_28230;
 			
 				default:
 					break;
@@ -7686,22 +7762,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return Global_262145.f_28464;
-			
-				case 3:
 					return Global_262145.f_28465;
 			
-				case 4:
+				case 3:
 					return Global_262145.f_28466;
 			
-				case 5:
+				case 4:
 					return Global_262145.f_28467;
+			
+				case 5:
+					return Global_262145.f_28468;
 			
 				default:
 					break;
@@ -7712,13 +7788,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 15;
@@ -7738,16 +7814,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -7764,10 +7840,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 50000;
@@ -7790,13 +7866,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 15;
@@ -7816,13 +7892,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 15;
@@ -7842,13 +7918,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 15;
@@ -7868,10 +7944,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 1000000;
@@ -7894,16 +7970,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -7920,13 +7996,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 25;
@@ -7946,16 +8022,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7972,16 +8048,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -7998,16 +8074,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -8024,16 +8100,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -8050,16 +8126,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8076,13 +8152,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 25;
@@ -8102,16 +8178,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8128,10 +8204,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 30;
@@ -8154,13 +8230,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -8180,13 +8256,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 15;
@@ -8206,13 +8282,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 15;
@@ -8232,13 +8308,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 15;
@@ -8258,22 +8334,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 4:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 5:
-					return PV_COMP_HAND;
+					return 5;
 			
 				default:
 					break;
@@ -8284,16 +8360,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8310,16 +8386,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8336,16 +8412,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8362,16 +8438,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8388,22 +8464,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 4:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 5:
-					return PV_COMP_HAND;
+					return 5;
 			
 				default:
 					break;
@@ -8414,13 +8490,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
 					return 15;
@@ -8440,16 +8516,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8466,16 +8542,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8492,16 +8568,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8518,10 +8594,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 250000;
@@ -8544,10 +8620,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 250000;
@@ -8570,16 +8646,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8596,16 +8672,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8622,16 +8698,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8648,10 +8724,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 250000;
@@ -8674,10 +8750,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 250000;
@@ -8700,16 +8776,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8726,16 +8802,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8752,19 +8828,19 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 3:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 4:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 5:
 					return 20;
@@ -8778,16 +8854,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8804,19 +8880,19 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_TEEF;
+					return 7;
 			
 				case 4:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 5:
 					return 15;
@@ -8830,16 +8906,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8856,16 +8932,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 20;
@@ -8882,10 +8958,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 250000;
@@ -8908,10 +8984,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 5000;
@@ -8934,22 +9010,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 4:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 5:
-					return PV_COMP_HAND;
+					return 5;
 			
 				default:
 					break;
@@ -8960,22 +9036,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 4:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 5:
-					return PV_COMP_ACCS;
+					return 8;
 			
 				default:
 					break;
@@ -8986,16 +9062,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -9012,22 +9088,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_BERD;
+					return 1;
 			
 				case 3:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 4:
-					return PV_COMP_UPPR;
+					return 3;
 			
 				case 5:
-					return PV_COMP_LOWR;
+					return 4;
 			
 				default:
 					break;
@@ -9038,16 +9114,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -9064,10 +9140,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 250000;
@@ -9090,10 +9166,10 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
 					return 50000;
@@ -9116,16 +9192,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -9142,16 +9218,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -9168,19 +9244,19 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_TEEF;
+					return 7;
 			
 				case 4:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 5:
 					return 15;
@@ -9194,16 +9270,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 30;
@@ -9220,16 +9296,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -9246,16 +9322,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 25;
@@ -9272,13 +9348,13 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 50;
@@ -9298,22 +9374,22 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAIR;
+					return 2;
 			
 				case 3:
-					return PV_COMP_LOWR;
+					return 4;
 			
 				case 4:
-					return PV_COMP_FEET;
+					return 6;
 			
 				case 5:
-					return PV_COMP_DECL;
+					return 10;
 			
 				default:
 					break;
@@ -9324,16 +9400,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -9350,16 +9426,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -9376,16 +9452,16 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -9397,12 +9473,142 @@ ePedComponentType func_52(int iParam0, int iParam1, int iParam2) // Position - 0
 					break;
 			}
 			break;
+	
+		case 165:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 5;
+			
+				case 3:
+					return 10;
+			
+				case 4:
+					return 15;
+			
+				case 5:
+					return 20;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 166:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 2;
+			
+				case 3:
+					return 5;
+			
+				case 4:
+					return 10;
+			
+				case 5:
+					return 20;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 167:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 200000;
+			
+				case 3:
+					return 500000;
+			
+				case 4:
+					return 2500000;
+			
+				case 5:
+					return 5000000;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 168:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 1;
+			
+				case 3:
+					return 2;
+			
+				case 4:
+					return 3;
+			
+				case 5:
+					return 5;
+			
+				default:
+					break;
+			}
+			break;
+	
+		case 169:
+			switch (iParam1)
+			{
+				case 0:
+					return 0;
+			
+				case 1:
+					return 0;
+			
+				case 2:
+					return 1;
+			
+				case 3:
+					return 2;
+			
+				case 4:
+					return 3;
+			
+				case 5:
+					return 5;
+			
+				default:
+					break;
+			}
+			break;
 	}
 
 	return 999;
 }
 
-BOOL func_53(int iParam0) // Position - 0x8DE8 (36328)
+BOOL func_53(int iParam0) // Position - 0x9157 (37207) Hash - 0x2F462566 ^0xE730EBB9
 {
 	BOOL flag;
 
@@ -9420,12 +9626,12 @@ BOOL func_53(int iParam0) // Position - 0x8DE8 (36328)
 	return false;
 }
 
-BOOL func_54(int iParam0, int iParam1) // Position - 0x8E41 (36417)
+BOOL func_54(int iParam0, int iParam1) // Position - 0x91B0 (37296) Hash - 0x75CF6A28 ^0xE12E45E4
 {
 	int num;
 	int num2;
 
-	if (func_57(iParam0) == 16715)
+	if (func_57(iParam0) == 16764)
 		return false;
 
 	num = func_56(iParam0, iParam1);
@@ -9433,12 +9639,12 @@ BOOL func_54(int iParam0, int iParam1) // Position - 0x8E41 (36417)
 	return IS_BIT_SET(num, func_55(num2));
 }
 
-int func_55(int iParam0) // Position - 0x8E70 (36464)
+int func_55(int iParam0) // Position - 0x91DF (37343) Hash - 0x9042BAD4 ^0x9042BAD4
 {
 	return iParam0 % 32;
 }
 
-int func_56(int iParam0, int iParam1) // Position - 0x8E7D (36477)
+int func_56(int iParam0, int iParam1) // Position - 0x91EC (37356) Hash - 0xCC2D4398 ^0xCC2D4398
 {
 	int num;
 
@@ -9446,7 +9652,7 @@ int func_56(int iParam0, int iParam1) // Position - 0x8E7D (36477)
 	return num;
 }
 
-int func_57(int iParam0) // Position - 0x8E95 (36501)
+int func_57(int iParam0) // Position - 0x9204 (37380) Hash - 0x601F425D ^0x882F055E
 {
 	int num;
 	int num2;
@@ -9622,15 +9828,15 @@ int func_57(int iParam0) // Position - 0x8E95 (36501)
 		}
 	}
 
-	return 16715;
+	return 16764;
 }
 
-int func_58(int iParam0) // Position - 0x9210 (37392)
+int func_58(int iParam0) // Position - 0x957F (38271) Hash - 0x195EBE32 ^0x195EBE32
 {
 	return iParam0 / 32;
 }
 
-int func_59(int iParam0, Hash hParam1) // Position - 0x921D (37405)
+int func_59(int iParam0, Hash hParam1) // Position - 0x958C (38284) Hash - 0xF58FDC97 ^0x803B7A87
 {
 	int tattooShopDlcItemIndex;
 
@@ -9642,7 +9848,7 @@ int func_59(int iParam0, Hash hParam1) // Position - 0x921D (37405)
 	return -1;
 }
 
-int func_60(int iParam0, BOOL bParam1) // Position - 0x923F (37439)
+int func_60(int iParam0, BOOL bParam1) // Position - 0x95AE (38318) Hash - 0xEB464A98 ^0x46B2B9C2
 {
 	switch (iParam0)
 	{
@@ -9902,7 +10108,7 @@ int func_60(int iParam0, BOOL bParam1) // Position - 0x923F (37439)
 	return 0;
 }
 
-int _STAT_GET_PACKED_INT(int iParam0, int iParam1) // Position - 0x96F2 (38642)
+int _STAT_GET_PACKED_INT(int iParam0, int iParam1) // Position - 0x9A61 (39521) Hash - 0x6099A833 ^0x79D555BB
 {
 	if (iParam1 == -1)
 		iParam1 = func_7();
@@ -9910,7 +10116,7 @@ int _STAT_GET_PACKED_INT(int iParam0, int iParam1) // Position - 0x96F2 (38642)
 	return STATS::GET_PACKED_STAT_INT_CODE(iParam0, iParam1);
 }
 
-void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
+void func_62(int iParam0, var uParam1) // Position - 0x9A7D (39549) Hash - 0xC4DAA1FB ^0xD324DD82
 {
 	char* str;
 	char* str2;
@@ -9919,8 +10125,8 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 	int num;
 	int num2;
 	int num3;
-	ePedComponentType type;
-	ePedComponentType type2;
+	int num4;
+	int num5;
 
 	switch (iParam0)
 	{
@@ -9929,7 +10135,7 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 			str2 = "CLO_HST_AD_0";
 			str3 = "DeathDefying";
 			str4 = "MPTShirtAwards2";
-			num = 175;
+			num = 180;
 			break;
 	
 		case 1:
@@ -9937,7 +10143,7 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 			str2 = "CLO_HST_AD_1";
 			str3 = "ForHire";
 			str4 = "MPTShirtAwards2";
-			num = 167;
+			num = 172;
 			break;
 	
 		case 2:
@@ -9945,7 +10151,7 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 			str2 = "CLO_HST_AD_3";
 			str3 = "LiveALittle";
 			str4 = "MPTShirtAwards2";
-			num = 173;
+			num = 178;
 			break;
 	
 		case 5:
@@ -9953,7 +10159,7 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 			str2 = "CLO_HST_AD_6";
 			str3 = "Decorated";
 			str4 = "MPTShirtAwards2";
-			num = 170;
+			num = 175;
 			break;
 	
 		case 7:
@@ -9961,7 +10167,7 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 			str2 = "CLO_HST_AD_8";
 			str3 = "OneManArmy";
 			str4 = "MPTShirtAwards2";
-			num = 182;
+			num = 187;
 			break;
 	
 		case 6:
@@ -9969,7 +10175,7 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 			str2 = "CLO_HST_AD_7";
 			str3 = "PsychoKiller";
 			str4 = "MPTShirtAwards2";
-			num = 178;
+			num = 183;
 			break;
 	
 		case 8:
@@ -9977,7 +10183,7 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 			str2 = "CLO_HST_AD_2";
 			str3 = "ShotCaller";
 			str4 = "MPTShirtAwards2";
-			num = 168;
+			num = 173;
 			break;
 	
 		case 34:
@@ -9995,20 +10201,20 @@ void func_62(int iParam0, var uParam1) // Position - 0x970E (38670)
 
 	if (iParam0 != 34)
 	{
-		type = func_52(num, num3, 9);
-		type2 = func_50(num, -1);
+		num4 = func_52(num, num3, 9);
+		num5 = func_50(num, -1);
 	}
 	else
 	{
-		type = PV_COMP_HAND;
-		type2 = func_63();
+		num4 = 5;
+		num5 = func_63();
 	}
 
-	func_65(str, str2, str3, str4, type, type2, -1, num2, uParam1, 235, 189);
+	func_65(str, str2, str3, str4, num4, num5, -1, num2, uParam1, 249, 194);
 	return;
 }
 
-ePedComponentType func_63() // Position - 0x988B (39051)
+int func_63() // Position - 0x9BFA (39930) Hash - 0xB5C560A6 ^0xD0BECCC7
 {
 	int num;
 
@@ -10030,7 +10236,7 @@ ePedComponentType func_63() // Position - 0x988B (39051)
 	return num;
 }
 
-int func_64(int iParam0, int iParam1) // Position - 0x98EA (39146)
+int func_64(int iParam0, int iParam1) // Position - 0x9C59 (40025) Hash - 0xC3AA83C2 ^0xC3AA83C2
 {
 	iParam1 == 9;
 
@@ -10219,42 +10425,6 @@ int func_64(int iParam0, int iParam1) // Position - 0x98EA (39146)
 		case 59:
 			return 1;
 	
-		case 171:
-			return 1;
-	
-		case 172:
-			return 1;
-	
-		case 173:
-			return 1;
-	
-		case 174:
-			return 1;
-	
-		case 175:
-			return 1;
-	
-		case 67:
-			return 1;
-	
-		case 165:
-			return 1;
-	
-		case 166:
-			return 1;
-	
-		case 167:
-			return 1;
-	
-		case 168:
-			return 1;
-	
-		case 169:
-			return 1;
-	
-		case 170:
-			return 1;
-	
 		case 176:
 			return 1;
 	
@@ -10268,6 +10438,27 @@ int func_64(int iParam0, int iParam1) // Position - 0x98EA (39146)
 			return 1;
 	
 		case 180:
+			return 1;
+	
+		case 67:
+			return 1;
+	
+		case 170:
+			return 1;
+	
+		case 171:
+			return 1;
+	
+		case 172:
+			return 1;
+	
+		case 173:
+			return 1;
+	
+		case 174:
+			return 1;
+	
+		case 175:
 			return 1;
 	
 		case 181:
@@ -10292,6 +10483,21 @@ int func_64(int iParam0, int iParam1) // Position - 0x98EA (39146)
 			return 1;
 	
 		case 188:
+			return 1;
+	
+		case 189:
+			return 1;
+	
+		case 190:
+			return 1;
+	
+		case 191:
+			return 1;
+	
+		case 192:
+			return 1;
+	
+		case 193:
 			return 1;
 	
 		case 70:
@@ -10425,13 +10631,18 @@ int func_64(int iParam0, int iParam1) // Position - 0x98EA (39146)
 		case 162:
 		case 163:
 		case 164:
+		case 165:
+		case 166:
+		case 167:
+		case 168:
+		case 169:
 			return 1;
 	}
 
 	return 0;
 }
 
-void func_65(char* sParam0, char* sParam1, char* sParam2, char* sParam3, ePedComponentType epctParam4, ePedComponentType epctParam5, int iParam6, int iParam7, var uParam8, int iParam9, int iParam10) // Position - 0x9EE1 (40673)
+void func_65(char* sParam0, char* sParam1, char* sParam2, char* sParam3, int iParam4, Hash hParam5, int iParam6, int iParam7, var uParam8, int iParam9, int iParam10) // Position - 0xA26E (41582) Hash - 0x97BC0479 ^0xB60E75C
 {
 	int i;
 
@@ -10440,7 +10651,7 @@ void func_65(char* sParam0, char* sParam1, char* sParam2, char* sParam3, ePedCom
 		if (uParam8->f_1[i] == 0)
 		{
 			func_67(i, sParam2, sParam3, iParam6, iParam7, uParam8);
-			func_66(i, sParam0, sParam1, epctParam4, epctParam5, uParam8);
+			func_66(i, sParam0, sParam1, iParam4, hParam5, uParam8);
 			uParam8->f_1[i] = 1;
 			uParam8->f_473[i] = iParam9;
 			uParam8->f_486[i] = iParam10;
@@ -10451,16 +10662,16 @@ void func_65(char* sParam0, char* sParam1, char* sParam2, char* sParam3, ePedCom
 	return;
 }
 
-void func_66(int iParam0, char* sParam1, char* sParam2, ePedComponentType epctParam3, ePedComponentType epctParam4, var uParam5) // Position - 0x9F4B (40779)
+void func_66(int iParam0, char* sParam1, char* sParam2, int iParam3, int iParam4, var uParam5) // Position - 0xA2D8 (41688) Hash - 0x5E7192A9 ^0x5CD8F263
 {
 	TEXT_LABEL_ASSIGN_STRING(&uParam5->f_14[iParam0 /*8*/], sParam1, 32);
 	TEXT_LABEL_ASSIGN_STRING(&uParam5->f_111[iParam0 /*8*/], sParam2, 32);
-	uParam5->f_208[iParam0] = epctParam3;
-	uParam5->f_221[iParam0] = epctParam4;
+	uParam5->f_208[iParam0] = iParam3;
+	uParam5->f_221[iParam0] = iParam4;
 	return;
 }
 
-void func_67(int iParam0, char* sParam1, char* sParam2, int iParam3, int iParam4, var uParam5) // Position - 0x9F7F (40831)
+void func_67(int iParam0, char* sParam1, char* sParam2, int iParam3, int iParam4, var uParam5) // Position - 0xA30C (41740) Hash - 0x98627D03 ^0x96B39ED2
 {
 	TEXT_LABEL_ASSIGN_STRING(&uParam5->f_234[iParam0 /*8*/], sParam1, 32);
 	TEXT_LABEL_ASSIGN_STRING(&uParam5->f_331[iParam0 /*8*/], sParam2, 32);
@@ -10469,7 +10680,7 @@ void func_67(int iParam0, char* sParam1, char* sParam2, int iParam3, int iParam4
 	return;
 }
 
-int func_68(int iParam0) // Position - 0x9FBA (40890)
+int func_68(int iParam0) // Position - 0xA347 (41799) Hash - 0x8EB6B77 ^0x8EB6B77
 {
 	switch (iParam0)
 	{
@@ -10492,7 +10703,7 @@ int func_68(int iParam0) // Position - 0x9FBA (40890)
 	return 0;
 }
 
-BOOL _STAT_GET_PACKED_BOOL(int iParam0, int iParam1) // Position - 0xA009 (40969)
+BOOL _STAT_GET_PACKED_BOOL(int iParam0, int iParam1) // Position - 0xA396 (41878) Hash - 0x6099A833 ^0x46750A9D
 {
 	if (iParam1 == -1)
 		iParam1 = func_7();
@@ -10500,20 +10711,20 @@ BOOL _STAT_GET_PACKED_BOOL(int iParam0, int iParam1) // Position - 0xA009 (40969
 	return STATS::GET_PACKED_STAT_BOOL_CODE(iParam0, iParam1);
 }
 
-void func_70(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xA025 (40997)
+void func_70(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xA3B2 (41906) Hash - 0xF946839F ^0xF946839F
 {
 	int num;
 	char* str;
 	char* str2;
 	char* str3;
 	char* str4;
-	ePedComponentType type;
-	ePedComponentType type2;
 	int num2;
-	ePedComponentType type3;
+	int num3;
+	int num4;
+	int num5;
 	int value;
 	int value2;
-	int num3;
+	int num6;
 
 	switch (iParam1)
 	{
@@ -10562,18 +10773,18 @@ void func_70(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0
 	str2 = func_76(iParam0, iParam1, iParam2, false);
 	str3 = func_75(iParam0, iParam2);
 	str4 = func_74(iParam0, iParam2);
-	type = func_73(iParam0, num, iParam2);
-	type2 = func_72(iParam0);
-	num2 = func_71(iParam1);
-	type3 = func_73(iParam0, num2, iParam2);
-	value = type - type3;
-	value2 = type2 - type3;
-	num3 = BUILTIN::FLOOR((BUILTIN::TO_FLOAT(value2) / BUILTIN::TO_FLOAT(value)) * 100f);
-	func_65(str, str2, str3, str4, type, type2, num3, iParam1, uParam3, 235, 189);
+	num2 = func_73(iParam0, num, iParam2);
+	num3 = func_72(iParam0);
+	num4 = func_71(iParam1);
+	num5 = func_73(iParam0, num4, iParam2);
+	value = num2 - num5;
+	value2 = num3 - num5;
+	num6 = BUILTIN::FLOOR((BUILTIN::TO_FLOAT(value2) / BUILTIN::TO_FLOAT(value)) * 100f);
+	func_65(str, str2, str3, str4, num2, num3, num6, iParam1, uParam3, 249, 194);
 	return;
 }
 
-int func_71(int iParam0) // Position - 0xA161 (41313)
+int func_71(int iParam0) // Position - 0xA4EE (42222) Hash - 0xD5290EEB ^0xD5290EEB
 {
 	int num;
 
@@ -10607,22 +10818,22 @@ int func_71(int iParam0) // Position - 0xA161 (41313)
 	return num;
 }
 
-ePedComponentType func_72(int iParam0) // Position - 0xA1BA (41402)
+int func_72(int iParam0) // Position - 0xA547 (42311) Hash - 0xBA4508AD ^0xCA4E89B0
 {
 	Hash hash;
 	Hash statHash;
-	ePedComponentType outValue;
+	int outValue;
 
-	hash = Global_1689024[iParam0];
+	hash = Global_1689037[iParam0];
 	statHash = hash;
 
 	if (STATS::STAT_GET_INT(statHash, &outValue, -1))
 		return outValue;
 
-	return PV_COMP_HEAD;
+	return 0;
 }
 
-ePedComponentType func_73(int iParam0, int iParam1, int iParam2) // Position - 0xA1E2 (41442)
+int func_73(int iParam0, int iParam1, int iParam2) // Position - 0xA56F (42351) Hash - 0x80259D9F ^0x80259D9F
 {
 	iParam2 == 0;
 
@@ -10632,16 +10843,16 @@ ePedComponentType func_73(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -10658,16 +10869,16 @@ ePedComponentType func_73(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_HAND;
+					return 5;
 			
 				case 3:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 4:
 					return 15;
@@ -10684,13 +10895,13 @@ ePedComponentType func_73(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -10710,13 +10921,13 @@ ePedComponentType func_73(int iParam0, int iParam1, int iParam2) // Position - 0
 			switch (iParam1)
 			{
 				case 0:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 1:
-					return PV_COMP_HEAD;
+					return 0;
 			
 				case 2:
-					return PV_COMP_DECL;
+					return 10;
 			
 				case 3:
 					return 25;
@@ -10736,7 +10947,7 @@ ePedComponentType func_73(int iParam0, int iParam1, int iParam2) // Position - 0
 	return 999;
 }
 
-char* func_74(int iParam0, int iParam1) // Position - 0xA338 (41784)
+char* func_74(int iParam0, int iParam1) // Position - 0xA6C5 (42693) Hash - 0xB53505BE ^0x4737E4CA
 {
 	iParam1 == 9;
 
@@ -10761,7 +10972,7 @@ char* func_74(int iParam0, int iParam1) // Position - 0xA338 (41784)
 	return "";
 }
 
-char* func_75(int iParam0, int iParam1) // Position - 0xA386 (41862)
+char* func_75(int iParam0, int iParam1) // Position - 0xA713 (42771) Hash - 0xB53505BE ^0x21FB8574
 {
 	iParam1 == 9;
 
@@ -10786,11 +10997,11 @@ char* func_75(int iParam0, int iParam1) // Position - 0xA386 (41862)
 	return "";
 }
 
-char* func_76(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0xA3D4 (41940)
+char* func_76(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0xA761 (42849) Hash - 0x9457DC86 ^0xE099D874
 {
 	iParam2 == 9;
 	bParam3;
-	func_73(iParam0, iParam1, iParam2) == PV_COMP_BERD;
+	func_73(iParam0, iParam1, iParam2) == 1;
 
 	switch (iParam0)
 	{
@@ -10813,7 +11024,7 @@ char* func_76(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position -
 	return "";
 }
 
-char* func_77(int iParam0, int iParam1, BOOL bParam2) // Position - 0xA435 (42037)
+char* func_77(int iParam0, int iParam1, BOOL bParam2) // Position - 0xA7C2 (42946) Hash - 0x3A600D1B ^0x6C865D07
 {
 	bParam2;
 	iParam1 == 9;
@@ -10839,7 +11050,7 @@ char* func_77(int iParam0, int iParam1, BOOL bParam2) // Position - 0xA435 (4203
 	return "";
 }
 
-int func_78(int iParam0, int iParam1) // Position - 0xA488 (42120)
+int func_78(int iParam0, int iParam1) // Position - 0xA815 (43029) Hash - 0x4ED58738 ^0x4ED58738
 {
 	iParam1 == 9;
 
@@ -10864,7 +11075,7 @@ int func_78(int iParam0, int iParam1) // Position - 0xA488 (42120)
 	return 0;
 }
 
-int func_79(int iParam0, int iParam1) // Position - 0xA4C7 (42183)
+int func_79(int iParam0, int iParam1) // Position - 0xA854 (43092) Hash - 0x34E0BCB7 ^0x34E0BCB7
 {
 	if (func_80(func_72(iParam0), func_73(iParam0, 5, iParam1)))
 		return 5;
@@ -10881,15 +11092,15 @@ int func_79(int iParam0, int iParam1) // Position - 0xA4C7 (42183)
 	return 2;
 }
 
-BOOL func_80(ePedComponentType epctParam0, ePedComponentType epctParam1) // Position - 0xA538 (42296)
+BOOL func_80(int iParam0, int iParam1) // Position - 0xA8C5 (43205) Hash - 0x4017309C ^0x4017309C
 {
-	if (epctParam1 <= epctParam0)
+	if (iParam1 <= iParam0)
 		return true;
 
 	return false;
 }
 
-int func_81(int iParam0, int iParam1) // Position - 0xA54C (42316)
+int func_81(int iParam0, int iParam1) // Position - 0xA8D9 (43225) Hash - 0xE4D6AF96 ^0xE4D6AF96
 {
 	if (!func_80(func_72(iParam0), func_73(iParam0, 5, iParam1)))
 		return 0;
@@ -10906,7 +11117,7 @@ int func_81(int iParam0, int iParam1) // Position - 0xA54C (42316)
 	return 5;
 }
 
-void func_82(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xA5C1 (42433)
+void func_82(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xA94E (43342) Hash - 0x41A48735 ^0x41A48735
 {
 	int num;
 	int num2;
@@ -10914,9 +11125,9 @@ void func_82(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0
 	char* str2;
 	char* str3;
 	char* str4;
-	ePedComponentType type;
-	ePedComponentType type2;
 	int num3;
+	int num4;
+	int num5;
 
 	switch (iParam1)
 	{
@@ -10954,31 +11165,31 @@ void func_82(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0
 	str2 = func_85(iParam0, num);
 	str3 = func_84(iParam0, num);
 	str4 = func_83(iParam0, num);
-	type = func_52(num2, iParam1, 0);
-	type2 = func_50(num2, -1);
+	num3 = func_52(num2, iParam1, 0);
+	num4 = func_50(num2, -1);
 
 	if (num2 == 64)
 	{
-		type = PV_COMP_BERD;
-		type2 = PV_COMP_HEAD;
+		num3 = 1;
+		num4 = 0;
 	}
 
-	num3 = -1;
+	num5 = -1;
 
 	if (func_54(iParam0, -1))
 	{
-		type2 = func_52(func_87(iParam0), iParam1, 0);
+		num4 = func_52(func_87(iParam0), iParam1, 0);
 	
 		if (num2 == 64)
-			type2 = PV_COMP_BERD;
+			num4 = 1;
 	}
 
 	iParam1 = 1;
-	func_65(str, str2, str3, str4, type, type2, num3, iParam1, uParam3, 235, 189);
+	func_65(str, str2, str3, str4, num3, num4, num5, iParam1, uParam3, 249, 194);
 	return;
 }
 
-char* func_83(int iParam0, int iParam1) // Position - 0xA6EB (42731)
+char* func_83(int iParam0, int iParam1) // Position - 0xAA78 (43640) Hash - 0xEBE3BF0D ^0x4DBC5C05
 {
 	char* str;
 
@@ -11027,7 +11238,7 @@ char* func_83(int iParam0, int iParam1) // Position - 0xA6EB (42731)
 	return str;
 }
 
-char* func_84(int iParam0, int iParam1) // Position - 0xA7D0 (42960)
+char* func_84(int iParam0, int iParam1) // Position - 0xAB5D (43869) Hash - 0xEBE3BF0D ^0xC4429F36
 {
 	char* str;
 
@@ -11260,7 +11471,7 @@ char* func_84(int iParam0, int iParam1) // Position - 0xA7D0 (42960)
 	return str;
 }
 
-char* func_85(int iParam0, int iParam1) // Position - 0xAC7C (44156)
+char* func_85(int iParam0, int iParam1) // Position - 0xB009 (45065) Hash - 0xEBE3BF0D ^0xAE21A0A6
 {
 	char* str;
 
@@ -11493,7 +11704,7 @@ char* func_85(int iParam0, int iParam1) // Position - 0xAC7C (44156)
 	return str;
 }
 
-char* func_86(int iParam0, int iParam1) // Position - 0xB128 (45352)
+char* func_86(int iParam0, int iParam1) // Position - 0xB4B5 (46261) Hash - 0xEBE3BF0D ^0x352BE948
 {
 	char* str;
 
@@ -11729,7 +11940,7 @@ char* func_86(int iParam0, int iParam1) // Position - 0xB128 (45352)
 	return str;
 }
 
-int func_87(int iParam0) // Position - 0xB5E4 (46564)
+int func_87(int iParam0) // Position - 0xB971 (47473) Hash - 0xB2994853 ^0xB2994853
 {
 	switch (iParam0)
 	{
@@ -11800,7 +12011,7 @@ int func_87(int iParam0) // Position - 0xB5E4 (46564)
 	return 64;
 }
 
-void func_88(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xB6CF (46799)
+void func_88(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xBA5C (47708) Hash - 0x9C09F769 ^0x9C09F769
 {
 	int i;
 	int num;
@@ -11808,14 +12019,14 @@ void func_88(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0
 	char* str2;
 	char* str3;
 	char* str4;
-	ePedComponentType type;
-	ePedComponentType type2;
 	int num2;
 	int num3;
-	int value;
-	ePedComponentType value2;
 	int num4;
 	int num5;
+	int value;
+	int value2;
+	int num6;
+	int num7;
 
 	switch (iParam1)
 	{
@@ -11863,42 +12074,42 @@ void func_88(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0
 	str2 = func_98(iParam0, iParam1, iParam2, false);
 	str3 = func_97(iParam0, iParam2);
 	str4 = func_96(iParam0, iParam2);
-	type = func_94(iParam0, num, iParam2);
-	type2 = func_91(iParam0, num, iParam2);
-	num2 = func_71(iParam1);
-	num3 = func_94(iParam0, num2, iParam2);
-	value = type - num3;
-	value2 = type2 - num3;
+	num2 = func_94(iParam0, num, iParam2);
+	num3 = func_91(iParam0, num, iParam2);
+	num4 = func_71(iParam1);
+	num5 = func_94(iParam0, num4, iParam2);
+	value = num2 - num5;
+	value2 = num3 - num5;
 
 	if (func_90(iParam0))
 	{
-		num4 = 100;
+		num6 = 100;
 	
 		switch (iParam0)
 		{
 			case 17:
-				type2 = 26;
-				type = 26;
+				num3 = 26;
+				num2 = 26;
 				break;
 		
 			case 18:
-				type2 = 26;
-				type = 26;
+				num3 = 26;
+				num2 = 26;
 				break;
 		
 			case 19:
-				type2 = 26;
-				type = 26;
+				num3 = 26;
+				num2 = 26;
 				break;
 		
 			case 20:
-				type2 = 26;
-				type = 26;
+				num3 = 26;
+				num2 = 26;
 				break;
 		
 			case 21:
-				type2 = 26;
-				type = 26;
+				num3 = 26;
+				num2 = 26;
 				break;
 		
 			case 1:
@@ -11912,8 +12123,8 @@ void func_88(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0
 			case 9:
 			case 10:
 			case 11:
-				type2 = 26;
-				type = 26;
+				num3 = 26;
+				num2 = 26;
 				break;
 		}
 	}
@@ -11923,121 +12134,121 @@ void func_88(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0
 		{
 			case 17:
 				value2 = 0;
-				num5 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEISTFLOWORDERPROGRESS"));
+				num7 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEISTFLOWORDERPROGRESS"));
 			
 				for (i = 0; i < 28; i = i + 1)
 				{
-					if (IS_BIT_SET(num5, i))
+					if (IS_BIT_SET(num7, i))
 						value2 = value2 + 1;
 				}
 			
-				if (IS_BIT_SET(num5, 9))
+				if (IS_BIT_SET(num7, 9))
 					value2 = value2 - 1;
 			
-				if (IS_BIT_SET(num5, 26))
+				if (IS_BIT_SET(num7, 26))
 					value2 = value2 - 1;
 			
 				if (value2 < 0)
 					value2 = 0;
 			
-				type2 = value2;
-				type = 26;
+				num3 = value2;
+				num2 = 26;
 				value = 26;
 				break;
 		
 			case 18:
-				value2 = PV_COMP_HEAD;
-				num5 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEISTTEAMPROGRESSBITSET"));
+				value2 = 0;
+				num7 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEISTTEAMPROGRESSBITSET"));
 			
 				for (i = 0; i < 28; i = i + 1)
 				{
-					if (IS_BIT_SET(num5, i))
+					if (IS_BIT_SET(num7, i))
 						value2 = value2 + 1;
 				}
 			
-				if (IS_BIT_SET(num5, 9))
+				if (IS_BIT_SET(num7, 9))
 					value2 = value2 - 1;
 			
-				if (IS_BIT_SET(num5, 26))
+				if (IS_BIT_SET(num7, 26))
 					value2 = value2 - 1;
 			
-				if (value2 < PV_COMP_HEAD)
-					value2 = PV_COMP_HEAD;
+				if (value2 < 0)
+					value2 = 0;
 			
-				type2 = value2;
-				type = 26;
+				num3 = value2;
+				num2 = 26;
 				value = 26;
 				break;
 		
 			case 19:
-				value2 = PV_COMP_HEAD;
-				num5 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEISTNODEATHPROGREITSET"));
+				value2 = 0;
+				num7 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEISTNODEATHPROGREITSET"));
 			
 				for (i = 0; i < 28; i = i + 1)
 				{
-					if (IS_BIT_SET(num5, i))
+					if (IS_BIT_SET(num7, i))
 						value2 = value2 + 1;
 				}
 			
-				if (IS_BIT_SET(num5, 9))
+				if (IS_BIT_SET(num7, 9))
 					value2 = value2 - 1;
 			
-				if (IS_BIT_SET(num5, 26))
+				if (IS_BIT_SET(num7, 26))
 					value2 = value2 - 1;
 			
-				if (value2 < PV_COMP_HEAD)
-					value2 = PV_COMP_HEAD;
+				if (value2 < 0)
+					value2 = 0;
 			
-				type2 = value2;
-				type = 26;
+				num3 = value2;
+				num2 = 26;
 				value = 26;
 				break;
 		
 			case 20:
-				value2 = PV_COMP_HEAD;
-				num5 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEIST_1STPERSON_PROG"));
+				value2 = 0;
+				num7 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEIST_1STPERSON_PROG"));
 			
 				for (i = 0; i < 28; i = i + 1)
 				{
-					if (IS_BIT_SET(num5, i))
+					if (IS_BIT_SET(num7, i))
 						value2 = value2 + 1;
 				}
 			
-				if (IS_BIT_SET(num5, 9))
+				if (IS_BIT_SET(num7, 9))
 					value2 = value2 - 1;
 			
-				if (IS_BIT_SET(num5, 26))
+				if (IS_BIT_SET(num7, 26))
 					value2 = value2 - 1;
 			
-				if (value2 < PV_COMP_HEAD)
-					value2 = PV_COMP_HEAD;
+				if (value2 < 0)
+					value2 = 0;
 			
-				type2 = value2;
-				type = 26;
+				num3 = value2;
+				num2 = 26;
 				value = 26;
 				break;
 		
 			case 21:
-				value2 = PV_COMP_HEAD;
-				num5 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEISTMEMBERPROGRESSBITSET"));
+				value2 = 0;
+				num7 = _MPPLY_STAT_GET_INT(joaat("MPPLY_HEISTMEMBERPROGRESSBITSET"));
 			
 				for (i = 0; i < 28; i = i + 1)
 				{
-					if (IS_BIT_SET(num5, i))
+					if (IS_BIT_SET(num7, i))
 						value2 = value2 + 1;
 				}
 			
-				if (IS_BIT_SET(num5, 9))
+				if (IS_BIT_SET(num7, 9))
 					value2 = value2 - 1;
 			
-				if (IS_BIT_SET(num5, 26))
+				if (IS_BIT_SET(num7, 26))
 					value2 = value2 - 1;
 			
-				if (value2 < PV_COMP_HEAD)
-					value2 = PV_COMP_HEAD;
+				if (value2 < 0)
+					value2 = 0;
 			
-				type2 = value2;
-				type = 26;
+				num3 = value2;
+				num2 = 26;
 				value = 26;
 				break;
 		
@@ -12049,19 +12260,19 @@ void func_88(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0
 			case 9:
 			case 10:
 			case 11:
-				value = func_94(iParam0, num2, iParam2);
+				value = func_94(iParam0, num4, iParam2);
 				value2 = func_91(iParam0, num, iParam2);
 				break;
 		}
 	
-		num4 = BUILTIN::FLOOR((BUILTIN::TO_FLOAT(value2) / BUILTIN::TO_FLOAT(value)) * 100f);
+		num6 = BUILTIN::FLOOR((BUILTIN::TO_FLOAT(value2) / BUILTIN::TO_FLOAT(value)) * 100f);
 	}
 
-	func_65(str, str2, str3, str4, type, type2, num4, iParam1, uParam3, 235, 189);
+	func_65(str, str2, str3, str4, num2, num3, num6, iParam1, uParam3, 249, 194);
 	return;
 }
 
-int _MPPLY_STAT_GET_INT(Hash hParam0) // Position - 0xBB1D (47901)
+int _MPPLY_STAT_GET_INT(Hash hParam0) // Position - 0xBEAA (48810) Hash - 0x4F1C0EC ^0xC7D84231
 {
 	Hash statHash;
 	int outValue;
@@ -12074,13 +12285,13 @@ int _MPPLY_STAT_GET_INT(Hash hParam0) // Position - 0xBB1D (47901)
 	return 0;
 }
 
-BOOL func_90(int iParam0) // Position - 0xBB3B (47931)
+BOOL func_90(int iParam0) // Position - 0xBEC8 (48840) Hash - 0xBA4508AD ^0x15EAB79A
 {
 	Hash hash;
 	Hash statHash;
 	BOOL outValue;
 
-	hash = Global_1689032[iParam0];
+	hash = Global_1689045[iParam0];
 	statHash = hash;
 
 	if (STATS::STAT_GET_BOOL(statHash, &outValue, -1))
@@ -12089,7 +12300,7 @@ BOOL func_90(int iParam0) // Position - 0xBB3B (47931)
 	return false;
 }
 
-ePedComponentType func_91(int iParam0, int iParam1, int iParam2) // Position - 0xBB63 (47971)
+int func_91(int iParam0, int iParam1, int iParam2) // Position - 0xBEF0 (48880) Hash - 0x448ADEA9 ^0x448ADEA9
 {
 	iParam1 == 5;
 	iParam2 == 0;
@@ -12131,7 +12342,7 @@ ePedComponentType func_91(int iParam0, int iParam1, int iParam2) // Position - 0
 	return 0;
 }
 
-int func_92(int iParam0) // Position - 0xBC11 (48145)
+int func_92(int iParam0) // Position - 0xBF9E (49054) Hash - 0x2F4FB14B ^0x2F4FB14B
 {
 	int num;
 	int num2;
@@ -12148,7 +12359,7 @@ int func_92(int iParam0) // Position - 0xBC11 (48145)
 	return num;
 }
 
-int func_93(int iParam0) // Position - 0xBC48 (48200)
+int func_93(int iParam0) // Position - 0xBFD5 (49109) Hash - 0x899A1C9C ^0x899A1C9C
 {
 	switch (iParam0)
 	{
@@ -12183,7 +12394,7 @@ int func_93(int iParam0) // Position - 0xBC48 (48200)
 	return joaat("MPPLY_GANGOPS_ALLINORDER");
 }
 
-int func_94(int iParam0, int iParam1, int iParam2) // Position - 0xBCCC (48332)
+int func_94(int iParam0, int iParam1, int iParam2) // Position - 0xC07D (49277) Hash - 0x4E4451D9 ^0x4E4451D9
 {
 	iParam1 == 5;
 	iParam2 == 0;
@@ -12222,12 +12433,12 @@ int func_94(int iParam0, int iParam1, int iParam2) // Position - 0xBCCC (48332)
 	return 1;
 }
 
-int func_95() // Position - 0xBD59 (48473)
+int func_95() // Position - 0xC10A (49418) Hash - 0xBD2AF76F ^0xBD2AF76F
 {
 	return 29;
 }
 
-char* func_96(int iParam0, int iParam1) // Position - 0xBD63 (48483)
+char* func_96(int iParam0, int iParam1) // Position - 0xC114 (49428) Hash - 0x4FC5F938 ^0x5A872C78
 {
 	iParam1 == 9;
 
@@ -12303,7 +12514,7 @@ char* func_96(int iParam0, int iParam1) // Position - 0xBD63 (48483)
 	return "MPAwardHeists";
 }
 
-char* func_97(int iParam0, int iParam1) // Position - 0xBE8E (48782)
+char* func_97(int iParam0, int iParam1) // Position - 0xC23F (49727) Hash - 0x4FC5F938 ^0x8F962744
 {
 	iParam1 == 9;
 
@@ -12379,7 +12590,7 @@ char* func_97(int iParam0, int iParam1) // Position - 0xBE8E (48782)
 	return "";
 }
 
-char* func_98(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0xBFB9 (49081)
+char* func_98(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0xC36A (50026) Hash - 0x9457DC86 ^0xF17D346E
 {
 	iParam2 == 9;
 	bParam3;
@@ -12457,7 +12668,7 @@ char* func_98(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position -
 	return "";
 }
 
-char* func_99(int iParam0, int iParam1, BOOL bParam2) // Position - 0xC11D (49437)
+char* func_99(int iParam0, int iParam1, BOOL bParam2) // Position - 0xC4A8 (50344) Hash - 0x3A600D1B ^0x5AF10F37
 {
 	bParam2;
 	iParam1 == 9;
@@ -12514,7 +12725,7 @@ char* func_99(int iParam0, int iParam1, BOOL bParam2) // Position - 0xC11D (4943
 	return "";
 }
 
-char* func_100(int iParam0) // Position - 0xC209 (49673)
+char* func_100(int iParam0) // Position - 0xC594 (50580) Hash - 0xA17D549C ^0xCEB37F49
 {
 	switch (iParam0)
 	{
@@ -12558,7 +12769,7 @@ char* func_100(int iParam0) // Position - 0xC209 (49673)
 	return "";
 }
 
-int func_101(int iParam0, int iParam1) // Position - 0xC2AB (49835)
+int func_101(int iParam0, int iParam1) // Position - 0xC636 (50742) Hash - 0x5DED1051 ^0x5DED1051
 {
 	iParam1 == 0;
 
@@ -12634,12 +12845,12 @@ int func_101(int iParam0, int iParam1) // Position - 0xC2AB (49835)
 	return 0;
 }
 
-int func_102() // Position - 0xC393 (50067)
+int func_102() // Position - 0xC71E (50974) Hash - 0xAD5CD544 ^0xAD5CD544
 {
 	return 5;
 }
 
-int func_103(int iParam0) // Position - 0xC39C (50076)
+int func_103(int iParam0) // Position - 0xC727 (50983) Hash - 0xCC5E629C ^0xCC5E629C
 {
 	if (func_90(iParam0))
 		return 5;
@@ -12647,21 +12858,21 @@ int func_103(int iParam0) // Position - 0xC39C (50076)
 	return 0;
 }
 
-void func_104(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xC3B2 (50098)
+void func_104(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xC73D (51005) Hash - 0x9C09F769 ^0x9C09F769
 {
 	int num;
 	char* str;
 	char* str2;
 	char* str3;
 	char* str4;
-	ePedComponentType type;
-	ePedComponentType type2;
 	int num2;
 	int num3;
 	int num4;
-	int value;
-	ePedComponentType value2;
 	int num5;
+	int num6;
+	int value;
+	int value2;
+	int num7;
 
 	switch (iParam1)
 	{
@@ -12709,167 +12920,167 @@ void func_104(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 
 	str2 = func_113(iParam0, iParam1, iParam2, false);
 	str3 = func_112(iParam0, iParam2);
 	str4 = func_111(iParam0, iParam2);
-	type = func_110(iParam0, num, iParam2);
+	num2 = func_110(iParam0, num, iParam2);
 
 	if (func_108(iParam0, -1) == true)
-		type2 = 1;
+		num3 = 1;
 	else
-		type2 = 0;
+		num3 = 0;
 
-	num3 = func_71(iParam1);
-	num4 = func_110(iParam0, num3, iParam2);
-	value = type - num4;
-	value2 = type2 - num4;
+	num5 = func_71(iParam1);
+	num6 = func_110(iParam0, num5, iParam2);
+	value = num2 - num6;
+	value2 = num3 - num6;
 
 	switch (iParam0)
 	{
 		case 15:
-			type2 = func_49(1153, -1);
+			num3 = func_49(1153, -1);
 		
-			if (type2 > 25)
-				type2 = 25;
+			if (num3 > 25)
+				num3 = 25;
 		
 			value = 25;
-			value2 = type2;
+			value2 = num3;
 			break;
 	
 		case 16:
-			type2 = func_49(1152, -1);
+			num3 = func_49(1152, -1);
 		
-			if (type2 > 25)
-				type2 = 25;
+			if (num3 > 25)
+				num3 = 25;
 		
 			value = 25;
-			value2 = type2;
+			value2 = num3;
 			break;
 	
 		case 12:
-			type2 = func_49(1088, -1);
+			num3 = func_49(1088, -1);
 		
-			if (type2 > 25)
-				type2 = 25;
+			if (num3 > 25)
+				num3 = 25;
 		
 			value = 25;
-			value2 = type2;
+			value2 = num3;
 			break;
 	
 		case 25:
 			if (func_108(iParam0, -1))
 			{
-				type2 = func_49(2117, -1) * 7;
-				num2 = func_49(2116, -1);
-				type2 = PV_COMP_TEEF;
+				num3 = func_49(2117, -1) * 7;
+				num4 = func_49(2116, -1);
+				num3 = 7;
 				value = 7;
-				value2 = type2;
+				value2 = num3;
 			}
 			else
 			{
-				type2 = func_49(2117, -1) * 7;
-				num2 = func_49(2116, -1);
-				type2 = type2 + num2;
+				num3 = func_49(2117, -1) * 7;
+				num4 = func_49(2116, -1);
+				num3 = num3 + num4;
 			
-				if (type2 > PV_COMP_TEEF)
-					type2 = PV_COMP_TEEF;
+				if (num3 > 7)
+					num3 = 7;
 			
 				value = 7;
-				value2 = type2;
+				value2 = num3;
 			}
 			break;
 	
 		case 26:
 			if (func_108(iParam0, -1))
 			{
-				type2 = func_49(2117, -1) * 7;
-				num2 = func_49(2116, -1);
-				type2 = 28;
+				num3 = func_49(2117, -1) * 7;
+				num4 = func_49(2116, -1);
+				num3 = 28;
 				value = 28;
-				value2 = type2;
+				value2 = num3;
 			}
 			else
 			{
-				type2 = func_49(2117, -1) * 7;
-				num2 = func_49(2116, -1);
-				type2 = type2 + num2;
+				num3 = func_49(2117, -1) * 7;
+				num4 = func_49(2116, -1);
+				num3 = num3 + num4;
 			
-				if (type2 > 28)
-					type2 = 28;
+				if (num3 > 28)
+					num3 = 28;
 			
 				value = 28;
-				value2 = type2;
+				value2 = num3;
 			}
 			break;
 	
-		case 229:
+		case 243:
 			if (func_108(iParam0, -1))
 			{
-				type2 = 43;
+				num3 = 43;
 				value = 43;
-				value2 = type2;
+				value2 = num3;
 			}
 			else
 			{
-				type2 = func_106();
+				num3 = func_106();
 				value = 43;
-				value2 = type2;
+				value2 = num3;
 			}
 			break;
 	
-		case 234:
+		case 248:
 			if (func_108(iParam0, -1))
 			{
-				type2 = PV_COMP_LOWR;
+				num3 = 4;
 				value = 4;
-				value2 = type2;
+				value2 = num3;
 			}
 			else
 			{
-				type2 = func_49(7254, -1);
+				num3 = func_49(7254, -1);
 				value = 4;
-				value2 = type2;
+				value2 = num3;
 			}
 			break;
 	
-		case 233:
+		case 247:
 			if (func_108(iParam0, -1))
 			{
-				type2 = 100;
+				num3 = 100;
 				value = 100;
-				value2 = type2;
+				value2 = num3;
 			}
 			else
 			{
-				type2 = func_49(7238, -1);
+				num3 = func_49(7238, -1);
 				value = 100;
-				value2 = type2;
+				value2 = num3;
 			}
 			break;
 	
 		case 59:
 			if (func_108(iParam0, -1))
 			{
-				type2 = PV_COMP_FEET;
+				num3 = 6;
 				value = 6;
-				value2 = type2;
+				value2 = num3;
 			}
 			else
 			{
-				type2 = func_105();
+				num3 = func_105();
 				value = 6;
-				value2 = type2;
+				value2 = num3;
 			}
 			break;
 	}
 
 	if (func_108(iParam0, -1))
-		num5 = 100;
+		num7 = 100;
 	else
-		num5 = BUILTIN::FLOOR((BUILTIN::TO_FLOAT(value2) / BUILTIN::TO_FLOAT(value)) * 100f);
+		num7 = BUILTIN::FLOOR((BUILTIN::TO_FLOAT(value2) / BUILTIN::TO_FLOAT(value)) * 100f);
 
-	func_65(str, str2, str3, str4, type, type2, num5, iParam1, uParam3, iParam0, 189);
+	func_65(str, str2, str3, str4, num2, num3, num7, iParam1, uParam3, iParam0, 194);
 	return;
 }
 
-ePedComponentType func_105() // Position - 0xC708 (50952)
+int func_105() // Position - 0xCA93 (51859) Hash - 0xB7F7A5B ^0x45D8062C
 {
 	int num;
 
@@ -12891,7 +13102,7 @@ ePedComponentType func_105() // Position - 0xC708 (50952)
 	return 0;
 }
 
-ePedComponentType func_106() // Position - 0xC76D (51053)
+int func_106() // Position - 0xCAF8 (51960) Hash - 0xE6722AD4 ^0xE6722AD4
 {
 	int i;
 	int num;
@@ -12905,159 +13116,159 @@ ePedComponentType func_106() // Position - 0xC76D (51053)
 	return num;
 }
 
-int func_107(int iParam0) // Position - 0xC79A (51098)
+int func_107(int iParam0) // Position - 0xCB25 (52005) Hash - 0x7ED19C7F ^0xD9CC1697
 {
 	switch (iParam0)
 	{
 		case 0:
-			return func_49(14428, -1);
+			return func_49(14477, -1);
 	
 		case 1:
-			return func_49(14429, -1);
+			return func_49(14478, -1);
 	
 		case 2:
-			return func_49(14430, -1);
+			return func_49(14479, -1);
 	
 		case 3:
-			return func_49(14431, -1);
+			return func_49(14480, -1);
 	
 		case 4:
-			return func_49(14432, -1);
+			return func_49(14481, -1);
 	
 		case 5:
-			return func_49(14433, -1);
+			return func_49(14482, -1);
 	
 		case 6:
-			return func_49(14434, -1);
+			return func_49(14483, -1);
 	
 		case 7:
-			return func_49(14435, -1);
+			return func_49(14484, -1);
 	
 		case 8:
-			return func_49(14436, -1);
+			return func_49(14485, -1);
 	
 		case 9:
-			return func_49(14437, -1);
+			return func_49(14486, -1);
 	
 		case 10:
-			return func_49(14438, -1);
+			return func_49(14487, -1);
 	
 		case 11:
-			return func_49(14439, -1);
+			return func_49(14488, -1);
 	
 		case 12:
-			return func_49(14440, -1);
+			return func_49(14489, -1);
 	
 		case 13:
-			return func_49(14441, -1);
+			return func_49(14490, -1);
 	
 		case 14:
-			return func_49(14442, -1);
+			return func_49(14491, -1);
 	
 		case 15:
-			return func_49(14443, -1);
+			return func_49(14492, -1);
 	
 		case 16:
-			return func_49(14444, -1);
+			return func_49(14493, -1);
 	
 		case 17:
-			return func_49(14445, -1);
+			return func_49(14494, -1);
 	
 		case 18:
-			return func_49(14446, -1);
+			return func_49(14495, -1);
 	
 		case 19:
-			return func_49(14447, -1);
+			return func_49(14496, -1);
 	
 		case 20:
-			return func_49(14448, -1);
+			return func_49(14497, -1);
 	
 		case 21:
-			return func_49(14449, -1);
+			return func_49(14498, -1);
 	
 		case 22:
-			return func_49(14450, -1);
+			return func_49(14499, -1);
 	
 		case 23:
-			return func_49(14451, -1);
+			return func_49(14500, -1);
 	
 		case 24:
-			return func_49(14452, -1);
+			return func_49(14501, -1);
 	
 		case 25:
-			return func_49(14453, -1);
+			return func_49(14502, -1);
 	
 		case 26:
-			return func_49(14454, -1);
+			return func_49(14503, -1);
 	
 		case 27:
-			return func_49(14455, -1);
+			return func_49(14504, -1);
 	
 		case 28:
-			return func_49(14456, -1);
+			return func_49(14505, -1);
 	
 		case 29:
-			return func_49(14457, -1);
+			return func_49(14506, -1);
 	
 		case 30:
-			return func_49(14458, -1);
+			return func_49(14507, -1);
 	
 		case 31:
-			return func_49(14459, -1);
+			return func_49(14508, -1);
 	
 		case 32:
-			return func_49(14460, -1);
+			return func_49(14509, -1);
 	
 		case 33:
-			return func_49(14461, -1);
+			return func_49(14510, -1);
 	
 		case 34:
-			return func_49(14462, -1);
+			return func_49(14511, -1);
 	
 		case 35:
-			return func_49(14463, -1);
+			return func_49(14512, -1);
 	
 		case 36:
-			return func_49(14464, -1);
+			return func_49(14513, -1);
 	
 		case 37:
-			return func_49(14465, -1);
+			return func_49(14514, -1);
 	
 		case 38:
-			return func_49(14466, -1);
+			return func_49(14515, -1);
 	
 		case 39:
-			return func_49(14467, -1);
+			return func_49(14516, -1);
 	
 		case 40:
-			return func_49(14468, -1);
+			return func_49(14517, -1);
 	
 		case 41:
-			return func_49(14469, -1);
+			return func_49(14518, -1);
 	
 		case 42:
-			return func_49(14470, -1);
+			return func_49(14519, -1);
 	
 		case 43:
-			return func_49(14471, -1);
+			return func_49(14520, -1);
 	
 		case 44:
-			return func_49(14472, -1);
+			return func_49(14521, -1);
 	
 		case 45:
-			return func_49(14473, -1);
+			return func_49(14522, -1);
 	
 		case 46:
-			return func_49(14474, -1);
+			return func_49(14523, -1);
 	
 		case 47:
-			return func_49(14475, -1);
+			return func_49(14524, -1);
 	
 		case 48:
-			return func_49(14476, -1);
+			return func_49(14525, -1);
 	
 		case 49:
-			return func_49(14477, -1);
+			return func_49(14526, -1);
 	
 		default:
 			break;
@@ -13066,7 +13277,7 @@ int func_107(int iParam0) // Position - 0xC79A (51098)
 	return 0;
 }
 
-BOOL func_108(int iParam0, int iParam1) // Position - 0xCAFF (51967)
+BOOL func_108(int iParam0, int iParam1) // Position - 0xCE8A (52874) Hash - 0x5137F6D6 ^0x3B535546
 {
 	Hash statHash;
 	int outValue;
@@ -13079,12 +13290,12 @@ BOOL func_108(int iParam0, int iParam1) // Position - 0xCAFF (51967)
 	return 0;
 }
 
-Hash func_109(int iParam0, int iParam1) // Position - 0xCB23 (52003)
+Hash func_109(int iParam0, int iParam1) // Position - 0xCEAE (52910) Hash - 0x1C1291EE ^0x14578FFE
 {
 	return STATS::_GET_STAT_HASH_FOR_CHARACTER_STAT(10, iParam0, func_47(iParam1));
 }
 
-int func_110(int iParam0, int iParam1, int iParam2) // Position - 0xCB39 (52025)
+int func_110(int iParam0, int iParam1, int iParam2) // Position - 0xCEC4 (52932) Hash - 0xE8154449 ^0xE8154449
 {
 	iParam1 == 5;
 	iParam2 == 0;
@@ -13106,13 +13317,13 @@ int func_110(int iParam0, int iParam1, int iParam2) // Position - 0xCB39 (52025)
 		case 26:
 			return 28;
 	
-		case 229:
+		case 243:
 			return 43;
 	
-		case 234:
+		case 248:
 			return 4;
 	
-		case 233:
+		case 247:
 			return 100;
 	
 		case 59:
@@ -13122,7 +13333,7 @@ int func_110(int iParam0, int iParam1, int iParam2) // Position - 0xCB39 (52025)
 	return 1;
 }
 
-char* func_111(int iParam0, int iParam1) // Position - 0xCBD0 (52176)
+char* func_111(int iParam0, int iParam1) // Position - 0xCF5B (53083) Hash - 0xA6133955 ^0xA6133955
 {
 	iParam1 == 9;
 
@@ -13200,28 +13411,28 @@ char* func_111(int iParam0, int iParam1) // Position - 0xCBD0 (52176)
 		case 27:
 			return "MPAWARDS6";
 	
-		case 227:
+		case 241:
 			return "MPAwardHeists";
 	
-		case 226:
+		case 240:
 			return "MPAwardHeists";
 	
-		case 229:
+		case 243:
 			return "MPAwardHeists";
 	
-		case 230:
+		case 244:
 			return "MPAwardHeists";
 	
-		case 231:
+		case 245:
 			return "MPAwardHeists";
 	
-		case 232:
+		case 246:
 			return "MPAwardNightclub";
 	
-		case 233:
+		case 247:
 			return "MPAwardNightclub";
 	
-		case 234:
+		case 248:
 			return "MPAwardNightclub";
 	
 		case 30:
@@ -13606,10 +13817,29 @@ char* func_111(int iParam0, int iParam1) // Position - 0xCBD0 (52176)
 			return "MPAwardDLC22025";
 	}
 
+	switch (iParam0)
+	{
+		case 226:
+		case 227:
+		case 228:
+		case 229:
+		case 230:
+		case 231:
+		case 232:
+		case 233:
+		case 234:
+		case 235:
+		case 236:
+		case 237:
+		case 238:
+		case 239:
+			return "MPAwardDLC12026";
+	}
+
 	return "";
 }
 
-char* func_112(int iParam0, int iParam1) // Position - 0xD4A9 (54441)
+char* func_112(int iParam0, int iParam1) // Position - 0xD899 (55449) Hash - 0xCE5A442 ^0xC4ADC4E4
 {
 	if (iParam1 == 9)
 		iParam1 = 9;
@@ -13688,28 +13918,28 @@ char* func_112(int iParam0, int iParam1) // Position - 0xD4A9 (54441)
 		case 27:
 			return "joyrider";
 	
-		case 227:
+		case 241:
 			return "CantTouchThis";
 	
-		case 226:
+		case 240:
 			return "FairPlay";
 	
-		case 229:
+		case 243:
 			return "JackOfAllTrades";
 	
-		case 230:
+		case 244:
 			return "ItTakesTwo";
 	
-		case 231:
+		case 245:
 			return "Showroom";
 	
-		case 232:
+		case 246:
 			return "Coordinated";
 	
-		case 233:
+		case 247:
 			return "HotSpot";
 	
-		case 234:
+		case 248:
 			return "Clubber";
 	
 		case 30:
@@ -14305,12 +14535,54 @@ char* func_112(int iParam0, int iParam1) // Position - 0xD4A9 (54441)
 	
 		case 218:
 			return "WillingAccomplice";
+	
+		case 226:
+			return "VisitorAttractions";
+	
+		case 227:
+			return "ReadyForEverything";
+	
+		case 228:
+			return "TheKortzCenterHeist";
+	
+		case 229:
+			return "MakinAnEntrance";
+	
+		case 230:
+			return "WhosThere";
+	
+		case 231:
+			return "Masterpiece";
+	
+		case 232:
+			return "GoHard";
+	
+		case 233:
+			return "OneManJob";
+	
+		case 234:
+			return "TeamPlayer";
+	
+		case 235:
+			return "LaserFast";
+	
+		case 236:
+			return "PrivateCollection";
+	
+		case 237:
+			return "PeaceAndQuiet";
+	
+		case 238:
+			return "DirtyWork";
+	
+		case 239:
+			return "Meteorics";
 	}
 
 	return "";
 }
 
-char* func_113(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0xE105 (57605)
+char* func_113(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position - 0xE5D5 (58837) Hash - 0xFF6398F4 ^0x2EB76974
 {
 	iParam2 == 9;
 	bParam3;
@@ -14394,28 +14666,28 @@ char* func_113(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position 
 		case 27:
 			return "AWS_771";
 	
-		case 227:
+		case 241:
 			return "AWS_751";
 	
-		case 231:
+		case 245:
 			return "AWS_763";
 	
-		case 226:
+		case 240:
 			return "AWS_754";
 	
-		case 229:
+		case 243:
 			return "AWS_765";
 	
-		case 230:
+		case 244:
 			return "AWS_756";
 	
-		case 232:
+		case 246:
 			return "AWS_793";
 	
-		case 233:
+		case 247:
 			return "AWS_794";
 	
-		case 234:
+		case 248:
 			return "AWS_795";
 	
 		case 30:
@@ -15009,6 +15281,48 @@ char* func_113(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position 
 		case 221:
 			return "AWS_1108";
 	
+		case 226:
+			return "AWS_1116";
+	
+		case 227:
+			return "AWS_1117";
+	
+		case 228:
+			return "AWS_1118";
+	
+		case 229:
+			return "AWS_1119";
+	
+		case 230:
+			return "AWS_1120";
+	
+		case 231:
+			return "AWS_1121";
+	
+		case 232:
+			return "AWS_1122";
+	
+		case 233:
+			return "AWS_1123";
+	
+		case 234:
+			return "AWS_1124";
+	
+		case 235:
+			return "AWS_1125";
+	
+		case 236:
+			return "AWS_1126";
+	
+		case 237:
+			return "AWS_1127";
+	
+		case 238:
+			return "AWS_1129";
+	
+		case 239:
+			return "AWS_1130";
+	
 		default:
 		
 	}
@@ -15016,7 +15330,7 @@ char* func_113(int iParam0, int iParam1, int iParam2, BOOL bParam3) // Position 
 	return "";
 }
 
-char* func_114(int iParam0, int iParam1, BOOL bParam2) // Position - 0xECD9 (60633)
+char* func_114(int iParam0, int iParam1, BOOL bParam2) // Position - 0xF25F (62047) Hash - 0x3A600D1B ^0xF1D44C31
 {
 	bParam2;
 	iParam1 == 9;
@@ -15092,28 +15406,28 @@ char* func_114(int iParam0, int iParam1, BOOL bParam2) // Position - 0xECD9 (606
 		case 26:
 			return "AWT_784";
 	
-		case 227:
+		case 241:
 			return "AWT_751";
 	
-		case 226:
+		case 240:
 			return "AWT_754";
 	
-		case 229:
+		case 243:
 			return "AWT_765";
 	
-		case 231:
+		case 245:
 			return "AWT_763";
 	
-		case 230:
+		case 244:
 			return "AWT_756";
 	
-		case 232:
+		case 246:
 			return "AWT_793";
 	
-		case 233:
+		case 247:
 			return "AWT_794";
 	
-		case 234:
+		case 248:
 			return "AWT_795";
 	
 		case 30:
@@ -15707,6 +16021,48 @@ char* func_114(int iParam0, int iParam1, BOOL bParam2) // Position - 0xECD9 (606
 		case 221:
 			return "AWT_1108";
 	
+		case 226:
+			return "AWT_1116";
+	
+		case 227:
+			return "AWT_1117";
+	
+		case 228:
+			return "AWT_1118";
+	
+		case 229:
+			return "AWT_1119";
+	
+		case 230:
+			return "AWT_1120";
+	
+		case 231:
+			return "AWT_1121";
+	
+		case 232:
+			return "AWT_1122";
+	
+		case 233:
+			return "AWT_1123";
+	
+		case 234:
+			return "AWT_1124";
+	
+		case 235:
+			return "AWT_1125";
+	
+		case 236:
+			return "AWT_1126";
+	
+		case 237:
+			return "AWT_1127";
+	
+		case 238:
+			return "AWT_1129";
+	
+		case 239:
+			return "AWT_1130";
+	
 		default:
 		
 	}
@@ -15714,7 +16070,7 @@ char* func_114(int iParam0, int iParam1, BOOL bParam2) // Position - 0xECD9 (606
 	return "";
 }
 
-int func_115(int iParam0, int iParam1) // Position - 0xF889 (63625)
+int func_115(int iParam0, int iParam1) // Position - 0xFEC5 (65221) Hash - 0xECC5C438 ^0xECC5C438
 {
 	iParam1 == 9;
 
@@ -15792,28 +16148,28 @@ int func_115(int iParam0, int iParam1) // Position - 0xF889 (63625)
 		case 27:
 			return 1;
 	
-		case 227:
+		case 241:
 			return 1;
 	
-		case 226:
+		case 240:
 			return 1;
 	
-		case 229:
+		case 243:
 			return 1;
 	
-		case 231:
+		case 245:
 			return 1;
 	
-		case 230:
+		case 244:
 			return 1;
 	
-		case 232:
+		case 246:
 			return 1;
 	
-		case 233:
+		case 247:
 			return 1;
 	
-		case 234:
+		case 248:
 			return 1;
 	
 		case 30:
@@ -16183,18 +16539,32 @@ int func_115(int iParam0, int iParam1) // Position - 0xF889 (63625)
 		case 224:
 		case 225:
 		case 221:
+		case 226:
+		case 227:
+		case 228:
+		case 229:
+		case 230:
+		case 231:
+		case 232:
+		case 233:
+		case 234:
+		case 235:
+		case 236:
+		case 237:
+		case 238:
+		case 239:
 			return 1;
 	}
 
 	return 0;
 }
 
-int func_116() // Position - 0xFFD9 (65497)
+int func_116() // Position - 0x10796 (67478) Hash - 0xAD5CD544 ^0xAD5CD544
 {
 	return 5;
 }
 
-int func_117(int iParam0) // Position - 0xFFE2 (65506)
+int func_117(int iParam0) // Position - 0x1079F (67487) Hash - 0xA754738A ^0xA754738A
 {
 	if (func_108(iParam0, -1))
 		return 5;
@@ -16202,20 +16572,20 @@ int func_117(int iParam0) // Position - 0xFFE2 (65506)
 	return 0;
 }
 
-void func_118(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0xFFF9 (65529)
+void func_118(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 0x107B6 (67510) Hash - 0xF946839F ^0xF946839F
 {
 	int num;
 	char* str;
 	char* str2;
 	char* str3;
 	char* str4;
-	ePedComponentType type;
-	ePedComponentType type2;
 	int num2;
-	ePedComponentType type3;
+	int num3;
+	int num4;
+	int num5;
 	int value;
 	int value2;
-	int num3;
+	int num6;
 
 	switch (iParam1)
 	{
@@ -16264,18 +16634,18 @@ void func_118(int iParam0, int iParam1, int iParam2, var uParam3) // Position - 
 	str2 = func_121(iParam0, iParam1, iParam2);
 	str3 = func_120(iParam0, iParam1, iParam2);
 	str4 = func_119(iParam0, iParam1, iParam2);
-	type = func_52(iParam0, num, iParam2);
-	type2 = func_50(iParam0, -1);
-	num2 = func_71(iParam1);
-	type3 = func_52(iParam0, num2, iParam2);
-	value = type - type3;
-	value2 = type2 - type3;
-	num3 = BUILTIN::FLOOR((BUILTIN::TO_FLOAT(value2) / BUILTIN::TO_FLOAT(value)) * 100f);
-	func_65(str, str2, str3, str4, type, type2, num3, iParam1, uParam3, 235, iParam0);
+	num2 = func_52(iParam0, num, iParam2);
+	num3 = func_50(iParam0, -1);
+	num4 = func_71(iParam1);
+	num5 = func_52(iParam0, num4, iParam2);
+	value = num2 - num5;
+	value2 = num3 - num5;
+	num6 = BUILTIN::FLOOR((BUILTIN::TO_FLOAT(value2) / BUILTIN::TO_FLOAT(value)) * 100f);
+	func_65(str, str2, str3, str4, num2, num3, num6, iParam1, uParam3, 249, iParam0);
 	return;
 }
 
-char* func_119(int iParam0, int iParam1, int iParam2) // Position - 0x1013B (65851)
+char* func_119(int iParam0, int iParam1, int iParam2) // Position - 0x108F6 (67830) Hash - 0x955FB005 ^0x955FB005
 {
 	switch (iParam0)
 	{
@@ -16490,42 +16860,6 @@ char* func_119(int iParam0, int iParam1, int iParam2) // Position - 0x1013B (658
 		case 59:
 			return "MPAWARDS5";
 	
-		case 171:
-			return "MPAwardHeists";
-	
-		case 172:
-			return "MPAwardHeists";
-	
-		case 173:
-			return "MPAwardHeists";
-	
-		case 174:
-			return "MPAwardHeists";
-	
-		case 175:
-			return "MPAwardHeists";
-	
-		case 67:
-			return "MPAwardHeists";
-	
-		case 165:
-			return "MPAwardHeists";
-	
-		case 166:
-			return "MPAwardHeists";
-	
-		case 167:
-			return "MPAwardHeists";
-	
-		case 168:
-			return "MPAwardHeists";
-	
-		case 169:
-			return "MPAwardHeists";
-	
-		case 170:
-			return "MPAwardHeists";
-	
 		case 176:
 			return "MPAwardHeists";
 	
@@ -16541,6 +16875,27 @@ char* func_119(int iParam0, int iParam1, int iParam2) // Position - 0x1013B (658
 		case 180:
 			return "MPAwardHeists";
 	
+		case 67:
+			return "MPAwardHeists";
+	
+		case 170:
+			return "MPAwardHeists";
+	
+		case 171:
+			return "MPAwardHeists";
+	
+		case 172:
+			return "MPAwardHeists";
+	
+		case 173:
+			return "MPAwardHeists";
+	
+		case 174:
+			return "MPAwardHeists";
+	
+		case 175:
+			return "MPAwardHeists";
+	
 		case 181:
 			return "MPAwardHeists";
 	
@@ -16551,18 +16906,33 @@ char* func_119(int iParam0, int iParam1, int iParam2) // Position - 0x1013B (658
 			return "MPAwardHeists";
 	
 		case 184:
-			return "MPAwardNightclub";
+			return "MPAwardHeists";
 	
 		case 185:
-			return "MPAwardNightclub";
+			return "MPAwardHeists";
 	
 		case 186:
-			return "MPAwardNightclub";
+			return "MPAwardHeists";
 	
 		case 187:
-			return "MPAwardNightclub";
+			return "MPAwardHeists";
 	
 		case 188:
+			return "MPAwardHeists";
+	
+		case 189:
+			return "MPAwardNightclub";
+	
+		case 190:
+			return "MPAwardNightclub";
+	
+		case 191:
+			return "MPAwardNightclub";
+	
+		case 192:
+			return "MPAwardNightclub";
+	
+		case 193:
 			return "MPAwardNightclub";
 	
 		case 70:
@@ -16713,12 +17083,19 @@ char* func_119(int iParam0, int iParam1, int iParam2) // Position - 0x1013B (658
 		case 163:
 		case 164:
 			return "MPAwardDLC22025";
+	
+		case 165:
+		case 166:
+		case 167:
+		case 168:
+		case 169:
+			return "MPAwardDLC12026";
 	}
 
 	return "";
 }
 
-char* func_120(int iParam0, int iParam1, int iParam2) // Position - 0x108F3 (67827)
+char* func_120(int iParam0, int iParam1, int iParam2) // Position - 0x110D6 (69846) Hash - 0x6F80A5CB ^0xCCA9C930
 {
 	iParam2 == 9;
 	iParam1 == 5;
@@ -16908,79 +17285,79 @@ char* func_120(int iParam0, int iParam1, int iParam2) // Position - 0x108F3 (678
 		case 59:
 			return "GetRevengeKillDeathmatch";
 	
-		case 171:
+		case 176:
 			return "Captured";
 	
-		case 172:
+		case 177:
 			return "ThePostman";
 	
-		case 173:
+		case 178:
 			return "GimmeThat";
 	
-		case 174:
+		case 179:
 			return "NoYouDont";
 	
-		case 175:
+		case 180:
 			return "DeathDefying";
 	
 		case 67:
 			return "dailyduty";
 	
-		case 165:
+		case 170:
 			return "TheBigTime";
 	
-		case 166:
+		case 171:
 			return "BePrepared";
 	
-		case 167:
+		case 172:
 			return "ForHire";
 	
-		case 168:
+		case 173:
 			return "ShotCaller";
 	
-		case 169:
+		case 174:
 			return "LiveALittle";
 	
-		case 170:
+		case 175:
 			return "Decorated";
 	
-		case 176:
+		case 181:
 			return "LightsOut";
 	
-		case 177:
+		case 182:
 			return "InControl";
 	
-		case 178:
+		case 183:
 			return "PsychoKiller";
 	
-		case 179:
+		case 184:
 			return "CalmDown";
 	
-		case 180:
+		case 185:
 			return "StillStanding";
 	
-		case 181:
+		case 186:
 			return "OneAndOnly";
 	
-		case 182:
+		case 187:
 			return "OneManArmy";
 	
-		case 183:
+		case 188:
 			return "MovingDay";
 	
-		case 184:
+		case 189:
 			return "Solomun";
 	
-		case 185:
+		case 190:
 			return "TaleOfUs";
 	
-		case 186:
+		case 191:
 			return "Dixon";
 	
-		case 187:
+		case 192:
 			return "TheBlackMadonna";
 	
-		case 188:
+		case 193:
 			return "ClubDrunk";
 	
 		case 70:
@@ -17261,12 +17638,27 @@ char* func_120(int iParam0, int iParam1, int iParam2) // Position - 0x108F3 (678
 	
 		case 160:
 			return "Pumped";
+	
+		case 165:
+			return "ReadyForAnything";
+	
+		case 166:
+			return "PicturePerfect";
+	
+		case 167:
+			return "ArtCollector";
+	
+		case 168:
+			return "ArtDealer";
+	
+		case 169:
+			return "Rockhound";
 	}
 
 	return "";
 }
 
-char* func_121(int iParam0, int iParam1, int iParam2) // Position - 0x1128D (70285)
+char* func_121(int iParam0, int iParam1, int iParam2) // Position - 0x11AC0 (72384) Hash - 0xF720674F ^0x28BBB15E
 {
 	iParam1 == 5;
 	iParam2 == 9;
@@ -17464,67 +17856,67 @@ char* func_121(int iParam0, int iParam1, int iParam2) // Position - 0x1128D (702
 		case 59:
 			return "AWS_716";
 	
-		case 171:
+		case 176:
 			return "AWS_740";
 	
-		case 172:
+		case 177:
 			return "AWS_741";
 	
-		case 173:
+		case 178:
 			return "AWS_742";
 	
-		case 174:
+		case 179:
 			return "AWS_743";
 	
-		case 175:
+		case 180:
 			return "AWS_744";
 	
 		case 67:
 			return "AWS_782";
 	
-		case 165:
+		case 170:
 			return "AWS_745";
 	
-		case 166:
+		case 171:
 			return "AWS_746";
 	
-		case 167:
+		case 172:
 			return "AWS_747";
 	
-		case 168:
+		case 173:
 			return "AWS_748";
 	
-		case 169:
+		case 174:
 			return "AWS_749";
 	
-		case 170:
+		case 175:
 			return "AWS_752";
 	
-		case 176:
+		case 181:
 			return "AWS_755";
 	
-		case 177:
+		case 182:
 			return "AWS_757";
 	
-		case 178:
+		case 183:
 			return "AWS_758";
 	
-		case 179:
+		case 184:
 			return "AWS_759";
 	
-		case 180:
+		case 185:
 			return "AWS_760";
 	
-		case 181:
+		case 186:
 			return "AWS_761";
 	
-		case 182:
+		case 187:
 			return "AWS_762";
 	
-		case 183:
+		case 188:
 			return "AWS_764";
 	
-		case 184:
+		case 189:
 			if (iParam1 == 5)
 				return "AWS_788_4";
 			else if (iParam1 == 4)
@@ -17535,7 +17927,7 @@ char* func_121(int iParam0, int iParam1, int iParam2) // Position - 0x1128D (702
 				return "AWS_788_1";
 			break;
 	
-		case 185:
+		case 190:
 			if (iParam1 == 5)
 				return "AWS_789_4";
 			else if (iParam1 == 4)
@@ -17546,7 +17938,7 @@ char* func_121(int iParam0, int iParam1, int iParam2) // Position - 0x1128D (702
 				return "AWS_789_1";
 			break;
 	
-		case 186:
+		case 191:
 			if (iParam1 == 5)
 				return "AWS_790_4";
 			else if (iParam1 == 4)
@@ -17557,7 +17949,7 @@ char* func_121(int iParam0, int iParam1, int iParam2) // Position - 0x1128D (702
 				return "AWS_790_1";
 			break;
 	
-		case 187:
+		case 192:
 			if (iParam1 == 5)
 				return "AWS_791_4";
 			else if (iParam1 == 4)
@@ -17568,7 +17960,7 @@ char* func_121(int iParam0, int iParam1, int iParam2) // Position - 0x1128D (702
 				return "AWS_791_1";
 			break;
 	
-		case 188:
+		case 193:
 			return "AWS_792";
 	
 		case 70:
@@ -18463,12 +18855,77 @@ char* func_121(int iParam0, int iParam1, int iParam2) // Position - 0x1128D (702
 			else
 				return "AWS_1115";
 			break;
+	
+		case 165:
+			if (iParam1 == 2)
+				return "AWS_1131a";
+			else if (iParam1 == 3)
+				return "AWS_1131b";
+			else if (iParam1 == 4)
+				return "AWS_1131c";
+			else if (iParam1 == 5)
+				return "AWS_1131d";
+			else
+				return "AWS_1131a";
+			break;
+	
+		case 166:
+			if (iParam1 == 2)
+				return "AWS_1132a";
+			else if (iParam1 == 3)
+				return "AWS_1132b";
+			else if (iParam1 == 4)
+				return "AWS_1132c";
+			else if (iParam1 == 5)
+				return "AWS_1132d";
+			else
+				return "AWS_1132a";
+			break;
+	
+		case 167:
+			if (iParam1 == 2)
+				return "AWS_1133a";
+			else if (iParam1 == 3)
+				return "AWS_1133b";
+			else if (iParam1 == 4)
+				return "AWS_1133c";
+			else if (iParam1 == 5)
+				return "AWS_1133d";
+			else
+				return "AWS_1133a";
+			break;
+	
+		case 168:
+			if (iParam1 == 2)
+				return "AWS_1134a";
+			else if (iParam1 == 3)
+				return "AWS_1134b";
+			else if (iParam1 == 4)
+				return "AWS_1134c";
+			else if (iParam1 == 5)
+				return "AWS_1134d";
+			else
+				return "AWS_1134a";
+			break;
+	
+		case 169:
+			if (iParam1 == 2)
+				return "AWS_1135a";
+			else if (iParam1 == 3)
+				return "AWS_1135b";
+			else if (iParam1 == 4)
+				return "AWS_1135c";
+			else if (iParam1 == 5)
+				return "AWS_1135d";
+			else
+				return "AWS_1135a";
+			break;
 	}
 
 	return "";
 }
 
-char* func_122(int iParam0, int iParam1) // Position - 0x12C3C (76860)
+char* func_122(int iParam0, int iParam1) // Position - 0x135FF (79359) Hash - 0x4FC5F938 ^0xA28BA65D
 {
 	iParam1 == 9;
 
@@ -18661,79 +19118,79 @@ char* func_122(int iParam0, int iParam1) // Position - 0x12C3C (76860)
 		case 59:
 			return "AWT_716";
 	
-		case 171:
+		case 176:
 			return "AWT_740";
 	
-		case 172:
+		case 177:
 			return "AWT_741";
 	
-		case 173:
+		case 178:
 			return "AWT_742";
 	
-		case 174:
+		case 179:
 			return "AWT_743";
 	
-		case 175:
+		case 180:
 			return "AWT_744";
 	
 		case 67:
 			return "AWT_782";
 	
-		case 165:
+		case 170:
 			return "AWT_745";
 	
-		case 166:
+		case 171:
 			return "AWT_746";
 	
-		case 167:
+		case 172:
 			return "AWT_747";
 	
-		case 168:
+		case 173:
 			return "AWT_748";
 	
-		case 169:
+		case 174:
 			return "AWT_749";
 	
-		case 170:
+		case 175:
 			return "AWT_752";
 	
-		case 176:
+		case 181:
 			return "AWT_755";
 	
-		case 177:
+		case 182:
 			return "AWT_757";
 	
-		case 178:
+		case 183:
 			return "AWT_758";
 	
-		case 179:
+		case 184:
 			return "AWT_759";
 	
-		case 180:
+		case 185:
 			return "AWT_760";
 	
-		case 181:
+		case 186:
 			return "AWT_761";
 	
-		case 182:
+		case 187:
 			return "AWT_762";
 	
-		case 183:
+		case 188:
 			return "AWT_764";
 	
-		case 184:
+		case 189:
 			return "AWT_788";
 	
-		case 185:
+		case 190:
 			return "AWT_789";
 	
-		case 186:
+		case 191:
 			return "AWT_790";
 	
-		case 187:
+		case 192:
 			return "AWT_791";
 	
-		case 188:
+		case 193:
 			return "AWT_792";
 	
 		case 70:
@@ -19014,12 +19471,27 @@ char* func_122(int iParam0, int iParam1) // Position - 0x12C3C (76860)
 	
 		case 164:
 			return "AWT_1115";
+	
+		case 165:
+			return "AWT_1131";
+	
+		case 166:
+			return "AWT_1132";
+	
+		case 167:
+			return "AWT_1133";
+	
+		case 168:
+			return "AWT_1134";
+	
+		case 169:
+			return "AWT_1135";
 	}
 
 	return "";
 }
 
-int func_123(int iParam0, int iParam1) // Position - 0x135C0 (79296)
+int func_123(int iParam0, int iParam1) // Position - 0x13FC4 (81860) Hash - 0x5A18794F ^0x5A18794F
 {
 	if (func_80(func_50(iParam0, -1), func_52(iParam0, 5, iParam1)))
 		return 5;
@@ -19036,7 +19508,7 @@ int func_123(int iParam0, int iParam1) // Position - 0x135C0 (79296)
 	return 2;
 }
 
-int func_124(int iParam0, int iParam1) // Position - 0x13635 (79413)
+int func_124(int iParam0, int iParam1) // Position - 0x1403A (81978) Hash - 0x98A9DA24 ^0x98A9DA24
 {
 	if (!func_80(func_50(iParam0, -1), func_52(iParam0, 2, iParam1)))
 		return 0;
@@ -19053,22 +19525,22 @@ int func_124(int iParam0, int iParam1) // Position - 0x13635 (79413)
 	return 5;
 }
 
-BOOL func_125() // Position - 0x136AE (79534)
+BOOL func_125() // Position - 0x140B3 (82099) Hash - 0xB9DE33B7 ^0xC5D2A6E6
 {
 	return MISC::IS_ORBIS_VERSION() || MISC::IS_PROSPERO_VERSION();
 }
 
-BOOL func_126() // Position - 0x136C4 (79556)
+BOOL func_126() // Position - 0x140C9 (82121) Hash - 0xB9DE33B7 ^0xDA969517
 {
 	return MISC::IS_DURANGO_VERSION() || MISC::IS_SCARLETT_VERSION();
 }
 
-BOOL func_127() // Position - 0x136DA (79578)
+BOOL func_127() // Position - 0x140DF (82143) Hash - 0xCD0EE523 ^0x36100295
 {
-	return *Global_262145.f_33228;
+	return *Global_262145.f_33229;
 }
 
-void func_128(var uParam0, var uParam1) // Position - 0x136EC (79596)
+void func_128(var uParam0, var uParam1) // Position - 0x140F1 (82161) Hash - 0x2783E18B ^0xC0A986B8
 {
 	int num;
 	int num2;
@@ -19085,7 +19557,7 @@ void func_128(var uParam0, var uParam1) // Position - 0x136EC (79596)
 			break;
 	
 		default:
-			if (uParam1->f_5 < iLocal_109)
+			if (uParam1->f_5 < iLocal_128)
 				num2 = num2 + (num * uParam1->f_5);
 			else
 				num2 = num2 + (num * uParam1->f_5);
@@ -19094,17 +19566,17 @@ void func_128(var uParam0, var uParam1) // Position - 0x136EC (79596)
 
 	if (uParam0->f_455 > -1 && uParam0->f_455 < 12)
 	{
-		func_138(uLocal_111.f_473[uParam0->f_455]);
-		func_130(uLocal_111.f_486[uParam0->f_455]);
+		func_138(uLocal_130.f_473[uParam0->f_455]);
+		func_130(uLocal_130.f_486[uParam0->f_455]);
 	}
 
 	num3 = uParam1->f_5 + 1;
-	num4 = iLocal_109 + 1;
+	num4 = iLocal_128 + 1;
 	func_129(0, num3, num4, "HUD_PAGE" /*Page ~1~ of ~1~*/, false);
 	return;
 }
 
-void func_129(int iParam0, int iParam1, int iParam2, const char* sParam3, BOOL bParam4) // Position - 0x1378F (79759)
+void func_129(int iParam0, int iParam1, int iParam2, const char* sParam3, BOOL bParam4) // Position - 0x14194 (82324) Hash - 0xC5739C91 ^0xCB84F195
 {
 	GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("SET_COLUMN_SCROLL");
 	GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(iParam0);
@@ -19129,7 +19601,7 @@ void func_129(int iParam0, int iParam1, int iParam2, const char* sParam3, BOOL b
 	return;
 }
 
-void func_130(int iParam0) // Position - 0x137EC (79852)
+void func_130(int iParam0) // Position - 0x141F1 (82417) Hash - 0x72DA932D ^0x72DA932D
 {
 	int offset;
 	BOOL flag;
@@ -19149,12 +19621,12 @@ void func_130(int iParam0) // Position - 0x137EC (79852)
 				flag = true;
 		}
 	
-		if (!IS_BIT_SET(uLocal_111.f_471, offset))
-			MISC::SET_BIT(&(uLocal_111.f_471), offset);
+		if (!IS_BIT_SET(uLocal_130.f_471, offset))
+			MISC::SET_BIT(&(uLocal_130.f_471), offset);
 	
 		if (flag)
-			if (!IS_BIT_SET(uLocal_111.f_472, offset))
-				MISC::SET_BIT(&(uLocal_111.f_472), offset);
+			if (!IS_BIT_SET(uLocal_130.f_472, offset))
+				MISC::SET_BIT(&(uLocal_130.f_472), offset);
 	}
 
 	if (func_132(iParam0))
@@ -19170,18 +19642,18 @@ void func_130(int iParam0) // Position - 0x137EC (79852)
 				flag2 = true;
 		}
 	
-		if (!IS_BIT_SET(uLocal_111.f_499, offset2))
-			MISC::SET_BIT(&(uLocal_111.f_499), offset2);
+		if (!IS_BIT_SET(uLocal_130.f_499, offset2))
+			MISC::SET_BIT(&(uLocal_130.f_499), offset2);
 	
 		if (flag2)
-			if (!IS_BIT_SET(uLocal_111.f_500, offset2))
-				MISC::SET_BIT(&(uLocal_111.f_500), offset2);
+			if (!IS_BIT_SET(uLocal_130.f_500, offset2))
+				MISC::SET_BIT(&(uLocal_130.f_500), offset2);
 	}
 
 	return;
 }
 
-int func_131(int iParam0) // Position - 0x138B2 (80050)
+int func_131(int iParam0) // Position - 0x142B7 (82615) Hash - 0xDB0AC7E7 ^0xDB0AC7E7
 {
 	switch (iParam0)
 	{
@@ -19213,7 +19685,7 @@ int func_131(int iParam0) // Position - 0x138B2 (80050)
 	return 0;
 }
 
-BOOL func_132(int iParam0) // Position - 0x13932 (80178)
+BOOL func_132(int iParam0) // Position - 0x14337 (82743) Hash - 0xE48228D0 ^0xE48228D0
 {
 	switch (iParam0)
 	{
@@ -19231,7 +19703,7 @@ BOOL func_132(int iParam0) // Position - 0x13932 (80178)
 	return false;
 }
 
-BOOL func_133(int iParam0) // Position - 0x13979 (80249)
+BOOL func_133(int iParam0) // Position - 0x1437E (82814) Hash - 0x4D49281D ^0x4D49281D
 {
 	int num;
 	int num2;
@@ -19241,7 +19713,7 @@ BOOL func_133(int iParam0) // Position - 0x13979 (80249)
 	return IS_BIT_SET(num, func_55(num2));
 }
 
-int func_134(int iParam0) // Position - 0x13996 (80278)
+int func_134(int iParam0) // Position - 0x1439B (82843) Hash - 0xBB7329A4 ^0xE8CDF20
 {
 	switch (func_135(iParam0))
 	{
@@ -19273,7 +19745,7 @@ int func_134(int iParam0) // Position - 0x13996 (80278)
 	return 0;
 }
 
-int func_135(int iParam0) // Position - 0x13A21 (80417)
+int func_135(int iParam0) // Position - 0x14426 (82982) Hash - 0xE07AE818 ^0x87BF4E0F
 {
 	int num;
 	int num2;
@@ -19305,10 +19777,10 @@ int func_135(int iParam0) // Position - 0x13A21 (80417)
 			return 14272;
 	}
 
-	return 16715;
+	return 16764;
 }
 
-int func_136(int iParam0) // Position - 0x13AA8 (80552)
+int func_136(int iParam0) // Position - 0x144AD (83117) Hash - 0x95C02DBF ^0x95C02DBF
 {
 	switch (iParam0)
 	{
@@ -19325,7 +19797,7 @@ int func_136(int iParam0) // Position - 0x13AA8 (80552)
 	return 0;
 }
 
-BOOL func_137(int iParam0) // Position - 0x13AE2 (80610)
+BOOL func_137(int iParam0) // Position - 0x144E7 (83175) Hash - 0xE48228D0 ^0xE48228D0
 {
 	switch (iParam0)
 	{
@@ -19338,7 +19810,7 @@ BOOL func_137(int iParam0) // Position - 0x13AE2 (80610)
 	return false;
 }
 
-void func_138(int iParam0) // Position - 0x13B0B (80651)
+void func_138(int iParam0) // Position - 0x14510 (83216) Hash - 0x8421AC86 ^0x8421AC86
 {
 	int offset;
 	BOOL flag;
@@ -19356,12 +19828,12 @@ void func_138(int iParam0) // Position - 0x13B0B (80651)
 			flag = func_108(iParam0, -1);
 		}
 	
-		if (!IS_BIT_SET(uLocal_111.f_471, offset))
-			MISC::SET_BIT(&(uLocal_111.f_471), offset);
+		if (!IS_BIT_SET(uLocal_130.f_471, offset))
+			MISC::SET_BIT(&(uLocal_130.f_471), offset);
 	
 		if (flag)
-			if (!IS_BIT_SET(uLocal_111.f_472, offset))
-				MISC::SET_BIT(&(uLocal_111.f_472), offset);
+			if (!IS_BIT_SET(uLocal_130.f_472, offset))
+				MISC::SET_BIT(&(uLocal_130.f_472), offset);
 	}
 
 	if (func_140(iParam0))
@@ -19375,18 +19847,18 @@ void func_138(int iParam0) // Position - 0x13B0B (80651)
 			flag2 = func_108(iParam0, -1);
 		}
 	
-		if (!IS_BIT_SET(uLocal_111.f_499, offset2))
-			MISC::SET_BIT(&(uLocal_111.f_499), offset2);
+		if (!IS_BIT_SET(uLocal_130.f_499, offset2))
+			MISC::SET_BIT(&(uLocal_130.f_499), offset2);
 	
 		if (flag2)
-			if (!IS_BIT_SET(uLocal_111.f_500, offset2))
-				MISC::SET_BIT(&(uLocal_111.f_500), offset2);
+			if (!IS_BIT_SET(uLocal_130.f_500, offset2))
+				MISC::SET_BIT(&(uLocal_130.f_500), offset2);
 	}
 
 	return;
 }
 
-int func_139(int iParam0) // Position - 0x13BCB (80843)
+int func_139(int iParam0) // Position - 0x145D0 (83408) Hash - 0xEE599357 ^0xEE599357
 {
 	switch (iParam0)
 	{
@@ -19442,7 +19914,7 @@ int func_139(int iParam0) // Position - 0x13BCB (80843)
 	return 0;
 }
 
-BOOL func_140(int iParam0) // Position - 0x13CB3 (81075)
+BOOL func_140(int iParam0) // Position - 0x146B8 (83640) Hash - 0xE48228D0 ^0xE48228D0
 {
 	switch (iParam0)
 	{
@@ -19468,7 +19940,7 @@ BOOL func_140(int iParam0) // Position - 0x13CB3 (81075)
 	return false;
 }
 
-int func_141(int iParam0) // Position - 0x13D2A (81194)
+int func_141(int iParam0) // Position - 0x1472F (83759) Hash - 0xEE599357 ^0xEE599357
 {
 	switch (iParam0)
 	{
@@ -19524,7 +19996,7 @@ int func_141(int iParam0) // Position - 0x13D2A (81194)
 	return 0;
 }
 
-BOOL func_142(int iParam0) // Position - 0x13E12 (81426)
+BOOL func_142(int iParam0) // Position - 0x14817 (83991) Hash - 0xE48228D0 ^0xE48228D0
 {
 	switch (iParam0)
 	{
@@ -19550,7 +20022,7 @@ BOOL func_142(int iParam0) // Position - 0x13E12 (81426)
 	return false;
 }
 
-int func_143(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0x13E89 (81545)
+int func_143(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0x1488E (84110) Hash - 0x4281897A ^0x4281897A
 {
 	int num;
 	int i;
@@ -19560,13 +20032,13 @@ int func_143(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0
 	switch (iParam3)
 	{
 		case 188:
-			if (uParam2 == iLocal_109)
+			if (uParam2 == iLocal_128)
 			{
-				if (num < 0 || num > iLocal_110 - 1)
+				if (num < 0 || num > iLocal_129 - 1)
 				{
 					for (i = 0; i <= 3; i = i + 1)
 					{
-						if (num < 0 || num > iLocal_110 - 1)
+						if (num < 0 || num > iLocal_129 - 1)
 						{
 							*uParam1 = 3 - i;
 							num = *uParam0 + (*uParam1 * 4);
@@ -19581,13 +20053,13 @@ int func_143(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0
 			break;
 	
 		case 187:
-			if (uParam2 == iLocal_109)
+			if (uParam2 == iLocal_128)
 			{
-				if (num < 0 || num > iLocal_110 - 1)
+				if (num < 0 || num > iLocal_129 - 1)
 				{
 					for (i = 0; i <= 3; i = i + 1)
 					{
-						if (num < 0 || num > iLocal_110 - 1)
+						if (num < 0 || num > iLocal_129 - 1)
 						{
 							*uParam1 = i;
 							num = *uParam0 + (*uParam1 * 4);
@@ -19605,7 +20077,7 @@ int func_143(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0
 			break;
 	
 		case 190:
-			if (uParam2 == iLocal_109)
+			if (uParam2 == iLocal_128)
 			{
 				if (*uParam0 == 0)
 				{
@@ -19613,7 +20085,7 @@ int func_143(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0
 				
 					for (i = 0; i <= 3; i = i + 1)
 					{
-						if (num > iLocal_110 - 1)
+						if (num > iLocal_129 - 1)
 						{
 							*uParam1 = *uParam1 - 1;
 							num = *uParam0 + (*uParam1 * 4);
@@ -19624,7 +20096,7 @@ int func_143(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0
 						}
 					}
 				}
-				else if (num > iLocal_110 - 1)
+				else if (num > iLocal_129 - 1)
 				{
 					if (*uParam0 > 0)
 						*uParam0 = *uParam0 - 1;
@@ -19640,9 +20112,9 @@ int func_143(var uParam0, var uParam1, var uParam2, int iParam3) // Position - 0
 	return num;
 }
 
-void func_144(var uParam0, var uParam1) // Position - 0x13FF3 (81907)
+void func_144(var uParam0, var uParam1) // Position - 0x149F8 (84472) Hash - 0x62526A8A ^0x793FEB11
 {
-	if (uParam1->f_5 > iLocal_109)
+	if (uParam1->f_5 > iLocal_128)
 	{
 		func_153(uParam0);
 		uParam1->f_5 = 0;
@@ -19652,26 +20124,26 @@ void func_144(var uParam0, var uParam1) // Position - 0x13FF3 (81907)
 	return;
 }
 
-void func_145() // Position - 0x14016 (81942)
+void func_145() // Position - 0x14A19 (84505) Hash - 0x79374ACB ^0x79374ACB
 {
 	func_129(0, -1, -1, 0, false);
 	return;
 }
 
-void func_146() // Position - 0x14027 (81959)
+void func_146() // Position - 0x14A2A (84522) Hash - 0xEB25D9F ^0xEB25D9F
 {
 	func_147();
 	func_129(0, -1, -1, 0, false);
 	return;
 }
 
-void func_147() // Position - 0x1403C (81980)
+void func_147() // Position - 0x14A3F (84543) Hash - 0x850DE8C4 ^0x850DE8C4
 {
 	func_148(false);
 	return;
 }
 
-void func_148(BOOL bParam0) // Position - 0x14049 (81993)
+void func_148(BOOL bParam0) // Position - 0x14A4C (84556) Hash - 0xD32FE308 ^0xD32FE308
 {
 	if (bParam0)
 		func_149(0, 3, 0, 2, 0, false);
@@ -19681,7 +20153,7 @@ void func_148(BOOL bParam0) // Position - 0x14049 (81993)
 	return;
 }
 
-void func_149(int iParam0, int iParam1, int iParam2, int iParam3, int iParam4, BOOL bParam5) // Position - 0x1406D (82029)
+void func_149(int iParam0, int iParam1, int iParam2, int iParam3, int iParam4, BOOL bParam5) // Position - 0x14A70 (84592) Hash - 0x5A814391 ^0xDB399AB0
 {
 	GRAPHICS::BEGIN_SCALEFORM_MOVIE_METHOD_ON_FRONTEND("INIT_COLUMN_SCROLL");
 	GRAPHICS::SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT(iParam0);
@@ -19696,33 +20168,33 @@ void func_149(int iParam0, int iParam1, int iParam2, int iParam3, int iParam4, B
 	return;
 }
 
-void func_150(var uParam0) // Position - 0x140B0 (82096)
+void func_150(var uParam0) // Position - 0x14AB3 (84659) Hash - 0xAC97E5E4 ^0xAC97E5E4
 {
 	uParam0->f_463 = 1;
 	return;
 }
 
-void func_151(var uParam0) // Position - 0x140BE (82110)
+void func_151(var uParam0) // Position - 0x14AC1 (84673) Hash - 0xAC97E5E4 ^0xAC97E5E4
 {
 	uParam0->f_462 = 1;
 	return;
 }
 
-void func_152(int iParam0, var uParam1) // Position - 0x140CC (82124)
+void func_152(int iParam0, var uParam1) // Position - 0x14ACF (84687) Hash - 0x6A26DC5D ^0x6A26DC5D
 {
 	uParam1->f_455 = iParam0;
 	uParam1->f_456 = iParam0;
 	return;
 }
 
-void func_153(var uParam0) // Position - 0x140E2 (82146)
+void func_153(var uParam0) // Position - 0x14AE5 (84709) Hash - 0xACEB12D7 ^0xACEB12D7
 {
 	func_154(uParam0);
 	uParam0->f_460 = 1;
 	return;
 }
 
-void func_154(var uParam0) // Position - 0x140F6 (82166)
+void func_154(var uParam0) // Position - 0x14AF9 (84729) Hash - 0x84178B07 ^0x5FC3ABCF
 {
 	var unk;
 
@@ -19741,26 +20213,26 @@ void func_154(var uParam0) // Position - 0x140F6 (82166)
 	return;
 }
 
-void func_155(var uParam0) // Position - 0x1415F (82271)
+void func_155(var uParam0) // Position - 0x14B62 (84834) Hash - 0xAC97E5E4 ^0xAC97E5E4
 {
 	uParam0->f_590 = 1;
 	return;
 }
 
-void func_156(int iParam0, var uParam1) // Position - 0x1416D (82285)
+void func_156(int iParam0, var uParam1) // Position - 0x14B70 (84848) Hash - 0x5AAB1292 ^0x5AAB1292
 {
 	uParam1->f_587 = iParam0;
 	return;
 }
 
-void func_157(var uParam0) // Position - 0x1417C (82300)
+void func_157(var uParam0) // Position - 0x14B7F (84863) Hash - 0xACEB12D7 ^0xACEB12D7
 {
 	func_158(uParam0);
 	uParam0->f_589 = 1;
 	return;
 }
 
-void func_158(var uParam0) // Position - 0x14190 (82320)
+void func_158(var uParam0) // Position - 0x14B93 (84883) Hash - 0xCD80E9D9 ^0xA03C629A
 {
 	var unk;
 

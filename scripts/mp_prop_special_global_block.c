@@ -12,9 +12,28 @@
 	int iLocal_9 = 0;
 	int iLocal_10 = 0;
 	int iLocal_11 = 0;
+	var uLocal_12 = 0;
+	var uLocal_13 = -2;
+	var uLocal_14 = -2;
+	var uLocal_15 = -2;
+	var uLocal_16 = 5;
+	var uLocal_17 = 0;
+	var uLocal_18 = 0;
+	var uLocal_19 = 0;
+	var uLocal_20 = 0;
+	var uLocal_21 = 0;
+	var uLocal_22 = 2;
+	var uLocal_23 = 0;
+	var uLocal_24 = 0;
+	var uLocal_25 = 2;
+	var uLocal_26 = 0;
+	var uLocal_27 = 0;
+	var uLocal_28 = 2;
+	var uLocal_29 = 0;
+	var uLocal_30 = 0;
 #endregion
 
-void main() // Position - 0x0 (0)
+void main() // Position - 0x0 (0) Hash - 0x7065A39B ^0x7065A39B
 {
 	int i;
 
@@ -28,10 +47,10 @@ void main() // Position - 0x0 (0)
 	iLocal_9 = 1;
 	iLocal_10 = 12;
 	iLocal_11 = 12;
-	Global_4196255 = PV_COMP_BERD;
-	Global_4196256 = PV_COMP_BERD;
-	Global_4282954 = PV_COMP_INVALID;
-	Global_4282955 = PV_COMP_INVALID;
+	Global_4196255 = 1;
+	Global_4196256 = 1;
+	Global_4282954 = -1;
+	Global_4282955 = -1;
 	MISC::NETWORK_SET_SCRIPT_IS_SAFE_FOR_NETWORK_GAME();
 	func_16();
 
@@ -43,7 +62,7 @@ void main() // Position - 0x0 (0)
 	return;
 }
 
-int func_1(var uParam0, int iParam1) // Position - 0x6A (106)
+int func_1(var uParam0, int iParam1) // Position - 0x6A (106) Hash - 0xA93BC18C ^0x96231383
 {
 	func_12(uParam0, iParam1);
 	func_8(uParam0, iParam1);
@@ -54,7 +73,7 @@ int func_1(var uParam0, int iParam1) // Position - 0x6A (106)
 	return 1;
 }
 
-void func_2(var uParam0, int iParam1) // Position - 0xA0 (160)
+void func_2(var uParam0, int iParam1) // Position - 0xA0 (160) Hash - 0x50E0F4CB ^0xD3607679
 {
 	var unk;
 
@@ -117,7 +136,7 @@ void func_2(var uParam0, int iParam1) // Position - 0xA0 (160)
 	return;
 }
 
-void func_3(int iParam0, int iParam1, var uParam2, BOOL bParam3) // Position - 0x40E (1038)
+void func_3(int iParam0, int iParam1, var uParam2, BOOL bParam3) // Position - 0x40E (1038) Hash - 0xA1F236AB ^0x4D5AF257
 {
 	var unk;
 	Vector3 vector;
@@ -494,7 +513,7 @@ void func_3(int iParam0, int iParam1, var uParam2, BOOL bParam3) // Position - 0
 	return;
 }
 
-Vector3 func_4(float fParam0, var uParam1, var uParam2, float fParam3) // Position - 0xD8B (3467)
+Vector3 func_4(float fParam0, var uParam1, var uParam2, float fParam3) // Position - 0xD8B (3467) Hash - 0x8959C4D1 ^0x8922A2E2
 {
 	float num;
 	float num2;
@@ -508,7 +527,7 @@ Vector3 func_4(float fParam0, var uParam1, var uParam2, float fParam3) // Positi
 	return num;
 }
 
-struct<6> func_5(int iParam0, int iParam1) // Position - 0xDCF (3535)
+struct<6> func_5(int iParam0, int iParam1) // Position - 0xDCF (3535) Hash - 0x21FEC5FB ^0xF069A960
 {
 	var unk;
 	BOOL flag;
@@ -525,7 +544,7 @@ struct<6> func_5(int iParam0, int iParam1) // Position - 0xDCF (3535)
 	return unk;
 }
 
-BOOL func_6(int iParam0, var uParam1) // Position - 0xE11 (3601)
+BOOL func_6(int iParam0, var uParam1) // Position - 0xE11 (3601) Hash - 0x797D0AB4 ^0xA68CAD90
 {
 	switch (iParam0)
 	{
@@ -584,7 +603,7 @@ BOOL func_6(int iParam0, var uParam1) // Position - 0xE11 (3601)
 	return false;
 }
 
-struct<6> func_7(int iParam0) // Position - 0xF2C (3884)
+struct<6> func_7(int iParam0) // Position - 0xF2C (3884) Hash - 0xC73C1158 ^0x2A6D4A6F
 {
 	var unk;
 
@@ -810,7 +829,7 @@ struct<6> func_7(int iParam0) // Position - 0xF2C (3884)
 	return unk;
 }
 
-void func_8(var uParam0, int iParam1) // Position - 0x1622 (5666)
+void func_8(var uParam0, int iParam1) // Position - 0x1622 (5666) Hash - 0x59239C41 ^0xB11933F2
 {
 	var unk;
 
@@ -1148,7 +1167,7 @@ void func_8(var uParam0, int iParam1) // Position - 0x1622 (5666)
 	return;
 }
 
-void func_9(int iParam0, var uParam1, var uParam2, int iParam3) // Position - 0x2972 (10610)
+void func_9(int iParam0, var uParam1, var uParam2, int iParam3) // Position - 0x2972 (10610) Hash - 0x3F59E3D3 ^0x16923DFB
 {
 	var unk;
 
@@ -1340,7 +1359,7 @@ void func_9(int iParam0, var uParam1, var uParam2, int iParam3) // Position - 0x
 	return;
 }
 
-void func_10(int iParam0, int iParam1, var uParam2, int iParam3, BOOL bParam4) // Position - 0x2E0D (11789)
+void func_10(int iParam0, int iParam1, var uParam2, int iParam3, BOOL bParam4) // Position - 0x2E0D (11789) Hash - 0x91B5CD4A ^0x91B5CD4A
 {
 	var unk;
 	Vector3 vector;
@@ -2166,7 +2185,7 @@ void func_10(int iParam0, int iParam1, var uParam2, int iParam3, BOOL bParam4) /
 	return;
 }
 
-struct<6> func_11(int iParam0, BOOL bParam1) // Position - 0x447B (17531)
+struct<6> func_11(int iParam0, BOOL bParam1) // Position - 0x447B (17531) Hash - 0x293B24C9 ^0x49F602D8
 {
 	var unk;
 
@@ -2588,7 +2607,7 @@ struct<6> func_11(int iParam0, BOOL bParam1) // Position - 0x447B (17531)
 	return unk;
 }
 
-void func_12(var uParam0, int iParam1) // Position - 0x5031 (20529)
+void func_12(var uParam0, int iParam1) // Position - 0x5031 (20529) Hash - 0x7F4C8FC1 ^0xEDD4C396
 {
 	var unk;
 
@@ -2653,7 +2672,7 @@ void func_12(var uParam0, int iParam1) // Position - 0x5031 (20529)
 	return;
 }
 
-void func_13(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, var uParam5, var uParam6, int iParam7) // Position - 0x532D (21293)
+void func_13(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, var uParam5, var uParam6, int iParam7) // Position - 0x532D (21293) Hash - 0x1A9A1B3A ^0xAFEB7172
 {
 	var unk;
 	var unk7;
@@ -2720,7 +2739,7 @@ void func_13(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, va
 	return;
 }
 
-void func_14(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, var uParam5, var uParam6, var uParam7, var uParam8, var uParam9, var uParam10, var uParam11, Vector3 vParam12, var uParam13, var uParam14, var uParam15, var uParam16, var uParam17, var uParam18) // Position - 0x5563 (21859)
+void func_14(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, var uParam5, var uParam6, var uParam7, var uParam8, var uParam9, var uParam10, var uParam11, Vector3 vParam12, var uParam13, var uParam14, var uParam15, var uParam16, var uParam17, var uParam18) // Position - 0x5563 (21859) Hash - 0xAF03D6C6 ^0x10EE8207
 {
 	Vector3 vector;
 
@@ -2768,7 +2787,7 @@ void func_14(var uParam0, var uParam1, var uParam2, var uParam3, var uParam4, va
 	return;
 }
 
-BOOL func_15(float fParam0, var uParam1, var uParam2, float fParam3, var uParam4, var uParam5, BOOL bParam6) // Position - 0x56BD (22205)
+BOOL func_15(float fParam0, var uParam1, var uParam2, float fParam3, var uParam4, var uParam5, BOOL bParam6) // Position - 0x56BD (22205) Hash - 0x998917A8 ^0xC16D1412
 {
 	if (bParam6)
 		return fParam0 == fParam3 && fParam0.f_1 == fParam3.f_1;
@@ -2776,7 +2795,7 @@ BOOL func_15(float fParam0, var uParam1, var uParam2, float fParam3, var uParam4
 	return fParam0 == fParam3 && fParam0.f_1 == fParam3.f_1 && fParam0.f_2 == fParam3.f_2;
 }
 
-void func_16() // Position - 0x5704 (22276)
+void func_16() // Position - 0x5704 (22276) Hash - 0x6A66861 ^0x9005B360
 {
 	int i;
 	var unk;
@@ -3149,7 +3168,7 @@ void func_16() // Position - 0x5704 (22276)
 	return;
 }
 
-void func_17() // Position - 0x76A6 (30374)
+void func_17() // Position - 0x76A6 (30374) Hash - 0xD7E02368 ^0xF5C2847F
 {
 	Global_4282659[0 /*10*/] = { -0.2508f, -32.3f, 0.8727f };
 	Global_4282659[0 /*10*/].f_3 = 0f;
@@ -3219,218 +3238,218 @@ void func_17() // Position - 0x76A6 (30374)
 	return;
 }
 
-void func_18(int iParam0, var uParam1, float fParam2) // Position - 0x7AAC (31404)
+void func_18(int iParam0, var uParam1, var uParam2) // Position - 0x7AAC (31404) Hash - 0x9E1BADF3 ^0x9E1BADF3
 {
 	switch (iParam0)
 	{
 		case 0:
 			*uParam1 = { -3542.82f, 1488.25f, 5.42995f };
-			*fParam2 = -123.045f;
+			*uParam2 = -123.045f;
 			break;
 	
 		case 1:
 			*uParam1 = { -3148.38f, 2807.55f, 5.42995f };
-			*fParam2 = 91.955f;
+			*uParam2 = 91.955f;
 			break;
 	
 		case 2:
 			*uParam1 = { -3280.5f, 2140.51f, 5.42995f };
-			*fParam2 = 86.955f;
+			*uParam2 = 86.955f;
 			break;
 	
 		case 3:
 			*uParam1 = { -2814.49f, 4072.74f, 5.42995f };
-			*fParam2 = -108.045f;
+			*uParam2 = -108.045f;
 			break;
 	
 		case 4:
 			*uParam1 = { -3254.55f, 3685.68f, 5.42995f };
-			*fParam2 = 81.955f;
+			*uParam2 = 81.955f;
 			break;
 	
 		case 5:
 			*uParam1 = { -2368.44f, 4697.87f, 5.42995f };
-			*fParam2 = -133.045f;
+			*uParam2 = -133.045f;
 			break;
 	
 		case 6:
 			*uParam1 = { -3205.34f, -219.01f, 5.42995f };
-			*fParam2 = 176.955f;
+			*uParam2 = 176.955f;
 			break;
 	
 		case 7:
 			*uParam1 = { -3448.25f, 311.502f, 5.42995f };
-			*fParam2 = -83.045f;
+			*uParam2 = -83.045f;
 			break;
 	
 		case 8:
 			*uParam1 = { -2697.86f, -540.612f, 5.42995f };
-			*fParam2 = 146.955f;
+			*uParam2 = 146.955f;
 			break;
 	
 		case 9:
 			*uParam1 = { -1995.73f, -1523.69f, 5.42997f };
-			*fParam2 = -38.045f;
+			*uParam2 = -38.045f;
 			break;
 	
 		case 10:
 			*uParam1 = { -2117.58f, -2543.35f, 5.42995f };
-			*fParam2 = 36.955f;
+			*uParam2 = 36.955f;
 			break;
 	
 		case 11:
 			*uParam1 = { -1605.07f, -1872.47f, 5.42995f };
-			*fParam2 = -68.045f;
+			*uParam2 = -68.045f;
 			break;
 	
 		case 12:
 			*uParam1 = { -753.082f, -3919.07f, 5.42995f };
-			*fParam2 = 11.955f;
+			*uParam2 = 11.955f;
 			break;
 	
 		case 13:
 			*uParam1 = { -351.061f, -3553.32f, 5.42995f };
-			*fParam2 = -123.045f;
+			*uParam2 = -123.045f;
 			break;
 	
 		case 14:
 			*uParam1 = { -1460.54f, -3761.47f, 5.42995f };
-			*fParam2 = 161.955f;
+			*uParam2 = 161.955f;
 			break;
 	
 		case 15:
 			*uParam1 = { 1546.89f, -3045.63f, 5.42995f };
-			*fParam2 = -118.045f;
+			*uParam2 = -118.045f;
 			break;
 	
 		case 16:
 			*uParam1 = { 2490.89f, -2428.85f, 5.42995f };
-			*fParam2 = -168.045f;
+			*uParam2 = -168.045f;
 			break;
 	
 		case 17:
 			*uParam1 = { 2049.79f, -2821.62f, 5.42995f };
-			*fParam2 = 31.955f;
+			*uParam2 = 31.955f;
 			break;
 	
 		case 18:
 			*uParam1 = { 3029.02f, -1495.7f, 5.42995f };
-			*fParam2 = -108.045f;
+			*uParam2 = -108.045f;
 			break;
 	
 		case 19:
 			*uParam1 = { 3021.25f, -723.39f, 5.42995f };
-			*fParam2 = 81.955f;
+			*uParam2 = 81.955f;
 			break;
 	
 		case 20:
 			*uParam1 = { 2976.62f, -1994.76f, 5.42995f };
-			*fParam2 = -133.045f;
+			*uParam2 = -133.045f;
 			break;
 	
 		case 21:
 			*uParam1 = { 3404.51f, 1977.04f, 5.42995f };
-			*fParam2 = -103.045f;
+			*uParam2 = -103.045f;
 			break;
 	
 		case 22:
 			*uParam1 = { 3411.1f, 1193.44f, 5.42995f };
-			*fParam2 = 31.955f;
+			*uParam2 = 31.955f;
 			break;
 	
 		case 23:
 			*uParam1 = { 3784.8f, 2548.54f, 5.42995f };
-			*fParam2 = 86.955f;
+			*uParam2 = 86.955f;
 			break;
 	
 		case 24:
 			*uParam1 = { 4225.03f, 3988f, 5.42995f };
-			*fParam2 = 61.955f;
+			*uParam2 = 61.955f;
 			break;
 	
 		case 25:
 			*uParam1 = { 4250.58f, 4576.57f, 5.42995f };
-			*fParam2 = 111.955f;
+			*uParam2 = 111.955f;
 			break;
 	
 		case 26:
 			*uParam1 = { 4204.36f, 3373.7f, 5.42995f };
-			*fParam2 = 81.955f;
+			*uParam2 = 81.955f;
 			break;
 	
 		case 27:
 			*uParam1 = { 3751.68f, 5753.5f, 5.42995f };
-			*fParam2 = 136.955f;
+			*uParam2 = 136.955f;
 			break;
 	
 		case 28:
 			*uParam1 = { 3490.11f, 6305.79f, 5.42995f };
-			*fParam2 = 156.955f;
+			*uParam2 = 156.955f;
 			break;
 	
 		case 29:
 			*uParam1 = { 3684.85f, 5212.24f, 5.42995f };
-			*fParam2 = -58.045f;
+			*uParam2 = -58.045f;
 			break;
 	
 		case 30:
 			*uParam1 = { 581.595f, 7124.56f, 5.42995f };
-			*fParam2 = 121.955f;
+			*uParam2 = 121.955f;
 			break;
 	
 		case 31:
 			*uParam1 = { 2004.46f, 6907.16f, 5.42997f };
-			*fParam2 = 6.955f;
+			*uParam2 = 6.955f;
 			break;
 	
 		case 32:
 			*uParam1 = { 1396.64f, 6860.2f, 5.42995f };
-			*fParam2 = 176.955f;
+			*uParam2 = 176.955f;
 			break;
 	
 		case 33:
 			*uParam1 = { -1170.69f, 5980.68f, 5.42995f };
-			*fParam2 = 91.955f;
+			*uParam2 = 91.955f;
 			break;
 	
 		case 34:
 			*uParam1 = { -777.487f, 6566.91f, 5.42995f };
-			*fParam2 = 26.955f;
+			*uParam2 = 26.955f;
 			break;
 	
 		case 35:
 			*uParam1 = { -381.774f, 6946.96f, 5.42995f };
-			*fParam2 = 71.955f;
+			*uParam2 = 71.955f;
 			break;
 	
 		case 36:
 			*uParam1 = { 3615.5232f, -4779.021f, 5.4337f };
-			*fParam2 = 0f;
+			*uParam2 = 0f;
 			break;
 	
 		case 37:
 			*uParam1 = { 52.6177f, -3293.0867f, 5.4337f };
-			*fParam2 = -90f;
+			*uParam2 = -90f;
 			break;
 	
 		case 38:
 			*uParam1 = { -3537.2012f, 736.4623f, 5.4337f };
-			*fParam2 = 180f;
+			*uParam2 = 180f;
 			break;
 	
 		case 39:
 			*uParam1 = { -1748.0023f, 5328.746f, 5.4337f };
-			*fParam2 = 170f;
+			*uParam2 = 170f;
 			break;
 	
 		case 40:
 			*uParam1 = { -3262.125f, -1586.9724f, 5.4337f };
-			*fParam2 = 167.5f;
+			*uParam2 = 167.5f;
 			break;
 	
 		case 41:
 			*uParam1 = { -850.5552f, -4818.589f, 5.4337f };
-			*fParam2 = 32.5f;
+			*uParam2 = 32.5f;
 			break;
 	}
 

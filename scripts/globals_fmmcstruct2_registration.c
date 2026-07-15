@@ -1,5 +1,5 @@
-// Program registers 220559 globals at index 19 starting from Global_4980736
-void main() // Position - 0x0 (0)
+// Program registers 224470 globals at index 19 starting from Global_4980736
+void main() // Position - 0x0 (0) Hash - 0xF3B2B67E ^0xF3B2B67E
 {
 	return;
 }

@@ -11,32 +11,32 @@
 	int iLocal_9 = 0;
 	int iLocal_10 = 0;
 	int iLocal_11 = 0;
-	float fLocal_12 = 0f;
-	var uLocal_13 = 0;
-	var uLocal_14 = 0;
-	int iLocal_15 = 0;
-	var uLocal_16 = 0;
+	var uLocal_12 = 0;
+	var uLocal_13 = -2;
+	var uLocal_14 = -2;
+	var uLocal_15 = -2;
+	var uLocal_16 = 5;
 	var uLocal_17 = 0;
-	var uLocal_18 = 45;
+	var uLocal_18 = 0;
 	var uLocal_19 = 0;
 	var uLocal_20 = 0;
 	var uLocal_21 = 0;
-	var uLocal_22 = 0;
+	var uLocal_22 = 2;
 	var uLocal_23 = 0;
 	var uLocal_24 = 0;
-	var uLocal_25 = 0;
+	var uLocal_25 = 2;
 	var uLocal_26 = 0;
 	var uLocal_27 = 0;
-	var uLocal_28 = 0;
+	var uLocal_28 = 2;
 	var uLocal_29 = 0;
 	var uLocal_30 = 0;
-	var uLocal_31 = 0;
+	float fLocal_31 = 0f;
 	var uLocal_32 = 0;
 	var uLocal_33 = 0;
-	var uLocal_34 = 0;
+	int iLocal_34 = 0;
 	var uLocal_35 = 0;
 	var uLocal_36 = 0;
-	var uLocal_37 = 0;
+	var uLocal_37 = 45;
 	var uLocal_38 = 0;
 	var uLocal_39 = 0;
 	var uLocal_40 = 0;
@@ -63,7 +63,7 @@
 	var uLocal_61 = 0;
 	var uLocal_62 = 0;
 	var uLocal_63 = 0;
-	var uLocal_64 = 19;
+	var uLocal_64 = 0;
 	var uLocal_65 = 0;
 	var uLocal_66 = 0;
 	var uLocal_67 = 0;
@@ -82,8 +82,8 @@
 	var uLocal_80 = 0;
 	var uLocal_81 = 0;
 	var uLocal_82 = 0;
-	var uLocal_83 = 0;
-	var uLocal_84 = 76;
+	var uLocal_83 = 19;
+	var uLocal_84 = 0;
 	var uLocal_85 = 0;
 	var uLocal_86 = 0;
 	var uLocal_87 = 0;
@@ -102,7 +102,7 @@
 	var uLocal_100 = 0;
 	var uLocal_101 = 0;
 	var uLocal_102 = 0;
-	var uLocal_103 = 0;
+	var uLocal_103 = 76;
 	var uLocal_104 = 0;
 	var uLocal_105 = 0;
 	var uLocal_106 = 0;
@@ -160,7 +160,7 @@
 	var uLocal_158 = 0;
 	var uLocal_159 = 0;
 	var uLocal_160 = 0;
-	var uLocal_161 = 102;
+	var uLocal_161 = 0;
 	var uLocal_162 = 0;
 	var uLocal_163 = 0;
 	var uLocal_164 = 0;
@@ -179,7 +179,7 @@
 	var uLocal_177 = 0;
 	var uLocal_178 = 0;
 	var uLocal_179 = 0;
-	var uLocal_180 = 0;
+	var uLocal_180 = 102;
 	var uLocal_181 = 0;
 	var uLocal_182 = 0;
 	var uLocal_183 = 0;
@@ -263,7 +263,7 @@
 	var uLocal_261 = 0;
 	var uLocal_262 = 0;
 	var uLocal_263 = 0;
-	var uLocal_264 = 9;
+	var uLocal_264 = 0;
 	var uLocal_265 = 0;
 	var uLocal_266 = 0;
 	var uLocal_267 = 0;
@@ -273,17 +273,36 @@
 	var uLocal_271 = 0;
 	var uLocal_272 = 0;
 	var uLocal_273 = 0;
-	BOOL bLocal_274 = 0;
-	BOOL bLocal_275 = 0;
-	var uLocal_276 = 1;
+	var uLocal_274 = 0;
+	var uLocal_275 = 0;
+	var uLocal_276 = 0;
 	var uLocal_277 = 0;
-	BOOL bLocal_278 = 0;
-	var uLocal_279 = 1;
+	var uLocal_278 = 0;
+	var uLocal_279 = 0;
 	var uLocal_280 = 0;
-	BOOL bLocal_281 = 0;
+	var uLocal_281 = 0;
+	var uLocal_282 = 0;
+	var uLocal_283 = 9;
+	var uLocal_284 = 0;
+	var uLocal_285 = 0;
+	var uLocal_286 = 0;
+	var uLocal_287 = 0;
+	var uLocal_288 = 0;
+	var uLocal_289 = 0;
+	var uLocal_290 = 0;
+	var uLocal_291 = 0;
+	var uLocal_292 = 0;
+	BOOL bLocal_293 = 0;
+	BOOL bLocal_294 = 0;
+	var uLocal_295 = 1;
+	var uLocal_296 = 0;
+	BOOL bLocal_297 = 0;
+	var uLocal_298 = 1;
+	var uLocal_299 = 0;
+	BOOL bLocal_300 = 0;
 #endregion
 
-void main() // Position - 0x0 (0)
+void main() // Position - 0x0 (0) Hash - 0x5D84F89F ^0x5D84F89F
 {
 	iLocal_2 = 1;
 	iLocal_3 = 134;
@@ -295,8 +314,8 @@ void main() // Position - 0x0 (0)
 	iLocal_9 = 1;
 	iLocal_10 = 12;
 	iLocal_11 = 12;
-	fLocal_12 = 0.001f;
-	iLocal_15 = -1;
+	fLocal_31 = 0.001f;
+	iLocal_34 = -1;
 
 	if (PLAYER::HAS_FORCE_CLEANUP_OCCURRED(34))
 		func_40();
@@ -306,9 +325,9 @@ void main() // Position - 0x0 (0)
 	while (true)
 	{
 		if (func_23(13) || func_23(14))
-			if (bLocal_275)
+			if (bLocal_294)
 				func_15();
-		else if (!bLocal_275)
+		else if (!bLocal_294)
 			func_24();
 	
 		func_14();
@@ -319,37 +338,37 @@ void main() // Position - 0x0 (0)
 	return;
 }
 
-void func_1() // Position - 0x87 (135)
+void func_1() // Position - 0x87 (135) Hash - 0x9DA0233D ^0x9DA0233D
 {
-	if (!bLocal_274)
+	if (!bLocal_293)
 	{
 		if (func_13(75))
 		{
 			func_10();
-			bLocal_274 = true;
+			bLocal_293 = true;
 		}
 	}
 
-	if (!bLocal_278)
+	if (!bLocal_297)
 	{
 		if (func_13(75))
 		{
 			if (_IS_EXCLUSIVE_CONTENT_UNLOCKED())
 			{
 				func_6();
-				bLocal_278 = true;
+				bLocal_297 = true;
 			}
 		}
 	}
 
-	if (!bLocal_281)
+	if (!bLocal_300)
 	{
 		if (func_5(62))
 		{
 			if (_IS_EXCLUSIVE_CONTENT_UNLOCKED())
 			{
 				func_2();
-				bLocal_281 = true;
+				bLocal_300 = true;
 			}
 		}
 	}
@@ -357,7 +376,7 @@ void func_1() // Position - 0x87 (135)
 	return;
 }
 
-void func_2() // Position - 0xE5 (229)
+void func_2() // Position - 0xE5 (229) Hash - 0x7EADEB77 ^0x208E6BE5
 {
 	if (_IS_EXCLUSIVE_CONTENT_UNLOCKED())
 		func_3(0, joaat("PICKUP_WEAPON_HATCHET"), 156.24f, 0f, 71.2f, true, true);
@@ -365,7 +384,7 @@ void func_2() // Position - 0xE5 (229)
 	return;
 }
 
-void func_3(int iParam0, Hash hParam1, float fParam2, float fParam3, float fParam4, BOOL bParam5, BOOL bParam6) // Position - 0x10B (267)
+void func_3(int iParam0, Hash hParam1, float fParam2, float fParam3, float fParam4, BOOL bParam5, BOOL bParam6) // Position - 0x10B (267) Hash - 0xC2B672FE ^0x851464
 {
 	int address;
 
@@ -379,12 +398,12 @@ void func_3(int iParam0, Hash hParam1, float fParam2, float fParam3, float fPara
 	if (bParam5)
 		MISC::SET_BIT(&address, 3);
 
-	uLocal_279[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(hParam1, func_4(iParam0), fParam2, address, -1, 2, true, 0);
-	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_279[iParam0], 600000);
+	uLocal_298[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(hParam1, func_4(iParam0), fParam2, address, -1, 2, true, 0);
+	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_298[iParam0], 600000);
 	return;
 }
 
-Vector3 func_4(int iParam0) // Position - 0x168 (360)
+Vector3 func_4(int iParam0) // Position - 0x168 (360) Hash - 0xAFF7D00F ^0xAFF7D00F
 {
 	switch (iParam0)
 	{
@@ -395,15 +414,15 @@ Vector3 func_4(int iParam0) // Position - 0x168 (360)
 	return 0f, 0f, 0f;
 }
 
-BOOL func_5(int iParam0) // Position - 0x195 (405)
+BOOL func_5(int iParam0) // Position - 0x195 (405) Hash - 0x3C71C068 ^0x3C71C068
 {
 	if (iParam0 == 94 || iParam0 == -1)
 		return false;
 
-	return Global_114904.f_9092.f_330[iParam0 /*6*/];
+	return Global_114963.f_9094.f_330[iParam0 /*6*/];
 }
 
-void func_6() // Position - 0x1C1 (449)
+void func_6() // Position - 0x1C1 (449) Hash - 0x7EADEB77 ^0xE39A50A2
 {
 	if (_IS_EXCLUSIVE_CONTENT_UNLOCKED())
 		func_7(0, joaat("PICKUP_WEAPON_RAILGUN"), 156.24f, 0f, 166.2f, true, true);
@@ -411,7 +430,7 @@ void func_6() // Position - 0x1C1 (449)
 	return;
 }
 
-void func_7(int iParam0, Hash hParam1, float fParam2, float fParam3, float fParam4, BOOL bParam5, BOOL bParam6) // Position - 0x1E7 (487)
+void func_7(int iParam0, Hash hParam1, float fParam2, float fParam3, float fParam4, BOOL bParam5, BOOL bParam6) // Position - 0x1E7 (487) Hash - 0xC2B672FE ^0x851464
 {
 	int address;
 
@@ -425,12 +444,12 @@ void func_7(int iParam0, Hash hParam1, float fParam2, float fParam3, float fPara
 	if (bParam5)
 		MISC::SET_BIT(&address, 3);
 
-	uLocal_276[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(hParam1, func_8(iParam0), fParam2, address, -1, 2, true, 0);
-	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_276[iParam0], 600000);
+	uLocal_295[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(hParam1, func_8(iParam0), fParam2, address, -1, 2, true, 0);
+	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_295[iParam0], 600000);
 	return;
 }
 
-Vector3 func_8(int iParam0) // Position - 0x244 (580)
+Vector3 func_8(int iParam0) // Position - 0x244 (580) Hash - 0xAFF7D00F ^0xAFF7D00F
 {
 	switch (iParam0)
 	{
@@ -441,13 +460,13 @@ Vector3 func_8(int iParam0) // Position - 0x244 (580)
 	return 0f, 0f, 0f;
 }
 
-BOOL _IS_EXCLUSIVE_CONTENT_UNLOCKED() // Position - 0x271 (625)
+BOOL _IS_EXCLUSIVE_CONTENT_UNLOCKED() // Position - 0x271 (625) Hash - 0x44DD83CC ^0x7B62A376
 {
 	int profileSetting;
 
-	if (Global_153787 == 2)
+	if (Global_153848 == 2)
 		return true;
-	else if (Global_153787 == 3)
+	else if (Global_153848 == 3)
 		return false;
 
 	if (NETWORK::NETWORK_IS_SIGNED_IN())
@@ -484,7 +503,7 @@ BOOL _IS_EXCLUSIVE_CONTENT_UNLOCKED() // Position - 0x271 (625)
 	return false;
 }
 
-void func_10() // Position - 0x329 (809)
+void func_10() // Position - 0x329 (809) Hash - 0x776BA021 ^0x8517AB1E
 {
 	func_11(0, joaat("PICKUP_WEAPON_GRENADELAUNCHER"), 156.24f, 0f, 25.2f, true, true);
 	func_11(1, joaat("PICKUP_WEAPON_RPG"), -92.68f, 62.64f, -264.24f, true, true);
@@ -498,7 +517,7 @@ void func_10() // Position - 0x329 (809)
 	return;
 }
 
-void func_11(int iParam0, Hash hParam1, float fParam2, float fParam3, float fParam4, BOOL bParam5, BOOL bParam6) // Position - 0x3F9 (1017)
+void func_11(int iParam0, Hash hParam1, float fParam2, float fParam3, float fParam4, BOOL bParam5, BOOL bParam6) // Position - 0x3F9 (1017) Hash - 0xC11DCB6B ^0x22FCA86F
 {
 	int address;
 
@@ -525,12 +544,12 @@ void func_11(int iParam0, Hash hParam1, float fParam2, float fParam3, float fPar
 			MISC::SET_BIT(&address, 3);
 	}
 
-	uLocal_264[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(hParam1, func_12(iParam0), fParam2, address, -1, 2, true, 0);
-	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_264[iParam0], 600000);
+	uLocal_283[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(hParam1, func_12(iParam0), fParam2, address, -1, 2, true, 0);
+	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_283[iParam0], 600000);
 	return;
 }
 
-Vector3 func_12(int iParam0) // Position - 0x484 (1156)
+Vector3 func_12(int iParam0) // Position - 0x484 (1156) Hash - 0xCBED323 ^0xCBED323
 {
 	switch (iParam0)
 	{
@@ -565,196 +584,196 @@ Vector3 func_12(int iParam0) // Position - 0x484 (1156)
 	return 0f, 0f, 0f;
 }
 
-BOOL func_13(int iParam0) // Position - 0x589 (1417)
+BOOL func_13(int iParam0) // Position - 0x589 (1417) Hash - 0x1AE8D054 ^0x8EEDFF4E
 {
 	if (iParam0 == 146 || iParam0 == -1)
 		return false;
 
-	return Global_114904.f_9092.f_99.f_58[iParam0];
+	return Global_114963.f_9094.f_99.f_58[iParam0];
 }
 
-void func_14() // Position - 0x5B6 (1462)
+void func_14() // Position - 0x5B6 (1462) Hash - 0x2C54E9D6 ^0x6DB7FDD2
 {
-	switch (Global_34020)
+	switch (Global_34060)
 	{
 		case 0:
 			break;
 	
 		case 1:
-			switch (Global_34021)
+			switch (Global_34061)
 			{
 				case 0:
-					if (OBJECT::DOES_PICKUP_EXIST(uLocal_18[Global_34022]) && OBJECT::DOES_PICKUP_OBJECT_EXIST(uLocal_18[Global_34022]))
-						Global_34023 = false;
+					if (OBJECT::DOES_PICKUP_EXIST(uLocal_37[Global_34062]) && OBJECT::DOES_PICKUP_OBJECT_EXIST(uLocal_37[Global_34062]))
+						Global_34063 = 0;
 					else
-						Global_34023 = true;
+						Global_34063 = 1;
 					break;
 			
 				case 1:
-					if (OBJECT::DOES_PICKUP_EXIST(uLocal_84[Global_34022]) && OBJECT::DOES_PICKUP_OBJECT_EXIST(uLocal_84[Global_34022]))
-						Global_34023 = false;
+					if (OBJECT::DOES_PICKUP_EXIST(uLocal_103[Global_34062]) && OBJECT::DOES_PICKUP_OBJECT_EXIST(uLocal_103[Global_34062]))
+						Global_34063 = 0;
 					else
-						Global_34023 = true;
+						Global_34063 = 1;
 					break;
 			
 				case 2:
-					if (OBJECT::DOES_PICKUP_EXIST(uLocal_161[Global_34022]) && OBJECT::DOES_PICKUP_OBJECT_EXIST(uLocal_161[Global_34022]))
-						Global_34023 = false;
+					if (OBJECT::DOES_PICKUP_EXIST(uLocal_180[Global_34062]) && OBJECT::DOES_PICKUP_OBJECT_EXIST(uLocal_180[Global_34062]))
+						Global_34063 = 0;
 					else
-						Global_34023 = true;
+						Global_34063 = 1;
 					break;
 			
 				case 3:
-					Global_34020 = 3;
+					Global_34060 = 3;
 					break;
 			}
 		
-			Global_34020 = 2;
+			Global_34060 = 2;
 			break;
 	
 		case 2:
 			break;
 	
 		case 3:
-			Global_34022 = 0;
-			Global_34023 = false;
-			Global_34020 = 0;
+			Global_34062 = 0;
+			Global_34063 = 0;
+			Global_34060 = 0;
 			break;
 	}
 
 	return;
 }
 
-void func_15() // Position - 0x6A5 (1701)
+void func_15() // Position - 0x6A5 (1701) Hash - 0xD4516DEC ^0xD4516DEC
 {
 	func_22();
 	func_21();
 	func_20();
 	func_19();
 
-	if (bLocal_274)
+	if (bLocal_293)
 		func_18();
 
-	if (bLocal_278)
+	if (bLocal_297)
 		func_17();
 
-	if (bLocal_281)
+	if (bLocal_300)
 		func_16();
 
-	bLocal_275 = false;
+	bLocal_294 = false;
 	return;
 }
 
-void func_16() // Position - 0x6DF (1759)
+void func_16() // Position - 0x6DF (1759) Hash - 0xDBB621BF ^0x4DDA5A56
 {
 	int i;
 
 	for (i = 0; i < 1; i = i + 1)
 	{
-		if (OBJECT::DOES_PICKUP_EXIST(uLocal_279[i]))
-			OBJECT::REMOVE_PICKUP(uLocal_279[i]);
+		if (OBJECT::DOES_PICKUP_EXIST(uLocal_298[i]))
+			OBJECT::REMOVE_PICKUP(uLocal_298[i]);
 	}
 
-	bLocal_281 = false;
+	bLocal_300 = false;
 	return;
 }
 
-void func_17() // Position - 0x716 (1814)
+void func_17() // Position - 0x716 (1814) Hash - 0xDBB621BF ^0x4DDA5A56
 {
 	int i;
 
 	for (i = 0; i < 1; i = i + 1)
 	{
-		if (OBJECT::DOES_PICKUP_EXIST(uLocal_276[i]))
-			OBJECT::REMOVE_PICKUP(uLocal_276[i]);
+		if (OBJECT::DOES_PICKUP_EXIST(uLocal_295[i]))
+			OBJECT::REMOVE_PICKUP(uLocal_295[i]);
 	}
 
-	bLocal_278 = false;
+	bLocal_297 = false;
 	return;
 }
 
-void func_18() // Position - 0x74D (1869)
+void func_18() // Position - 0x74D (1869) Hash - 0xE0A39898 ^0xE2F2C2B6
 {
 	int i;
 
 	for (i = 0; i < 9; i = i + 1)
 	{
-		if (OBJECT::DOES_PICKUP_EXIST(uLocal_264[i]))
-			OBJECT::REMOVE_PICKUP(uLocal_264[i]);
+		if (OBJECT::DOES_PICKUP_EXIST(uLocal_283[i]))
+			OBJECT::REMOVE_PICKUP(uLocal_283[i]);
 	}
 
-	bLocal_274 = false;
+	bLocal_293 = false;
 	return;
 }
 
-void func_19() // Position - 0x785 (1925)
+void func_19() // Position - 0x785 (1925) Hash - 0xBCA13078 ^0xEB23F48F
 {
 	int i;
 
 	for (i = 0; i < 102; i = i + 1)
 	{
-		if (OBJECT::DOES_PICKUP_EXIST(uLocal_161[i]))
-			OBJECT::REMOVE_PICKUP(uLocal_161[i]);
+		if (OBJECT::DOES_PICKUP_EXIST(uLocal_180[i]))
+			OBJECT::REMOVE_PICKUP(uLocal_180[i]);
 	}
 
 	return;
 }
 
-void func_20() // Position - 0x7B7 (1975)
+void func_20() // Position - 0x7B7 (1975) Hash - 0xB68467C1 ^0x8CAAA87F
 {
 	int i;
 
 	for (i = 0; i < 76; i = i + 1)
 	{
-		if (OBJECT::DOES_PICKUP_EXIST(uLocal_84[i]))
-			OBJECT::REMOVE_PICKUP(uLocal_84[i]);
+		if (OBJECT::DOES_PICKUP_EXIST(uLocal_103[i]))
+			OBJECT::REMOVE_PICKUP(uLocal_103[i]);
 	}
 
 	return;
 }
 
-void func_21() // Position - 0x7E9 (2025)
+void func_21() // Position - 0x7E9 (2025) Hash - 0xB3E7063B ^0xB71F39D9
 {
 	int i;
 
 	for (i = 0; i < 19; i = i + 1)
 	{
-		if (OBJECT::DOES_PICKUP_EXIST(uLocal_64[i]))
-			OBJECT::REMOVE_PICKUP(uLocal_64[i]);
+		if (OBJECT::DOES_PICKUP_EXIST(uLocal_83[i]))
+			OBJECT::REMOVE_PICKUP(uLocal_83[i]);
 	}
 
 	return;
 }
 
-void func_22() // Position - 0x81B (2075)
+void func_22() // Position - 0x81B (2075) Hash - 0xAE8EBE45 ^0x6E4647EC
 {
 	int i;
 
 	for (i = 0; i < 45; i = i + 1)
 	{
-		if (OBJECT::DOES_PICKUP_EXIST(uLocal_18[i]))
-			OBJECT::REMOVE_PICKUP(uLocal_18[i]);
+		if (OBJECT::DOES_PICKUP_EXIST(uLocal_37[i]))
+			OBJECT::REMOVE_PICKUP(uLocal_37[i]);
 	}
 
 	return;
 }
 
-BOOL func_23(int iParam0) // Position - 0x84D (2125)
+BOOL func_23(int iParam0) // Position - 0x84D (2125) Hash - 0x937D8816 ^0x937D8816
 {
-	return Global_44869 == iParam0;
+	return Global_44921 == iParam0;
 }
 
-void func_24() // Position - 0x85B (2139)
+void func_24() // Position - 0x85B (2139) Hash - 0xEE20D92C ^0xEE20D92C
 {
 	func_36();
 	func_33();
 	func_29();
 	func_25();
-	bLocal_275 = true;
+	bLocal_294 = true;
 	return;
 }
 
-void func_25() // Position - 0x877 (2167)
+void func_25() // Position - 0x877 (2167) Hash - 0x8CE48A53 ^0x6225F842
 {
 	func_26(0, joaat("PICKUP_WEAPON_ASSAULTRIFLE"), 90f, 0f, 70f, false, false, true);
 	func_26(1, joaat("PICKUP_WEAPON_ASSAULTRIFLE"), 90f, 0f, 0f, false, false, true);
@@ -861,7 +880,7 @@ void func_25() // Position - 0x877 (2167)
 	return;
 }
 
-void func_26(int iParam0, Hash hParam1, float fParam2, float fParam3, float fParam4, BOOL bParam5, BOOL bParam6, BOOL bParam7) // Position - 0xFF5 (4085)
+void func_26(int iParam0, Hash hParam1, float fParam2, float fParam3, float fParam4, BOOL bParam5, BOOL bParam6, BOOL bParam7) // Position - 0xFF5 (4085) Hash - 0x206C7750 ^0x35B8E64D
 {
 	int address;
 
@@ -875,16 +894,16 @@ void func_26(int iParam0, Hash hParam1, float fParam2, float fParam3, float fPar
 	if (bParam5)
 		MISC::SET_BIT(&address, 3);
 
-	uLocal_161[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(hParam1, func_28(iParam0, false), fParam2, address, -1, 2, true, 0);
-	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_161[iParam0], 600000);
+	uLocal_180[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(hParam1, func_28(iParam0, false), fParam2, address, -1, 2, true, 0);
+	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_180[iParam0], 600000);
 
 	if (bParam6)
-		INTERIOR::ADD_PICKUP_TO_INTERIOR_ROOM_BY_NAME(uLocal_161[iParam0], func_27(iParam0));
+		INTERIOR::ADD_PICKUP_TO_INTERIOR_ROOM_BY_NAME(uLocal_180[iParam0], func_27(iParam0));
 
 	return;
 }
 
-char* func_27(int iParam0) // Position - 0x1066 (4198)
+char* func_27(int iParam0) // Position - 0x1066 (4198) Hash - 0xF415FD7 ^0xF415FD7
 {
 	switch (iParam0)
 	{
@@ -913,7 +932,7 @@ char* func_27(int iParam0) // Position - 0x1066 (4198)
 	return "";
 }
 
-Vector3 func_28(int iParam0, BOOL bParam1) // Position - 0x10DA (4314)
+Vector3 func_28(int iParam0, BOOL bParam1) // Position - 0x10DA (4314) Hash - 0x960AE468 ^0x960AE468
 {
 	switch (iParam0)
 	{
@@ -1395,7 +1414,7 @@ Vector3 func_28(int iParam0, BOOL bParam1) // Position - 0x10DA (4314)
 	return 0f, 0f, 0f;
 }
 
-void func_29() // Position - 0x2017 (8215)
+void func_29() // Position - 0x2017 (8215) Hash - 0x37612F0B ^0x37612F0B
 {
 	func_30(0, 0f, 0f, 0f, false, false);
 	func_30(1, 0f, 0f, 24f, false, false);
@@ -1476,7 +1495,7 @@ void func_29() // Position - 0x2017 (8215)
 	return;
 }
 
-void func_30(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bParam4, BOOL bParam5) // Position - 0x2437 (9271)
+void func_30(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bParam4, BOOL bParam5) // Position - 0x2437 (9271) Hash - 0xE9239E9D ^0xDD2B80B2
 {
 	int address;
 
@@ -1489,16 +1508,16 @@ void func_30(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bPar
 	if (!bParam4)
 		MISC::SET_BIT(&address, 3);
 
-	uLocal_84[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(joaat("PICKUP_HEALTH_STANDARD"), func_32(iParam0, false), fParam1, address, -1, 2, true, 0);
-	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_84[iParam0], 600000);
+	uLocal_103[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(joaat("PICKUP_HEALTH_STANDARD"), func_32(iParam0, false), fParam1, address, -1, 2, true, 0);
+	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_103[iParam0], 600000);
 
 	if (bParam5)
-		INTERIOR::ADD_PICKUP_TO_INTERIOR_ROOM_BY_NAME(uLocal_84[iParam0], func_31(iParam0));
+		INTERIOR::ADD_PICKUP_TO_INTERIOR_ROOM_BY_NAME(uLocal_103[iParam0], func_31(iParam0));
 
 	return;
 }
 
-char* func_31(int iParam0) // Position - 0x24AF (9391)
+char* func_31(int iParam0) // Position - 0x24AF (9391) Hash - 0xBF3C5852 ^0xBF3C5852
 {
 	switch (iParam0)
 	{
@@ -1551,7 +1570,7 @@ char* func_31(int iParam0) // Position - 0x24AF (9391)
 	return "";
 }
 
-Vector3 func_32(int iParam0, BOOL bParam1) // Position - 0x259C (9628)
+Vector3 func_32(int iParam0, BOOL bParam1) // Position - 0x259C (9628) Hash - 0xE7BE3A46 ^0xE7BE3A46
 {
 	switch (iParam0)
 	{
@@ -2007,7 +2026,7 @@ Vector3 func_32(int iParam0, BOOL bParam1) // Position - 0x259C (9628)
 	return 0f, 0f, 0f;
 }
 
-void func_33() // Position - 0x3374 (13172)
+void func_33() // Position - 0x3374 (13172) Hash - 0xCE13C471 ^0xCE13C471
 {
 	func_34(0, 0f, 0f, 0f, true);
 	func_34(1, 0f, 0f, 0f, true);
@@ -2031,7 +2050,7 @@ void func_33() // Position - 0x3374 (13172)
 	return;
 }
 
-void func_34(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bParam4) // Position - 0x3432 (13362)
+void func_34(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bParam4) // Position - 0x3432 (13362) Hash - 0xAB3384BF ^0x9AF5D033
 {
 	int address;
 
@@ -2044,12 +2063,12 @@ void func_34(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bPar
 	if (bParam4)
 		MISC::SET_BIT(&address, 3);
 
-	uLocal_64[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(joaat("PICKUP_WEAPON_PETROLCAN"), func_35(iParam0), fParam1, address, -1, 2, true, 0);
-	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_64[iParam0], 600000);
+	uLocal_83[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(joaat("PICKUP_WEAPON_PETROLCAN"), func_35(iParam0), fParam1, address, -1, 2, true, 0);
+	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_83[iParam0], 600000);
 	return;
 }
 
-Vector3 func_35(int iParam0) // Position - 0x3493 (13459)
+Vector3 func_35(int iParam0) // Position - 0x3493 (13459) Hash - 0xCBED323 ^0xCBED323
 {
 	switch (iParam0)
 	{
@@ -2114,7 +2133,7 @@ Vector3 func_35(int iParam0) // Position - 0x3493 (13459)
 	return 0f, 0f, 0f;
 }
 
-void func_36() // Position - 0x36A6 (13990)
+void func_36() // Position - 0x36A6 (13990) Hash - 0xFBF3FF5C ^0xFBF3FF5C
 {
 	func_37(0, 0f, 0f, 6f, true, false, false);
 	func_37(1, 0f, 0f, 78f, true, false, false);
@@ -2164,7 +2183,7 @@ void func_36() // Position - 0x36A6 (13990)
 	return;
 }
 
-void func_37(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bParam4, BOOL bParam5, BOOL bParam6) // Position - 0x3932 (14642)
+void func_37(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bParam4, BOOL bParam5, BOOL bParam6) // Position - 0x3932 (14642) Hash - 0xC61E9B5E ^0x3DB72E4F
 {
 	int address;
 
@@ -2179,16 +2198,16 @@ void func_37(int iParam0, float fParam1, float fParam2, float fParam3, BOOL bPar
 	if (bParam4)
 		MISC::SET_BIT(&address, 3);
 
-	uLocal_18[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(joaat("PICKUP_ARMOUR_STANDARD"), func_39(iParam0, false), fParam1, address, -1, 2, true, 0);
-	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_18[iParam0], 600000);
+	uLocal_37[iParam0] = OBJECT::CREATE_PICKUP_ROTATE(joaat("PICKUP_ARMOUR_STANDARD"), func_39(iParam0, false), fParam1, address, -1, 2, true, 0);
+	OBJECT::SET_PICKUP_REGENERATION_TIME(uLocal_37[iParam0], 600000);
 
 	if (bParam5)
-		INTERIOR::ADD_PICKUP_TO_INTERIOR_ROOM_BY_NAME(uLocal_18[iParam0], func_38(iParam0));
+		INTERIOR::ADD_PICKUP_TO_INTERIOR_ROOM_BY_NAME(uLocal_37[iParam0], func_38(iParam0));
 
 	return;
 }
 
-char* func_38(int iParam0) // Position - 0x39AE (14766)
+char* func_38(int iParam0) // Position - 0x39AE (14766) Hash - 0xC68AF91A ^0x15192E9F
 {
 	switch (iParam0)
 	{
@@ -2208,7 +2227,7 @@ char* func_38(int iParam0) // Position - 0x39AE (14766)
 	return "";
 }
 
-Vector3 func_39(int iParam0, BOOL bParam1) // Position - 0x39F7 (14839)
+Vector3 func_39(int iParam0, BOOL bParam1) // Position - 0x39F7 (14839) Hash - 0xEAF46F80 ^0xEAF46F80
 {
 	switch (iParam0)
 	{
@@ -2455,20 +2474,20 @@ Vector3 func_39(int iParam0, BOOL bParam1) // Position - 0x39F7 (14839)
 	return 0f, 0f, 0f;
 }
 
-void func_40() // Position - 0x4189 (16777)
+void func_40() // Position - 0x4189 (16777) Hash - 0x89ECDFFD ^0xE299FBBE
 {
 	func_22();
 	func_21();
 	func_20();
 	func_19();
 
-	if (bLocal_274)
+	if (bLocal_293)
 		func_18();
 
-	if (bLocal_278)
+	if (bLocal_297)
 		func_17();
 
-	if (bLocal_281)
+	if (bLocal_300)
 		func_16();
 
 	SCRIPT::TERMINATE_THIS_THREAD();
